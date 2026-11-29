@@ -12,9 +12,11 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "The widespread use of single-use products has become a prominent feature of modern consumer society.";
+    "The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world.";
   const sentence2 =
-    "However, this trend contributes to environmental pollution, excessive resource consumption and growing waste-management challenges. These problems can be addressed through stricter government regulations, greater corporate responsibility and a shift towards reusable alternatives.";
+    "This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion.";
+  const sentence3 =
+    "Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.";
 
   return (
     <div className="stage-card-wrapper">
@@ -22,9 +24,9 @@ export const Step5IntroStructureT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 05 / 09 • Sample Introduction &amp; Outline
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase + Direct Problem &amp; Solution Outline</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase + Answer to Why + Direct Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question prompt + Sentence 2: Deliver your clear thesis outlining both primary problems and targeted solutions</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase prompt + Sentence 2: Answer Question 1 (Why it happens) + Sentence 3: Answer Question 2 with a clear, direct Opinion (Predominantly Negative)</strong>.
         </p>
       </div>
 
@@ -45,7 +47,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <BookOpen size={22} color="var(--apple-blue)" />
               <h4 style={{ fontSize: "1.2rem", fontWeight: 750, color: "var(--slate-900)", margin: 0 }}>
-                Sample Introduction (3 Sentences • 52 Words)
+                Sample Introduction (3 Sentences • 68 Words)
               </h4>
             </div>
 
@@ -70,7 +72,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             </button>
           </div>
 
-          {/* Explicitly Split 2-Element Display */}
+          {/* Explicitly Split 3-Element Display */}
           <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
             {/* Element 1: Paraphrase */}
             <div
@@ -88,21 +90,21 @@ export const Step5IntroStructureT2: React.FC = () => {
                 <span className="apple-badge neutral" style={{ background: "#dbeafe", color: "#1e40af", fontSize: "0.74rem", fontWeight: 800 }}>
                   Sentence 1 • Paraphrase Prompt
                 </span>
-                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>~15 Words</span>
+                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>21 Words</span>
               </div>
-              <p style={{ margin: 0, fontSize: "1.05rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
+              <p style={{ margin: 0, fontSize: "1.02rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Restates “single-use products are very common” as “widespread use of single-use products has become a prominent feature of modern consumer society”.
+                Restates “people now wear Western styles such as suits and jeans rather than traditional clothing” as “the growing popularity of Western-style clothing... has become increasingly noticeable”.
               </span>
             </div>
 
-            {/* Element 2: Direct Thesis & Outline */}
+            {/* Element 2: Answer Question 1 (Why?) */}
             <div
               style={{
                 background: "#ffffff",
-                border: "1.5px solid #bbf7d0",
+                border: "1.5px solid #fed7aa",
                 borderRadius: "14px",
                 padding: "16px 18px",
                 display: "flex",
@@ -111,16 +113,42 @@ export const Step5IntroStructureT2: React.FC = () => {
               }}
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                <span className="apple-badge neutral" style={{ background: "#dcfce7", color: "#166534", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentences 2 &amp; 3 • Direct Outline (Problems &amp; Solutions)
+                <span className="apple-badge neutral" style={{ background: "#ffedd5", color: "#c2410c", fontSize: "0.74rem", fontWeight: 800 }}>
+                  Sentence 2 • Answer Question 1 (Causes)
                 </span>
-                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>~37 Words</span>
+                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>16 Words</span>
               </div>
-              <p style={{ margin: 0, fontSize: "1.05rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
+              <p style={{ margin: 0, fontSize: "1.02rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Directly flags the problems (pollution, resource consumption, waste management) and maps the solutions (regulations, corporate responsibility, reusables).
+                Directly answers “Why is this?” by attributing the shift to globalisation, social media influence, and practical convenience.
+              </span>
+            </div>
+
+            {/* Element 3: Answer Question 2 (Opinion) */}
+            <div
+              style={{
+                background: "#ffffff",
+                border: "1.5px solid #fecaca",
+                borderRadius: "14px",
+                padding: "16px 18px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "6px"
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
+                  Sentence 3 • Answer Question 2 (Direct Opinion)
+                </span>
+                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>31 Words</span>
+              </div>
+              <p style={{ margin: 0, fontSize: "1.02rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
+                “{sentence3}”
+              </p>
+              <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
+                Delivers an unambiguous, nuanced position: acknowledges practical benefits while clearly declaring the development predominantly negative due to cultural erosion and artisanal decline.
               </span>
             </div>
           </div>
@@ -149,40 +177,68 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                title: "1. Paraphrase with Sophisticated Synonyms",
-                desc: "Transform 'common' into 'a prominent feature of modern consumer society' and 'single-use products' into 'widespread use of single-use products'."
+                rule: "1. Paraphrase Without Distorting Meaning",
+                desc: "Transform 'suits and jeans' and 'traditional clothing' into 'Western-style clothing' and 'cultural attire' without clumsy synonyms.",
+                status: "checked"
               },
               {
-                title: "2. Clear 2-Part Thesis Statement",
-                desc: "Explicitly mention both the core problem areas (environmental pollution & resource consumption) and the core solution angles (regulations & reusable alternatives)."
+                rule: "2. Directly Answer the First Question in Sentence 2",
+                desc: "Don't delay the answer to 'Why is this?'; state the primary drivers (globalisation, media, convenience) immediately.",
+                status: "checked"
               },
               {
-                title: "3. Multi-Stakeholder Approach",
-                desc: "Name the key responsible parties: governments (stricter regulations), businesses (corporate responsibility), and consumers (shift to reusables)."
+                rule: "3. Deliver an Explicit Position on Positive vs Negative",
+                desc: "Do not hedge with 'there are pros and cons'; take the recommended stance: 'predominantly a negative development'.",
+                status: "checked"
               },
               {
-                title: "4. Rapid 3-Minute Execution",
-                desc: "Keep the introduction focused (around 50 words) so you preserve 32+ minutes for rigorous body paragraph development and evaluation."
+                rule: "4. Establish the Two Opinion Pillars in the Thesis",
+                desc: "Outline your two body paragraph arguments right away: weakening cultural identity (Body 2) and threatening textile artisans (Body 3).",
+                status: "checked"
               }
-            ].map((rule) => (
+            ].map((item, idx) => (
               <div
-                key={rule.title}
+                key={idx}
                 style={{
-                  background: "var(--slate-50)",
+                  background: "#f8fafc",
                   border: "1px solid var(--border-subtle)",
                   borderRadius: "12px",
-                  padding: "12px 14px"
+                  padding: "12px 14px",
+                  display: "flex",
+                  gap: "10px",
+                  alignItems: "flex-start"
                 }}
               >
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "3px" }}>
-                  <CheckCircle2 size={16} color="#16a34a" />
-                  <strong style={{ fontSize: "0.90rem", color: "var(--slate-900)" }}>{rule.title}</strong>
+                <CheckCircle2 size={18} color="#16a34a" style={{ flexShrink: 0, marginTop: "2px" }} />
+                <div>
+                  <strong style={{ fontSize: "0.88rem", color: "var(--slate-900)", display: "block" }}>
+                    {item.rule}
+                  </strong>
+                  <span style={{ fontSize: "0.78rem", color: "var(--slate-600)", lineHeight: 1.4, display: "block", marginTop: "2px" }}>
+                    {item.desc}
+                  </span>
                 </div>
-                <p style={{ margin: 0, fontSize: "0.82rem", color: "var(--slate-600)", lineHeight: 1.45, paddingLeft: "24px" }}>
-                  {rule.desc}
-                </p>
               </div>
             ))}
+          </div>
+
+          {/* Examiner Timing Box */}
+          <div
+            style={{
+              marginTop: "auto",
+              background: "#eff6ff",
+              border: "1px solid #bfdbfe",
+              borderRadius: "12px",
+              padding: "12px 16px",
+              display: "flex",
+              alignItems: "center",
+              gap: "10px"
+            }}
+          >
+            <Clock size={18} color="#2563eb" style={{ flexShrink: 0 }} />
+            <div style={{ fontSize: "0.82rem", color: "#1e40af" }}>
+              <strong>Classroom Timing Target:</strong> Write this 3-sentence introduction in under <strong>4 minutes</strong> during the official test.
+            </div>
           </div>
         </div>
       </div>

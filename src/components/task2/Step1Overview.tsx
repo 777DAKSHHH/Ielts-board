@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Trash2, ArrowRight, BookOpen, Scale, AlertTriangle, ShieldCheck } from "lucide-react";
+import { Shirt, ArrowRight, BookOpen, Scale, AlertTriangle, ShieldCheck, Globe } from "lucide-react";
 import { TASK2_DATA } from "../../data/task2Data";
 import { tactilePress } from "../../motion";
 
@@ -16,9 +16,9 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 01 / 09 • Question Briefing &amp; Topic Overview
         </span>
-        <h2 className="stage-title">IELTS Writing Task 2 — Problems and Solutions: Single-Use Products</h2>
+        <h2 className="stage-title">IELTS Writing Task 2 — Western Clothing vs Traditional Clothing</h2>
         <p className="stage-subtitle">
-          Examine the prompt, identify the Problems and Solutions essay task, and master the 4-paragraph analytical architecture.
+          Examine the prompt, identify the Two-Part Question + Opinion essay task, and master the 5-paragraph analytical architecture.
         </p>
       </div>
 
@@ -43,21 +43,21 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                   width: "44px",
                   height: "44px",
                   borderRadius: "12px",
-                  background: "#dc2626",
+                  background: "#2563eb",
                   color: "#ffffff",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center"
                 }}
               >
-                <Trash2 size={24} />
+                <Shirt size={24} />
               </div>
               <div>
-                <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#dc2626", textTransform: "uppercase" }}>
+                <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#2563eb", textTransform: "uppercase" }}>
                   Task 2 Essay Type
                 </span>
                 <h4 style={{ fontSize: "1.15rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  Problems and Solutions Essay
+                  Two-Part Question + Opinion Essay
                 </h4>
               </div>
             </div>
@@ -66,9 +66,9 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               style={{
                 fontSize: "0.78rem",
                 fontWeight: 750,
-                background: "#f0fdf4",
-                color: "#166534",
-                border: "1px solid #bbf7d0",
+                background: "#eff6ff",
+                color: "#1e40af",
+                border: "1px solid #bfdbfe",
                 padding: "4px 10px",
                 borderRadius: "8px",
                 display: "flex",
@@ -76,7 +76,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 gap: "5px"
               }}
             >
-              <ShieldCheck size={14} /> 4-Paragraph Problem &amp; Solution Architecture
+              <ShieldCheck size={14} /> 5-Paragraph Two-Part + Opinion Architecture
             </span>
           </div>
 
@@ -96,57 +96,114 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               Official Exam Prompt
             </span>
             <p style={{ margin: 0, fontSize: "1.18rem", fontWeight: 750, color: "#0f172a", lineHeight: 1.5 }}>
-              “Today single use products are very common.”
+              “In many countries, people now wear Western styles such as suits and jeans rather than traditional clothing.”
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "4px" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#2563eb", fontWeight: 700, fontSize: "0.95rem" }}>
+                <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2563eb" }} />
+                <span>Why is this?</span>
+              </div>
               <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#dc2626", fontWeight: 700, fontSize: "0.95rem" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#dc2626" }} />
-                <span>What are the problems caused by this?</span>
-              </div>
-              <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#16a34a", fontWeight: 700, fontSize: "0.95rem" }}>
-                <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#16a34a" }} />
-                <span>What could be the possible solutions?</span>
+                <span>Is this a positive or negative development?</span>
               </div>
             </div>
           </div>
 
-          {/* Core Essay Architecture Breakdown */}
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
+          {/* Core Essay Architecture Breakdown (5-Paragraph Format) */}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "10px" }}>
             <div
               style={{
-                background: "#fef2f2",
-                border: "1px solid #fecaca",
+                background: "#faf5ff",
+                border: "1px solid #e9d5ff",
                 borderRadius: "14px",
-                padding: "16px",
+                padding: "12px 14px",
                 display: "flex",
                 flexDirection: "column",
-                gap: "6px"
+                gap: "4px"
               }}
             >
-              <span style={{ fontSize: "0.74rem", fontWeight: 800, color: "#991b1b", textTransform: "uppercase" }}>
-                Body Paragraph 1 • Problem 1 &amp; Targeted Solution
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#7e22ce", textTransform: "uppercase" }}>
+                INTRODUCTION
               </span>
-              <p style={{ margin: 0, fontSize: "0.88rem", color: "#7f1d1d", lineHeight: 1.45 }}>
-                Examine Problem 1 (non-biodegradable plastics persisting for centuries, contaminating waterways and harming wildlife) → Direct Solution (statutory restrictions &amp; fiscal levies on disposables) + Real-world Example (plastic bag charges).
+              <p style={{ margin: 0, fontSize: "0.84rem", color: "#581c87", fontWeight: 700, lineHeight: 1.4 }}>
+                Paraphrase the question + Opinion
               </p>
             </div>
 
             <div
               style={{
-                background: "#f0fdf4",
-                border: "1px solid #bbf7d0",
+                background: "#eff6ff",
+                border: "1px solid #bfdbfe",
                 borderRadius: "14px",
-                padding: "16px",
+                padding: "12px 14px",
                 display: "flex",
                 flexDirection: "column",
-                gap: "6px"
+                gap: "4px"
               }}
             >
-              <span style={{ fontSize: "0.74rem", fontWeight: 800, color: "#166534", textTransform: "uppercase" }}>
-                Body Paragraph 2 • Problem 2 &amp; Targeted Solution
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#1e40af", textTransform: "uppercase" }}>
+                BODY 1
               </span>
-              <p style={{ margin: 0, fontSize: "0.88rem", color: "#14532d", lineHeight: 1.45 }}>
-                Examine Problem 2 (excessive resource depletion, carbon emissions &amp; municipal waste infrastructure strain) → Direct Solution (Extended Producer Responsibility &amp; normalizing durable reusables) + Real-world Example (deposit-return schemes &amp; refillables).
+              <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e3a8a", fontWeight: 700, lineHeight: 1.4 }}>
+                Answer the First question
+              </p>
+            </div>
+
+            <div
+              style={{
+                background: "#fef2f2",
+                border: "1px solid #fecaca",
+                borderRadius: "14px",
+                padding: "12px 14px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "4px"
+              }}
+            >
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#991b1b", textTransform: "uppercase" }}>
+                BODY 2
+              </span>
+              <p style={{ margin: 0, fontSize: "0.84rem", color: "#7f1d1d", fontWeight: 700, lineHeight: 1.4 }}>
+                Reasons for "OPINION SIDE"
+              </p>
+            </div>
+
+            <div
+              style={{
+                background: "#fff7ed",
+                border: "1px solid #fed7aa",
+                borderRadius: "14px",
+                padding: "12px 14px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "4px"
+              }}
+            >
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#9a3412", textTransform: "uppercase" }}>
+                BODY 3
+              </span>
+              <p style={{ margin: 0, fontSize: "0.84rem", color: "#7c2d12", fontWeight: 700, lineHeight: 1.4 }}>
+                Reasons for "OPINION SIDE"
+              </p>
+            </div>
+
+            <div
+              style={{
+                background: "#f8fafc",
+                border: "1px solid #cbd5e1",
+                borderRadius: "14px",
+                padding: "12px 14px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "4px"
+              }}
+            >
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#0f172a", textTransform: "uppercase" }}>
+                CON
+              </span>
+              <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e293b", fontWeight: 700, lineHeight: 1.4 }}>
+                Sum-up all the main points
               </p>
             </div>
           </div>

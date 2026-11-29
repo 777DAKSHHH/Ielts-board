@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { CheckCircle2, Copy, Check, ChevronDown, ChevronUp, Layers, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
+import { CheckCircle2, Copy, Check, ChevronDown, ChevronUp, Layers, ShieldCheck, Sparkles, ArrowRight, Shirt } from "lucide-react";
 
 interface Step9SubmissionT2Props {
   onNavigateToNuanceLab?: () => void;
@@ -11,13 +11,15 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const [copied, setCopied] = useState(false);
   const [showEssay, setShowEssay] = useState(false);
 
-  const fullModelEssay = `Single-use products have become an integral part of modern life, offering unparalleled convenience in daily consumption. However, their pervasive use creates serious environmental and financial challenges. This essay will examine the primary problems associated with disposable goods, including plastic pollution and resource depletion, before proposing viable solutions such as government regulation and reusable alternatives.
+  const fullModelEssay = `The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world. This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion. Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.
 
-The primary concern associated with disposable goods is their severe contribution to environmental degradation. Because most single-use items are manufactured from non-biodegradable plastics, they persist in the natural environment for centuries. When discarded carelessly, these materials accumulate in rivers and oceans, posing a grave threat to marine ecosystems. Marine animals frequently ingest plastic fragments or become entangled in discarded packaging, leading to injury and death. Furthermore, the manufacturing process itself accelerates resource depletion and generates substantial carbon emissions, while municipal waste-management systems struggle to cope with the sheer volume of discarded packaging. Consequently, single-use products generate an unsustainable burden for local authorities and the environment alike.
+There are several compelling reasons why Western-style attire has become pervasive worldwide. Foremost among these is globalisation and the extensive reach of international media, which consistently portray Western fashion as modern, sophisticated, and aspirational. Popular television programmes, films, and social media influencers heavily popularise casual garments like denim jeans and t-shirts, encouraging younger demographics to emulate international aesthetic standards. Additionally, the rise of multinational corporations has established Western business suits as the universal benchmark for professional competence. Coupled with the sheer convenience, durability, and cost-effectiveness of mass-produced ready-made apparel, modern consumers naturally gravitate towards Western styles that seamlessly accommodate fast-paced urban routines.
 
-To mitigate this crisis, governments and businesses must implement coordinated and decisive measures. Firstly, state authorities should impose restrictions or fiscal charges on unnecessary disposable products, as financial disincentives effectively shift consumer behaviour towards reusable alternatives. For example, plastic-bag levies have dramatically reduced bag consumption in numerous countries. Secondly, manufacturers should be held accountable through Extended Producer Responsibility policies, which require companies to contribute to the collection and recycling of their packaging. Finally, educational campaigns should promote durable alternatives, encouraging consumers to adopt reusable bottles, cups and shopping bags in their daily routines. Combined, these approaches address the problem from both the production and consumption sides, fostering a transition towards a circular economy.
+Despite these practical advantages, I contend that this shift is predominantly negative because it precipitates the gradual erosion of cultural identity. Traditional clothing is far more than mere utility; it embodies a community's historical memory, religious customs, and regional authenticity. When successive generations abandon native garments, such as Indian sarees, Japanese kimonos, or West African dashikis, in favour of ubiquitous Western attire, cultural diversity is inevitably compromised. Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks being perceived merely as an exotic costume rather than an active, living expression of community belonging, culminating in distressing cultural homogenisation.
 
-In conclusion, the proliferation of single-use goods has led to widespread environmental contamination and placed severe pressure on waste infrastructure. However, this issue can be mitigated through targeted charges, support for reusable products and corporate accountability for packaging waste.`;
+Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and regional craft industries. The plummeting domestic demand for hand-woven textiles directly undermines the livelihoods of local weavers, embroiderers, and small-scale tailors who preserve century-old techniques. Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing often relies on sustainable, artisanal craftsmanship that cannot survive without a stable consumer base. Moreover, the relentless pressure to keep pace with transient Western fashion cycles fuels unsustainable consumerism, shifting societal values from lasting craftsmanship toward disposable, trend-driven consumption.
+
+In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.`;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -35,7 +37,7 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Extreme concise one-liner revision checks for your Band 9 Problems and Solutions response.
+            Extreme concise one-liner revision checks for your Band 9 Two-Part + Opinion response (Western vs Traditional Clothing).
           </p>
         </div>
 
@@ -100,7 +102,7 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
         </div>
       </div>
 
-      {/* SECTION 1: 4-PARAGRAPH PROBLEMS & SOLUTIONS ARCHITECTURE (STRICT ONE-LINERS) */}
+      {/* SECTION 1: 5-PARAGRAPH TWO-PART + OPINION ARCHITECTURE (STRICT ONE-LINERS) */}
       <div
         style={{
           background: "#ffffff",
@@ -117,7 +119,7 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            4-Paragraph Problems and Solutions Architecture (One-Liner Revision)
+            5-Paragraph Two-Part + Opinion Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -126,38 +128,51 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
           <div style={{ background: "#faf5ff", border: "1px solid #e9d5ff", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                1. INTRO
+                1. INTRODUCTION
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase Question + Direct Problem &amp; Solution Thesis (52 Words)</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + Opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Acknowledge that single-use products offer unparalleled convenience in modern consumption + contrast with serious environmental and financial challenges + outline problems (plastic pollution &amp; resource depletion) before proposing solutions (regulation &amp; reusables).
+              Paraphrase the growing trend of Western attire (suits and jeans) and declare a clear direct opinion (predominantly negative due to cultural and artisanal erosion).
             </p>
           </div>
 
           {/* Body 1 */}
-          <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
+          <div style={{ background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                2. BODY PARA 1 (PAIRED ARCHITECTURE)
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+                2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#b91c1c" }}>State Problem 1 → Targeted Solution + Concrete Example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>Answer the First question</strong>
             </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
-              <strong>State Problem 1:</strong> Non-biodegradable synthetic polymers persist for centuries and accumulate in marine ecosystems → <strong>Direct Solution:</strong> Impose statutory product restrictions and targeted fiscal levies → <strong>Example:</strong> Plastic bag levies drastically cutting single-use consumption.
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
+              Explain why people are adopting Western styles: international exposure, corporate dress codes, and everyday utilitarian practicality.
             </p>
           </div>
 
           {/* Body 2 */}
-          <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "10px 14px" }}>
+          <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                3. BODY PARA 2 (PAIRED ARCHITECTURE)
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+                3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>State Problem 2 → Targeted Solution + Concrete Example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>Reasons for "OPINION SIDE"</strong>
             </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
-              <strong>State Problem 2:</strong> Accelerated raw material depletion and overwhelming municipal waste-management strain → <strong>Direct Solution:</strong> Enforce Extended Producer Responsibility (EPR) mandates and promote durable alternatives → <strong>Example:</strong> Deposit-return schemes and reusable containers in schools and workplaces.
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
+              Develop the primary reason for the negative stance: gradual loss of cultural identity, heritage traditions, and visible diversity.
+            </p>
+          </div>
+
+          {/* Body 3 */}
+          <div style={{ background: "#fff7ed", border: "1px solid #fed7aa", borderRadius: "10px", padding: "10px 14px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#ea580c", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+                4. BODY 3
+              </span>
+              <strong style={{ fontSize: "0.86rem", color: "#9a3412" }}>Reasons for "OPINION SIDE"</strong>
+            </div>
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7c2d12", lineHeight: 1.45 }}>
+              Develop the secondary reason for the negative stance: economic collapse of traditional handloom weavers and artisanal craft extinction.
             </p>
           </div>
 
@@ -165,12 +180,12 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. CONCLUSION
+                5. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Restate Problems + Reiterate Solutions (43 Words)</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main points</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Reiterate widespread contamination and infrastructure strain, then affirm that targeted charges, reusable products, and corporate accountability offer an actionable resolution.
+              Summarize key drivers and reaffirm that the overall development is predominantly negative when modern fashion completely displaces native heritage.
             </p>
           </div>
         </div>
@@ -193,46 +208,22 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <ShieldCheck size={16} color="#16a34a" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            4 Band 9 Examiner Revision Checkpoints (Strict One-Liners)
+            Band 9 Examiner Checkpoints (Pre-Submission Checklist)
           </h3>
         </div>
 
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "10px" }}>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            {
-              code: "TR",
-              title: "Task Response",
-              color: "#2563eb",
-              bg: "#eff6ff",
-              rule: "Equal, fully developed coverage of both questions (problems & solutions) with logical causal chains and specific policy examples."
-            },
-            {
-              code: "CC",
-              title: "Coherence & Cohesion",
-              color: "#16a34a",
-              bg: "#f0fdf4",
-              rule: "Seamless progression markers: 'In contemporary society... To begin with... Furthermore... Over time... Nevertheless... Firstly... Secondly... Finally... In conclusion...'."
-            },
-            {
-              code: "LR",
-              title: "Lexical Resource",
-              color: "#9333ea",
-              bg: "#faf5ff",
-              rule: "Authentic Band 9 environmental lexis: 'ubiquitous', 'biodegradability', 'trophic levels', 'statutory bans', 'fiscal deterrent', 'extended producer responsibility'."
-            },
-            {
-              code: "GRA",
-              title: "Grammatical Accuracy",
-              color: "#d97706",
-              bg: "#fffbeb",
-              rule: "Complex conditional and causal structures ('Because petroleum-based plastics are engineered for...', 'As evidenced by...') with flawless syntax."
-            }
-          ].map((chk) => (
+            { tag: "Task Achievement", rule: "Addressed both prompt questions fully: 'Why is this?' in Body 1, and 'Positive or Negative?' across Body 2 and Body 3 with a clear thesis." },
+            { tag: "Coherence & Cohesion", rule: "5-Paragraph Architecture flows logically: Introduction → Body 1 (Answer first question) → Body 2 (Reasons for opinion) → Body 3 (Reasons for opinion) → Conclusion." },
+            { tag: "Lexical Resource", rule: "Natural integration of high-register collocations: 'cultural homogenisation', 'tangible cultural heritage', 'intergenerational divide', 'transient fashion trends'." },
+            { tag: "Grammatical Range", rule: "Varied complex syntax: concessive subordinate clauses ('Although adopting Western attire...'), participle phrases, and formal nominalisation ('culminating in distressing cultural homogenisation')." }
+          ].map((item) => (
             <div
-              key={chk.code}
+              key={item.tag}
               style={{
-                background: chk.bg,
-                border: `1px solid ${chk.color}30`,
+                background: "#f8fafc",
+                border: "1px solid var(--border-subtle)",
                 borderRadius: "10px",
                 padding: "10px 12px",
                 display: "flex",
@@ -240,82 +231,77 @@ In conclusion, the proliferation of single-use goods has led to widespread envir
                 gap: "4px"
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-                <span style={{ fontSize: "0.68rem", fontWeight: 800, background: chk.color, color: "#ffffff", padding: "1px 6px", borderRadius: "4px" }}>
-                  {chk.code}
-                </span>
-                <strong style={{ fontSize: "0.84rem", color: "#0f172a" }}>{chk.title}</strong>
-              </div>
-              <p style={{ margin: 0, fontSize: "0.82rem", color: "#334155", lineHeight: 1.4 }}>
-                {chk.rule}
-              </p>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "var(--apple-blue)", textTransform: "uppercase" }}>
+                {item.tag}
+              </span>
+              <span style={{ fontSize: "0.82rem", color: "#334155", lineHeight: 1.45, fontWeight: 650 }}>
+                {item.rule}
+              </span>
             </div>
           ))}
         </div>
       </div>
 
-      {/* SECTION 3: COMPACT EXPANDABLE FULL MODEL ESSAY DRAWER */}
+      {/* SECTION 3: EXPANDABLE COMPLETE BAND 9 MODEL ESSAY */}
       <div
         style={{
           background: "#ffffff",
           border: "1.5px solid var(--border-subtle)",
           borderRadius: "16px",
-          padding: "14px 18px",
+          padding: "16px 20px",
           boxShadow: "0 2px 8px rgba(0,0,0,0.03)"
         }}
       >
-        <button
-          type="button"
+        <div
           onClick={() => setShowEssay(!showEssay)}
           style={{
-            width: "100%",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            background: "none",
-            border: "none",
-            padding: 0,
-            cursor: "pointer"
+            cursor: "pointer",
+            userSelect: "none"
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-            <Sparkles size={16} color="var(--apple-blue)" />
-            <strong style={{ fontSize: "0.92rem", color: "#0f172a" }}>
-              Complete Band 9 Model Essay (319 Words • 4-Paragraph Problems and Solutions Architecture)
-            </strong>
-            <span style={{ fontSize: "0.72rem", background: "#f1f5f9", color: "#475569", padding: "2px 8px", borderRadius: "6px" }}>
-              {showEssay ? "Click to collapse" : "Click to view full text"}
-            </span>
+            <Shirt size={16} color="var(--apple-blue)" />
+            <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
+              Complete Band 9 Model Essay (404 Words • 5 Paragraphs)
+            </h3>
           </div>
-
-          {showEssay ? <ChevronUp size={16} color="#64748b" /> : <ChevronDown size={16} color="#64748b" />}
-        </button>
+          <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
+            <span>{showEssay ? "Collapse Essay" : "Expand Full Essay"}</span>
+            {showEssay ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
+          </div>
+        </div>
 
         {showEssay && (
           <div
             style={{
-              marginTop: "12px",
-              paddingTop: "12px",
+              marginTop: "14px",
+              paddingTop: "14px",
               borderTop: "1px solid #f1f5f9",
               fontSize: "0.90rem",
               lineHeight: 1.65,
               color: "#1e293b",
               display: "flex",
               flexDirection: "column",
-              gap: "10px"
+              gap: "12px"
             }}
           >
             <p style={{ margin: 0 }}>
-              <strong>1. Intro (52 Words):</strong> Single-use products have become an integral part of modern life, offering unparalleled convenience in daily consumption. However, their pervasive use creates serious environmental and financial challenges. This essay will examine the primary problems associated with disposable goods, including plastic pollution and resource depletion, before proposing viable solutions such as government regulation and reusable alternatives.
+              <strong>1. Intro (68 Words):</strong> The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world. This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion. Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body Para 1 — Problems (106 Words):</strong> The primary concern associated with disposable goods is their severe contribution to environmental degradation. Because most single-use items are manufactured from non-biodegradable plastics, they persist in the natural environment for centuries. When discarded carelessly, these materials accumulate in rivers and oceans, posing a grave threat to marine ecosystems. Marine animals frequently ingest plastic fragments or become entangled in discarded packaging, leading to injury and death. Furthermore, the manufacturing process itself accelerates resource depletion and generates substantial carbon emissions, while municipal waste-management systems struggle to cope with the sheer volume of discarded packaging. Consequently, single-use products generate an unsustainable burden for local authorities and the environment alike.
+              <strong>2. Body Para 1 — Why is this happening? (105 Words):</strong> There are several compelling reasons why Western-style attire has become pervasive worldwide. Foremost among these is globalisation and the extensive reach of international media, which consistently portray Western fashion as modern, sophisticated, and aspirational. Popular television programmes, films, and social media influencers heavily popularise casual garments like denim jeans and t-shirts, encouraging younger demographics to emulate international aesthetic standards. Additionally, the rise of multinational corporations has established Western business suits as the universal benchmark for professional competence. Coupled with the sheer convenience, durability, and cost-effectiveness of mass-produced ready-made apparel, modern consumers naturally gravitate towards Western styles that seamlessly accommodate fast-paced urban routines.
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body Para 2 — Solutions (118 Words):</strong> To mitigate this crisis, governments and businesses must implement coordinated and decisive measures. Firstly, state authorities should impose restrictions or fiscal charges on unnecessary disposable products, as financial disincentives effectively shift consumer behaviour towards reusable alternatives. For example, plastic-bag levies have dramatically reduced bag consumption in numerous countries. Secondly, manufacturers should be held accountable through Extended Producer Responsibility policies, which require companies to contribute to the collection and recycling of their packaging. Finally, educational campaigns should promote durable alternatives, encouraging consumers to adopt reusable bottles, cups and shopping bags in their daily routines. Combined, these approaches address the problem from both the production and consumption sides, fostering a transition towards a circular economy.
+              <strong>3. Body Para 2 — Opinion Reason 1: Cultural Identity Loss (88 Words):</strong> Despite these practical advantages, I contend that this shift is predominantly negative because it precipitates the gradual erosion of cultural identity. Traditional clothing is far more than mere utility; it embodies a community's historical memory, religious customs, and regional authenticity. When successive generations abandon native garments, such as Indian sarees, Japanese kimonos, or West African dashikis, in favour of ubiquitous Western attire, cultural diversity is inevitably compromised. Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks being perceived merely as an exotic costume rather than an active, living expression of community belonging, culminating in distressing cultural homogenisation.
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Conclusion (43 Words):</strong> In conclusion, the proliferation of single-use goods has led to widespread environmental contamination and placed severe pressure on waste infrastructure. However, this issue can be mitigated through targeted charges, support for reusable products and corporate accountability for packaging waste.
+              <strong>4. Body Para 3 — Opinion Reason 2: Artisanal &amp; Economic Ruin (91 Words):</strong> Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and regional craft industries. The plummeting domestic demand for hand-woven textiles directly undermines the livelihoods of local weavers, embroiderers, and small-scale tailors who preserve century-old techniques. Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing often relies on sustainable, artisanal craftsmanship that cannot survive without a stable consumer base. Moreover, the relentless pressure to keep pace with transient Western fashion cycles fuels unsustainable consumerism, shifting societal values from lasting craftsmanship toward disposable, trend-driven consumption.
+            </p>
+            <p style={{ margin: 0 }}>
+              <strong>5. Conclusion (52 Words):</strong> In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.
             </p>
           </div>
         )}

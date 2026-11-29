@@ -35,1130 +35,1292 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: PROBLEMS CAUSED BY SINGLE-USE PRODUCTS (BODY PARA 1)
+   STUDENT IDEA BANK: WHY IS THIS HAPPENING? (BODY PARA 1 — CAUSES)
    ========================================================================== */
 export const ADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "prob-1",
-    badge: "Problem 01 • Environmental Pollution",
-    title: "Environmental pollution and landfill accumulation",
+    id: "cause-1",
+    badge: "Cause 01 • Globalisation & International Influence",
+    title: "Globalisation and International Exposure",
     mainIdea:
-      "Disposable products, particularly plastic items, frequently end up in landfills, rivers and oceans. Since many plastics take a very long time to break down, they accumulate in the natural environment.",
+      "Greater international interaction has exposed people to Western fashion through travel, multinational workplaces, international brands and popular culture.",
     supportingReason:
-      "Because synthetic polymers do not naturally degrade over short timeframes, continuous disposal leads to severe accumulation in terrestrial habitats, drainage channels, and global marine water bodies.",
+      "Cross-border commerce, global tourism, and the widespread footprint of multinational clothing retailers have made Western garments a standard feature of modern consumer landscapes worldwide.",
     example:
-      "Plastic bags and packaging discarded on streets can eventually enter drainage systems and waterways.",
+      "Young people who follow international celebrities and fashion influencers often adopt similar clothing styles.",
     collocations: [
-      "environmental pollution",
-      "plastic accumulation",
-      "accumulate in the environment",
-      "enter drainage systems"
+      "global fashion trends",
+      "Westernisation of lifestyles",
+      "growing influence of popular culture",
+      "international brands"
     ]
   },
   {
-    id: "prob-2",
-    badge: "Problem 02 • Threat to Wildlife & Marine Ecosystems",
-    title: "Threat to wildlife and marine ecosystems",
+    id: "cause-2",
+    badge: "Cause 02 • Comfort & Practicality",
+    title: "Everyday Comfort and Utilitarian Convenience",
     mainIdea:
-      "Animals may accidentally consume plastic waste or become trapped in discarded packaging. This can cause injuries, starvation and even death.",
+      "Jeans, T-shirts and other Western outfits are often perceived as convenient for everyday activities, commuting and informal social occasions.",
     supportingReason:
-      "Floating plastics closely resemble natural food sources for marine species, resulting in fatal digestive blockages, while discarded rings and nets entangle wildlife.",
+      "Unlike complex, layered, or delicate traditional garments, Western casual wear requires minimal maintenance, allows unrestricted physical movement, and easily withstands daily commutes.",
     example:
-      "Marine animals such as turtles and seabirds may mistake floating plastic for food.",
+      "Students prefer jeans and T-shirts because they are easy to wear for university classes, public transit, and informal outings with friends.",
     collocations: [
-      "marine ecosystems",
-      "consume plastic waste",
-      "fatal ingestion",
-      "mistake plastic for food"
+      "practical convenience",
+      "everyday activities",
+      "casual garments",
+      "informal social occasions"
     ]
   },
   {
-    id: "prob-3",
-    badge: "Problem 03 • Excessive Consumption of Natural Resources",
-    title: "Excessive consumption of natural resources",
+    id: "cause-3",
+    badge: "Cause 03 • Social Media & Entertainment",
+    title: "Influence of Social Media and Entertainment",
     mainIdea:
-      "Producing disposable goods requires raw materials, energy and water. Manufacturing products that are discarded after a single use creates unnecessary demand for resources.",
+      "Films, television, celebrities and social media platforms frequently present Western clothing as fashionable, modern and desirable.",
     supportingReason:
-      "Virgin materials are extracted, refined, and converted into items that provide merely minutes of utility before being discarded, accelerating the depletion of non-renewable fossil fuels.",
+      "Continuous algorithmic exposure to global digital media creates aspirational associations, framing Western fashion as a benchmark of cosmopolitan sophistication and coolness.",
     example:
-      "Manufacturing large quantities of disposable plastic bottles requires petroleum-based raw materials and energy.",
+      "Young consumers frequently imitate the casual and street-wear outfits popularized by actors, musicians, and digital content creators.",
     collocations: [
-      "depletion of natural resources",
-      "petroleum-based raw materials",
-      "unnecessary demand for resources",
-      "energy-intensive manufacturing"
+      "fashion-conscious younger generations",
+      "popular culture",
+      "social media platforms",
+      "aspirational fashion"
     ]
   },
   {
-    id: "prob-4",
-    badge: "Problem 04 • Pressure on Waste-Management Systems",
-    title: "Pressure on waste-management systems",
+    id: "cause-4",
+    badge: "Cause 04 • Workplace Requirements",
+    title: "Standardization of Corporate Workplace Attire",
     mainIdea:
-      "The continuous disposal of packaging and disposable items increases the volume of municipal waste. This places additional pressure on landfill sites and local waste-management authorities.",
+      "Many multinational companies and professional environments favour Western-style formal clothing, making suits, shirts and trousers common workplace attire.",
     supportingReason:
-      "Metropolitan authorities face unprecedented challenges in collecting, sorting, and processing the mounting volumes of low-value, single-use garbage generated every day.",
+      "In an interconnected corporate economy, formal business suits and tailored trousers are treated as the universal protocol for neutrality, executive decorum, and professional credibility.",
     example:
-      "Cities with high consumption of takeaway packaging may struggle to collect, sort and process the resulting waste.",
+      "Employees working in commercial banks, law firms, and multinational corporate headquarters are required to adhere to formal Western dress codes.",
     collocations: [
-      "waste-management infrastructure",
-      "volume of municipal waste",
-      "pressure on landfill sites",
-      "collect, sort and process"
+      "workplace requirements",
+      "professional environments",
+      "formal dress code",
+      "corporate attire"
     ]
   },
   {
-    id: "prob-5",
-    badge: "Problem 05 • Long-Term Financial Burden",
-    title: "Long-term financial burden on public budgets",
+    id: "cause-5",
+    badge: "Cause 05 • Availability & Affordability",
+    title: "Mass Production, Availability and Cost-Effectiveness",
     mainIdea:
-      "Governments must spend considerable public resources on collecting, transporting and processing disposable waste. These expenses can divert funds from other essential public services.",
+      "Mass-produced Western clothing is widely available through retail stores and online shopping platforms, giving consumers a broad range of affordable options.",
     supportingReason:
-      "Maintaining expansive landfill sites, purchasing specialized collection fleets, and remediating contaminated areas consume millions in taxpayer capital annually.",
+      "Industrialized supply chains and fast-fashion manufacturing generate high volumes of inexpensive ready-to-wear apparel, contrasting with hand-stitched traditional garments that are costly and time-consuming to procure.",
     example:
-      "Municipal authorities may need to invest in additional waste collection vehicles, recycling facilities and landfill maintenance.",
+      "Ready-made denim jeans and cotton shirts can be purchased instantly at budget-friendly prices from neighborhood shopping malls and online storefronts.",
     collocations: [
-      "long-term financial burden",
-      "considerable public resources",
-      "divert funds from services",
-      "landfill maintenance"
+      "mass-produced clothing",
+      "affordable options",
+      "commercial dominance of global brands",
+      "ready-made apparel"
+    ]
+  },
+  {
+    id: "cause-6",
+    badge: "Cause 06 • Changing Lifestyles & Personal Expression",
+    title: "Urbanisation, Evolving Lifestyles and Individual Expression",
+    mainIdea:
+      "Urbanisation, changing social expectations and evolving fashion preferences have encouraged younger generations to experiment with different styles.",
+    supportingReason:
+      "As societies urbanize, traditional communal norms loosen, empowering individuals to express personal identity and autonomy through eclectic wardrobe choices rather than adhering strictly to ancestral dress.",
+    example:
+      "Young urban professionals choose clothing that reflects their individual personality and lifestyle rather than conforming strictly to family traditions.",
+    collocations: [
+      "changing consumer preferences",
+      "individual expression",
+      "cultural diversity and expression",
+      "urban lifestyles"
     ]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: SOLUTIONS TO SINGLE-USE PRODUCTS (BODY PARA 2)
+   STUDENT IDEA BANK: NEGATIVE ASPECTS (BODY PARAS 2 & 3 — OPINION SIDE)
    ========================================================================== */
 export const DISADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "sol-1",
-    badge: "Solution 01 • Restrict or Tax Disposable Products",
-    title: "Restrict or tax unnecessary disposable products",
+    id: "neg-1",
+    badge: "Negative 01 • Loss of Cultural Identity",
+    title: "Gradual Loss of Cultural Identity and Regional Heritage",
     mainIdea:
-      "Governments can impose restrictions or additional charges on commonly used disposable products to discourage unnecessary consumption.",
+      "Traditional clothing represents a community's history, customs and cultural identity. If younger generations stop wearing it, these cultural symbols may gradually lose their relevance.",
     supportingReason:
-      "Economic disincentives immediately alter consumer behavior; when disposable bags or cutlery carry direct fees, consumers rapidly switch to durable alternatives.",
+      "Native clothing communicates historical heritage, regional identity, and community belonging. When Western apparel completely displaces indigenous garments in daily routines, the tangible markers of cultural distinctiveness fade.",
     example:
-      "Charging customers for plastic shopping bags can encourage them to carry reusable cloth bags.",
+      "Traditional Indian garments such as sarees, dhotis, and regional turbans are rapidly disappearing from everyday life, being relegated strictly to weddings.",
     collocations: [
-      "impose restrictions",
-      "additional charges",
-      "discourage unnecessary consumption",
-      "reusable cloth bags"
+      "cultural identity and heritage",
+      "erosion of traditional practices",
+      "preservation of cultural heritage",
+      "cultural distinctiveness"
     ]
   },
   {
-    id: "sol-2",
-    badge: "Solution 02 • Promote Reusable Alternatives",
-    title: "Promote reusable alternatives for daily living",
+    id: "neg-2",
+    badge: "Negative 02 • Decline of Traditional Textile Industries",
+    title: "Economic Collapse of Artisanal and Handloom Industries",
     mainIdea:
-      "Consumers should be encouraged to replace disposable products with durable alternatives that can be used repeatedly.",
+      "Reduced demand for traditional garments severely harms local weavers, artisans and small-scale textile businesses that depend on these products for their livelihood.",
     supportingReason:
-      "Transitioning from single-use items to long-lasting wares prevents waste generation at the source, drastically reducing the demand for disposable packaging.",
+      "Traditional textile creation relies on intricate hand-weaving, embroidery, and natural dyeing techniques passed down across generations. A shrinking consumer base plunges artisan communities into financial ruin and forces them to abandon ancestral crafts.",
     example:
-      "Using stainless-steel water bottles, reusable coffee cups and washable food containers can reduce daily waste.",
+      "Handloom weavers and rural textile co-operatives struggle to survive financially as domestic consumers overwhelmingly favor cheap, factory-made Western clothing.",
     collocations: [
-      "reusable alternatives",
-      "durable alternatives",
-      "reduce daily waste",
-      "washable food containers"
+      "traditional craftsmanship",
+      "regional textile industries",
+      "handloom workers",
+      "ancestral crafts"
     ]
   },
   {
-    id: "sol-3",
-    badge: "Solution 03 • Encourage Sustainable Packaging Adoption",
-    title: "Encourage manufacturers to adopt sustainable packaging",
+    id: "neg-3",
+    badge: "Negative 03 • Weakening of Cultural Traditions & Rituals",
+    title: "Weakening of Ceremonial Significance and Social Traditions",
     mainIdea:
-      "Businesses should reduce unnecessary packaging and invest in recyclable, reusable or lower-impact materials.",
+      "Clothing is intimately linked with festivals, religious rituals and important social rites of passage. Reduced familiarity with traditional attire weakens its spiritual and cultural role.",
     supportingReason:
-      "Manufacturers possess the design power to eliminate redundant wrapping and shift towards compostable, plant-based, or easily recyclable options.",
+      "When younger citizens rarely wear ethnic clothing, they lose the practical knowledge and emotional reverence associated with dressing for communal ceremonies, reducing sacred garments to mere ornamental costumes.",
     example:
-      "Restaurants can replace excessive plastic packaging with appropriately designed reusable or recyclable containers.",
+      "Ancestral garments worn during national celebrations and religious rites are increasingly treated by youth as theatrical props rather than revered heritage.",
     collocations: [
-      "sustainable packaging",
-      "reduce unnecessary packaging",
-      "lower-impact materials",
-      "recyclable containers"
+      "intergenerational traditions",
+      "ceremonial significance",
+      "cultural continuity",
+      "social occasions"
     ]
   },
   {
-    id: "sol-4",
-    badge: "Solution 04 • Improve Recycling & Waste Infrastructure",
-    title: "Improve recycling and waste-management infrastructure",
+    id: "neg-4",
+    badge: "Negative 04 • Fast-Fashion Consumerism & Superficial Trends",
+    title: "Escalating Consumerism and Fast-Fashion Pressures",
     mainIdea:
-      "Governments should provide accessible recycling facilities and encourage households to separate waste according to material type.",
+      "Constant exposure to international fashion cycles encourages wasteful consumerism, compelling people to buy new clothes frequently to keep up with transient trends.",
     supportingReason:
-      "Comprehensive municipal sorting and modern processing technologies maximize the recovery of valuable materials and keep recyclable polymers out of landfills.",
+      "Unlike traditional garments designed for longevity, heirloom value, and regional durability, mass-market Western apparel promotes a throwaway mentality where garments are discarded after only a handful of wears.",
     example:
-      "Separate collection bins for plastic, paper, glass and organic waste can make recycling more efficient.",
+      "Young consumers repeatedly purchase cheap, synthetic outfits promoted by social media influencers, abandoning perfectly wearable clothes to chase fleeting micro-trends.",
     collocations: [
-      "recycling infrastructure",
-      "accessible recycling facilities",
-      "separate waste by material",
-      "separate collection bins"
-    ]
-  },
-  {
-    id: "sol-5",
-    badge: "Solution 05 • Increase Public Awareness & Education",
-    title: "Increase public awareness through educational campaigns",
-    mainIdea:
-      "Educational campaigns can help people understand the environmental consequences of disposable products and encourage responsible consumption.",
-    supportingReason:
-      "When citizens understand the life-cycle impact of what they buy, societal norms shift from disposable convenience toward conscientious stewardship.",
-    example:
-      "Schools can introduce activities encouraging students to avoid disposable bottles and bring reusable lunch containers.",
-    collocations: [
-      "increase public awareness",
-      "educational campaigns",
-      "responsible consumption",
-      "environmental consequences"
+      "transient fashion trends",
+      "commercialisation of fashion",
+      "unsustainable consumerism",
+      "throwaway mentality"
     ]
   }
 ];
 
-// Aliases for backward compatibility
-export const OPINION_IDEA_BANK = ADVANTAGES_IDEA_BANK;
-export const NON_OPINION_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
+// Aliases for compatibility
 export const CAUSES_IDEA_BANK = ADVANTAGES_IDEA_BANK;
+export const OPINION_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
+export const NON_OPINION_IDEA_BANK = ADVANTAGES_IDEA_BANK;
 export const SOLUTIONS_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 
 /* ==========================================================================
-   FACULTY IDEA BANKS: DEEPER PROBLEMS & MORE SOPHISTICATED APPROACHES
+   STUDENT IDEA BANK: POSITIVE ASPECTS OF WESTERN CLOTHING (6 POINTS)
+   ========================================================================== */
+export const POSITIVE_ASPECTS_IDEA_BANK: IdeaBankItem[] = [
+  {
+    id: "pos-1",
+    badge: "Positive 01 • Personal Expression",
+    title: "Greater freedom of personal expression",
+    mainIdea:
+      "Western fashion offers people a wider variety of styles, allowing them to express their personalities, preferences and individuality rather than feeling restricted by traditional dress expectations.",
+    supportingReason:
+      "Unlike strict traditional clothing expectations that enforce uniformity, modern Western fashion provides a diverse array of cuts, colors, and garments for individual styling.",
+    example:
+      "Young adults can experiment with different combinations of jeans, shirts, jackets and accessories to develop their own appearance.",
+    collocations: [
+      "freedom of personal expression",
+      "express individuality",
+      "wider variety of styles",
+      "traditional dress expectations"
+    ]
+  },
+  {
+    id: "pos-2",
+    badge: "Positive 02 • Professional Environments",
+    title: "Better compatibility with modern professional environments",
+    mainIdea:
+      "Western formal clothing is widely recognised in international workplaces, making it easier for employees to follow professional dress codes and adapt to corporate environments.",
+    supportingReason:
+      "Standardized corporate attire provides a neutral, globally accepted aesthetic standard across multinational teams and cross-border commercial meetings.",
+    example:
+      "Business suits, shirts and formal trousers are commonly accepted in multinational companies and international business meetings.",
+    collocations: [
+      "professional environments",
+      "international workplaces",
+      "professional dress codes",
+      "corporate environments"
+    ]
+  },
+  {
+    id: "pos-3",
+    badge: "Positive 03 • Practicality & Mobility",
+    title: "Practicality for increasingly mobile lifestyles",
+    mainIdea:
+      "As people travel more frequently, commute longer distances and live in dynamic urban settings, Western clothing tends to be more practical, versatile and easier to wear during daily routines.",
+    supportingReason:
+      "Fast-paced urban commutes and active schedules demand durable, machine-washable clothes that withstand weather and movement without cumbersome maintenance.",
+    example:
+      "Jeans, casual jackets and comfortable footwear are suitable for commuting, cycling and long-distance travel without requiring frequent changes.",
+    collocations: [
+      "mobile lifestyles",
+      "practical and versatile",
+      "daily routines",
+      "long-distance travel"
+    ]
+  },
+  {
+    id: "pos-4",
+    badge: "Positive 04 • Cultural Exchange",
+    title: "Encourages cultural exchange and global integration",
+    mainIdea:
+      "Wearing similar styles can create a sense of global connection, making people feel part of an international community and encouraging greater openness to other cultures.",
+    supportingReason:
+      "A shared visual aesthetic helps dissolve international barriers and foster a welcoming, inclusive environment in diverse colleges and global workspaces.",
+    example:
+      "International university students or young professionals from diverse backgrounds often share similar casual fashion aesthetics, fostering a common sense of belonging.",
+    collocations: [
+      "cultural exchange",
+      "global integration",
+      "international community",
+      "sense of belonging"
+    ]
+  },
+  {
+    id: "pos-5",
+    badge: "Positive 05 • Affordability & Accessibility",
+    title: "Greater affordability and accessibility",
+    mainIdea:
+      "Mass production and competitive global retail markets make Western clothing widely available across various price ranges, allowing consumers to purchase durable and stylish garments economically.",
+    supportingReason:
+      "Modern automated manufacturing lines and efficient distribution supply chains keep retail costs affordable, ensuring everyday families can dress comfortably without heavy expenses.",
+    example:
+      "High-street retail brands offer ready-to-wear shirts, denim, and knitwear that are substantially more accessible than hand-tailored regional attire.",
+    collocations: [
+      "affordability and accessibility",
+      "mass production",
+      "ready-to-wear apparel",
+      "competitive retail markets"
+    ]
+  },
+  {
+    id: "pos-6",
+    badge: "Positive 06 • Flexibility in Choices",
+    title: "Greater flexibility in clothing choices",
+    mainIdea:
+      "Western casual styles can easily adapt to different occasions, seasons and personal preferences, giving people more flexibility compared with rigid traditional clothing rules.",
+    supportingReason:
+      "A versatile wardrobe of interchangeable staples allows people to transition effortlessly between domestic tasks, commercial work, and social engagements.",
+    example:
+      "People can wear the same basic jeans or t-shirt at home, while shopping, or when meeting friends, simply changing a jacket or shoes to suit the situation.",
+    collocations: [
+      "flexibility in clothing choices",
+      "adapt to different occasions",
+      "casual styles",
+      "modular wardrobe"
+    ]
+  }
+];
+
+/* ==========================================================================
+   FACULTY IDEA BANKS: 6 POSITIVE ASPECTS & SOPHISTICATED PERSPECTIVES
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Microplastic contamination",
+    name: "Greater freedom of personal expression",
     development:
-      "Some plastic products break into tiny particles that can enter water, soil and food chains."
+      "Western fashion offers a wide variety of styles, allowing individuals to express their personalities, preferences and individuality rather than feeling restricted by traditional dress expectations (e.g. young adults experimenting with combinations of jeans, shirts and jackets)."
   },
   {
-    name: "Carbon emissions",
+    name: "Better compatibility with modern professional environments",
     development:
-      "Manufacturing, transporting and disposing of disposable products can contribute to greenhouse gas emissions."
+      "Western formal clothing is widely recognised in international workplaces, making it easier for employees to follow professional dress codes and adapt to corporate environments (e.g. business suits and shirts in multinational companies)."
   },
   {
-    name: "Throwaway culture",
+    name: "Practicality for increasingly mobile lifestyles",
     development:
-      "Easy access to cheap disposable goods encourages a consumption pattern in which convenience takes priority over durability."
+      "As people commute longer distances and travel frequently, Western clothing is versatile, durable and easier to wear during daily routines without requiring frequent changes (e.g. jeans and comfortable footwear for commuting and cycling)."
   },
   {
-    name: "Unequal environmental burden",
+    name: "Encourages cultural exchange and global integration",
     development:
-      "Communities near landfills and waste-processing facilities may experience greater exposure to pollution."
+      "Wearing similar styles creates a sense of global connection, making people feel part of an international community and encouraging greater openness to other cultures (e.g. international students sharing common aesthetics)."
   },
   {
-    name: "Limited recycling effectiveness",
+    name: "Greater affordability and accessibility",
     development:
-      "Contaminated, mixed-material or low-value packaging can be difficult or uneconomical to recycle."
+      "Mass production and global retail markets make durable, stylish garments available across various price ranges, offering ready-to-wear items that are far more accessible than hand-tailored regional attire."
   },
   {
-    name: "Drainage and flooding",
+    name: "Greater flexibility in clothing choices",
     development:
-      "Plastic waste blocking drainage channels can worsen waterlogging and flooding during heavy rainfall."
-  },
-  {
-    name: "Loss of resource value",
-    development:
-      "Materials that could have been reused or recycled are discarded after very limited use."
+      "Western casual wear easily adapts to varied occasions and seasons, granting people practical flexibility where basic jeans or t-shirts can transition effortlessly between home, shopping, and social gatherings."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "Extended Producer Responsibility (EPR)",
+    name: "Cultural homogenisation",
     development:
-      "Manufacturers should take financial or operational responsibility for collecting and managing packaging after consumers discard it."
+      "The ubiquitous adoption of identical Western apparel flattens visual diversity, causing global cities to look indistinguishable from one another."
   },
   {
-    name: "Deposit-return schemes",
+    name: "Intergenerational disconnect",
     development:
-      "Customers pay a small refundable deposit when purchasing bottled drinks and receive it back when returning the empty containers."
+      "A growing divide emerges when youth disregard ancestral clothing, alienating them from the cultural traditions and memories of their elders."
   },
   {
-    name: "Circular economy",
+    name: "Commercial dominance of global conglomerates",
     development:
-      "Encourage products and materials to remain in use for as long as possible through reuse, repair and recycling."
+      "Multi-billion-dollar Western fashion empires out-market local artisans, monopolizing shopping malls and marginalizing regional textile economies."
   },
   {
-    name: "Mandatory packaging standards",
+    name: "Loss of symbolic and spiritual meaning",
     development:
-      "Governments can require businesses to minimise unnecessary packaging and meet minimum recyclability standards."
+      "Traditional garments encode regional folklore, marital status, and seasonal cycles; replacing them strips clothing of its profound symbolic depth."
   },
   {
-    name: "Incentives for sustainable innovation",
+    name: "Cultural adaptation vs cultural replacement",
     development:
-      "Tax benefits and grants can encourage companies to develop durable, reusable and environmentally responsible products."
+      "Borrowing practical Western items can enrich daily style, but wholesale abandonment of native attire completely severs cultural continuity."
   },
   {
-    name: "Investment in recycling technology",
+    name: "Distorted perceptions of modernity",
     development:
-      "Better sorting and processing facilities can improve the recovery of materials that would otherwise be discarded."
+      "Colonial or Eurocentric mindsets falsely equate Western suits with progress and intelligence, while unjustly stigmatizing traditional attire as backward."
   },
   {
-    name: "Corporate accountability",
+    name: "Extinction of irreplaceable artisanal skills",
     development:
-      "Businesses should be held responsible for excessive packaging and the environmental consequences of their production choices."
+      "Hand-spinning, natural indigo vat-dyeing, and intricate loom weaving cannot survive without steady patronage, risking permanent cultural extinction."
   },
   {
-    name: "Behavioural interventions",
+    name: "Fashion as soft imperialist influence",
     development:
-      "Retailers can make reusable options the default, while providing disposable alternatives only when customers request them."
+      "Globalized entertainment and digital advertising subtly condition youth to accept Western aesthetic hegemony as universally superior."
   }
 ];
 
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Chain A — Environmental Damage",
-    subtitle: "From consumption surge to ecological devastation",
+    title: "Chain A — Cultural Homogenisation",
+    subtitle: "From media exposure to erosion of visible heritage",
     steps: [
-      "Increasing consumption of disposable products",
-      "Greater volume of discarded waste",
-      "Plastic accumulation in landfills and waterways",
-      "Damage to ecosystems and wildlife"
+      "Global media & influencers promote Western fashion as modern",
+      "Younger generations adopt jeans, t-shirts & corporate suits",
+      "Traditional garments abandoned in everyday public life",
+      "Cultural homogenisation and erosion of distinct regional heritage"
     ]
   },
   {
     id: "chain-b",
-    title: "Chain B — Throwaway Culture",
-    subtitle: "From cheap convenience to resource exhaustion",
+    title: "Chain B — Artisanal & Economic Collapse",
+    subtitle: "From fast-fashion convenience to artisanal ruin",
     steps: [
-      "Cheap and convenient disposable products",
-      "Frequent purchasing and short product lifespans",
-      "Increased demand for raw materials and manufacturing",
-      "Greater resource consumption and waste generation"
+      "Inexpensive, mass-produced Western apparel saturates retail markets",
+      "Consumer demand for handmade traditional attire sharply declines",
+      "Traditional handloom weavers & craftspeople suffer financial distress",
+      "Loss of intergenerational craftsmanship and sustainable local industries"
     ]
   }
 ];
 
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Stating a Primary Problem (Formal Topic Sentences)",
+    purpose: "Introducing Reasons for Western Fashion Adoption (Why is this?)",
     expressions: [
-      "A primary concern associated with the proliferation of single-use goods is that…",
-      "The foremost crisis precipitated by this disposable culture stems from…",
-      "A fundamental environmental dilemma arising from non-biodegradable consumption is…"
+      "One major explanation for this global shift is…",
+      "This worldwide trend can largely be attributed to…",
+      "Foremost among the drivers behind this transition is…",
+      "A primary catalyst for the widespread adoption of Western attire is…"
     ]
   },
   {
-    purpose: "Developing Causal Consequences (Formal Written Logic)",
+    purpose: "Explaining Global & Media Influence",
     expressions: [
-      "As a direct consequence, substantial volumes of synthetic polymer accumulate in…",
-      "Consequently, this dynamic precipitates widespread ecological contamination…",
-      "This, in turn, exerts severe strain on municipal waste-management infrastructure…",
-      "Such indiscriminate disposal inevitably culminates in the disruption of aquatic ecosystems."
+      "The growing influence of international media and entertainment has…",
+      "Greater exposure to transnational lifestyle marketing encourages…",
+      "Through the pervasive reach of global fashion campaigns, consumers are…",
+      "Celebrities and digital influencers consistently popularise Western aesthetics by…"
     ]
   },
   {
-    purpose: "Introducing the Paired Solution (Within-Paragraph Transition)",
+    purpose: "Introducing Additional Contributing Factors",
     expressions: [
-      "To mitigate this dilemma effectively, statutory authorities could enact…",
-      "A highly efficacious remedy for this issue lies in the imposition of targeted fiscal charges on…",
-      "One viable policy intervention entails mandating corporate accountability through…",
-      "This predicament can be substantially countered by promoting durable, reusable alternatives."
+      "Another contributing factor is the sheer utilitarian practicality of…",
+      "Equally important is the standardization of corporate workplace dress codes, which…",
+      "Compounding this trend, mass-production has made ready-made Western clothing…",
+      "Furthermore, the rapid pace of urbanisation has accelerated the demand for…"
     ]
   },
   {
-    purpose: "Explaining Policy Implementation & Mechanisms",
+    purpose: "Acknowledging Practical Advantages (Concession)",
     expressions: [
-      "Such an objective can be realized through the rigorous enforcement of statutory quotas…",
-      "This strategy is best operationalised via targeted fiscal disincentives that discourage…",
-      "By instituting Extended Producer Responsibility frameworks, regulatory bodies can compel compliance."
+      "From a practical perspective, modern Western clothing affords undeniable convenience…",
+      "It must be acknowledged that jeans and casual wear offer superior comfort for…",
+      "Undoubtedly, adhering to common business dress standards simplifies…",
+      "There is no denying that ready-made apparel provides an accessible, cost-effective option for…"
     ]
   },
   {
-    purpose: "Projecting Outcomes & Structural Efficacy",
+    purpose: "Introducing the Predominantly Negative Opinion (Thesis & Topic Shift)",
     expressions: [
-      "Such measures would substantially attenuate the aggregate volume of discarded packaging.",
-      "Consequently, the long-term environmental burden on municipal landfill facilities can be significantly curtailed.",
-      "This dual approach fosters an enduring transition toward a resource-efficient circular economy."
+      "Despite these practical advantages, I contend that this shift is predominantly negative because…",
+      "However, a far more concerning repercussion is the gradual erosion of…",
+      "Notwithstanding the utilitarian benefits, the wholesale replacement of traditional wear constitutes…",
+      "On balance, I would regard this trajectory as predominantly detrimental due to…"
     ]
   },
   {
-    purpose: "Distinguishing Multi-Stakeholder Responsibilities",
+    purpose: "Explaining Cultural Impact & Identity Loss",
     expressions: [
-      "While legislative bodies are tasked with enacting statutory prohibitions, manufacturing enterprises must simultaneously assume liability for…",
-      "Individual consumers likewise bear an indispensable civic obligation to adopt durable alternatives in daily routines.",
-      "Resolving this systemic challenge necessitates coordinated cross-sectoral action between state regulators and industrial producers."
+      "This gradual displacement inevitably leads to the weakening of cultural identity…",
+      "Over time, such practices contribute to irreversible cultural homogenisation…",
+      "By abandoning indigenous attire, younger generations risk severing their connection to…",
+      "When traditional garments are relegated exclusively to festivals, they lose their organic relevance…"
     ]
   },
   {
-    purpose: "Analytical Concessions & Conditions (Advanced Syntax)",
+    purpose: "Explaining Economic & Artisanal Repercussions",
     expressions: [
-      "While single-use products afford undeniable transient convenience, their protracted ecological ramifications are severe.",
-      "Unless stringent regulatory deterrents are instituted, consumer patterns will remain heavily reliant on non-biodegradable goods.",
-      "Although recycling represents a commendable endeavor, it cannot independently resolve the crisis in the absence of source reduction."
+      "Compounding this cultural crisis is the severe financial distress inflicted upon…",
+      "The plummeting demand for indigenous handlooms threatens the livelihoods of…",
+      "Unlike mass-manufactured fast fashion, traditional craftsmanship relies upon…",
+      "This shift fosters an unsustainable consumer culture characterized by transient fashion cycles…"
+    ]
+  },
+  {
+    purpose: "Delivering a Balanced Synthesis & Concluding Recommendation",
+    expressions: [
+      "While adopting contemporary styles is understandable, it should not come at the expense of…",
+      "Cultural modernisation does not necessitate cultural abandonment…",
+      "A harmonious balance must be struck where modern fashion complements rather than displaces…",
+      "Society ought to celebrate the practicality of modern attire while actively patronizing ancestral craftsmanship."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATASET: SINGLE-USE PRODUCTS (PROBLEMS AND SOLUTIONS)
+   MASTER TASK 2 DATASET: WESTERN CLOTHING VS TRADITIONAL CLOTHING
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "single-use-products-problems-and-solutions",
+  id: "western-clothing-vs-traditional-clothing",
 
-  taskType: "Problems and Solutions Essay",
+  taskType: "Two-Part Question + Opinion Essay",
 
-  title: "IELTS Writing Task 2 — Single-Use Products: Problems and Solutions",
+  title: "IELTS Writing Task 2 — Western Clothing vs Traditional Clothing",
 
   questionText:
-    "Today single-use products are very common.\n\n- What are the problems caused by this?\n- What could be the possible solutions?",
+    "In many countries, people now wear Western styles such as suits and jeans rather than traditional clothing.\n\n- Why is this?\n- Is this a positive or negative development?",
 
-  audioUrl: "materials/Taxation_and_Public_Services_Briefing.m4a",
+  audioUrl: "materials/Redesigning_High_Streets_for_Growing_Towns.mp4",
 
   timingSeconds: 180,
 
   recommendedPosition:
-    "A direct, balanced approach establishing that the proliferation of single-use items creates grave environmental degradation, resource depletion, and landfill pressures. Resolving this requires coordinated action: stricter government regulations, corporate accountability for packaging, and an active public transition toward reusable alternatives.",
+    "A mixed development, but predominantly negative. While Western attire offers undeniable comfort, convenience, and workplace utility, its gradual replacement of traditional garments erodes cultural identity, weakens historical heritage, and threatens the livelihoods of local textile artisans.",
 
   strongestArgument:
-    "Single-use products create a linear consumption model — resources are extracted, manufactured into products, used briefly and then discarded. This is fundamentally less sustainable than a circular model based on reuse, repair and recycling.",
+    "Cultural modernisation does not necessarily require cultural abandonment. A society can adopt contemporary lifestyles and practical clothing while preserving its traditional clothing and craftsmanship.",
 
-  // Sample introduction planning points
   introPlanningPoints: [
-    "Sentence 1 (Paraphrase): The widespread use of single-use products has become a prominent feature of modern consumer society.",
-    "Sentence 2 (Thesis / Outline): However, this trend contributes to environmental pollution, excessive resource consumption and growing waste-management challenges. These problems can be addressed through stricter government regulations, greater corporate responsibility and a shift towards reusable alternatives."
+    "Sentence 1 (Paraphrase Prompt): The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world.",
+    "Sentence 2 (Answer Question 1 — Causes): This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion.",
+    "Sentence 3 (Answer Question 2 — Direct Opinion): Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries."
   ],
 
   sampleIntro:
-    "The widespread use of single-use products has become a prominent feature of modern consumer society. However, this trend contributes to environmental pollution, excessive resource consumption and growing waste-management challenges. These problems can be addressed through stricter government regulations, greater corporate responsibility and a shift towards reusable alternatives.",
+    "The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world. This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion. Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.",
 
   sampleConclusion:
-    "In conclusion, the widespread use of single-use products contributes to environmental pollution, resource depletion and increasing pressure on waste-management systems. Nevertheless, these problems can be mitigated through stricter regulations, responsible manufacturing practices and greater public adoption of reusable alternatives.",
+    "In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.",
 
-  // Five-minute planning map
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "prob-1",
-        label: "Environmental pollution",
-        note: "Plastics accumulate in landfills, rivers and oceans, taking centuries to break down."
+        id: "cause-1",
+        label: "Globalisation & international influence",
+        note: "Global media, travel, multinational corporations, and Western fashion brand dominance."
       },
       {
-        id: "prob-2",
-        label: "Threat to wildlife & marine ecosystems",
-        note: "Fauna accidentally ingest plastics or become trapped in packaging, causing death."
+        id: "cause-2",
+        label: "Comfort and practicality",
+        note: "Jeans and casual shirts are low-maintenance, flexible, and suited for commuting."
       },
       {
-        id: "prob-3",
-        label: "Excessive consumption of natural resources",
-        note: "Manufacturing disposable goods creates unnecessary demand for petroleum, water and energy."
+        id: "cause-3",
+        label: "Influence of social media & entertainment",
+        note: "Celebrities, movies, and online influencers depict Western wear as modern and aspirational."
       },
       {
-        id: "prob-4",
-        label: "Pressure on waste-management systems",
-        note: "Continuous disposal overwhelms municipal sorting, collection and landfill capacities."
+        id: "cause-4",
+        label: "Changing workplace requirements",
+        note: "Multinational corporate dress codes require formal business suits, shirts, and trousers."
       },
       {
-        id: "prob-5",
-        label: "Long-term financial burden",
-        note: "Municipalities spend vast public funds on waste haulage, diverting capital from public services."
+        id: "cause-5",
+        label: "Availability and affordability",
+        note: "Mass-produced fast fashion is cheap, ready-made, and instantly accessible online."
+      },
+      {
+        id: "cause-6",
+        label: "Changing lifestyles & personal preference",
+        note: "Urbanisation empowers younger people to express individuality rather than ancestral customs."
       }
     ],
     solutions: [
       {
-        id: "sol-1",
-        label: "Restrict or tax unnecessary disposables",
-        note: "Imposing charges and statutory restrictions discourages unnecessary consumption."
+        id: "neg-1",
+        label: "Gradual loss of cultural identity",
+        note: "Tangible symbols of ancestral heritage fade as native dress disappears from daily life."
       },
       {
-        id: "sol-2",
-        label: "Promote reusable alternatives",
-        note: "Encourage consumers to use stainless-steel bottles, cloth bags, and washable containers."
+        id: "neg-2",
+        label: "Decline of traditional textile industries",
+        note: "Local handloom weavers and small-scale artisans face bankruptcy and unemployment."
       },
       {
-        id: "sol-3",
-        label: "Encourage sustainable packaging",
-        note: "Businesses should minimize excess packaging and adopt recyclable, lower-impact materials."
+        id: "neg-3",
+        label: "Weakening of cultural traditions",
+        note: "Ceremonial garments are treated as occasional costumes rather than living cultural symbols."
       },
       {
-        id: "sol-4",
-        label: "Improve recycling infrastructure",
-        note: "Provide accessible sorting bins and modern facilities to make material recovery efficient."
-      },
-      {
-        id: "sol-5",
-        label: "Increase public awareness",
-        note: "Educational campaigns in schools and communities foster responsible consumption habits."
+        id: "neg-4",
+        label: "Increased consumerism & fashion pressure",
+        note: "Rapid fast-fashion turnover promotes wasteful consumption and transient aesthetic trends."
       }
     ],
     teachingRecommendation:
-      "Focus on two major problems (environmental pollution + excessive resource consumption) and two well-developed solutions (government restrictions + reusable alternatives and producer responsibility). Important distinction: Recycling deals with waste after it has been created, whereas reducing and reusing prevent waste from being generated in the first place."
+      "Master the 5-paragraph architecture: INTRODUCTION (Paraphrase the question + Opinion), BODY 1 (Answer the First question), BODY 2 (Reasons for \"OPINION SIDE\"), BODY 3 (Reasons for \"OPINION SIDE\"), CON (Sum-up all the main points)."
   },
 
   causesIdeaBank: ADVANTAGES_IDEA_BANK,
   solutionsIdeaBank: DISADVANTAGES_IDEA_BANK,
 
-  // Body paragraphs matching the MANDATORY 4-PARAGRAPH PROBLEMS & SOLUTIONS ARCHITECTURE (PAIRED METHOD):
+  /* ==========================================================================
+     MANDATORY 5-PARAGRAPH ARCHITECTURE:
+     - Intro: Paraphrase + Opinion
+     - Body 1: Answer Question 1 ("Why is this?")
+     - Body 2: Opinion Side Reason 1 (Loss of cultural identity & homogenisation)
+     - Body 3: Opinion Side Reason 2 (Decline of traditional artisans & consumerism)
+     - Conclusion: Sum up main points + Final takeaway
+     ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
       side: "advantages",
-      title: "Body Paragraph 1 — Problem 1 & Targeted Solution (Paired Architecture)",
-      theme: "Problem 1 (Environmental & Marine Pollution) → Targeted Solution (Restrictions & Fiscal Levies) + Example",
+      title: "Body Paragraph 1 — Answering Question 1: Why is this happening?",
+      theme: "Globalisation, Corporate Norms, Practicality & Mass Affordability",
       mainReason:
-        "The primary dilemma associated with disposable goods is severe environmental degradation, which can be effectively mitigated through targeted statutory restrictions.",
+        "There are several compelling reasons why Western-style attire has become pervasive worldwide, principally driven by globalisation, corporate requirements, and everyday convenience.",
       supportingReasons:
-        "Because single-use items are manufactured from non-biodegradable plastics, they persist in landfills and oceans for centuries, inflicting fatal harm on marine wildlife. To directly resolve this issue, governments should impose charges or prohibitions on disposable products. For example, plastic-bag levies in numerous countries have dramatically reduced single-use packaging consumption by shifting consumers toward reusable alternatives.",
+        "International media and social platforms heavily popularise Western aesthetics, framing jeans and t-shirts as symbols of modern, cosmopolitan lifestyles. Simultaneously, multinational enterprises standardise business suits as mandatory professional attire. Furthermore, mass-produced ready-to-wear garments are affordable, easily washable, and far more practical for fast-paced urban commutes than intricate traditional robes.",
       example:
-        "Charging customers for plastic shopping bags drastically reducing usage while encouraging durable cloth alternatives.",
+        "Young students and corporate employees choose ready-made jeans and business suits because they are cheap, durable, and universally accepted in modern workplaces.",
       band9Snippet:
-        "“The primary dilemma associated with disposable goods is severe environmental degradation, which can be effectively mitigated through targeted statutory restrictions.”",
+        "“There are several compelling reasons why Western-style attire has become pervasive worldwide, principally driven by globalisation, corporate requirements, and everyday convenience.”",
       alternativeReasons: [
         {
-          id: "prob-model-1",
-          badge: "Problem 1 + Solution • Band 9",
-          title: "Plastic Accumulation & Targeted Fiscal Charges",
+          id: "body1-full-model",
+          badge: "Body 1 • Band 9 Model Paragraph",
+          title: "Answering 'Why is this?' with Causal Multi-Layering",
           category: "standard",
           mainReason:
-            "State Problem 1 (oceanic plastic persistence and ecological harm) and directly pair it with Solution 1 (statutory charges and bans).",
+            "Explain the social, economic and cultural drivers: international media prestige, multinational workplace codes, and the utilitarian convenience of ready-made apparel.",
           supportingReasons:
-            "Plastics accumulate in waterways, causing fatal animal ingestion and ecosystem harm. Fiscal charges eliminate unnecessary consumption at the source by making disposable convenience economically disadvantageous.",
+            "Globalisation exposes populations to international trends through digital media, establishing Western attire as a universal benchmark of modernity. Concurrently, fast-fashion manufacturing ensures that denim and tailored shirts are drastically cheaper and easier to maintain than handmade cultural garments.",
           example:
-            "Point-of-sale bag levies driving nationwide adoption of reusable bags across supermarket chains.",
+            "Corporate offices mandating formal suits while youth universally embrace denim for comfort and informal socialising.",
           band9Snippet:
-            "“The primary dilemma associated with disposable goods is severe environmental degradation, which can be effectively mitigated through targeted statutory restrictions.”",
+            "“There are several compelling reasons why Western-style attire has become pervasive worldwide, principally driven by globalisation, corporate requirements, and everyday convenience.”",
           modelParagraph:
-            "The primary dilemma associated with disposable goods is their severe contribution to environmental degradation. Because most single-use products are manufactured from non-biodegradable plastics, they persist in ecosystems for centuries, accumulating in waterways and posing a fatal threat to marine animals that ingest discarded fragments. To resolve this issue effectively, state authorities should impose statutory restrictions and fiscal charges on unnecessary disposable packaging. For instance, national plastic-bag levies have dramatically reduced bag consumption in numerous countries by making reusable cloth alternatives economically advantageous.",
+            "There are several compelling reasons why Western-style attire has become pervasive worldwide. Foremost among these is globalisation and the extensive reach of international media, which consistently portray Western fashion as modern, sophisticated, and aspirational. Popular television programmes, films, and social media influencers heavily popularise casual garments like denim jeans and t-shirts, encouraging younger demographics to emulate international aesthetic standards. Additionally, the rise of multinational corporations has established Western business suits as the universal benchmark for professional competence. Coupled with the sheer convenience, durability, and cost-effectiveness of mass-produced ready-made apparel, modern consumers naturally gravitate towards Western styles that seamlessly accommodate fast-paced urban routines.",
           examinerNotes:
-            "Exemplary paired architecture: clearly states Problem 1, elaborates its causal mechanisms, and immediately presents the targeted Solution with a verified real-world example."
+            "Directly and exhaustively answers the first task prompt: addresses cultural, economic, professional, and practical dimensions with high-precision vocabulary."
         }
       ]
     },
     {
       paraNumber: 2,
       side: "disadvantages",
-      title: "Body Paragraph 2 — Problem 2 & Targeted Solution (Paired Architecture)",
-      theme: "Problem 2 (Resource Depletion & Waste Burden) → Targeted Solution (Corporate EPR & Reusables) + Example",
+      title: "Body Paragraph 2 — Opinion Side Reason 1: Loss of Cultural Identity",
+      theme: "Cultural Homogenisation & Weakening of Ancestral Traditions",
       mainReason:
-        "Beyond localized pollution, the manufacturing and disposal of single-use items exhaust natural resources and overwhelm municipal infrastructure, demanding corporate accountability and circular alternatives.",
+        "Despite practical benefits, this shift is predominantly negative because it precipitates the gradual erosion of cultural identity and regional diversity.",
       supportingReasons:
-        "Producing short-lived goods requires continuous extraction of petroleum, energy, and water, generating high carbon emissions while municipalities struggle to manage soaring waste volumes. To tackle this, manufacturers must be held accountable through Extended Producer Responsibility policies, compelling them to fund collection and design recyclable packaging. Simultaneously, public education must promote durable substitutes like refillable bottles and lunch containers.",
+        "Traditional clothing represents more than mere fabric; it embodies centuries of local customs, religious significance, and ancestral craftsmanship. When younger generations abandon their indigenous dress in everyday life, visible cultural diversity is replaced by global homogenisation, reducing meaningful heritage garments to occasional ceremonial costumes.",
       example:
-        "Extended Producer Responsibility mandates and deposit-return schemes compelling beverage firms to collect and reuse containers.",
+        "Traditional Indian sarees and dhotis, Japanese kimonos, or African dashikis disappearing from daily use and being treated merely as festival costumes.",
       band9Snippet:
-        "“Beyond localized pollution, the manufacturing and disposal of single-use items exhaust natural resources and overwhelm municipal infrastructure.”",
+        "“Despite practical benefits, this shift is predominantly negative because it precipitates the gradual erosion of cultural identity and regional diversity.”",
       alternativeReasons: [
         {
-          id: "sol-model-1",
-          badge: "Problem 2 + Solution • Band 9",
-          title: "Resource Exhaustion & Extended Producer Responsibility",
+          id: "body2-full-model",
+          badge: "Body 2 • Band 9 Model Paragraph",
+          title: "Developing the Cultural Erosion Argument",
           category: "standard",
           mainReason:
-            "State Problem 2 (resource exhaustion and landfill saturation) and directly pair it with Solution 2 (Extended Producer Responsibility and reusable alternatives).",
+            "Establish that clothing is a foundational tangible symbol of cultural heritage, and that its displacement leads directly to cultural homogenisation.",
           supportingReasons:
-            "Mass production depletes raw materials and overwhelms city waste services. Mandatory producer responsibility compels companies to finance closed-loop recycling and phase out non-recyclable materials.",
+            "When indigenous garments are discarded, the intergenerational transmission of customs is severed, causing unique cultural expressions to be swallowed by Western monoculture.",
           example:
-            "Deposit-return schemes and corporate packaging collection schemes achieving high return rates.",
+            "Younger generations regarding ethnic clothing as an inconvenient costume rather than an authentic expression of cultural belonging.",
           band9Snippet:
-            "“Beyond localized pollution, the manufacturing and disposal of single-use items exhaust natural resources and overwhelm municipal infrastructure.”",
+            "“Despite practical benefits, this shift is predominantly negative because it precipitates the gradual erosion of cultural identity and regional diversity.”",
           modelParagraph:
-            "Beyond localized contamination, single-use manufacturing accelerates resource depletion while the resulting volume of packaging overwhelms municipal waste-management systems. Extracting fossil fuels to create items discarded within minutes places an unsustainable burden on local authorities. To counter this, governments should enforce Extended Producer Responsibility mandates, obligating corporations to fund the collection and processing of their packaging. Furthermore, educational initiatives should encourage the normalization of durable wares, such as stainless-steel bottles and washable containers, fostering a permanent shift toward a circular economy.",
+            "Despite these practical advantages, I contend that this shift is predominantly negative because it precipitates the gradual erosion of cultural identity. Traditional clothing is far more than mere utility; it embodies a community's historical memory, religious customs, and regional authenticity. When successive generations abandon native garments, such as Indian sarees, Japanese kimonos, or West African dashikis, in favour of ubiquitous Western attire, cultural diversity is inevitably compromised. Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks being perceived merely as an exotic costume rather than an active, living expression of community belonging, culminating in distressing cultural homogenisation.",
           examinerNotes:
-            "Flawless paired architecture: states Problem 2, details resource and civic infrastructure consequences, and establishes comprehensive corporate and consumer solutions with verified models."
+            "Flawless development of the opinion side: demonstrates deep sociological understanding using Band 9 phrasing ('living expression of community belonging', 'distressing cultural homogenisation')."
+        }
+      ]
+    },
+    {
+      paraNumber: 3,
+      side: "disadvantages",
+      title: "Body Paragraph 3 — Opinion Side Reason 2: Economic & Artisanal Collapse",
+      theme: "Economic Ruin of Weavers, Artisanal Skills Loss & Fast-Fashion Pressures",
+      mainReason:
+        "Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and the proliferation of unsustainable fast-fashion consumerism.",
+      supportingReasons:
+        "Local weavers, handloom co-operatives, and specialized textile artisans rely directly on domestic patronage. As market demand evaporates in favor of multinational fashion conglomerates, ancient craft techniques face permanent extinction. Concurrently, transient Western fashion cycles foster wasteful, disposable consumer habits.",
+      example:
+        "Handloom weavers struggling for survival as consumers prioritize cheap synthetic fast fashion over heirloom-quality handmade textiles.",
+      band9Snippet:
+        "“Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and the proliferation of unsustainable fast-fashion consumerism.”",
+      alternativeReasons: [
+        {
+          id: "body3-full-model",
+          badge: "Body 3 • Band 9 Model Paragraph",
+          title: "Developing the Artisanal & Fast-Fashion Economic Dilemma",
+          category: "standard",
+          mainReason:
+            "Detail the economic ruin of traditional textile craftspeople alongside the environmental and consumerist costs of fast fashion.",
+          supportingReasons:
+            "Unlike durable artisanal garments, fast-fashion Western clothing creates relentless consumerist pressure to purchase transient outfits, depleting resources while starving local handloom economies.",
+          example:
+            "Decimation of indigenous weaving communities unable to compete with low-cost multinational synthetic clothing brands.",
+          band9Snippet:
+            "“Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and the proliferation of unsustainable fast-fashion consumerism.”",
+          modelParagraph:
+            "Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and regional craft industries. The plummeting domestic demand for hand-woven textiles directly undermines the livelihoods of local weavers, embroiderers, and small-scale tailors who preserve century-old techniques. Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing often relies on sustainable, artisanal craftsmanship that cannot survive without a stable consumer base. Moreover, the relentless pressure to keep pace with transient Western fashion cycles fuels unsustainable consumerism, shifting societal values from lasting craftsmanship toward disposable, trend-driven consumption.",
+          examinerNotes:
+            "Provides a distinct second pillar of the negative opinion: bridges economic impact with environmental and societal critique, satisfying the 5-paragraph architecture."
         }
       ]
     }
   ],
 
-  // 16 Genuine High-Band Vocabulary Items with Authentic Dictionary Meanings
+  // 18 Genuine High-Band Vocabulary Items
   vocabList: [
     {
       word: "Pervasive",
       definition: "Existing in all parts of a place or thing; spreading widely throughout an area or group of people.",
       phonetic: "/pəˈveɪ.sɪv/",
       term: "Pervasive",
-      meaning: "Widespread; existing everywhere throughout a society or environment.",
-      example: "The use of disposable packaging has become pervasive in modern consumer culture.",
-      sampleSentence: "The use of disposable packaging has become pervasive in modern consumer culture.",
+      meaning: "Widespread; present in all areas of society.",
+      example: "Western fashion has become pervasive among younger generations.",
+      sampleSentence: "Western fashion has become pervasive among younger generations.",
       collocations: ["pervasive presence", "become pervasive", "pervasive influence"]
     },
     {
-      word: "Proliferation",
-      definition: "Rapid increase in the number or amount of something; rapid reproduction or growth.",
-      phonetic: "/prəˌlɪf.əˈreɪ.ʃən/",
-      term: "Proliferation",
-      meaning: "Rapid increase in amount or numbers.",
-      example: "The proliferation of single-use plastics has intensified environmental concerns.",
-      sampleSentence: "The proliferation of single-use plastics has intensified environmental concerns.",
-      collocations: ["rapid proliferation", "proliferation of plastics", "unchecked proliferation"]
+      word: "Ubiquitous",
+      definition: "Present, appearing, or found everywhere at the same time.",
+      phonetic: "/juːˈbɪk.wɪ.təs/",
+      term: "Ubiquitous",
+      meaning: "Present almost everywhere.",
+      example: "Western-style clothing is now ubiquitous in many urban environments.",
+      sampleSentence: "Western-style clothing is now ubiquitous in many urban environments.",
+      collocations: ["ubiquitous presence", "ubiquitous attire", "increasingly ubiquitous"]
     },
     {
-      word: "Accumulation",
-      definition: "The acquisition or gradual gathering of something over a period of time.",
-      phonetic: "/əˌkjuː.mjəˈleɪ.ʃən/",
-      term: "Accumulation",
-      meaning: "Gradual collection or gathering of substances.",
-      example: "The accumulation of plastic waste poses a serious ecological threat.",
-      sampleSentence: "The accumulation of plastic waste poses a serious ecological threat.",
-      collocations: ["waste accumulation", "accumulation of toxins", "gradual accumulation"]
+      word: "Assimilation",
+      definition: "The process of absorbing and integrating people, ideas, or culture into a wider society or group.",
+      phonetic: "/əˌsɪm.ɪˈleɪ.ʃən/",
+      term: "Assimilation",
+      meaning: "Adoption of another culture's characteristics and practices.",
+      example: "Cultural assimilation can influence people's everyday clothing choices.",
+      sampleSentence: "Cultural assimilation can influence people's everyday clothing choices.",
+      collocations: ["cultural assimilation", "process of assimilation", "gradual assimilation"]
     },
     {
-      word: "Degradation",
-      definition: "The process in which the beauty, quality, or integrity of something is destroyed or spoiled.",
-      phonetic: "/ˌdeɡ.rəˈdeɪ.ʃən/",
-      term: "Degradation",
-      meaning: "Decline in quality or condition; deterioration.",
-      example: "Plastic pollution contributes to environmental degradation.",
-      sampleSentence: "Plastic pollution contributes to environmental degradation.",
-      collocations: ["environmental degradation", "ecological degradation", "land degradation"]
+      word: "Homogenisation",
+      definition: "The process of making things uniform, similar, or of a uniform nature throughout.",
+      phonetic: "/həˌmɒdʒ.ɪ.naɪˈzeɪ.ʃən/",
+      term: "Homogenisation",
+      meaning: "Becoming increasingly similar; loss of distinct diversity.",
+      example: "Global fashion trends may contribute to cultural homogenisation.",
+      sampleSentence: "Global fashion trends may contribute to cultural homogenisation.",
+      collocations: ["cultural homogenisation", "global homogenisation", "aesthetic homogenisation"]
     },
     {
-      word: "Detrimental",
-      definition: "Causing harm or damage; injurious.",
-      phonetic: "/ˌdet.rɪˈmen.təl/",
-      term: "Detrimental",
-      meaning: "Harmful or damaging.",
-      example: "Disposable products can have detrimental effects on marine ecosystems.",
-      sampleSentence: "Disposable products can have detrimental effects on marine ecosystems.",
-      collocations: ["detrimental effects", "detrimental impact", "highly detrimental"]
+      word: "Erosion",
+      definition: "The gradual destruction, weakening, or diminution of something over time.",
+      phonetic: "/ɪˈrəʊ.ʒən/",
+      term: "Erosion",
+      meaning: "Gradual weakening or disappearance of values or practices.",
+      example: "The decline of traditional attire may contribute to the erosion of cultural identity.",
+      sampleSentence: "The decline of traditional attire may contribute to the erosion of cultural identity.",
+      collocations: ["erosion of cultural identity", "gradual erosion", "erosion of traditional practices"]
     },
     {
-      word: "Depletion",
-      definition: "Reduction in the number or quantity of something; the exhaustion of resources.",
-      phonetic: "/dɪˈpliː.ʃən/",
-      term: "Depletion",
-      meaning: "Reduction in available supplies or reserves.",
-      example: "Excessive manufacturing can accelerate the depletion of natural resources.",
-      sampleSentence: "Excessive manufacturing can accelerate the depletion of natural resources.",
-      collocations: ["depletion of natural resources", "resource depletion", "ozone depletion"]
+      word: "Transient",
+      definition: "Lasting only for a short time; impermanent and fleeting.",
+      phonetic: "/ˈtræn.zi.ənt/",
+      term: "Transient",
+      meaning: "Temporary or short-lived.",
+      example: "Fashion trends are often transient, changing within relatively short periods.",
+      sampleSentence: "Fashion trends are often transient, changing within relatively short periods.",
+      collocations: ["transient trends", "transient nature", "transient popularity"]
     },
     {
-      word: "Indiscriminate",
-      definition: "Done at random or without careful judgment; not discriminating.",
-      phonetic: "/ˌɪn.dɪˈskrɪm.ɪ.nət/",
-      term: "Indiscriminate",
-      meaning: "Without careful consideration or distinction.",
-      example: "Indiscriminate disposal of plastic waste can contaminate waterways.",
-      sampleSentence: "Indiscriminate disposal of plastic waste can contaminate waterways.",
-      collocations: ["indiscriminate waste disposal", "indiscriminate dumping", "indiscriminate use"]
+      word: "Discernible",
+      definition: "Able to be detected, perceived, or recognized by the mind or eye.",
+      phonetic: "/dɪˈsɜː.nə.bəl/",
+      term: "Discernible",
+      meaning: "Noticeable or clearly recognizable.",
+      example: "There has been a discernible shift towards Western clothing among urban youth.",
+      sampleSentence: "There has been a discernible shift towards Western clothing among urban youth.",
+      collocations: ["discernible shift", "discernible trend", "clearly discernible"]
     },
     {
-      word: "Unsustainable",
-      definition: "Not able to be maintained at the current rate or level without exhausting natural resources.",
-      phonetic: "/ˌʌn.səˈsteɪ.nə.bəl/",
-      term: "Unsustainable",
-      meaning: "Not environmentally or economically maintainable.",
-      example: "A throwaway culture represents an unsustainable pattern of consumption.",
-      sampleSentence: "A throwaway culture represents an unsustainable pattern of consumption.",
-      collocations: ["unsustainable pattern", "ecologically unsustainable", "unsustainable consumption"]
+      word: "Prevalent",
+      definition: "Widespread in a particular area or at a particular time; common.",
+      phonetic: "/ˈprev.əl.ənt/",
+      term: "Prevalent",
+      meaning: "Common or widely accepted.",
+      example: "Jeans and T-shirts have become prevalent forms of everyday clothing.",
+      sampleSentence: "Jeans and T-shirts have become prevalent forms of everyday clothing.",
+      collocations: ["prevalent style", "highly prevalent", "prevalent practice"]
     },
     {
-      word: "Perpetuate",
-      definition: "To make something continue indefinitely, especially something undesirable.",
-      phonetic: "/pəˈpetʃ.u.eɪt/",
-      term: "Perpetuate",
-      meaning: "To cause something to continue.",
-      example: "Cheap disposable packaging can perpetuate wasteful consumer habits.",
-      sampleSentence: "Cheap disposable packaging can perpetuate wasteful consumer habits.",
-      collocations: ["perpetuate habits", "perpetuate wastefulness", "perpetuate a cycle"]
+      word: "Resilient",
+      definition: "Able to withstand or recover quickly from difficult conditions or changes.",
+      phonetic: "/rɪˈzɪl.i.ənt/",
+      term: "Resilient",
+      meaning: "Able to withstand change or adversity.",
+      example: "Traditional textile industries must remain resilient amid changing consumer preferences.",
+      sampleSentence: "Traditional textile industries must remain resilient amid changing consumer preferences.",
+      collocations: ["remain resilient", "resilient heritage", "culturally resilient"]
     },
     {
-      word: "Mitigate",
-      definition: "To make something bad less severe, serious, or painful.",
-      phonetic: "/ˈmɪt.ɪ.ɡeɪt/",
-      term: "Mitigate",
-      meaning: "To reduce the severity or impact of something.",
-      example: "Reusable alternatives can help mitigate environmental damage.",
-      sampleSentence: "Reusable alternatives can help mitigate environmental damage.",
-      collocations: ["mitigate environmental damage", "mitigate risks", "mitigate pollution"]
+      word: "Predominantly",
+      definition: "Mainly; for the most part; with overwhelming frequency.",
+      phonetic: "/prɪˈdɒm.ɪ.nənt.li/",
+      term: "Predominantly",
+      meaning: "Mainly or primarily.",
+      example: "Western clothing is predominantly worn in many modern corporate environments.",
+      sampleSentence: "Western clothing is predominantly worn in many modern corporate environments.",
+      collocations: ["predominantly negative", "predominantly worn", "predominantly urban"]
     },
     {
-      word: "Stringent",
-      definition: "Strict, precise, and exacting; demanding strict adherence.",
-      phonetic: "/ˈstrɪn.dʒənt/",
-      term: "Stringent",
-      meaning: "Strict and rigorous.",
-      example: "Governments should introduce stringent packaging regulations.",
-      sampleSentence: "Governments should introduce stringent packaging regulations.",
-      collocations: ["stringent regulations", "stringent standards", "stringent laws"]
+      word: "Cultural heritage",
+      definition: "The traditions, monuments, objects, and culture passed down through generations.",
+      phonetic: "/ˈkʌl.tʃər.əl ˈher.ɪ.tɪdʒ/",
+      term: "Cultural heritage",
+      meaning: "Traditions and practices passed down through history.",
+      example: "Traditional garments form an important part of a nation's cultural heritage.",
+      sampleSentence: "Traditional garments form an important part of a nation's cultural heritage.",
+      collocations: ["preserve cultural heritage", "intangible cultural heritage", "rich cultural heritage"]
     },
     {
-      word: "Viable",
-      definition: "Capable of working successfully; feasible and practical.",
-      phonetic: "/ˈvaɪ.ə.bəl/",
-      term: "Viable",
-      meaning: "Practical and workable.",
-      example: "Reusable containers offer a viable alternative to disposable packaging.",
-      sampleSentence: "Reusable containers offer a viable alternative to disposable packaging.",
-      collocations: ["viable alternative", "commercially viable", "economically viable"]
+      word: "Intergenerational",
+      definition: "Relating to, involving, or affecting several generations of people.",
+      phonetic: "/ˌɪn.təˌdʒen.əˈreɪ.ʃən.əl/",
+      term: "Intergenerational",
+      meaning: "Occurring between different generations.",
+      example: "Fashion preferences can create an intergenerational divide between youth and elders.",
+      sampleSentence: "Fashion preferences can create an intergenerational divide between youth and elders.",
+      collocations: ["intergenerational divide", "intergenerational transmission", "intergenerational traditions"]
     },
     {
-      word: "Decompose",
-      definition: "To decay or cause something to decay; to break down into simpler parts.",
-      phonetic: "/ˌdiː.kəmˈpəʊz/",
-      term: "Decompose",
-      meaning: "Break down naturally through biological or chemical decay.",
-      example: "Many conventional plastics do not readily decompose in natural environments.",
-      sampleSentence: "Many conventional plastics do not readily decompose in natural environments.",
-      collocations: ["readily decompose", "decompose naturally", "slow to decompose"]
+      word: "Marginalisation",
+      definition: "Treatment of a person, group, or concept as insignificant or peripheral.",
+      phonetic: "/ˌmɑː.dʒɪ.nəl.aɪˈzeɪ.ʃən/",
+      term: "Marginalisation",
+      meaning: "Being pushed to the edge or made unimportant.",
+      example: "The popularity of global brands may contribute to the marginalisation of local designers.",
+      sampleSentence: "The popularity of global brands may contribute to the marginalisation of local designers.",
+      collocations: ["marginalisation of artisans", "economic marginalisation", "cultural marginalisation"]
     },
     {
-      word: "Contamination",
-      definition: "The action or state of making or being made impure by polluting or poisoning.",
-      phonetic: "/kənˌtæm.ɪˈneɪ.ʃən/",
-      term: "Contamination",
-      meaning: "Pollution or impurity.",
-      example: "Improper disposal can lead to soil and water contamination.",
-      sampleSentence: "Improper disposal can lead to soil and water contamination.",
-      collocations: ["water contamination", "soil contamination", "ecosystem contamination"]
+      word: "Authenticity",
+      definition: "The quality of being real, true, or what someone claims to be; genuineness.",
+      phonetic: "/ˌɔː.θenˈtɪs.ə.ti/",
+      term: "Authenticity",
+      meaning: "Genuineness, originality, and cultural fidelity.",
+      example: "Handcrafted traditional clothing preserves a sense of cultural authenticity.",
+      sampleSentence: "Handcrafted traditional clothing preserves a sense of cultural authenticity.",
+      collocations: ["cultural authenticity", "historical authenticity", "preserve authenticity"]
     },
     {
-      word: "Resource-intensive",
-      definition: "Requiring large amounts of raw materials, energy, or labor to produce.",
-      phonetic: "/rɪˈzɔːs.ɪnˌten.sɪv/",
-      term: "Resource-intensive",
-      meaning: "Requiring substantial resources.",
-      example: "The production of disposable goods can be resource-intensive.",
-      sampleSentence: "The production of disposable goods can be resource-intensive.",
-      collocations: ["resource-intensive manufacturing", "highly resource-intensive", "resource-intensive production"]
+      word: "Commercialisation",
+      definition: "The process of managing or exploiting something primarily for financial gain.",
+      phonetic: "/kəˌmɜː.ʃəl.aɪˈzeɪ.ʃən/",
+      term: "Commercialisation",
+      meaning: "Turning cultural heritage or apparel into mass-market commodities.",
+      example: "The commercialisation of fashion can encourage constant, wasteful consumer purchases.",
+      sampleSentence: "The commercialisation of fashion can encourage constant, wasteful consumer purchases.",
+      collocations: ["commercialisation of culture", "rapid commercialisation", "commercial dominance"]
     },
     {
-      word: "Accountability",
-      definition: "The fact or condition of being accountable; responsibility.",
-      phonetic: "/əˌkaʊn.təˈbɪl.ə.ti/",
-      term: "Accountability",
-      meaning: "Responsibility for actions and outcomes.",
-      example: "Manufacturers should demonstrate greater accountability for packaging waste.",
-      sampleSentence: "Manufacturers should demonstrate greater accountability for packaging waste.",
-      collocations: ["corporate accountability", "demonstrate accountability", "greater accountability"]
+      word: "Assimilate",
+      definition: "To absorb and integrate people, concepts, or customs into a wider society or culture.",
+      phonetic: "/əˈsɪm.ɪ.leɪt/",
+      term: "Assimilate",
+      meaning: "Absorb or adopt into another cultural system.",
+      example: "Younger generations readily assimilate international fashion trends into their wardrobes.",
+      sampleSentence: "Younger generations readily assimilate international fashion trends into their wardrobes.",
+      collocations: ["assimilate trends", "assimilate into society", "rapidly assimilate"]
+    },
+    {
+      word: "Conformity",
+      definition: "Behavior in accordance with socially accepted conventions, rules, or standards.",
+      phonetic: "/kənˈfɔː.mə.ti/",
+      term: "Conformity",
+      meaning: "Behaving to match accepted social expectations.",
+      example: "Workplace dress codes demand strict conformity to Western business attire.",
+      sampleSentence: "Workplace dress codes demand strict conformity to Western business attire.",
+      collocations: ["social conformity", "conformity to trends", "demand conformity"]
+    },
+    {
+      word: "Cultural continuity",
+      definition: "The uninterrupted transmission and preservation of cultural values across generations.",
+      phonetic: "/ˈkʌl.tʃər.əl ˌkɒn.tɪˈnjuː.ə.ti/",
+      term: "Cultural continuity",
+      meaning: "Preserving historical traditions across successive generations.",
+      example: "Wearing traditional garments helps maintain cultural continuity across generations.",
+      sampleSentence: "Wearing traditional garments helps maintain cultural continuity across generations.",
+      collocations: ["maintain cultural continuity", "ensure cultural continuity", "vital cultural continuity"]
     }
   ],
 
   vocabHunt: [
     "pervasive",
-    "proliferation",
-    "accumulation",
-    "degradation",
-    "detrimental",
-    "depletion",
-    "indiscriminate",
-    "unsustainable",
-    "perpetuate",
-    "mitigate",
-    "stringent",
-    "viable",
-    "decompose",
-    "contamination",
-    "resource-intensive",
-    "accountability"
+    "ubiquitous",
+    "assimilation",
+    "homogenisation",
+    "erosion",
+    "transient",
+    "discernible",
+    "prevalent",
+    "resilient",
+    "predominantly",
+    "cultural heritage",
+    "intergenerational",
+    "marginalisation",
+    "authenticity",
+    "commercialisation",
+    "assimilate",
+    "conformity",
+    "cultural continuity"
   ],
 
   connectorsTier: {
     sTier: [
-      "A primary concern associated with... is that...",
-      "Consequently, this dynamic precipitates...",
-      "This, in turn, exerts severe strain on...",
-      "A highly efficacious remedy lies in the imposition of..."
+      "This worldwide trend can largely be attributed to...",
+      "Despite these practical advantages, I contend that this shift is predominantly negative because...",
+      "Traditional clothing is far more than mere utility; it embodies...",
+      "Compounding this cultural loss is the severe economic devastation inflicted upon..."
     ],
     aTier: [
-      "Of equal severity is the concomitant escalation of...",
-      "Compounding this predicament, [clause]...",
-      "Such an objective can be realized through the rigorous enforcement of..."
+      "Foremost among the drivers behind this transition is...",
+      "Equally important is the standardization of corporate workplace dress codes, which...",
+      "Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks...",
+      "Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing..."
     ],
     bTier: [
-      "As a direct consequence, [clause]...",
-      "This approach fosters an enduring transition toward...",
-      "While legislative bodies are tasked with regulatory enforcement, corporations must simultaneously assume liability for..."
+      "Another contributing factor is the sheer utilitarian practicality of...",
+      "From a practical perspective, modern Western clothing affords...",
+      "Over time, such practices contribute to irreversible cultural homogenisation...",
+      "Therefore, modern fashion should complement rather than replace cultural attire."
     ]
   },
 
   // 14 Particularly Useful Collocations
   powerExpressions: [
     {
-      expression: "Single-use plastic consumption",
-      meaning: "The purchase, utilization, and disposal of short-lived plastic goods.",
-      example: "Curbing single-use plastic consumption is essential to safeguarding marine habitats."
+      expression: "Cultural identity and heritage",
+      meaning: "The distinct customs, historical traditions, and values that define a community.",
+      example: "Traditional clothing plays an indispensable role in safeguarding cultural identity and heritage."
     },
     {
-      expression: "Disposable packaging",
-      meaning: "Containers or wrapping designed to be used once and thrown away.",
-      example: "Takeaway restaurants generate excessive volumes of disposable packaging daily."
+      expression: "Traditional craftsmanship",
+      meaning: "Skilled hand techniques passed down through generations to create textiles and garments.",
+      example: "The decline of ethnic clothing threatens the survival of centuries-old traditional craftsmanship."
     },
     {
-      expression: "Throwaway culture",
-      meaning: "A societal mindset that prioritizes convenience and short-term utility over reuse and durability.",
-      example: "A throwaway culture encourages consumers to discard items rather than repair them."
+      expression: "Global fashion trends",
+      meaning: "Worldwide aesthetic styles promoted by international brands, media, and designers.",
+      example: "Young urban consumers are heavily swayed by fast-changing global fashion trends."
     },
     {
-      expression: "Environmental degradation",
-      meaning: "The deterioration of the natural world through pollution and resource depletion.",
-      example: "Plastic accumulation in rivers contributes directly to acute environmental degradation."
+      expression: "Westernisation of lifestyles",
+      meaning: "The widespread adoption of Western consumer habits, clothing, and social norms.",
+      example: "The rapid Westernisation of lifestyles has transformed city dress codes across Asia and Africa."
     },
     {
-      expression: "Marine ecosystem contamination",
-      meaning: "The pollution of oceanic habitats by synthetic chemicals and debris.",
-      example: "Floating debris leads to severe marine ecosystem contamination worldwide."
+      expression: "Cultural homogenisation",
+      meaning: "The process whereby diverse local cultures become uniform and indistinguishable.",
+      example: "The universal popularity of denim and suits has contributed to visible cultural homogenisation."
     },
     {
-      expression: "Depletion of natural resources",
-      meaning: "The exhaustion of finite materials, minerals, and fossil fuels.",
-      example: "Manufacturing billions of plastic bottles accelerates the depletion of natural resources."
+      expression: "Changing consumer preferences",
+      meaning: "Shifts in what buyers choose to purchase due to lifestyle changes or marketing.",
+      example: "Changing consumer preferences have caused demand for custom-tailored garments to decline."
     },
     {
-      expression: "Waste-management infrastructure",
-      meaning: "The physical facilities, vehicles, and systems used to collect, sort, and process refuse.",
-      example: "Municipalities must invest in modern waste-management infrastructure to handle urban refuse."
+      expression: "Intergenerational traditions",
+      meaning: "Practices and rituals passed down from grandparents and parents to children.",
+      example: "Dressing in native garments for ceremonies reinforces valuable intergenerational traditions."
     },
     {
-      expression: "Sustainable consumption patterns",
-      meaning: "Practices of buying and using goods that protect the environment for future generations.",
-      example: "Public campaigns encourage households to adopt sustainable consumption patterns."
+      expression: "Regional textile industries",
+      meaning: "Local manufacturers, weavers, and craft cooperatives producing indigenous fabrics.",
+      example: "Governments must offer subsidies to protect struggling regional textile industries."
     },
     {
-      expression: "Reusable alternatives",
-      meaning: "Durable products crafted to replace single-use items through continuous reuse.",
-      example: "Stainless-steel bottles serve as practical and reusable alternatives to plastic."
+      expression: "Preservation of cultural heritage",
+      meaning: "Active efforts to protect and sustain historical customs and tangible arts.",
+      example: "Wearing native attire on public holidays is vital for the preservation of cultural heritage."
     },
     {
-      expression: "Circular economy",
-      meaning: "An economic model emphasizing reuse, sharing, repair, and recycling to eliminate waste.",
-      example: "Transitioning towards a circular economy keeps valuable materials in circulation."
+      expression: "Fashion-conscious younger generations",
+      meaning: "Youth who pay keen attention to modern aesthetic trends and style prestige.",
+      example: "Fashion-conscious younger generations frequently look to social media for style cues."
     },
     {
-      expression: "Extended producer responsibility",
-      meaning: "Policy requiring manufacturers to fund and manage the post-consumer disposal of their packaging.",
-      example: "Enforcing extended producer responsibility compels corporations to design recyclable products."
+      expression: "Growing influence of popular culture",
+      meaning: "The expanding impact of movies, music, and streaming on public tastes.",
+      example: "The growing influence of popular culture has made Western streetwear aspirational worldwide."
     },
     {
-      expression: "Resource-efficient manufacturing",
-      meaning: "Industrial production that minimizes raw material usage, water, and energy.",
-      example: "Companies should invest in resource-efficient manufacturing to shrink their ecological footprint."
+      expression: "Commercial dominance of global brands",
+      meaning: "The overwhelming market power of multinational retail clothing chains.",
+      example: "The commercial dominance of global brands has pushed local tailors to the margins."
     },
     {
-      expression: "Indiscriminate waste disposal",
-      meaning: "Careless, unmanaged dumping of trash into public streets and natural environments.",
-      example: "Indiscriminate waste disposal clogs drainage channels and exacerbates flooding."
+      expression: "Erosion of traditional practices",
+      meaning: "The gradual loss and weakening of age-old social rituals and customs.",
+      example: "The abandonment of cultural dress accelerates the erosion of traditional practices."
     },
     {
-      expression: "Long-term ecological consequences",
-      meaning: "Permanent or multi-generational impacts on biodiversity and natural ecosystems.",
-      example: "Discarding non-biodegradable polymers carries profound long-term ecological consequences."
+      expression: "Cultural diversity and expression",
+      meaning: "The rich variety of human cultural identities and their visible manifestations.",
+      example: "Preserving national dress codes enriches global cultural diversity and expression."
     }
   ],
 
-  // Guided Brainstorm Cards matching the User's Lesson Plan
+  // Guided Brainstorm Cards matching the Lesson Plan
   brainstormCards: [
     {
       id: "card-1",
       stepNum: 1,
-      badge: "Problem 01 • Environmental Pollution",
-      title: "Landfill & Oceanic Accumulation",
+      badge: "Cause 01 • Globalisation & Media",
+      title: "Globalisation & Celebrity Influence",
       question:
-        "Why does the accumulation of disposable plastics pose such an enduring environmental threat?",
+        "Why has Western casual fashion like denim and T-shirts spread so rapidly among international youth?",
       thinkingLens:
-        "Examine the mismatch between minutes of single-use convenience and the centuries required for synthetic polymers to break down in nature.",
+        "Examine how digital entertainment, music videos, and social media influencers portray Western clothing as cool, modern, and aspirational.",
       selfCheck:
-        "Did you mention that plastic items accumulate in landfills, rivers, and oceans without breaking down?",
+        "Did you mention international media, celebrity influence, and aspirational associations with modernity?",
       idea:
-        "Disposable items frequently end up in landfills, waterways, and oceans, where they persist for centuries and accumulate in natural ecosystems.",
+        "Greater international interaction and digital media exposure present Western clothing as stylish and modern, prompting youth to emulate global trends.",
       promptInsight:
-        "Plastics do not break down quickly; unmanaged disposal causes permanent solid waste buildup.",
+        "Global entertainment and influencers condition consumers to associate Western styles with modernity and prestige.",
       collocations: [
-        "environmental pollution",
-        "plastic accumulation",
-        "accumulate in the environment"
+        "global fashion trends",
+        "Westernisation of lifestyles",
+        "popular culture"
       ],
       example:
-        "Plastic bags and packaging discarded on streets can enter drainage systems and waterways."
+        "Young people following international celebrities and fashion influencers on social media adopting similar streetwear."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "Problem 02 • Wildlife & Marine Threats",
-      title: "Wildlife Ingestion & Ecosystem Harm",
+      badge: "Cause 02 • Workplace & Practicality",
+      title: "Corporate Decorum & Everyday Convenience",
       question:
-        "In what specific ways does discarded single-use packaging endanger terrestrial and marine animals?",
+        "How do modern corporate workplace norms and urban commuting drive the adoption of Western garments?",
       thinkingLens:
-        "Analyze animal feeding behavior when plastic debris floats in natural habitats, leading to mistaking waste for food.",
+        "Analyze the requirements of multinational firms for standardized suits alongside the utilitarian comfort of ready-made apparel.",
       selfCheck:
-        "Did you highlight that animals mistake plastic for prey or become trapped in discarded wrapping?",
+        "Did you connect corporate dress codes with the practical ease of washing, wearing, and commuting in Western clothes?",
       idea:
-        "Animals accidentally consume plastic waste or become trapped in packaging, causing severe internal blockages, injuries, and death.",
+        "Multinational corporate workplaces require formal Western suits for professional neutrality, while casual Western apparel offers unmatched convenience for busy commutes.",
       promptInsight:
-        "Marine fauna ingest fragments or get entangled in synthetic packaging, disrupting aquatic ecosystems.",
+        "Suits provide universal corporate compatibility, while ready-made apparel is far more practical for fast-paced urban life.",
       collocations: [
-        "marine ecosystems",
-        "consume plastic waste",
-        "fatal ingestion"
+        "workplace requirements",
+        "professional environments",
+        "practical convenience"
       ],
       example:
-        "Marine animals such as turtles and seabirds mistaking floating plastic bags for jellyfish and food."
+        "Employees in international banking offices wearing suits to project executive decorum and students wearing jeans for ease."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "Solution 01 • Restrictions & Fiscal Charges",
-      title: "Targeted Taxes & Consumption Limits",
+      badge: "Negative Reason 01 • Cultural Identity",
+      title: "Loss of Cultural Identity & Heritage",
       question:
-        "How can state authorities most directly discourage unnecessary consumer reliance on single-use items?",
+        "Why is the displacement of traditional clothing considered predominantly negative for cultural diversity?",
       thinkingLens:
-        "Consider how point-of-sale pricing disincentives rapidly shift day-to-day shopping habits toward durable alternatives.",
+        "Reflect on how clothing acts as a living, visual carrier of community history, religious customs, and regional identity.",
       selfCheck:
-        "Did you explain how charges on disposable items prompt shoppers to switch to reusables?",
+        "Did you emphasize that traditional garments lose their everyday relevance and become reduced to mere ceremonial costumes?",
       idea:
-        "Governments can impose legal restrictions or additional charges on single-use items to make disposable convenience economically disadvantageous.",
+        "Traditional clothing embodies a nation's history, customs, and community identity; abandoning it leads to cultural homogenisation and loss of heritage.",
       promptInsight:
-        "Taxes and bag levies encourage consumers to bring durable cloth bags and containers.",
+        "When traditional garments disappear from daily use, visible cultural distinctiveness fades into global uniformity.",
       collocations: [
-        "impose restrictions",
-        "additional charges",
-        "discourage unnecessary consumption"
+        "cultural identity and heritage",
+        "cultural homogenisation",
+        "erosion of traditional practices"
       ],
       example:
-        "Charging customers for plastic shopping bags encouraging them to carry reusable cloth bags."
+        "Traditional garments like sarees, kimonos, or dhotis becoming rare in daily life and treated solely as festival attire."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Solution 02 • Reusables & Corporate Responsibility",
-      title: "Promoting Reusables & Sustainable Packaging",
+      badge: "Negative Reason 02 • Artisanal Collapse",
+      title: "Decline of Artisans & Fast-Fashion Waste",
       question:
-        "What coordinated steps should consumers and manufacturers take to eliminate disposable waste?",
+        "What economic and societal damage occurs when domestic populations stop purchasing traditional textiles?",
       thinkingLens:
-        "Pair consumer adoption of durable wares with corporate obligations to redesign packaging using recyclable, lower-impact materials.",
+        "Contrast the sustainable, generational skills of handloom weavers with the cheap, disposable consumerism of multinational fast fashion.",
       selfCheck:
-        "Did you emphasize reusable personal containers alongside manufacturers adopting sustainable packaging?",
+        "Did you address the economic collapse of artisanal weavers alongside the rise of wasteful, trend-driven consumerism?",
       idea:
-        "Consumers should embrace reusable bottles and containers, while businesses reduce packaging and adopt recyclable materials.",
+        "Plummeting demand for traditional garments financially devastates local weavers and tailors, while fast fashion promotes wasteful, transient consumption.",
       promptInsight:
-        "Durable alternatives eliminate waste at the source, while responsible corporate design minimizes packaging volume.",
+        "Handloom textile industries collapse without consumer patronage, while transient fashion cycles fuel unsustainable shopping habits.",
       collocations: [
-        "reusable alternatives",
-        "sustainable packaging",
-        "reduce daily waste"
+        "traditional craftsmanship",
+        "regional textile industries",
+        "transient fashion trends"
       ],
       example:
-        "Using stainless-steel water bottles, reusable coffee cups, and restaurants adopting recyclable food packaging."
+        "Handloom workers struggling financially as youth purchase cheap synthetic clothes from international fast-fashion brands."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Throwaway culture",
+      word: "Cultural homogenisation",
       pos: "noun phrase",
-      meaning: "A societal pattern in which goods are purchased cheaply and discarded after short use.",
-      naturalCollocation: "combat the throwaway culture",
-      organicExample: "A pervasive throwaway culture encourages consumers to prioritize convenience over ecological sustainability.",
-      mechanicalPitfall: "Avoid 'throwing things away society'; use the recognized academic term 'throwaway culture'.",
-      examinerInsight: "Powerful sociological term rewarded in Task Achievement and Lexical Resource."
+      meaning: "The process whereby diverse local cultures become uniform and indistinguishable under global influence.",
+      naturalCollocation: "contribute to cultural homogenisation",
+      organicExample: "The universal proliferation of denim and corporate suits has accelerated global cultural homogenisation.",
+      mechanicalPitfall: "Avoid 'making all cultures the same'; use the recognized sociological term 'cultural homogenisation'.",
+      examinerInsight: "A high-register sociological concept that directly addresses the prompt's evaluation question."
     },
     {
-      word: "Linear consumption model",
+      word: "Cultural assimilation",
       pos: "noun phrase",
-      meaning: "An industrial model where resources are extracted, manufactured, used briefly, and dumped as waste.",
-      naturalCollocation: "unsustainable linear consumption model",
-      organicExample: "Single-use products exemplify a linear consumption model that rapidly exhausts non-renewable natural reserves.",
-      mechanicalPitfall: "Do not write 'straight line economy'; linear consumption model is the precise economic term.",
-      examinerInsight: "Demonstrates high-level economic understanding when contrasted with the circular economy."
+      meaning: "The absorption of individuals or groups into a dominant, prevailing cultural framework.",
+      naturalCollocation: "pressures of cultural assimilation",
+      organicExample: "Young urban professionals frequently experience cultural assimilation through multinational corporate dress codes.",
+      mechanicalPitfall: "Do not confuse assimilation (becoming absorbed) with accommodation (making room for both).",
+      examinerInsight: "Demonstrates advanced grasp of sociology and intercultural dynamics."
     },
     {
-      word: "Circular economy",
+      word: "Intergenerational divide",
       pos: "noun phrase",
-      meaning: "An economic system aimed at eliminating waste through the continual use of resources via reuse, repair, and recycling.",
-      naturalCollocation: "transition to a circular economy",
-      organicExample: "Establishing a circular economy ensures that packaging materials remain in industrial loops rather than reaching landfills.",
-      mechanicalPitfall: "Avoid colloquial 'recycle loops'; circular economy is the global policy standard.",
-      examinerInsight: "Examiners recognize this as a hallmark of sophisticated environmental policy analysis."
+      meaning: "A significant divergence in values, habits, or aesthetic preferences between older and younger generations.",
+      naturalCollocation: "widen the intergenerational divide",
+      organicExample: "The abandonment of heirloom garments by youth threatens to widen the intergenerational divide within families.",
+      mechanicalPitfall: "Avoid 'gap between old and young people'; 'intergenerational divide' is the academic standard.",
+      examinerInsight: "Captures the emotional and social rift created by shifting cultural habits."
     },
     {
-      word: "Extended Producer Responsibility",
+      word: "Cultural continuity",
       pos: "noun phrase",
-      meaning: "A policy principle extending a manufacturer's financial and operational duty to post-consumer product disposal.",
-      naturalCollocation: "mandatory extended producer responsibility",
-      organicExample: "Enforcing extended producer responsibility obligates corporations to finance municipal packaging reclamation.",
-      mechanicalPitfall: "Do not say 'making companies pay for garbage'; EPR is the established legal policy term.",
-      examinerInsight: "Accurately names the most prominent global packaging policy framework."
+      meaning: "The preservation and uninterrupted transmission of cultural traditions and identity across generations.",
+      naturalCollocation: "maintain vital cultural continuity",
+      organicExample: "Regularly wearing traditional attire during community gatherings maintains vital cultural continuity.",
+      mechanicalPitfall: "Do not write 'keeping culture going'; 'cultural continuity' is the precise academic collocate.",
+      examinerInsight: "High-value lexical asset for Task 2 essays discussing tradition versus modernity."
     }
   ],
 
   consequences: [
     {
-      type: "negative",
-      title: "Problem 01: Environmental Pollution",
+      type: "positive",
+      title: "Factor 01: Globalisation & Media Prestige",
       category: "standard",
-      desc: "Disposable products, particularly plastic items, frequently end up in landfills, rivers and oceans, accumulating in nature.",
-      example: "Plastic bags and packaging discarded on streets can eventually enter drainage systems and waterways.",
-      level: "Problem Core Feature",
-      simpleTakeaway: "Plastics take centuries to break down, polluting land, rivers, and oceans.",
-      collocation: "environmental pollution"
+      desc: "International media, streaming services, and social platforms portray Western fashion as modern, aspirational, and cosmopolitan.",
+      example: "Young consumers following international influencers and musicians adopting similar casual outfits.",
+      level: "Adoption Driver",
+      simpleTakeaway: "Global media and celebrity culture make Western clothing look stylish, modern, and desirable.",
+      collocation: "global fashion trends"
     },
     {
-      type: "negative",
-      title: "Problem 02: Threat to Wildlife & Marine Ecosystems",
+      type: "positive",
+      title: "Factor 02: Utilitarian Comfort & Practicality",
       category: "standard",
-      desc: "Animals accidentally consume plastic waste or become trapped in packaging, causing injuries, starvation and death.",
-      example: "Marine animals such as turtles and seabirds may mistake floating plastic for food.",
-      level: "Problem Core Feature",
-      simpleTakeaway: "Animals eat or get trapped in plastic rubbish, causing severe injury or death.",
-      collocation: "marine ecosystem contamination"
+      desc: "Jeans, T-shirts, and sneakers require minimal maintenance and allow effortless mobility in daily urban routines.",
+      example: "Students preferring denim and cotton shirts for university transit and social activities.",
+      level: "Adoption Driver",
+      simpleTakeaway: "Western casual wear is comfortable, easy to wash, and practical for busy daily routines.",
+      collocation: "practical convenience"
     },
     {
-      type: "negative",
-      title: "Problem 03: Excessive Natural Resource Consumption",
+      type: "positive",
+      title: "Factor 03: Corporate Workplace Protocols",
       category: "standard",
-      desc: "Producing disposable goods consumes raw materials, energy and water for products discarded after one use.",
-      example: "Manufacturing large quantities of disposable plastic bottles requires petroleum-based raw materials and energy.",
-      level: "Problem Core Feature",
-      simpleTakeaway: "Making single-use items uses up valuable oil, water, and energy for minutes of utility.",
-      collocation: "depletion of natural resources"
+      desc: "Multinational companies establish business suits and tailored shirts as standard neutral attire for professional decorum.",
+      example: "Corporate employees in global banking and commercial law wearing formal suits to maintain professional standards.",
+      level: "Adoption Driver",
+      simpleTakeaway: "International business standards require formal Western suits for workplace credibility.",
+      collocation: "workplace requirements"
     },
     {
-      type: "negative",
-      title: "Problem 04: Pressure on Waste-Management Systems",
+      type: "positive",
+      title: "Factor 04: Mass Availability & Affordability",
       category: "standard",
-      desc: "Continuous disposal increases municipal waste volumes, overwhelming landfill sites and local collection authorities.",
-      example: "Cities with high consumption of takeaway packaging may struggle to collect, sort and process the resulting waste.",
-      level: "Problem Core Feature",
-      simpleTakeaway: "Cities struggle to collect, sort, and process the rising mountain of disposable packaging.",
-      collocation: "waste-management infrastructure"
+      desc: "Fast-fashion retailers mass-produce ready-made garments at prices accessible to all socioeconomic brackets.",
+      example: "Affordable ready-made jeans and shirts readily available in retail malls and e-commerce apps.",
+      level: "Adoption Driver",
+      simpleTakeaway: "Factory-made clothes are cheap, readily available, and easy to replace.",
+      collocation: "mass-produced clothing"
     },
     {
-      type: "negative",
-      title: "Problem 05: Long-Term Financial Burden",
+      type: "positive",
+      title: "Factor 05: Evolving Lifestyles & Individuality",
       category: "standard",
-      desc: "Governments must spend considerable public resources on waste haulage and landfills, diverting funds from other services.",
-      example: "Municipal authorities needing to invest in additional waste collection vehicles, recycling facilities and landfill maintenance.",
-      level: "Problem Core Feature",
-      simpleTakeaway: "Cleaning up disposable waste costs millions that could be spent on hospitals and schools.",
-      collocation: "long-term financial burden"
+      desc: "Urbanisation empowers younger generations to express individual taste rather than adhering to community traditions.",
+      example: "Young professionals curating eclectic wardrobes to reflect their personal personality.",
+      level: "Adoption Driver",
+      simpleTakeaway: "Urban life encourages personal expression and freedom of choice in style.",
+      collocation: "changing consumer preferences"
     }
   ],
 
   evaluationArguments: [
     {
-      title: "Solution 01: Restrict or Tax Disposable Products",
+      title: "Negative Reason 01: Erosion of Cultural Identity",
       category: "standard",
       reason:
-        "Imposing restrictions or additional charges on disposable products discourages unnecessary consumer reliance.",
+        "Traditional clothing represents a community's historical roots, customs, and unique heritage; discarding it erodes distinct cultural identity.",
       development:
-        "Point-of-sale charges alter consumer habits instantly by making single-use convenience financially disadvantageous.",
+        "When traditional clothing is replaced by ubiquitous Western wear, societies lose their visible distinctiveness, resulting in cultural homogenisation.",
       example:
-        "Charging customers for plastic shopping bags can encourage them to carry reusable cloth bags.",
+        "Traditional garments such as sarees, dhotis, and kimonos disappearing from daily life.",
       type: "argument",
-      level: "Solution Core Policy",
-      simpleTakeaway: "Taxes and bag charges make people switch to reusable alternatives.",
-      collocation: "impose restrictions"
+      level: "Core Opinion Pillar",
+      simpleTakeaway: "When people stop wearing cultural clothes, tangible markers of heritage and identity disappear.",
+      collocation: "cultural identity and heritage"
     },
     {
-      title: "Solution 02: Promote Reusable Alternatives",
+      title: "Negative Reason 02: Economic Collapse of Local Artisans",
       category: "standard",
       reason:
-        "Encouraging consumers to replace disposable products with durable alternatives prevents waste at the source.",
+        "Shrinking demand for handwoven garments pushes traditional weavers, tailors, and textile cooperatives into severe financial crisis.",
       development:
-        "Carrying personal reusable wares avoids generating trash in the first place, shrinking individual ecological footprints.",
+        "Handloom craftsmanship cannot survive without steady domestic buyers; its decline forces artisans to abandon ancestral trades.",
       example:
-        "Using stainless-steel water bottles, reusable coffee cups and washable food containers to reduce daily waste.",
+        "Handloom workers facing poverty as fast fashion replaces artisanal fabrics.",
       type: "argument",
-      level: "Solution Practical Measure",
-      simpleTakeaway: "Using refillable bottles and washable food containers stops waste before it starts.",
-      collocation: "reusable alternatives"
+      level: "Core Opinion Pillar",
+      simpleTakeaway: "Cheap factory clothes ruin traditional weavers and artisans who depend on handmade textiles.",
+      collocation: "traditional craftsmanship"
     },
     {
-      title: "Solution 03: Encourage Sustainable Packaging",
+      title: "Negative Reason 03: Weakening of Ceremonial Significance",
       category: "standard",
       reason:
-        "Businesses should reduce excess packaging and shift toward recyclable or lower-impact materials.",
+        "Relegating traditional garments strictly to weddings reduces sacred heritage clothing to occasional decorative costumes.",
       development:
-        "Redesigning commercial packaging with compostable or easily recyclable materials eliminates permanent synthetic waste.",
+        "Youth lose touch with the symbolism and respect tied to traditional attire, treating ancestral dress as theatrical props.",
       example:
-        "Restaurants replacing excessive plastic packaging with appropriately designed reusable or recyclable containers.",
+        "Ethnic garments worn only on holidays being viewed by youth as uncomfortable ceremonial costumes.",
       type: "argument",
-      level: "Solution Business Responsibility",
-      simpleTakeaway: "Companies must cut excess wrapping and use recyclable or compostable materials.",
-      collocation: "sustainable packaging"
+      level: "Core Opinion Pillar",
+      simpleTakeaway: "Treating cultural dress only as a party costume weakens genuine traditions and respect.",
+      collocation: "intergenerational traditions"
     },
     {
-      title: "Solution 04: Improve Recycling Infrastructure",
+      title: "Negative Reason 04: Unsustainable Fast-Fashion Consumerism",
       category: "standard",
       reason:
-        "Accessible recycling facilities and household waste separation make material recovery far more efficient.",
+        "Constant exposure to Western micro-trends encourages hyper-consumerism and disposable clothing habits.",
       development:
-        "Providing clear, dedicated sorting bins ensures that plastics, glass, and paper can be recycled without contamination.",
+        "Traditional garments are built for lifetime wear and repair, whereas fast-fashion promotes constant buying and rapid disposal.",
       example:
-        "Separate collection bins for plastic, paper, glass and organic waste making municipal recycling more efficient.",
+        "Young consumers discarding wearable clothes to chase influencer-promoted trends.",
       type: "argument",
-      level: "Solution Municipal Upgrade",
-      simpleTakeaway: "Separate bins and better sorting facilities make recycling efficient.",
-      collocation: "recycling infrastructure"
-    },
-    {
-      title: "Solution 05: Increase Public Awareness",
-      category: "standard",
-      reason:
-        "Educational campaigns help citizens understand environmental impacts and build responsible consumption habits.",
-      development:
-        "Educating students and communities dismantles the throwaway mentality and normalizes reusable alternatives.",
-      example:
-        "Schools introducing activities encouraging students to avoid disposable bottles and bring reusable lunch containers.",
-      type: "argument",
-      level: "Solution Educational Campaign",
-      simpleTakeaway: "School and community campaigns teach people why avoiding disposables matters.",
-      collocation: "increase public awareness"
+      level: "Core Opinion Pillar",
+      simpleTakeaway: "Chasing Western fashion trends creates wasteful consumerism and disposable habits.",
+      collocation: "transient fashion trends"
     }
   ],
 
   facultyAngles: [
     {
-      title: "Linear Consumption Model vs Circular Economy (Core Argument)",
+      title: "Cultural Modernisation vs Cultural Abandonment (Core Argument)",
       development:
-        "Single-use products create a linear consumption model — resources are extracted, manufactured into products, used briefly and then discarded. This is fundamentally less sustainable than a circular model based on reuse, repair and recycling."
+        "Cultural modernisation does not necessarily require cultural abandonment. A society can adopt contemporary lifestyles and practical clothing while preserving its traditional clothing and craftsmanship."
     },
     {
-      title: "The Critical Distinction: Recycling vs Reducing & Reusing",
+      title: "Cultural Adaptation vs Cultural Replacement",
       development:
-        "Recycling is not the same as reducing consumption. Recycling deals with waste after it has been generated, whereas reusing products and reducing unnecessary packaging prevent waste from being created in the first place."
+        "Borrowing elements of Western fashion can enrich personal style, but completely abandoning local attire weakens cultural continuity. The concern arises when Western fashion replaces traditional clothing rather than coexisting with it."
     }
   ],
 
-  // Extended Curriculum Fields
   causeAndEffectChains: CAUSE_AND_EFFECT_CHAINS,
   facultyDeeperProblems: FACULTY_DEEPER_PROBLEMS,
   facultyDeeperSolutions: FACULTY_DEEPER_SOLUTIONS,
-  linearVsCircularModel: {
-    title: "Linear vs Circular Consumption Models",
-    linear: "Resources Extracted → Manufactured into Products → Used Briefly → Discarded into Biosphere",
-    circular: "Resources Kept in Use → Reused & Repaired → Recycled back into Production Loops",
-    coreArgument:
-      "Single-use products create a linear consumption model — resources are extracted, manufactured into products, used briefly and then discarded. This is fundamentally less sustainable than a circular model based on reuse, repair and recycling."
-  },
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
+
   smartboardBrainstormMap: {
-    title: "Single-Use Products: Problems → Solutions",
+    title: "Western Clothing vs Traditional Clothing: Causes → Repercussions",
     problems: [
-      "Plastic pollution",
-      "Wildlife damage",
-      "Resource depletion",
-      "Landfill pressure",
-      "Throwaway culture"
+      "Globalisation & media",
+      "Workplace suit standards",
+      "Utilitarian convenience",
+      "Fast-fashion affordability",
+      "Urban individualism"
     ],
     solutions: [
-      "Restrict disposable items",
-      "Reusable alternatives",
-      "Sustainable packaging",
-      "Better recycling",
-      "Public awareness"
+      "Loss of cultural identity",
+      "Artisan industry collapse",
+      "Cultural homogenisation",
+      "Intergenerational divide",
+      "Fast-fashion consumerism"
     ],
     centralMessage:
-      "Move away from a throwaway culture towards responsible production and consumption."
+      "Modern fashion should complement rather than replace traditional garments and artisanal craftsmanship."
   },
+
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Why do people prefer disposable products even when reusable alternatives are available?",
-      "How does throwing away a plastic bottle after a few minutes create a long-term environmental problem?",
-      "Should manufacturers or consumers bear greater responsibility for reducing disposable waste?",
-      "Would banning all single-use products be practical, considering medical and hygiene requirements?"
+      "Why do so many international companies mandate Western business suits rather than traditional attire?",
+      "How does the widespread use of denim and t-shirts affect local handloom weavers and artisans?",
+      "In your country, are traditional garments worn in everyday life, or only during special ceremonies?",
+      "Can a country modernize its economy and infrastructure without abandoning its traditional dress?"
     ],
     discussionQuestion:
-      "If reusable products are environmentally better, why do so many consumers continue choosing disposable ones?",
+      "If Western clothing is more practical and affordable for daily life, why is its dominance considered predominantly negative?",
     discussionContext:
-      "This question encourages students to consider convenience, affordability, consumer habits and the availability of alternatives."
+      "This question prompts students to balance practical utilitarian benefits against the deeper losses of cultural identity, heritage, and local artisanal livelihoods."
   },
+
   teachingRecommendation: {
-    bestProblems: "Environmental pollution + excessive resource consumption",
-    bestSolutions: "Government restrictions + reusable alternatives and producer responsibility",
+    bestProblems: "Globalisation + Workplace norms + Utilitarian convenience",
+    bestSolutions: "Erosion of cultural identity + Collapse of artisanal handloom industries",
     recyclingVsReducingDistinction:
-      "Recycling is not the same as reducing consumption. Recycling deals with waste after it has been generated, whereas reusing products and reducing unnecessary packaging prevent waste from being created in the first place."
+      "Cultural modernisation does not require cultural abandonment. Adopting Western clothing is not harmful in itself; the crisis emerges when it completely displaces native dress rather than coexisting with it."
   }
 };

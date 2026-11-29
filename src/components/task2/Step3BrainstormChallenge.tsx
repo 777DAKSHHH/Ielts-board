@@ -715,18 +715,16 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
               <strong style={{ fontSize: "0.85rem" }}>Five-Minute Classroom Challenge:</strong>
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
-              <li style={{ marginBottom: "6px" }}>
-                <strong>Name three single-use products</strong> commonly used in daily life.
-              </li>
-              <li style={{ marginBottom: "6px" }}>
-                <strong>What makes plastic so difficult</strong> to manage once discarded?
-              </li>
-              <li style={{ marginBottom: "6px" }}>
-                <strong>Give one reason</strong> why businesses prefer disposable packaging over reusable containers.
-              </li>
-              <li style={{ marginBottom: "6px" }}>
-                <strong>Suggest one policy</strong> that could encourage people to carry reusable cups or bottles.
-              </li>
+              {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
+                "Why do so many international companies mandate Western business suits rather than traditional attire?",
+                "How does the widespread use of denim and t-shirts affect local handloom weavers and artisans?",
+                "In your country, are traditional garments worn in everyday life, or only during special ceremonies?",
+                "Can a country modernize its economy and infrastructure without abandoning its traditional dress?"
+              ]).map((q, idx) => (
+                <li key={idx} style={{ marginBottom: "6px" }}>
+                  <strong>{q}</strong>
+                </li>
+              ))}
             </ol>
           </div>
 
@@ -746,15 +744,16 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
               <strong style={{ fontSize: "0.85rem" }}>Key Discussion Question:</strong>
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
-              “If reusable products are environmentally better, why do so many consumers continue choosing disposable ones?”
+              {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
+                "“If Western clothing is more practical and affordable for daily life, why is its dominance considered predominantly negative?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Convenience</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Affordability</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Lack of alternatives</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Established habits</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Convenience vs Identity</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Artisanal Livelihoods</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Cultural Homogenisation</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Coexistence vs Replacement</span>
               </div>
             </div>
           </div>

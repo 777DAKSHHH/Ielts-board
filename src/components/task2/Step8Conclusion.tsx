@@ -4,27 +4,27 @@ import { CheckCircle2, Award, Copy, Check } from "lucide-react";
 const CONCLUSION_VARIATIONS = [
   {
     id: "standard",
-    title: "Style 1: Official Sample Conclusion (43 Words)",
+    title: "Style 1: Official Curriculum Model (3 Sentences • 52 Words)",
     badge: "Band 9 • Exact Curriculum Model",
-    summary: "Restates the problems (environmental contamination + strain on infrastructure) and restates the solutions (charges/taxes + reusables + corporate accountability).",
-    text: "In conclusion, the proliferation of single-use goods has led to widespread environmental contamination and placed severe pressure on waste infrastructure. However, this issue can be mitigated through targeted charges, support for reusable products and corporate accountability for packaging waste.",
-    breakdown: "Sentence 1 — Restate the problems: Environmental contamination + strain on infrastructure | Sentence 2 — Restate the solutions: Charges/taxes + promotion of reusables + corporate accountability"
+    summary: "Sums up drivers of Western clothing (globalisation, media, practicality) + reaffirms predominantly negative opinion (cultural erosion, artisan decline) + provides forward-looking takeaway.",
+    text: "In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.",
+    breakdown: "Sentence 1 — Restate Causes: Globalisation, media influence & practical considerations | Sentence 2 — Reiterate Negative Opinion: Erosion of cultural identity & traditional craftsmanship | Sentence 3 — Concluding Takeaway: Modern fashion should complement rather than replace cultural attire."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Analytical Synthesis & Circular Reform",
+    title: "Style 2: Academic Sociological Synthesis & Heritage Preservation",
     badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated academic syntax contrasting transient disposable convenience with irreversible ecological degradation, highlighting corporate EPR and material science.",
-    text: "To conclude, while disposable commodities afford fleeting consumer convenience, their unchecked proliferation inflicts profound biosphere degradation through persistent solid waste accumulation and toxic marine bioaccumulation. Resolving this crisis necessitates systemic regulatory reform, namely statutory prohibitions on non-essential polymers alongside the strict enforcement of Extended Producer Responsibility to mandate corporate circularity.",
-    breakdown: "Sentence 1: Philosophical contrast between convenience and biosphere damage | Sentence 2: High-level policy mandate combining prohibitions and Extended Producer Responsibility."
+    summary: "Elevated academic syntax contrasting utilitarian convenience with irreversible cultural homogenisation and artisanal economic collapse.",
+    text: "To conclude, while the global shift towards Western apparel affords undeniable utilitarian convenience and workplace standardisation, its unchecked dominance poses an existential threat to tangible cultural heritage. Because the wholesale abandonment of indigenous attire precipitates profound cultural homogenisation and undermines regional textile artisans, I maintain that this transition is predominantly detrimental. Future fashion norms must therefore champion the coexistence of modern practicality with ancestral craftsmanship.",
+    breakdown: "Sentence 1: Sociological contrast between convenience and heritage risk | Sentence 2: Unambiguous reaffirmation of the negative thesis citing homogenisation and artisan ruin | Sentence 3: Principled recommendation for coexistence over replacement."
   },
   {
     id: "rapid-exam",
-    title: "Style 3: Rapid 2-Sentence Exam Model",
-    badge: "Rapid Timing • Under 45 Words",
-    summary: "High-speed concise model balancing pollution problems against legislative and material solutions under strict exam time pressure.",
-    text: "In conclusion, single-use products severely pollute landfills and oceans with non-biodegradable waste. To solve this dilemma, governments must ban unnecessary plastics, impose packaging taxes, and support compostable alternatives.",
-    breakdown: "Sentence 1: Rapid 2-part problem synthesis | Sentence 2: Crisp conclusion with 3 actionable policy solutions."
+    title: "Style 3: Rapid 2-Sentence Exam Model (Under 45 Words)",
+    badge: "Rapid Timing • Strict Exam Model",
+    summary: "High-speed concise model balancing adoption causes against cultural and artisanal losses under strict test-day time constraints.",
+    text: "In conclusion, although Western fashion has become widespread due to global media and practical convenience, I regard this development as predominantly negative. The displacement of traditional clothing erodes invaluable cultural identity and severely damages the livelihoods of local textile artisans.",
+    breakdown: "Sentence 1: Rapid 2-part summary of causes + explicit negative stance | Sentence 2: Crisp justification summarizing cultural identity loss and artisanal damage."
   }
 ];
 
@@ -45,9 +45,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up Problems + Reaffirm Solutions</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up Main Points + Reaffirm Negative Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Synthesize core problems (landfills &amp; oceans) + reiterate actionable solutions (charges, reusables, corporate accountability)</strong>.
+          Mandatory Conclusion Format: <strong>Restate causes of Western clothing adoption + Reaffirm why replacing cultural garments is predominantly negative + Provide balanced concluding recommendation</strong>.
         </p>
       </div>
 
@@ -98,7 +98,7 @@ export const Step8ConclusionT2: React.FC = () => {
                 <span className="apple-badge success" style={{ fontSize: "0.74rem", padding: "2px 8px" }}>
                   {currentStyle.badge}
                 </span>
-                <h4 style={{ fontSize: "1.1rem", fontWeight: 800, color: "var(--slate-900)", margin: "4px 0 0" }}>
+                <h4 style={{ fontSize: "1.12rem", fontWeight: 750, color: "var(--slate-900)", margin: "6px 0 0" }}>
                   {currentStyle.title}
                 </h4>
               </div>
@@ -110,142 +110,124 @@ export const Step8ConclusionT2: React.FC = () => {
                   background: copied ? "#dcfce7" : "#ffffff",
                   padding: "5px 12px",
                   borderRadius: "8px",
-                  fontSize: "0.8rem",
+                  fontSize: "0.82rem",
                   fontWeight: 700,
                   color: copied ? "#166534" : "var(--slate-700)",
                   cursor: "pointer",
                   display: "flex",
                   alignItems: "center",
-                  gap: "4px"
+                  gap: "5px"
                 }}
               >
                 {copied ? <Check size={14} /> : <Copy size={14} />}
-                <span>{copied ? "Copied" : "Copy Conclusion"}</span>
+                <span>{copied ? "Copied" : "Copy"}</span>
               </button>
             </div>
 
-            <p style={{ margin: 0, fontSize: "0.84rem", color: "var(--slate-500)", lineHeight: 1.45 }}>
+            <p style={{ fontSize: "0.86rem", color: "var(--slate-600)", margin: 0, lineHeight: 1.45 }}>
               {currentStyle.summary}
             </p>
 
-            {/* Model Text */}
             <div
               style={{
-                background: "#f8fafc",
-                border: "1.5px solid #cbd5e1",
+                background: "var(--slate-50)",
+                border: "1.5px solid var(--border-subtle)",
                 borderRadius: "14px",
                 padding: "18px 20px",
-                fontSize: "1.1rem",
-                lineHeight: 1.65,
+                fontSize: "1.06rem",
                 fontWeight: 650,
-                color: "var(--slate-900)"
+                color: "var(--slate-900)",
+                lineHeight: 1.65,
+                fontStyle: "italic"
               }}
             >
               “{currentStyle.text}”
             </div>
 
-            {/* Breakdown Note */}
             <div
               style={{
                 background: "#eff6ff",
                 border: "1px solid #bfdbfe",
                 borderRadius: "10px",
                 padding: "10px 14px",
-                fontSize: "0.84rem",
+                fontSize: "0.78rem",
                 color: "#1e40af",
-                lineHeight: 1.5
+                lineHeight: 1.45
               }}
             >
-              <strong>Structural Breakdown:</strong> {currentStyle.breakdown}
+              <strong>Architecture Mapping:</strong> {currentStyle.breakdown}
             </div>
           </div>
         </div>
 
-        {/* Right Column: Golden Rules & Teaching Recommendation */}
-        <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-          {/* Teaching Recommendation Card */}
-          <div
-            style={{
-              background: "#eff6ff",
-              border: "1.5px solid #bfdbfe",
-              borderRadius: "18px",
-              padding: "18px 20px",
-              display: "flex",
-              flexDirection: "column",
-              gap: "8px"
-            }}
-          >
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <Award size={18} color="#2563eb" />
-              <h4 style={{ fontSize: "0.96rem", fontWeight: 800, color: "#1e3a8a", margin: 0 }}>
-                Faculty Teaching Recommendation
-              </h4>
-            </div>
-            <p style={{ margin: 0, fontSize: "0.85rem", color: "#1e40af", lineHeight: 1.5 }}>
-              Encourage students to focus on:
-            </p>
-            <ul style={{ margin: 0, paddingLeft: "18px", fontSize: "0.85rem", color: "#1e40af", lineHeight: 1.5 }}>
-              <li><strong>2 clear problems in Body 1</strong></li>
-              <li><strong>2 well-developed solutions in Body 2</strong></li>
-            </ul>
-            <p style={{ margin: "4px 0 0", fontSize: "0.82rem", color: "#2563eb", fontStyle: "italic" }}>
-              ✦ This ensures depth and fully elaborated causal chains rather than superficial listing.
-            </p>
-          </div>
-
+        {/* Right Column: Checklist & Traps */}
+        <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
             style={{
               background: "#ffffff",
-              border: "1.5px solid var(--border-subtle)",
-              borderRadius: "18px",
-              padding: "20px",
-              boxShadow: "var(--shadow-sm)",
+              border: "1.5px solid var(--border-default)",
+              borderRadius: "20px",
+              padding: "24px",
               display: "flex",
               flexDirection: "column",
-              gap: "10px"
+              gap: "14px",
+              boxShadow: "var(--shadow-sm)"
             }}
           >
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <Award size={18} color="var(--apple-blue)" />
-              <h4 style={{ fontSize: "1rem", fontWeight: 800, color: "var(--slate-900)", margin: 0 }}>
-                2-Element Problems &amp; Solutions Conclusion Architecture
+            <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+              <Award size={22} color="var(--apple-blue)" />
+              <h4 style={{ fontSize: "1.15rem", fontWeight: 750, color: "var(--slate-900)", margin: 0 }}>
+                Band 9 Conclusion Checklist
               </h4>
             </div>
 
-            <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.88rem" }}>
-              <div style={{ display: "flex", alignItems: "flex-start", gap: "8px", color: "var(--slate-700)" }}>
-                <span className="apple-badge neutral" style={{ minWidth: "24px", textAlign: "center" }}>1</span>
-                <span><strong>Sentence 1 — Restate Problems:</strong> Environmental contamination + strain on infrastructure.</span>
-              </div>
-              <div style={{ display: "flex", alignItems: "flex-start", gap: "8px", color: "var(--slate-700)" }}>
-                <span className="apple-badge neutral" style={{ minWidth: "24px", textAlign: "center" }}>2</span>
-                <span><strong>Sentence 2 — Restate Solutions:</strong> Targeted charges/taxes + promotion of reusables + corporate accountability.</span>
-              </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              {[
+                {
+                  title: "1. Re-Synthesize Both Prompt Questions",
+                  desc: "Explicitly touch upon why Western clothing is preferred (convenience, media) before reaffirming your stance on its negative fallout.",
+                  status: "checked"
+                },
+                {
+                  title: "2. Reiterate Your Position Without Hedging",
+                  desc: "Leave zero ambiguity: reaffirm that the transition is predominantly negative due to cultural erosion and artisanal ruin.",
+                  status: "checked"
+                },
+                {
+                  title: "3. Never Introduce Brand New Arguments",
+                  desc: "Do not bring in new unrelated points (like environmental chemical dyes); synthesize only what was argued in Body Paragraphs 1, 2, and 3.",
+                  status: "checked"
+                },
+                {
+                  title: "4. Offer a High-Level Final Perspective",
+                  desc: "Conclude with the central thesis: modern fashion should coexist with and complement cultural attire, rather than completely replace it.",
+                  status: "checked"
+                }
+              ].map((item, idx) => (
+                <div
+                  key={idx}
+                  style={{
+                    background: "#f8fafc",
+                    border: "1px solid var(--border-subtle)",
+                    borderRadius: "12px",
+                    padding: "12px 14px",
+                    display: "flex",
+                    gap: "10px",
+                    alignItems: "flex-start"
+                  }}
+                >
+                  <CheckCircle2 size={18} color="#16a34a" style={{ flexShrink: 0, marginTop: "2px" }} />
+                  <div>
+                    <strong style={{ fontSize: "0.88rem", color: "var(--slate-900)", display: "block" }}>
+                      {item.title}
+                    </strong>
+                    <span style={{ fontSize: "0.78rem", color: "var(--slate-600)", lineHeight: 1.4, display: "block", marginTop: "2px" }}>
+                      {item.desc}
+                    </span>
+                  </div>
+                </div>
+              ))}
             </div>
-          </div>
-
-          <div
-            style={{
-              background: "#f0fdf4",
-              border: "1.5px solid #bbf7d0",
-              borderRadius: "18px",
-              padding: "18px 20px",
-              display: "flex",
-              flexDirection: "column",
-              gap: "8px"
-            }}
-          >
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <CheckCircle2 size={18} color="#16a34a" />
-              <h4 style={{ fontSize: "0.96rem", fontWeight: 800, color: "#166534", margin: 0 }}>
-                Examiner Golden Rules for Conclusions
-              </h4>
-            </div>
-            <ul style={{ margin: 0, paddingLeft: "18px", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.55 }}>
-              <li><strong>Never introduce new arguments:</strong> All ideas must directly reflect points developed in Body 1 and Body 2.</li>
-              <li><strong>Balance both dimensions:</strong> Address both problems and solutions in the summary rather than only one.</li>
-              <li><strong>Aim for 40–55 words:</strong> Keep it concise to ensure completion within the 40-minute time limit.</li>
-            </ul>
           </div>
         </div>
       </div>

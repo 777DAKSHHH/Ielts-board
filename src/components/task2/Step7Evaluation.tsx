@@ -1,18 +1,18 @@
 import React, { useState } from "react";
-import { CircleCheck, Copy, Check, Lightbulb, ShieldCheck, Sparkles, ArrowRight, RefreshCw, AlertTriangle } from "lucide-react";
-import { DISADVANTAGES_IDEA_BANK, FACULTY_DEEPER_SOLUTIONS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import { CircleCheck, Copy, Check, Lightbulb, ShieldCheck, Sparkles, ArrowRight, RefreshCw, AlertTriangle, ShieldAlert, Sparkle } from "lucide-react";
+import { DISADVANTAGES_IDEA_BANK, FACULTY_DEEPER_SOLUTIONS, CAUSE_AND_EFFECT_CHAINS, TASK2_DATA } from "../../data/task2Data";
 
 export const Step7EvaluationT2: React.FC = () => {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [activeFilter, setActiveFilter] = useState<string>("all");
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
 
-  const solutions = DISADVANTAGES_IDEA_BANK;
+  const negativePoints = DISADVANTAGES_IDEA_BANK;
   const chainB = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-b") || CAUSE_AND_EFFECT_CHAINS[1] || CAUSE_AND_EFFECT_CHAINS[0];
 
-  const filteredSolutions = activeFilter === "all"
-    ? solutions
-    : solutions.filter((s) => s.id === activeFilter);
+  const filteredPoints = activeFilter === "all"
+    ? negativePoints
+    : negativePoints.filter((s) => s.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -26,23 +26,23 @@ export const Step7EvaluationT2: React.FC = () => {
       <div style={{ marginBottom: "16px" }}>
         <span
           className="apple-badge accent"
-          style={{ marginBottom: "8px", background: "#f0fdf4", color: "#166534" }}
+          style={{ marginBottom: "8px", background: "#fef2f2", color: "#991b1b" }}
         >
-          Step 07 / 09 • Possible Solutions to Single-Use Waste (Body Para 2)
+          Step 07 / 09 • Predominantly Negative Development (Body Paras 2 &amp; 3)
         </span>
         <h2 className="stage-title">
-          Possible Solutions to Single-Use Waste (Body Paragraph 2) — Idea Banks
+          Reasons for Predominantly Negative Opinion (Body Paragraphs 2 &amp; 3) — Idea Banks
         </h2>
         <p className="stage-subtitle">
-          Explore 5 pragmatic student solutions and 8 sophisticated faculty policy interventions: statutory levies, Extended Producer Responsibility (EPR), deposit-return systems, circular business models, and behavioral nudges.
+          Explore 4 core student arguments and 8 sophisticated faculty critiques: gradual loss of cultural identity, collapse of artisanal handloom industries, weakening of ceremonial significance, and unsustainable fast-fashion consumerism.
         </p>
       </div>
 
       {/* Cause-and-Effect Chain B Banner */}
       <div
         style={{
-          background: "linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%)",
-          border: "1.5px solid #bbf7d0",
+          background: "linear-gradient(135deg, #fef2f2 0%, #fff7ed 100%)",
+          border: "1.5px solid #fecaca",
           borderRadius: "16px",
           padding: "14px 18px",
           marginBottom: "16px",
@@ -53,12 +53,12 @@ export const Step7EvaluationT2: React.FC = () => {
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "6px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-            <RefreshCw size={16} color="#16a34a" />
-            <strong style={{ fontSize: "0.88rem", color: "#166534" }}>
-              Strong Cause-and-Effect Chain B: {chainB.title}
+            <ShieldAlert size={16} color="#dc2626" />
+            <strong style={{ fontSize: "0.88rem", color: "#991b1b" }}>
+              Strong Causal Chain B: {chainB.title}
             </strong>
           </div>
-          <span style={{ fontSize: "0.72rem", background: "#dcfce7", color: "#166534", fontWeight: 800, padding: "2px 8px", borderRadius: "5px" }}>
+          <span style={{ fontSize: "0.72rem", background: "#fee2e2", color: "#991b1b", fontWeight: 800, padding: "2px 8px", borderRadius: "5px" }}>
             Causal Reasoning Architecture
           </span>
         </div>
@@ -68,7 +68,7 @@ export const Step7EvaluationT2: React.FC = () => {
               <div
                 style={{
                   background: "#ffffff",
-                  border: "1px solid #bbf7d0",
+                  border: "1px solid #fecaca",
                   borderRadius: "8px",
                   padding: "6px 10px",
                   fontSize: "0.78rem",
@@ -78,18 +78,18 @@ export const Step7EvaluationT2: React.FC = () => {
                   boxShadow: "0 1px 3px rgba(0,0,0,0.04)"
                 }}
               >
-                <span style={{ color: "#16a34a", marginRight: "4px" }}>Step {idx + 1}:</span>
+                <span style={{ color: "#dc2626", marginRight: "4px" }}>Step {idx + 1}:</span>
                 {st}
               </div>
               {idx < chainB.steps.length - 1 && (
-                <ArrowRight size={14} color="#16a34a" style={{ flexShrink: 0 }} />
+                <ArrowRight size={14} color="#dc2626" style={{ flexShrink: 0 }} />
               )}
             </React.Fragment>
           ))}
         </div>
       </div>
 
-      {/* Primary Idea Bank Switcher Tabs */}
+      {/* Primary Switcher Tabs */}
       <div
         style={{
           display: "flex",
@@ -109,7 +109,7 @@ export const Step7EvaluationT2: React.FC = () => {
             borderRadius: "8px",
             border: "none",
             background: activeTab === "student" ? "#ffffff" : "transparent",
-            color: activeTab === "student" ? "#16a34a" : "#64748b",
+            color: activeTab === "student" ? "#dc2626" : "#64748b",
             fontWeight: 800,
             fontSize: "0.85rem",
             cursor: "pointer",
@@ -117,7 +117,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank (5 Solutions)
+          Student Idea Bank (4 Negative Impacts)
         </button>
         <button
           type="button"
@@ -128,7 +128,7 @@ export const Step7EvaluationT2: React.FC = () => {
             borderRadius: "8px",
             border: "none",
             background: activeTab === "faculty" ? "#ffffff" : "transparent",
-            color: activeTab === "faculty" ? "#16a34a" : "#64748b",
+            color: activeTab === "faculty" ? "#dc2626" : "#64748b",
             fontWeight: 800,
             fontSize: "0.85rem",
             cursor: "pointer",
@@ -136,7 +136,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Solution Bank (8 Sophisticated Approaches)
+          Faculty Deeper Idea Bank (8 Advanced Arguments)
         </button>
       </div>
 
@@ -160,14 +160,14 @@ export const Step7EvaluationT2: React.FC = () => {
           >
             <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
               <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#475569", display: "flex", alignItems: "center", gap: "4px" }}>
-                <ShieldCheck size={14} color="#16a34a" /> Quick Jump:
+                <ShieldAlert size={14} color="#dc2626" /> Quick Jump:
               </span>
               <button
                 type="button"
                 onClick={() => setActiveFilter("all")}
                 style={{
-                  border: activeFilter === "all" ? "1.5px solid #16a34a" : "1px solid #e2e8f0",
-                  background: activeFilter === "all" ? "#16a34a" : "#f8fafc",
+                  border: activeFilter === "all" ? "1.5px solid #dc2626" : "1px solid #e2e8f0",
+                  background: activeFilter === "all" ? "#dc2626" : "#f8fafc",
                   color: activeFilter === "all" ? "#ffffff" : "#475569",
                   padding: "4px 10px",
                   borderRadius: "7px",
@@ -177,16 +177,16 @@ export const Step7EvaluationT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All 5 Solutions
+                All 4 Negative Reasons
               </button>
-              {solutions.map((s, idx) => (
+              {negativePoints.map((s, idx) => (
                 <button
                   key={s.id}
                   type="button"
                   onClick={() => setActiveFilter(s.id)}
                   style={{
-                    border: activeFilter === s.id ? "1.5px solid #16a34a" : "1px solid #e2e8f0",
-                    background: activeFilter === s.id ? "#16a34a" : "#f8fafc",
+                    border: activeFilter === s.id ? "1.5px solid #dc2626" : "1px solid #e2e8f0",
+                    background: activeFilter === s.id ? "#dc2626" : "#f8fafc",
                     color: activeFilter === s.id ? "#ffffff" : "#475569",
                     padding: "4px 10px",
                     borderRadius: "7px",
@@ -196,203 +196,147 @@ export const Step7EvaluationT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Solution {idx + 1}
+                  Reason {idx + 1}
                 </button>
               ))}
             </div>
-
-            <span style={{ fontSize: "0.74rem", color: "#64748b", fontWeight: 700 }}>
-              Structured: Core Strategic Policy + Concrete Global Precedent
-            </span>
           </div>
 
-          {/* ALL 5 STUDENT SOLUTIONS IN A CLEAN SMART BOARD GRID */}
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-              gap: "14px",
-              marginBottom: "16px"
-            }}
-          >
-            {filteredSolutions.map((sol) => {
-              const isCopied = copiedId === sol.id;
-              const fullText = `${sol.title}\n\n${sol.mainIdea}\n\nExample: ${sol.example}`;
-
-              return (
-                <div
-                  key={sol.id}
-                  style={{
-                    background: "#ffffff",
-                    border: "1.5px solid #bbf7d0",
-                    borderRadius: "16px",
-                    padding: "18px",
-                    boxShadow: "0 2px 8px rgba(22, 163, 74, 0.04)",
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "12px",
-                    position: "relative"
-                  }}
-                >
-                  {/* Card Header & Badge */}
-                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
-                    <span
-                      style={{
-                        background: "#f0fdf4",
-                        color: "#166534",
-                        fontSize: "0.74rem",
-                        fontWeight: 800,
-                        padding: "3px 9px",
-                        borderRadius: "6px"
-                      }}
-                    >
-                      {sol.badge}
-                    </span>
-
-                    <button
-                      type="button"
-                      onClick={() => handleCopy(sol.id, fullText)}
-                      style={{
-                        background: isCopied ? "#dcfce7" : "#f8fafc",
-                        border: "1px solid #e2e8f0",
-                        color: isCopied ? "#166534" : "#475569",
-                        padding: "3px 8px",
-                        borderRadius: "6px",
-                        fontSize: "0.72rem",
-                        fontWeight: 700,
-                        cursor: "pointer",
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "4px"
-                      }}
-                      title="Copy this solution"
-                    >
-                      {isCopied ? <Check size={12} color="#166534" /> : <Copy size={12} />}
-                      <span>{isCopied ? "Copied" : "Copy"}</span>
-                    </button>
-                  </div>
-
-                  {/* Title */}
-                  <h4 style={{ margin: 0, fontSize: "1.05rem", fontWeight: 800, color: "#0f172a", lineHeight: 1.35 }}>
-                    {sol.title}
-                  </h4>
-
-                  {/* Main Solution Strategy */}
-                  <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "12px 14px" }}>
-                    <div style={{ display: "flex", alignItems: "center", gap: "5px", marginBottom: "4px" }}>
-                      <Lightbulb size={13} color="#16a34a" />
-                      <span style={{ fontSize: "0.7rem", fontWeight: 800, color: "#166534", textTransform: "uppercase" }}>
-                        Solution Strategy &amp; Implementation
-                      </span>
-                    </div>
-                    <p style={{ margin: 0, fontSize: "0.88rem", fontWeight: 650, color: "#0f172a", lineHeight: 1.5 }}>
-                      {sol.mainIdea}
-                    </p>
-                  </div>
-
-                  {/* Concrete Precedent / Example */}
-                  <div
+          {/* Cards Grid */}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "16px" }}>
+            {filteredPoints.map((s, idx) => (
+              <div
+                key={s.id}
+                style={{
+                  background: "#ffffff",
+                  border: "1.5px solid #fecaca",
+                  borderRadius: "18px",
+                  padding: "20px",
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "12px",
+                  boxShadow: "0 2px 8px rgba(0,0,0,0.03)"
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                  <span
                     style={{
-                      background: "#f0fdf4",
-                      border: "1px solid #86efac",
-                      borderRadius: "10px",
-                      padding: "12px 14px",
-                      marginTop: "auto"
+                      fontSize: "0.74rem",
+                      fontWeight: 800,
+                      background: "#fef2f2",
+                      color: "#991b1b",
+                      padding: "3px 8px",
+                      borderRadius: "6px",
+                      border: "1px solid #fecaca"
                     }}
                   >
-                    <div style={{ display: "flex", alignItems: "center", gap: "5px", marginBottom: "4px" }}>
-                      <CircleCheck size={13} color="#15803d" />
-                      <span style={{ fontSize: "0.7rem", fontWeight: 800, color: "#15803d", textTransform: "uppercase" }}>
-                        Practical Application Example
-                      </span>
-                    </div>
-                    <p style={{ margin: 0, fontSize: "0.85rem", color: "#14532d", lineHeight: 1.5, fontWeight: 600 }}>
-                      {sol.example}
-                    </p>
-                  </div>
-
-                  {/* Collocations Tag Strip */}
-                  {sol.collocations && sol.collocations.length > 0 && (
-                    <div style={{ display: "flex", alignItems: "center", gap: "5px", flexWrap: "wrap", paddingTop: "4px" }}>
-                      <Sparkles size={12} color="#94a3b8" />
-                      {sol.collocations.map((col, cIdx) => (
-                        <span
-                          key={cIdx}
-                          style={{
-                            fontSize: "0.70rem",
-                            fontWeight: 700,
-                            background: "#f1f5f9",
-                            color: "#475569",
-                            padding: "2px 7px",
-                            borderRadius: "5px"
-                          }}
-                        >
-                          {col}
-                        </span>
-                      ))}
-                    </div>
-                  )}
+                    {s.badge}
+                  </span>
+                  <button
+                    onClick={() => handleCopy(s.id, `${s.mainIdea} ${s.supportingReason} Example: ${s.example}`)}
+                    style={{
+                      background: copiedId === s.id ? "#dcfce7" : "#f8fafc",
+                      border: "1px solid #cbd5e1",
+                      borderRadius: "6px",
+                      padding: "3px 8px",
+                      fontSize: "0.72rem",
+                      fontWeight: 700,
+                      color: copiedId === s.id ? "#166534" : "#475569",
+                      cursor: "pointer",
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "4px"
+                    }}
+                  >
+                    {copiedId === s.id ? <Check size={12} /> : <Copy size={12} />}
+                    <span>{copiedId === s.id ? "Copied" : "Copy"}</span>
+                  </button>
                 </div>
-              );
-            })}
+
+                <h4 style={{ fontSize: "1.05rem", fontWeight: 800, color: "#0f172a", margin: 0, lineHeight: 1.35 }}>
+                  {s.title}
+                </h4>
+
+                <p style={{ fontSize: "0.88rem", color: "#334155", margin: 0, lineHeight: 1.55 }}>
+                  {s.mainIdea}
+                </p>
+
+                <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: "10px", padding: "10px 12px", fontSize: "0.82rem", color: "#475569", lineHeight: 1.5 }}>
+                  <strong style={{ color: "#0f172a" }}>Why it is detrimental: </strong>
+                  {s.supportingReason}
+                </div>
+
+                <div style={{ background: "#fef2f2", border: "1px dashed #fca5a5", borderRadius: "10px", padding: "8px 12px", fontSize: "0.80rem", color: "#991b1b", marginTop: "auto" }}>
+                  <strong>Real-World Example: </strong>
+                  {s.example}
+                </div>
+
+                {s.collocations && (
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: "5px", marginTop: "4px" }}>
+                    {s.collocations.map((col) => (
+                      <span key={col} style={{ fontSize: "0.70rem", background: "#f1f5f9", padding: "2px 7px", borderRadius: "5px", color: "#475569", fontWeight: 700 }}>
+                        • {col}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))}
           </div>
         </>
       )}
 
-      {/* TAB 2: FACULTY SOLUTION BANK (8 ADVANCED APPROACHES & CRUCIAL DISTINCTION) */}
+      {/* TAB 2: FACULTY DEEPER IDEAS */}
       {activeTab === "faculty" && (
-        <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginBottom: "16px" }}>
-          {/* Crucial Teaching Distinction: Recycling vs Reducing/Reusing */}
-          <div
-            style={{
-              background: "linear-gradient(135deg, #064e3b 0%, #0f172a 100%)",
-              color: "#ffffff",
-              borderRadius: "16px",
-              padding: "18px 22px",
-              boxShadow: "0 4px 16px rgba(0,0,0,0.12)"
-            }}
-          >
-            <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
-              <AlertTriangle size={18} color="#86efac" />
-              <strong style={{ fontSize: "0.94rem", color: "#86efac", letterSpacing: "0.02em" }}>
-                Crucial Teaching Distinction: Recycling vs Reducing &amp; Reusing
-              </strong>
-            </div>
-            <p style={{ margin: 0, fontSize: "0.94rem", lineHeight: 1.6, fontWeight: 550, color: "#f0fdf4" }}>
-              Make sure students understand that <strong>recycling alone cannot solve the problem</strong>. Recycling processes consume significant energy and cannot manage low-grade or contaminated plastics efficiently. <strong>Reducing production and promoting reuse are far more effective long-term solutions</strong>.
-            </p>
-          </div>
-
-          {/* 8 Sophisticated Faculty Approaches Grid */}
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "12px" }}>
-            {FACULTY_DEEPER_SOLUTIONS.map((item, idx) => (
-              <div
-                key={idx}
-                style={{
-                  background: "#ffffff",
-                  border: "1.5px solid #bbf7d0",
-                  borderRadius: "14px",
-                  padding: "14px 16px",
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "6px",
-                  boxShadow: "0 2px 6px rgba(0,0,0,0.03)"
-                }}
-              >
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dcfce7", color: "#166534", padding: "2px 7px", borderRadius: "5px" }}>
-                    Approach 0{idx + 1}
-                  </span>
-                </div>
-                <h4 style={{ margin: 0, fontSize: "0.95rem", fontWeight: 800, color: "#0f172a" }}>
-                  {item.name}
-                </h4>
-                <p style={{ margin: 0, fontSize: "0.84rem", color: "#475569", lineHeight: 1.5 }}>
-                  {item.development}
-                </p>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "16px" }}>
+          {FACULTY_DEEPER_SOLUTIONS.map((fs, idx) => (
+            <div
+              key={fs.name}
+              style={{
+                background: "#ffffff",
+                border: "1.5px solid #fed7aa",
+                borderRadius: "16px",
+                padding: "18px 20px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "10px",
+                boxShadow: "0 2px 8px rgba(0,0,0,0.03)"
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
+                  Faculty Angle 0{idx + 1}
+                </span>
+                <button
+                  onClick={() => handleCopy(`faculty-${idx}`, `${fs.name}: ${fs.development}`)}
+                  style={{
+                    background: copiedId === `faculty-${idx}` ? "#dcfce7" : "#f8fafc",
+                    border: "1px solid #cbd5e1",
+                    borderRadius: "6px",
+                    padding: "3px 8px",
+                    fontSize: "0.72rem",
+                    fontWeight: 700,
+                    color: copiedId === `faculty-${idx}` ? "#166534" : "#475569",
+                    cursor: "pointer",
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "4px"
+                  }}
+                >
+                  {copiedId === `faculty-${idx}` ? <Check size={12} /> : <Copy size={12} />}
+                  <span>{copiedId === `faculty-${idx}` ? "Copied" : "Copy"}</span>
+                </button>
               </div>
-            ))}
-          </div>
+
+              <h4 style={{ fontSize: "1.02rem", fontWeight: 800, color: "#9a3412", margin: 0 }}>
+                {fs.name}
+              </h4>
+
+              <p style={{ fontSize: "0.86rem", color: "#334155", margin: 0, lineHeight: 1.55 }}>
+                {fs.development}
+              </p>
+            </div>
+          ))}
         </div>
       )}
     </div>
