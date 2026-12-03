@@ -1,53 +1,91 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Headphones, Lightbulb, PlayCircle, Sparkles } from "lucide-react";
-import { TASK1_DATA } from "../../data/task1Data";
+import { PlayCircle, Sparkles, EyeOff, FileText } from "lucide-react";
 import { tactilePress } from "../../motion";
-import { LiquidGlassOrb, OrbState } from "../common/LiquidGlassOrb";
+import { LiquidGlassOrb } from "../common/LiquidGlassOrb";
+import { ExamTelemetryStrip } from "../common/ExamTelemetryStrip";
+import { TeachingRevealBox } from "../common/TeachingRevealBox";
+import { useTask1Session } from "../../context/useTask1Session";
 
 interface Step1OverviewProps {
   onSpeak: (text: string) => void;
+  isSpeaking?: boolean;
   accent: "en-GB" | "en-US";
   setAccent: (accent: "en-GB" | "en-US") => void;
   onContinue: () => void;
+  onOpenCurtain?: () => void;
 }
 
-export const Step1Overview: React.FC<Step1OverviewProps> = ({ onSpeak, accent, setAccent, onContinue }) => {
-  const [revealed, setRevealed] = useState(false);
-  const [orbState, setOrbState] = useState<OrbState>("idle");
+export const Step1Overview: React.FC<Step1OverviewProps> = ({
+  onSpeak,
+  isSpeaking = false,
+  accent,
+  setAccent,
+  onContinue,
+  onOpenCurtain
+}) => {
+  const { activeLesson, teachingMode } = useTask1Session();
+  const [isAudioPlaying, setIsAudioPlaying] = useState(false);
+
+  const orbState = isSpeaking || isAudioPlaying ? "speaking" : "idle";
+  const hasAudioFiles = activeLesson.audio.sources.length > 0;
 
   const handleBrowserSpeak = () => {
-    setOrbState("speaking");
-    onSpeak(TASK1_DATA.audioClueText);
-    setTimeout(() => {
-      setOrbState("idle");
-    }, 12000);
+    onSpeak(activeLesson.audio.clueScript);
   };
 
   return (
     <div className="stage-card-wrapper">
       <div>
-        <span className="apple-badge accent chromatic-glass-badge" style={{ marginBottom: "8px" }}>
-          Step 01 / 08 • Cryptic Audio Guess
-        </span>
-        <h2 className="stage-title">Listen First: Islip Town Centre Redevelopment Briefing</h2>
-        <p className="stage-subtitle">
-          Play the briefing before revealing the comparative town maps. Deduce how through-traffic is redirected, which facilities replace the northern shops, what happens to the central main road, and how the park is altered.
-        </p>
+        <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap", marginBottom: "8px" }}>
+          <span className="apple-badge accent chromatic-glass-badge">
+            Step 01 / 08 • Cryptic Audio Briefing
+          </span>
+          <span className="apple-badge neutral">
+            {activeLesson.questionTypeLabel}
+          </span>
+          {activeLesson.isDemonstration && (
+            <span
+              style={{
+                fontSize: "0.72rem",
+                fontWeight: 800,
+                padding: "3px 9px",
+                borderRadius: "999px",
+                background: "#fef3c7",
+                color: "#92400e",
+                border: "1px solid #fde68a"
+              }}
+            >
+              Demonstration Lesson
+            </span>
+          )}
+        </div>
+        <h2 className="stage-title">{activeLesson.audio.heading}</h2>
+        <p className="stage-subtitle">{activeLesson.audio.subtitle}</p>
       </div>
 
-      <div style={{ maxWidth: "760px", margin: "0 auto", width: "100%" }}>
+      {/* Exam Telemetry Strip */}
+      <ExamTelemetryStrip
+        metrics={[
+          { label: "Question Type", value: activeLesson.questionTypeLabel, sublabel: activeLesson.shortTitle, accent: "#2563eb" },
+          { label: "Target Length", value: "150+ Words", sublabel: `Model: ~${activeLesson.modelAnswer.wordCount} words`, accent: "#059669" },
+          { label: "Exam Timing", value: "20 Minutes", sublabel: "3m plan · 15m write · 2m check", accent: "#7c3aed" },
+          { label: "Key Features", value: `${activeLesson.features.length} Anchors`, sublabel: "4-paragraph Band 9 format", accent: "#ea580c" }
+        ]}
+      />
+
+      <div style={{ maxWidth: "820px", margin: "12px auto 0", width: "100%" }}>
         <div
           className="chromatic-glass-card"
           style={{
             borderRadius: "20px",
-            padding: "26px",
+            padding: "24px",
             display: "flex",
             flexDirection: "column",
-            gap: "18px"
+            gap: "16px"
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "12px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
               <LiquidGlassOrb
                 state={orbState}
@@ -56,50 +94,73 @@ export const Step1Overview: React.FC<Step1OverviewProps> = ({ onSpeak, accent, s
                 showStateBadge
               />
               <div>
-                <h4 style={{ fontSize: "1.15rem", fontWeight: 750, color: "var(--slate-900)" }}>
-                  Cryptic Audio Briefing
+                <h4 style={{ fontSize: "1.12rem", fontWeight: 750, color: "var(--slate-900)", margin: 0 }}>
+                  Audio Briefing &amp; Listening Prediction
                 </h4>
-                <p style={{ fontSize: "0.85rem", color: "var(--slate-500)", marginTop: "2px" }}>
-                  Comparative Town Maps • Now vs Planned Development • Cambridge Academic IELTS
+                <p style={{ fontSize: "0.84rem", color: "var(--slate-500)", margin: "2px 0 0" }}>
+                  {activeLesson.questionTypeLabel} • {activeLesson.examSource}
                 </p>
               </div>
             </div>
+
+            {onOpenCurtain && (
+              <motion.button
+                whileTap={tactilePress}
+                type="button"
+                onClick={onOpenCurtain}
+                className="apple-touch-btn secondary"
+                style={{ minHeight: "42px", padding: "0 14px", gap: "6px", fontSize: "0.82rem", fontWeight: 750 }}
+              >
+                <EyeOff size={15} /> Think Curtain
+              </motion.button>
+            )}
           </div>
 
-          <audio
-            controls
-            preload="metadata"
-            onPlay={() => setOrbState("speaking")}
-            onPause={() => setOrbState("idle")}
-            onEnded={() => setOrbState("idle")}
-            style={{ width: "100%", height: "54px", borderRadius: "14px", outline: "none" }}
-          >
-            <source src={`/${TASK1_DATA.audioUrl}`} type="audio/mp4" />
-            <source src="/materials/Redesigning_High_Streets_for_Growing_Towns.mp4" type="audio/mp4" />
-            <source src="/materials/Redesigning_High_Streets_for_Growing_Towns.m4a" type="audio/mp4" />
-            <source src="/materials/Redesigning_High_Streets_for_Growing_Towns.wav" type="audio/wav" />
-            Your browser does not support audio playback.
-          </audio>
+          {hasAudioFiles && (
+            <audio
+              key={activeLesson.id}
+              controls
+              preload="metadata"
+              onPlay={() => setIsAudioPlaying(true)}
+              onPause={() => setIsAudioPlaying(false)}
+              onEnded={() => setIsAudioPlaying(false)}
+              style={{ width: "100%", height: "52px", borderRadius: "14px", outline: "none" }}
+            >
+              {activeLesson.audio.sources.map((source) => (
+                <source key={source.src} src={source.src} type={source.type} />
+              ))}
+              Your browser does not support audio playback.
+            </audio>
+          )}
 
-          <motion.button
-            whileTap={tactilePress}
-            onClick={handleBrowserSpeak}
-            className="apple-touch-btn secondary liquid-action-btn"
-            style={{ minHeight: "48px", gap: "8px", fontWeight: 650 }}
-          >
-            <PlayCircle size={18} /> Play using browser voice
-          </motion.button>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr auto", gap: "10px", alignItems: "center" }}>
+            <motion.button
+              whileTap={tactilePress}
+              type="button"
+              onClick={handleBrowserSpeak}
+              className="apple-touch-btn secondary liquid-action-btn"
+              style={{ minHeight: "48px", gap: "8px", fontWeight: 700 }}
+            >
+              <PlayCircle size={18} />
+              {hasAudioFiles ? "Play Briefing with Browser Voice" : "Play Smart Board Audio Briefing"}
+            </motion.button>
 
-          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px", background: "var(--slate-50)", border: "1px solid var(--border-subtle)", borderRadius: "14px", padding: "12px 14px" }}>
-            <span style={{ fontSize: "0.85rem", color: "var(--slate-700)", fontWeight: 600 }}>Voice accent</span>
-            <div style={{ display: "flex", gap: "6px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px", background: "var(--slate-50)", border: "1px solid var(--border-subtle)", borderRadius: "12px", padding: "6px 8px" }}>
               {(["en-GB", "en-US"] as const).map((value) => (
                 <motion.button
                   key={value}
                   whileTap={tactilePress}
+                  type="button"
                   onClick={() => setAccent(value)}
                   className="apple-touch-btn secondary"
-                  style={{ minHeight: "36px", padding: "0 14px", fontSize: "0.82rem", fontWeight: 700, background: accent === value ? "var(--slate-900)" : "#ffffff", color: accent === value ? "#ffffff" : "var(--slate-700)" }}
+                  style={{
+                    minHeight: "36px",
+                    padding: "0 12px",
+                    fontSize: "0.82rem",
+                    fontWeight: 750,
+                    background: accent === value ? "var(--slate-900)" : "#ffffff",
+                    color: accent === value ? "#ffffff" : "var(--slate-700)"
+                  }}
                 >
                   {value === "en-GB" ? "UK" : "US"}
                 </motion.button>
@@ -107,13 +168,33 @@ export const Step1Overview: React.FC<Step1OverviewProps> = ({ onSpeak, accent, s
             </div>
           </div>
 
+          {/* Progressive Transcript / Clue Reveal governed by Global Teaching Mode */}
+          <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: "14px", padding: "14px 16px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px", marginBottom: "8px", fontSize: "0.74rem", fontWeight: 800, color: "#475569", textTransform: "uppercase", letterSpacing: "0.04em" }}>
+              <FileText size={14} color="#2563eb" /> Briefing Transcript &amp; Clue Script
+            </div>
+            <TeachingRevealBox
+              mode={teachingMode}
+              hideInGuided={true}
+              hideInPractice={true}
+              label="Audio Briefing Script"
+              accentColor="#2563eb"
+              resetKey={`${activeLesson.id}-step1-script`}
+            >
+              <p style={{ margin: 0, fontSize: "0.92rem", color: "#1e293b", lineHeight: 1.6, fontWeight: 550 }}>
+                {activeLesson.audio.clueScript}
+              </p>
+            </TeachingRevealBox>
+          </div>
+
           <motion.button
             whileTap={tactilePress}
+            type="button"
             onClick={onContinue}
             className="apple-touch-btn primary"
-            style={{ minHeight: "52px", gap: "8px", marginTop: "8px", fontSize: "1.02rem", fontWeight: 700 }}
+            style={{ minHeight: "52px", gap: "8px", fontSize: "1.02rem", fontWeight: 750 }}
           >
-            <Sparkles size={18} /> Continue to Map Deconstruction (Step 02)
+            <Sparkles size={18} /> Continue to {activeLesson.questionTypeLabel} Deconstruction (Step 02)
           </motion.button>
         </div>
       </div>

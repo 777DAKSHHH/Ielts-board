@@ -1,4 +1,71 @@
-import { StepDefinition } from "../types";
+import type { StepDefinition } from "../types";
+import type { Task1Lesson } from "../types/task1Universal";
+
+export function getTask1Steps(lesson: Task1Lesson): StepDefinition[] {
+  const vocabPreview = lesson.vocabulary
+    .slice(0, 6)
+    .map((v) => v.word)
+    .join(", ");
+
+  return [
+    {
+      id: "task1-step1",
+      stepNumber: 1,
+      title: "Cryptic Audio Briefing",
+      badge: `Step 01 / 08 • ${lesson.questionTypeLabel} Briefing`,
+      description: lesson.audio.heading
+    },
+    {
+      id: "task1-step2",
+      stepNumber: 2,
+      title: `${lesson.questionTypeLabel} Smartboard Workspace`,
+      badge: `Step 02 / 08 • Interactive ${lesson.questionTypeLabel}`,
+      description: `Interactive ${lesson.questionTypeLabel} Engine, ${lesson.features.length} Key Features, Scroller & Presenter Dock`
+    },
+    {
+      id: "task1-step3",
+      stepNumber: 3,
+      title: lesson.vocabSectionTitle,
+      badge: `Step 03 / 08 • ${lesson.vocabulary.length}-Word Lexicon`,
+      description: vocabPreview
+    },
+    {
+      id: "task1-step4",
+      stepNumber: 4,
+      title: "Introduction & Macro Overview",
+      badge: "Step 04 / 08 • Intro & Qualitative Overview",
+      description: `${lesson.introduction.badge} & ${lesson.overview.badge} for ${lesson.shortTitle}`
+    },
+    {
+      id: "task1-step5",
+      stepNumber: 5,
+      title: "Information Grouping & Bifurcation",
+      badge: "Step 05 / 08 • Grouping Strategy",
+      description: lesson.groupingStrategies[0]?.subtitle || lesson.groupingSubtitle
+    },
+    {
+      id: "task1-step6",
+      stepNumber: 6,
+      title: lesson.body1.heading,
+      badge: `Step 06 / 08 • ${lesson.body1.badge}`,
+      description: lesson.body1.subtitle
+    },
+    {
+      id: "task1-step7",
+      stepNumber: 7,
+      title: `Body 2 & Full Band 9 Model (${lesson.modelAnswer.wordCount}w)`,
+      badge: "Step 07 / 08 • Body 2 & Full Model Answer",
+      description: `${lesson.phrasingBankTitle} & complete ${lesson.modelAnswer.wordCount}-word Band 9 model response`
+    },
+    {
+      id: "task1-step8",
+      stepNumber: 8,
+      title: "Connectors & Language Extensions",
+      badge: "Step 08 / 08 • Cohesion & Extensions",
+      description: `${lesson.connectors.length} ${lesson.connectorBadgeLabel}s, English Nuance Lab & General Training Letter Masterclass`
+    }
+  ];
+}
 
 export const TASK1_STEPS: StepDefinition[] = [
   {

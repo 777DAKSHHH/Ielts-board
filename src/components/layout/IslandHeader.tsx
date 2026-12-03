@@ -21,6 +21,14 @@ import { motion, AnimatePresence } from "framer-motion";
 import { tactilePress, springTactile, springModal } from "../../motion";
 import { BoardScaleHook } from "../../hooks/useBoardScale";
 import { ModuleType } from "../../types";
+import type { TeachingMode } from "../../types/task1Universal";
+import { useTask1Session } from "../../context/useTask1Session";
+
+const TEACHING_MODES: { id: TeachingMode; label: string; short: string; color: string; bg: string }[] = [
+  { id: "presentation", label: "Presentation Mode (Show All)", short: "Present", color: "#1d4ed8", bg: "#eff6ff" },
+  { id: "guided", label: "Guided Mode (Progressive Reveal)", short: "Guided", color: "#6d28d9", bg: "#f5f3ff" },
+  { id: "practice", label: "Practice Mode (Hide Answers)", short: "Practice", color: "#b45309", bg: "#fef3c7" }
+];
 
 interface IslandHeaderProps {
   currentModule: ModuleType;
@@ -74,7 +82,9 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
   onTogglePresenterFocus,
   onOpenCurtain
 }) => {
+  const { activeLesson, teachingMode, setTeachingMode } = useTask1Session();
   const [openPopover, setOpenPopover] = useState<"display" | "timer" | null>(null);
+  const effectiveOpenPopover = isQuickJumpOpen ? null : openPopover;
   const rightControlsRef = useRef<HTMLDivElement>(null);
 
   const progressPercent = Math.round((currentStep / totalSteps) * 100);
@@ -91,7 +101,7 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
 
   // Close popovers on outside tap or Escape
   useEffect(() => {
-    if (!openPopover) return;
+    if (!effectiveOpenPopover) return;
     const handlePointerDown = (e: MouseEvent | TouchEvent) => {
       if (rightControlsRef.current && !rightControlsRef.current.contains(e.target as Node)) {
         setOpenPopover(null);
@@ -108,11 +118,7 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
       document.removeEventListener("touchstart", handlePointerDown);
       document.removeEventListener("keydown", handleKey);
     };
-  }, [openPopover]);
-
-  useEffect(() => {
-    if (isQuickJumpOpen) setOpenPopover(null);
-  }, [isQuickJumpOpen]);
+  }, [effectiveOpenPopover]);
 
   return (
     <div className="island-header-anchor">
@@ -474,6 +480,8 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                       ? "5-Paragraph Letter Masterclass"
                       : currentModule === "confusedWords"
                       ? "5-Episode Vocabulary Series"
+                      : currentModule === "task1"
+                      ? `${activeLesson.shortTitle} · Step ${currentStep}/${totalSteps}`
                       : `Step ${currentStep} of ${totalSteps}`}
                   </div>
                 </div>
@@ -489,40 +497,86 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
               </motion.button>
             </div>
 
-            {/* CENTER: Slim Progress Indicator */}
-            <div style={{ width: "14%", minWidth: "100px", display: "flex", alignItems: "center", gap: "8px" }}>
-              {currentModule === "task1" || currentModule === "task2" ? (
-                <>
-                  <div
-                    style={{
-                      flex: 1,
-                      height: "6px",
-                      background: "var(--slate-100)",
-                      borderRadius: "999px",
-                      overflow: "hidden",
-                      border: "1px solid var(--border-subtle)"
-                    }}
-                  >
+            {/* CENTER: Global Teaching Mode Switcher (Task 1) or Slim Progress Indicator */}
+            {currentModule === "task1" ? (
+              <div
+                role="radiogroup"
+                aria-label="Global Teaching Mode"
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "3px",
+                  background: "#f1f5f9",
+                  padding: "3px",
+                  borderRadius: "11px",
+                  border: "1px solid #e2e8f0",
+                  flexShrink: 0
+                }}
+              >
+                {TEACHING_MODES.map((m) => {
+                  const active = teachingMode === m.id;
+                  return (
+                    <button
+                      key={m.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={active}
+                      title={m.label}
+                      onClick={() => setTeachingMode(m.id)}
+                      style={{
+                        minHeight: "34px",
+                        padding: "0 10px",
+                        borderRadius: "8px",
+                        border: active ? `1.5px solid ${m.color}40` : "1.5px solid transparent",
+                        background: active ? "#ffffff" : "transparent",
+                        color: active ? m.color : "#475569",
+                        fontSize: "0.75rem",
+                        fontWeight: active ? 850 : 700,
+                        cursor: "pointer",
+                        boxShadow: active ? "0 1px 3px rgba(15, 23, 42, 0.08)" : "none",
+                        whiteSpace: "nowrap"
+                      }}
+                    >
+                      {m.short}
+                    </button>
+                  );
+                })}
+              </div>
+            ) : (
+              <div style={{ width: "14%", minWidth: "100px", display: "flex", alignItems: "center", gap: "8px" }}>
+                {currentModule === "task2" ? (
+                  <>
                     <div
                       style={{
-                        width: `${progressPercent}%`,
-                        height: "100%",
-                        background: "var(--apple-blue)",
+                        flex: 1,
+                        height: "6px",
+                        background: "var(--slate-100)",
                         borderRadius: "999px",
-                        transition: "width 0.3s cubic-bezier(0.16, 1, 0.3, 1)"
+                        overflow: "hidden",
+                        border: "1px solid var(--border-subtle)"
                       }}
-                    />
-                  </div>
-                  <span style={{ fontSize: "0.76rem", fontWeight: 750, color: "var(--slate-600)", minWidth: "32px", textAlign: "right", fontFamily: "var(--font-mono)" }}>
-                    {progressPercent}%
+                    >
+                      <div
+                        style={{
+                          width: `${progressPercent}%`,
+                          height: "100%",
+                          background: "var(--apple-blue)",
+                          borderRadius: "999px",
+                          transition: "width 0.3s cubic-bezier(0.16, 1, 0.3, 1)"
+                        }}
+                      />
+                    </div>
+                    <span style={{ fontSize: "0.76rem", fontWeight: 750, color: "var(--slate-600)", minWidth: "32px", textAlign: "right", fontFamily: "var(--font-mono)" }}>
+                      {progressPercent}%
+                    </span>
+                  </>
+                ) : (
+                  <span style={{ fontSize: "0.74rem", fontWeight: 750, background: "#f0fdf4", color: "#15803d", padding: "3px 10px", borderRadius: "8px", border: "1px solid #bbf7d0", whiteSpace: "nowrap" }}>
+                    ✓ Standalone
                   </span>
-                </>
-              ) : (
-                <span style={{ fontSize: "0.74rem", fontWeight: 750, background: "#f0fdf4", color: "#15803d", padding: "3px 10px", borderRadius: "8px", border: "1px solid #bbf7d0", whiteSpace: "nowrap" }}>
-                  ✓ Standalone
-                </span>
-              )}
-            </div>
+                )}
+              </div>
+            )}
 
             {/* RIGHT: Flowty Timer Popover, Display Popover, Stages, Curtain, Focus */}
             <div ref={rightControlsRef} style={{ display: "flex", alignItems: "center", gap: "8px", flexShrink: 0 }}>
@@ -535,16 +589,16 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                   style={{
                     minHeight: "40px",
                     padding: "0 13px",
-                    background: isTimerFinished || isTimerRunning ? "#fef2f2" : openPopover === "timer" ? "#eff6ff" : undefined,
-                    color: isTimerFinished || isTimerRunning ? "#dc2626" : openPopover === "timer" ? "#1d4ed8" : "var(--slate-800)",
-                    borderColor: isTimerFinished || isTimerRunning ? "#f87171" : openPopover === "timer" ? "#93c5fd" : undefined,
+                    background: isTimerFinished || isTimerRunning ? "#fef2f2" : effectiveOpenPopover === "timer" ? "#eff6ff" : undefined,
+                    color: isTimerFinished || isTimerRunning ? "#dc2626" : effectiveOpenPopover === "timer" ? "#1d4ed8" : "var(--slate-800)",
+                    borderColor: isTimerFinished || isTimerRunning ? "#f87171" : effectiveOpenPopover === "timer" ? "#93c5fd" : undefined,
                     borderRadius: "11px",
                     fontSize: "0.84rem",
                     fontWeight: 750,
                     gap: "6px"
                   }}
                   title="Classroom Focus Timer & Quick Presets"
-                  aria-expanded={openPopover === "timer"}
+                  aria-expanded={effectiveOpenPopover === "timer"}
                 >
                   <Clock size={15} />
                   <span style={{ fontFamily: "var(--font-mono)", fontWeight: 850 }}>{formattedTime}</span>
@@ -561,7 +615,7 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                 </motion.button>
 
                 <AnimatePresence>
-                  {openPopover === "timer" && (
+                  {effectiveOpenPopover === "timer" && (
                     <motion.div
                       initial={{ opacity: 0, y: -8, scale: 0.96 }}
                       animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -706,19 +760,19 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                     fontSize: "0.82rem",
                     fontWeight: 800,
                     gap: "5px",
-                    color: openPopover === "display" ? "#1d4ed8" : "var(--slate-800)",
-                    borderColor: openPopover === "display" ? "#93c5fd" : undefined,
-                    background: openPopover === "display" ? "#eff6ff" : undefined
+                    color: effectiveOpenPopover === "display" ? "#1d4ed8" : "var(--slate-800)",
+                    borderColor: effectiveOpenPopover === "display" ? "#93c5fd" : undefined,
+                    background: effectiveOpenPopover === "display" ? "#eff6ff" : undefined
                   }}
                   title="Smart Board Display & Zoom Controls"
-                  aria-expanded={openPopover === "display"}
+                  aria-expanded={effectiveOpenPopover === "display"}
                 >
                   <Type size={15} />
                   <span>{boardScale.scalePercent}%</span>
                 </motion.button>
 
                 <AnimatePresence>
-                  {openPopover === "display" && (
+                  {effectiveOpenPopover === "display" && (
                     <motion.div
                       initial={{ opacity: 0, y: -8, scale: 0.96 }}
                       animate={{ opacity: 1, y: 0, scale: 1 }}

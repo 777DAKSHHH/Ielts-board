@@ -1,12 +1,11 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { X, Volume2 } from "lucide-react";
-import { TASK1_DATA } from "../../data/task1Data";
 import { TASK2_DATA } from "../../data/task2Data";
 import { modalBackdropVariants, modalDialogVariants, tactilePress } from "../../motion";
 import { LiquidGlassOrb, OrbState } from "../common/LiquidGlassOrb";
-
-import { ModuleType } from "../../types";
+import { useTask1Session } from "../../context/useTask1Session";
+import type { ModuleType } from "../../types";
 
 interface QuizModalProps {
   isOpen: boolean;
@@ -21,9 +20,13 @@ export const QuizModal: React.FC<QuizModalProps> = ({
   currentModule,
   onSpeak
 }) => {
-  const vocabList = currentModule === "task2" ? TASK2_DATA.vocabList : TASK1_DATA.vocabList;
+  const { activeLesson } = useTask1Session();
+  const vocabList =
+    currentModule === "task2" ? TASK2_DATA.vocabList : activeLesson.vocabulary;
+  const quizScope = currentModule === "task2" ? "task2" : activeLesson.id;
+
   const [activeIdx, setActiveIdx] = useState(0);
-  const [isFlipped, setIsFlipped] = useState(false);
+  const [flippedKey, setFlippedKey] = useState<string | null>(null);
   const [orbState, setOrbState] = useState<OrbState>("idle");
 
   // Close on Escape key
@@ -36,27 +39,30 @@ export const QuizModal: React.FC<QuizModalProps> = ({
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isOpen, onClose]);
 
-  if (!isOpen) return null;
+  if (!isOpen || vocabList.length === 0) return null;
 
-  const currentVocab = vocabList[activeIdx];
+  const safeIdx = ((activeIdx % vocabList.length) + vocabList.length) % vocabList.length;
+  const currentVocab = vocabList[safeIdx];
+  const cardKey = `${quizScope}-${safeIdx}`;
+  const isFlipped = flippedKey === cardKey;
 
   const handleNext = () => {
-    setIsFlipped(false);
+    setFlippedKey(null);
     setOrbState("thinking");
-    setTimeout(() => setOrbState("idle"), 500);
+    setTimeout(() => setOrbState("idle"), 450);
     setActiveIdx((prev) => (prev + 1) % vocabList.length);
   };
 
   const handlePrev = () => {
-    setIsFlipped(false);
+    setFlippedKey(null);
     setOrbState("thinking");
-    setTimeout(() => setOrbState("idle"), 500);
+    setTimeout(() => setOrbState("idle"), 450);
     setActiveIdx((prev) => (prev - 1 + vocabList.length) % vocabList.length);
   };
 
   const handleFlipCard = () => {
     const nextFlipped = !isFlipped;
-    setIsFlipped(nextFlipped);
+    setFlippedKey(nextFlipped ? cardKey : null);
     setOrbState(nextFlipped ? "success" : "idle");
   };
 
@@ -74,8 +80,6 @@ export const QuizModal: React.FC<QuizModalProps> = ({
         alignItems: "center",
         justifyContent: "center",
         background: "rgba(15, 23, 42, 0.72)",
-        backdropFilter: "blur(8px)",
-        WebkitBackdropFilter: "blur(8px)",
         padding: "24px"
       }}
       onClick={onClose}
@@ -89,15 +93,16 @@ export const QuizModal: React.FC<QuizModalProps> = ({
         style={{
           width: "min(94vw, 680px)",
           borderRadius: "26px",
-          padding: "36px",
+          padding: "32px",
           display: "flex",
           flexDirection: "column",
-          gap: "24px"
+          gap: "22px",
+          background: "#ffffff"
         }}
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "12px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
             <LiquidGlassOrb
               state={orbState}
@@ -105,11 +110,11 @@ export const QuizModal: React.FC<QuizModalProps> = ({
               onClick={handleFlipCard}
             />
             <div>
-              <h3 style={{ fontSize: "1.35rem", fontWeight: 750, color: "var(--slate-900)" }}>
+              <h3 style={{ fontSize: "1.32rem", fontWeight: 750, color: "var(--slate-900)", margin: 0 }}>
                 Interactive Vocabulary Quiz
               </h3>
-              <p style={{ fontSize: "0.85rem", color: "var(--slate-500)", marginTop: "2px" }}>
-                Card {activeIdx + 1} of {vocabList.length} • Tap card or orb to reveal definition
+              <p style={{ fontSize: "0.84rem", color: "var(--slate-500)", marginTop: "2px", marginBottom: 0 }}>
+                {currentModule === "task2" ? "Task 2 Opinion Essay" : activeLesson.shortTitle} • Card {safeIdx + 1} of {vocabList.length}
               </p>
             </div>
           </div>
@@ -118,7 +123,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
             whileTap={tactilePress}
             onClick={onClose}
             className="apple-touch-btn liquid-action-btn"
-            style={{ width: "42px", height: "42px", padding: 0, borderRadius: "50%" }}
+            style={{ width: "44px", height: "44px", padding: 0, borderRadius: "50%" }}
             aria-label="Close Quiz"
           >
             <X size={20} />
@@ -127,13 +132,13 @@ export const QuizModal: React.FC<QuizModalProps> = ({
 
         {/* Interactive Flashcard */}
         <motion.div
-          whileTap={{ scale: 0.98 }}
+          whileTap={{ scale: 0.985 }}
           onClick={handleFlipCard}
           className="chromatic-glass-card"
           style={{
             minHeight: "240px",
-            background: isFlipped ? "rgba(239, 246, 255, 0.9)" : "rgba(255, 255, 255, 0.85)",
-            border: `1.5px solid ${isFlipped ? "#93c5fd" : "rgba(226, 232, 240, 0.9)"}`,
+            background: isFlipped ? "#eff6ff" : "#f8fafc",
+            border: `1.5px solid ${isFlipped ? "#93c5fd" : "#e2e8f0"}`,
             borderRadius: "22px",
             padding: "28px",
             display: "flex",
@@ -142,7 +147,6 @@ export const QuizModal: React.FC<QuizModalProps> = ({
             justifyContent: "center",
             textAlign: "center",
             cursor: "pointer",
-            boxShadow: "0 8px 24px -2px rgba(15, 23, 42, 0.06), inset 0 1px 1px rgba(255, 255, 255, 0.9)",
             userSelect: "none"
           }}
         >
@@ -151,7 +155,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
               <span className="apple-badge neutral" style={{ marginBottom: "14px" }}>
                 Term to Define
               </span>
-              <h2 style={{ fontSize: "2.4rem", fontWeight: 800, color: "var(--slate-900)", letterSpacing: "-0.02em" }}>
+              <h2 style={{ fontSize: "2.3rem", fontWeight: 800, color: "var(--slate-900)", letterSpacing: "-0.02em" }}>
                 {currentVocab.word}
               </h2>
               <p style={{ fontSize: "0.9rem", color: "var(--slate-500)", marginTop: "12px" }}>
@@ -161,13 +165,13 @@ export const QuizModal: React.FC<QuizModalProps> = ({
           ) : (
             <div>
               <span className="apple-badge accent" style={{ marginBottom: "14px" }}>
-                Definition & Context
+                Definition &amp; Context
               </span>
-              <p style={{ fontSize: "1.15rem", fontWeight: 600, color: "var(--slate-800)", lineHeight: 1.5, marginBottom: "12px" }}>
+              <p style={{ fontSize: "1.14rem", fontWeight: 600, color: "var(--slate-800)", lineHeight: 1.5, marginBottom: "12px" }}>
                 {currentVocab.meaning}
               </p>
-              <p style={{ fontSize: "0.95rem", color: "var(--slate-600)", fontStyle: "italic" }}>
-                "{currentVocab.example}"
+              <p style={{ fontSize: "0.95rem", color: "var(--slate-600)", fontStyle: "italic", margin: 0 }}>
+                &ldquo;{currentVocab.example}&rdquo;
               </p>
             </div>
           )}

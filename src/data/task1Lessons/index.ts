@@ -1,0 +1,133 @@
+import type { Task1Lesson, Task1LessonMeta } from "../../types/task1Universal";
+import { EIFFEL_TOWER_MAPS_LESSON } from "./eiffelTowerMapsLesson";
+import { ISLIP_MAPS_LESSON } from "./islipMapsLesson";
+
+export const DEFAULT_TASK1_LESSON_ID = EIFFEL_TOWER_MAPS_LESSON.id;
+
+export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
+  {
+    id: EIFFEL_TOWER_MAPS_LESSON.id,
+    title: EIFFEL_TOWER_MAPS_LESSON.title,
+    shortTitle: EIFFEL_TOWER_MAPS_LESSON.shortTitle,
+    questionType: EIFFEL_TOWER_MAPS_LESSON.questionType,
+    questionTypeLabel: EIFFEL_TOWER_MAPS_LESSON.questionTypeLabel,
+    examSource: EIFFEL_TOWER_MAPS_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#2563eb",
+    featureCount: EIFFEL_TOWER_MAPS_LESSON.features.length,
+    wordCount: EIFFEL_TOWER_MAPS_LESSON.modelAnswer.wordCount
+  },
+  {
+    id: ISLIP_MAPS_LESSON.id,
+    title: ISLIP_MAPS_LESSON.title,
+    shortTitle: ISLIP_MAPS_LESSON.shortTitle,
+    questionType: ISLIP_MAPS_LESSON.questionType,
+    questionTypeLabel: ISLIP_MAPS_LESSON.questionTypeLabel,
+    examSource: ISLIP_MAPS_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#0284c7",
+    featureCount: ISLIP_MAPS_LESSON.features.length,
+    wordCount: ISLIP_MAPS_LESSON.modelAnswer.wordCount
+  },
+  {
+    id: "line-graph-commuter-demo",
+    title: "Daily Commuter Transport Modes (2000–2025)",
+    shortTitle: "Commuter Trends (Line)",
+    questionType: "line_graph",
+    questionTypeLabel: "Line Graph",
+    examSource: "IELTS Smart Board Demonstration Lesson",
+    isDemonstration: true,
+    accentColor: "#0284c7",
+    featureCount: 6,
+    wordCount: 229
+  },
+  {
+    id: "bar-chart-household-spending-demo",
+    title: "Monthly Household Expenditure by Age Group",
+    shortTitle: "Household Spend (Bar)",
+    questionType: "bar_chart",
+    questionTypeLabel: "Bar Chart",
+    examSource: "IELTS Smart Board Demonstration Lesson",
+    isDemonstration: true,
+    accentColor: "#7c3aed",
+    featureCount: 5,
+    wordCount: 222
+  },
+  {
+    id: "table-railway-networks-demo",
+    title: "Major Urban Metro Networks Worldwide",
+    shortTitle: "Metro Networks (Table)",
+    questionType: "table",
+    questionTypeLabel: "Table",
+    examSource: "IELTS Smart Board Demonstration Lesson",
+    isDemonstration: true,
+    accentColor: "#0f766e",
+    featureCount: 5,
+    wordCount: 230
+  },
+  {
+    id: "pie-chart-electricity-mix-demo",
+    title: "National Electricity Generation Mix (2000 vs 2025)",
+    shortTitle: "Electricity Mix (Pie)",
+    questionType: "pie_chart",
+    questionTypeLabel: "Pie Charts",
+    examSource: "IELTS Smart Board Demonstration Lesson",
+    isDemonstration: true,
+    accentColor: "#059669",
+    featureCount: 5,
+    wordCount: 221
+  },
+  {
+    id: "process-pet-recycling-demo",
+    title: "Closed-Loop Recycling of Plastic (PET) Bottles",
+    shortTitle: "PET Recycling (Process)",
+    questionType: "process_diagram",
+    questionTypeLabel: "Process Diagram",
+    examSource: "IELTS Smart Board Demonstration Lesson",
+    isDemonstration: true,
+    accentColor: "#d97706",
+    featureCount: 6,
+    wordCount: 215
+  },
+  {
+    id: "mixed-chart-graduate-outcomes-demo",
+    title: "Graduate Starting Salaries & Degree Distribution (2025)",
+    shortTitle: "Graduate Mix (Bar + Pie)",
+    questionType: "mixed_chart",
+    questionTypeLabel: "Mixed Charts",
+    examSource: "IELTS Smart Board Demonstration Lesson",
+    isDemonstration: true,
+    accentColor: "#dc2626",
+    featureCount: 4,
+    wordCount: 221
+  }
+];
+
+const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
+  [EIFFEL_TOWER_MAPS_LESSON.id]: async () => EIFFEL_TOWER_MAPS_LESSON,
+  [ISLIP_MAPS_LESSON.id]: async () => ISLIP_MAPS_LESSON,
+  "line-graph-commuter-demo": () =>
+    import("./samples/lineGraphDemoLesson").then((m) => m.LINE_GRAPH_DEMO_LESSON),
+  "bar-chart-household-spending-demo": () =>
+    import("./samples/barChartDemoLesson").then((m) => m.BAR_CHART_DEMO_LESSON),
+  "table-railway-networks-demo": () =>
+    import("./samples/tableDemoLesson").then((m) => m.TABLE_DEMO_LESSON),
+  "pie-chart-electricity-mix-demo": () =>
+    import("./samples/pieChartDemoLesson").then((m) => m.PIE_CHART_DEMO_LESSON),
+  "process-pet-recycling-demo": () =>
+    import("./samples/processDiagramDemoLesson").then((m) => m.PROCESS_DIAGRAM_DEMO_LESSON),
+  "mixed-chart-graduate-outcomes-demo": () =>
+    import("./samples/mixedChartDemoLesson").then((m) => m.MIXED_CHART_DEMO_LESSON)
+};
+
+export function getDefaultTask1Lesson(): Task1Lesson {
+  return EIFFEL_TOWER_MAPS_LESSON;
+}
+
+export async function loadTask1LessonById(lessonId: string): Promise<Task1Lesson> {
+  const loader = LESSON_LOADERS[lessonId];
+  if (!loader) {
+    return EIFFEL_TOWER_MAPS_LESSON;
+  }
+  return loader();
+}

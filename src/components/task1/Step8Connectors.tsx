@@ -1,6 +1,7 @@
 import React from "react";
-import { ArrowRight, BookOpen, CheckCircle2, Mail, Sparkles, Compass } from "lucide-react";
-import { TASK1_DATA } from "../../data/task1Data";
+import { ArrowRight, Mail, Sparkles, Volume2 } from "lucide-react";
+import { useTask1Session } from "../../context/useTask1Session";
+import { TeachingRevealBox } from "../common/TeachingRevealBox";
 
 interface Step8ConnectorsProps {
   onSpeak?: (text: string) => void;
@@ -13,17 +14,17 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
   onNavigateToGeneral,
   onNavigateToNuanceLab
 }) => {
+  const { activeLesson, teachingMode } = useTask1Session();
+
   return (
     <div className="stage-card-wrapper">
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
         <div>
           <span className="apple-badge success" style={{ marginBottom: "8px" }}>
-            Step 08 / 08 • Spatial Prepositions &amp; Cartographic Cohesion
+            Step 08 / 08 • Cohesion &amp; Language Extensions
           </span>
-          <h2 className="stage-title">Spatial Connectors &amp; Cohesive Flow for Islip Development Maps</h2>
-          <p className="stage-subtitle">
-            Master spatial prepositions, directional signposts, and transformation linkers to establish seamless logical cohesion across comparative maps: detailing the circumscribing dual carriageway bypass, central pedestrianisation, northern commercial overhaul, and southern amenity reorganisation.
-          </p>
+          <h2 className="stage-title">{activeLesson.connectorsHeading}</h2>
+          <p className="stage-subtitle">{activeLesson.connectorsSubtitle}</p>
         </div>
 
         {/* Header Action Buttons for Extension Pages */}
@@ -33,7 +34,8 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
               type="button"
               onClick={onNavigateToNuanceLab}
               style={{
-                padding: "9px 16px",
+                minHeight: "42px",
+                padding: "8px 16px",
                 background: "linear-gradient(135deg, #1e1b4b, #312e81)",
                 color: "#ffffff",
                 border: "1.5px solid #4338ca",
@@ -44,8 +46,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                 alignItems: "center",
                 gap: "8px",
                 cursor: "pointer",
-                boxShadow: "0 4px 14px rgba(67, 56, 202, 0.2)",
-                transition: "all 0.15s ease"
+                boxShadow: "0 4px 14px rgba(67, 56, 202, 0.2)"
               }}
             >
               <Sparkles size={16} color="#a5b4fc" />
@@ -60,7 +61,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                   fontWeight: 750
                 }}
               >
-                Ep 01
+                5 Ep
               </span>
             </button>
           )}
@@ -70,7 +71,8 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
               type="button"
               onClick={onNavigateToGeneral}
               style={{
-                padding: "9px 16px",
+                minHeight: "42px",
+                padding: "8px 16px",
                 background: "linear-gradient(135deg, #0f172a, #1e293b)",
                 color: "#ffffff",
                 border: "1.5px solid #334155",
@@ -81,8 +83,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                 alignItems: "center",
                 gap: "8px",
                 cursor: "pointer",
-                boxShadow: "0 4px 14px rgba(15, 23, 42, 0.12)",
-                transition: "all 0.15s ease"
+                boxShadow: "0 4px 14px rgba(15, 23, 42, 0.12)"
               }}
             >
               <Mail size={16} color="#60a5fa" />
@@ -104,11 +105,11 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
         </div>
       </div>
 
-      {/* Connector Cards Grid — Spacious & Prominent */}
+      {/* Connector Cards Grid */}
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(340px, 1fr))", gap: "16px" }}>
-        {TASK1_DATA.connectors.map((connector, index) => (
+        {activeLesson.connectors.map((connector, index) => (
           <div
-            key={connector.phrase}
+            key={`${activeLesson.id}-${connector.phrase}`}
             style={{
               background: "#ffffff",
               border: "1.5px solid var(--border-subtle, #cbd5e1)",
@@ -126,11 +127,12 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                   style={{
                     fontSize: "0.76rem",
                     fontWeight: 800,
-                    width: "24px",
-                    height: "24px",
-                    borderRadius: "6px",
+                    width: "26px",
+                    height: "26px",
+                    borderRadius: "7px",
                     background: "var(--slate-100)",
                     color: "var(--slate-700)",
+                    fontFamily: "var(--font-mono)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center"
@@ -141,30 +143,70 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                 <strong style={{ fontSize: "1.05rem", color: "var(--slate-900)" }}>
                   {connector.phrase}
                 </strong>
+                {onSpeak && (
+                  <button
+                    type="button"
+                    onClick={() => onSpeak(`${connector.phrase}. ${connector.example}`)}
+                    aria-label={`Pronounce ${connector.phrase}`}
+                    title={`Pronounce ${connector.phrase}`}
+                    style={{
+                      width: "34px",
+                      height: "34px",
+                      borderRadius: "50%",
+                      border: "1px solid #e2e8f0",
+                      background: "#f8fafc",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      cursor: "pointer"
+                    }}
+                  >
+                    <Volume2 size={15} color="#334155" />
+                  </button>
+                )}
               </div>
               <span className="apple-badge neutral" style={{ background: "#eff6ff", color: "#1d4ed8", fontWeight: 750, fontSize: "0.72rem" }}>
-                Map Transition Marker
+                {activeLesson.connectorBadgeLabel}
               </span>
             </div>
 
-            <p style={{ fontSize: "0.86rem", color: "var(--slate-600)", margin: 0, lineHeight: 1.45 }}>
-              {connector.purpose}
-            </p>
-
-            <div
-              style={{
-                background: "var(--slate-50)",
-                borderLeft: "3.5px solid var(--apple-blue)",
-                borderRadius: "8px",
-                padding: "10px 14px",
-                fontSize: "0.88rem",
-                color: "var(--slate-800)",
-                lineHeight: 1.55,
-                fontStyle: "italic",
-                marginTop: "auto"
-              }}
+            <TeachingRevealBox
+              mode={teachingMode}
+              hideInGuided={false}
+              hideInPractice={true}
+              label="Cohesive Function"
+              accentColor="#2563eb"
+              resetKey={`${activeLesson.id}-conn-purpose-${index}`}
             >
-              “{connector.example}”
+              <p style={{ fontSize: "0.86rem", color: "var(--slate-600)", margin: 0, lineHeight: 1.45 }}>
+                {connector.purpose}
+              </p>
+            </TeachingRevealBox>
+
+            <div style={{ marginTop: "auto" }}>
+              <TeachingRevealBox
+                mode={teachingMode}
+                hideInGuided={true}
+                hideInPractice={true}
+                label="Example Sentence"
+                accentColor="#059669"
+                resetKey={`${activeLesson.id}-conn-ex-${index}`}
+              >
+                <div
+                  style={{
+                    background: "var(--slate-50)",
+                    borderLeft: "3.5px solid var(--apple-blue)",
+                    borderRadius: "8px",
+                    padding: "10px 14px",
+                    fontSize: "0.88rem",
+                    color: "var(--slate-800)",
+                    lineHeight: 1.55,
+                    fontStyle: "italic"
+                  }}
+                >
+                  &ldquo;{connector.example}&rdquo;
+                </div>
+              </TeachingRevealBox>
             </div>
           </div>
         ))}
@@ -199,7 +241,6 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
         </div>
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "14px" }}>
-          {/* English Nuance Lab (Below vs Under vs Underneath) */}
           {onNavigateToNuanceLab && (
             <div
               onClick={onNavigateToNuanceLab}
@@ -212,11 +253,10 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                 display: "flex",
                 flexDirection: "column",
                 gap: "10px",
-                boxShadow: "0 2px 10px rgba(37, 99, 235, 0.06)",
-                transition: "all 0.2s ease"
+                boxShadow: "0 2px 10px rgba(37, 99, 235, 0.06)"
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
                   <div style={{ width: "36px", height: "36px", borderRadius: "10px", background: "#dbeafe", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <Sparkles size={20} color="#2563eb" />
@@ -226,7 +266,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                     <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Complete 5-Episode Series • Ep 01 to Ep 05 • Affect / Effect • Comprise / Compose • Specially / Especially</div>
                   </div>
                 </div>
-                <span style={{ fontSize: "0.74rem", background: "#dbeafe", color: "#1e40af", fontWeight: 750, padding: "3px 10px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
+                <span style={{ fontSize: "0.74rem", background: "#dbeafe", color: "#1e40af", fontWeight: 750, padding: "3px 10px", borderRadius: "6px", border: "1px solid #bfdbfe", flexShrink: 0 }}>
                   5 Episodes Active
                 </span>
               </div>
@@ -240,7 +280,6 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
             </div>
           )}
 
-          {/* General Training Task 1 Letter Masterclass */}
           {onNavigateToGeneral && (
             <div
               onClick={onNavigateToGeneral}
@@ -253,11 +292,10 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                 display: "flex",
                 flexDirection: "column",
                 gap: "10px",
-                boxShadow: "0 2px 8px rgba(0,0,0,0.04)",
-                transition: "all 0.2s ease"
+                boxShadow: "0 2px 8px rgba(0,0,0,0.04)"
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "8px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
                   <div style={{ width: "36px", height: "36px", borderRadius: "10px", background: "#eff6ff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <Mail size={20} color="#2563eb" />
@@ -267,7 +305,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                     <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Letter to Friend Pritam • Job Recommendation &amp; Study Abroad Reunion</div>
                   </div>
                 </div>
-                <span style={{ fontSize: "0.74rem", background: "#eff6ff", color: "#1e40af", fontWeight: 750, padding: "3px 10px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
+                <span style={{ fontSize: "0.74rem", background: "#eff6ff", color: "#1e40af", fontWeight: 750, padding: "3px 10px", borderRadius: "6px", border: "1px solid #bfdbfe", flexShrink: 0 }}>
                   Informal Register
                 </span>
               </div>

@@ -1,16 +1,26 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Volume2, CheckCircle, Circle } from "lucide-react";
-import type { VocabItem } from "../../data/task1Data";
+import type { VocabItem } from "../../types/vocab";
+import type { TeachingMode } from "../../types/task1Universal";
 import { tactilePress } from "../../motion";
+import { TeachingRevealBox } from "./TeachingRevealBox";
 
 interface VocabCardProps {
   vocab: VocabItem;
   onSpeak: (text: string) => void;
   index: number;
+  teachingMode?: TeachingMode;
+  resetKey?: string;
 }
 
-export const VocabCard: React.FC<VocabCardProps> = ({ vocab, onSpeak, index }) => {
+export const VocabCard: React.FC<VocabCardProps> = ({
+  vocab,
+  onSpeak,
+  index,
+  teachingMode = "presentation",
+  resetKey = "default"
+}) => {
   const [isMastered, setIsMastered] = useState(false);
 
   return (
@@ -41,7 +51,7 @@ export const VocabCard: React.FC<VocabCardProps> = ({ vocab, onSpeak, index }) =
               fontFamily: "var(--font-mono)"
             }}
           >
-            0{index + 1}
+            {String(index + 1).padStart(2, "0")}
           </span>
           <h4
             style={{
@@ -94,25 +104,43 @@ export const VocabCard: React.FC<VocabCardProps> = ({ vocab, onSpeak, index }) =
       </div>
 
       {/* Meaning */}
-      <p style={{ fontSize: "0.98rem", color: "var(--slate-700)", lineHeight: 1.5 }}>
-        <strong style={{ color: "var(--slate-900)" }}>Meaning:</strong> {vocab.meaning}
-      </p>
+      <TeachingRevealBox
+        mode={teachingMode}
+        hideInGuided={false}
+        hideInPractice={true}
+        label="Definition"
+        accentColor="#2563eb"
+        resetKey={`${resetKey}-meaning-${vocab.word}`}
+      >
+        <p style={{ fontSize: "0.98rem", color: "var(--slate-700)", lineHeight: 1.5, margin: 0 }}>
+          <strong style={{ color: "var(--slate-900)" }}>Meaning:</strong> {vocab.meaning}
+        </p>
+      </TeachingRevealBox>
 
       {/* Example Context Sentence */}
-      <div
-        style={{
-          background: isMastered ? "#ffffff" : "var(--slate-50)",
-          border: "1px solid var(--border-subtle)",
-          borderRadius: "12px",
-          padding: "12px 16px",
-          fontSize: "0.93rem",
-          color: "var(--slate-700)",
-          fontStyle: "italic",
-          lineHeight: 1.5
-        }}
+      <TeachingRevealBox
+        mode={teachingMode}
+        hideInGuided={true}
+        hideInPractice={true}
+        label="Band 9 Example Sentence"
+        accentColor="#059669"
+        resetKey={`${resetKey}-example-${vocab.word}`}
       >
-        "{vocab.example}"
-      </div>
+        <div
+          style={{
+            background: isMastered ? "#ffffff" : "var(--slate-50)",
+            border: "1px solid var(--border-subtle)",
+            borderRadius: "12px",
+            padding: "12px 16px",
+            fontSize: "0.93rem",
+            color: "var(--slate-700)",
+            fontStyle: "italic",
+            lineHeight: 1.5
+          }}
+        >
+          &ldquo;{vocab.example}&rdquo;
+        </div>
+      </TeachingRevealBox>
     </motion.div>
   );
 };

@@ -19,7 +19,6 @@ import { TopographicBackground } from "./components/common/TopographicBackground
 
 // Modals
 import { QuizModal } from "./components/modals/QuizModal";
-import { TutorReportModal } from "./components/modals/TutorReportModal";
 
 // Task 1 Steps
 import { Step1Overview } from "./components/task1/Step1Overview";
@@ -44,13 +43,16 @@ import { Step9SubmissionT2 } from "./components/task2/Step9Submission";
 
 // Types & Config
 import type { ModuleType } from "./types";
-import { TASK1_STEPS, TASK1_TITLES, TASK2_STEPS, TASK2_TITLES } from "./config";
+import { getTask1Steps, TASK2_STEPS, TASK2_TITLES } from "./config";
+import { Task1SessionProvider } from "./context/Task1SessionContext";
+import { useTask1Session } from "./context/useTask1Session";
 
 // Standalone Pages (General Training Task 1 & Confused Words Nuance Lab)
 import { GeneralTask1Page } from "./components/generalTask1/GeneralTask1Page";
 import { ConfusedWordsPage } from "./components/confusedWords/ConfusedWordsPage";
 
-export function App() {
+function AppContent() {
+  const { activeLesson } = useTask1Session();
   // Gatekeeper Auth
   const { isUnlocked, errorMsg, unlock, lock, setErrorMsg } = useGatekeeper();
 
@@ -65,24 +67,26 @@ export function App() {
   const [isPresenterFocus, setIsPresenterFocus] = useState<boolean>(false);
   const [isCurtainOpen, setIsCurtainOpen] = useState<boolean>(false);
   const [isQuizOpen, setIsQuizOpen] = useState<boolean>(false);
-  const [isReportOpen, setIsReportOpen] = useState<boolean>(false);
 
   // Shared Hooks
   const timer = useTimer(180);
   const speech = useSpeech();
   const boardScale = useBoardScale();
 
+  const task1Steps = getTask1Steps(activeLesson);
+  const task1Titles = task1Steps.map((s) => s.title);
+
   const isStepModule = currentModule === "task1" || currentModule === "task2";
   const totalSteps =
     currentModule === "task1"
-      ? TASK1_STEPS.length
+      ? task1Steps.length
       : currentModule === "task2"
       ? TASK2_STEPS.length
       : 1;
 
   const stepTitles =
     currentModule === "task1"
-      ? TASK1_TITLES
+      ? task1Titles
       : currentModule === "task2"
       ? TASK2_TITLES
       : currentModule === "confusedWords"
@@ -154,7 +158,16 @@ export function App() {
     if (currentModule === "task1") {
       switch (currentStep) {
         case 1:
-          return <Step1Overview onSpeak={speech.speak} accent={speech.accent} setAccent={speech.setAccent} onContinue={() => setCurrentStep(2)} />;
+          return (
+            <Step1Overview
+              onSpeak={speech.speak}
+              isSpeaking={speech.isSpeaking}
+              accent={speech.accent}
+              setAccent={speech.setAccent}
+              onContinue={() => setCurrentStep(2)}
+              onOpenCurtain={() => setIsCurtainOpen(true)}
+            />
+          );
         case 2:
           return (
             <Step2Brainstorm
@@ -341,7 +354,6 @@ export function App() {
         stepTitles={stepTitles}
         onSelectStep={handleSelectStep}
         onOpenQuiz={() => setIsQuizOpen(true)}
-        onOpenReport={() => setIsReportOpen(true)}
         onOpenCurtain={() => setIsCurtainOpen(true)}
         isPresenterFocus={isPresenterFocus}
         onTogglePresenterFocus={() => setIsPresenterFocus((prev) => !prev)}
@@ -369,13 +381,15 @@ export function App() {
         currentModule={currentModule}
         onSpeak={speech.speak}
       />
-
-      <TutorReportModal
-        isOpen={isReportOpen}
-        onClose={() => setIsReportOpen(false)}
-        currentModule={currentModule}
-      />
     </div>
+  );
+}
+
+export function App() {
+  return (
+    <Task1SessionProvider>
+      <AppContent />
+    </Task1SessionProvider>
   );
 }
 
