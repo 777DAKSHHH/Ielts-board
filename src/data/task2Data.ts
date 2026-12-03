@@ -35,685 +35,543 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: WHY IS THIS HAPPENING? (BODY PARA 1 — CAUSES)
+   STUDENT IDEA BANK: AGREE SIDE (MONEY IS THE MAIN MEASURE OF SUCCESS)
    ========================================================================== */
 export const ADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "cause-1",
-    badge: "Cause 01 • Globalisation & International Influence",
-    title: "Globalisation and International Exposure",
+    id: "agree-1",
+    badge: "Agree 01 • Objective & Quantifiable Benchmark",
+    title: "Objective and Universally Measurable Metric",
     mainIdea:
-      "Greater international interaction has exposed people to Western fashion through travel, multinational workplaces, international brands and popular culture.",
+      "Money provides a clear, concrete, and quantifiable yardstick for comparing individual achievements across different professions and societies.",
     supportingReason:
-      "Cross-border commerce, global tourism, and the widespread footprint of multinational clothing retailers have made Western garments a standard feature of modern consumer landscapes worldwide.",
+      "Unlike abstract concepts such as happiness or personal satisfaction, which vary subjectively from person to person, income and net worth can be verified objectively and understood universally.",
     example:
-      "Young people who follow international celebrities and fashion influencers often adopt similar clothing styles.",
+      "Financial rankings, executive compensation packages, and business revenue figures offer an unambiguous indicator of commercial accomplishment.",
     collocations: [
-      "global fashion trends",
-      "Westernisation of lifestyles",
-      "growing influence of popular culture",
-      "international brands"
+      "quantifiable benchmark",
+      "objective indicator",
+      "financial accumulation",
+      "measurable achievement"
     ]
   },
   {
-    id: "cause-2",
-    badge: "Cause 02 • Comfort & Practicality",
-    title: "Everyday Comfort and Utilitarian Convenience",
+    id: "agree-2",
+    badge: "Agree 02 • Financial Security & Autonomy",
+    title: "Financial Security and Freedom of Choice",
     mainIdea:
-      "Jeans, T-shirts and other Western outfits are often perceived as convenient for everyday activities, commuting and informal social occasions.",
+      "Substantial wealth grants individuals personal autonomy, economic stability, and access to high-quality healthcare, education, and living standards.",
     supportingReason:
-      "Unlike complex, layered, or delicate traditional garments, Western casual wear requires minimal maintenance, allows unrestricted physical movement, and easily withstands daily commutes.",
+      "Without adequate financial resources, people often remain trapped in survival mode, unable to pursue higher aspirations, safeguard their families during crises, or make independent life choices.",
     example:
-      "Students prefer jeans and T-shirts because they are easy to wear for university classes, public transit, and informal outings with friends.",
+      "Financially secure parents can afford superior medical care, international university tuition, and comfortable housing for their children.",
     collocations: [
-      "practical convenience",
-      "everyday activities",
-      "casual garments",
-      "informal social occasions"
+      "financial security",
+      "personal autonomy",
+      "material well-being",
+      "freedom of choice"
     ]
   },
   {
-    id: "cause-3",
-    badge: "Cause 03 • Social Media & Entertainment",
-    title: "Influence of Social Media and Entertainment",
+    id: "agree-3",
+    badge: "Agree 03 • Reflection of Skill & Market Value",
+    title: "Reward for Competence, Innovation, and Hard Work",
     mainIdea:
-      "Films, television, celebrities and social media platforms frequently present Western clothing as fashionable, modern and desirable.",
+      "High earnings frequently reflect rare expertise, entrepreneurial risk-taking, and sustained dedication valued by the wider economy.",
     supportingReason:
-      "Continuous algorithmic exposure to global digital media creates aspirational associations, framing Western fashion as a benchmark of cosmopolitan sophistication and coolness.",
+      "In competitive labour markets, employers and consumers compensate individuals in proportion to the scarcity of their skills and the tangible economic value their products or services generate.",
     example:
-      "Young consumers frequently imitate the casual and street-wear outfits popularized by actors, musicians, and digital content creators.",
+      "Renowned surgeons, software architects, and innovative entrepreneurs earn lucrative incomes because their work solves complex, high-demand problems.",
     collocations: [
-      "fashion-conscious younger generations",
-      "popular culture",
-      "social media platforms",
-      "aspirational fashion"
+      "lucrative income",
+      "professional competence",
+      "market demand",
+      "tangible economic value"
     ]
   },
   {
-    id: "cause-4",
-    badge: "Cause 04 • Workplace Requirements",
-    title: "Standardization of Corporate Workplace Attire",
+    id: "agree-4",
+    badge: "Agree 04 • Social Status & Public Recognition",
+    title: "Social Prestige and Institutional Influence",
     mainIdea:
-      "Many multinational companies and professional environments favour Western-style formal clothing, making suits, shirts and trousers common workplace attire.",
+      "In modern consumer-driven societies, material affluence often brings social respect, public visibility, and decision-making influence.",
     supportingReason:
-      "In an interconnected corporate economy, formal business suits and tailored trousers are treated as the universal protocol for neutrality, executive decorum, and professional credibility.",
+      "Cultural narratives, media coverage, and aspirational branding frequently equate wealth with authority and accomplishment, granting affluent individuals greater leverage in civic and business spheres.",
     example:
-      "Employees working in commercial banks, law firms, and multinational corporate headquarters are required to adhere to formal Western dress codes.",
+      "Self-made business founders are routinely invited to advise governments, speak at global forums, and shape public policy.",
     collocations: [
-      "workplace requirements",
-      "professional environments",
-      "formal dress code",
-      "corporate attire"
+      "material affluence",
+      "social prestige",
+      "public recognition",
+      "consumer-driven society"
     ]
   },
   {
-    id: "cause-5",
-    badge: "Cause 05 • Availability & Affordability",
-    title: "Mass Production, Availability and Cost-Effectiveness",
+    id: "agree-5",
+    badge: "Agree 05 • Capacity for Philanthropy",
+    title: "Enabling Large-Scale Philanthropy and Social Support",
     mainIdea:
-      "Mass-produced Western clothing is widely available through retail stores and online shopping platforms, giving consumers a broad range of affordable options.",
+      "Accumulating significant capital empowers individuals to fund charitable initiatives, scholarships, and scientific breakthroughs that uplift entire communities.",
     supportingReason:
-      "Industrialized supply chains and fast-fashion manufacturing generate high volumes of inexpensive ready-to-wear apparel, contrasting with hand-stitched traditional garments that are costly and time-consuming to procure.",
+      "Good intentions alone cannot build hospitals or finance vaccine research; substantial financial capacity transforms private success into measurable humanitarian impact.",
     example:
-      "Ready-made denim jeans and cotton shirts can be purchased instantly at budget-friendly prices from neighborhood shopping malls and online storefronts.",
+      "Wealthy philanthropists establish university endowments and global health foundations that eradicate diseases and expand educational access.",
     collocations: [
-      "mass-produced clothing",
-      "affordable options",
-      "commercial dominance of global brands",
-      "ready-made apparel"
-    ]
-  },
-  {
-    id: "cause-6",
-    badge: "Cause 06 • Changing Lifestyles & Personal Expression",
-    title: "Urbanisation, Evolving Lifestyles and Individual Expression",
-    mainIdea:
-      "Urbanisation, changing social expectations and evolving fashion preferences have encouraged younger generations to experiment with different styles.",
-    supportingReason:
-      "As societies urbanize, traditional communal norms loosen, empowering individuals to express personal identity and autonomy through eclectic wardrobe choices rather than adhering strictly to ancestral dress.",
-    example:
-      "Young urban professionals choose clothing that reflects their individual personality and lifestyle rather than conforming strictly to family traditions.",
-    collocations: [
-      "changing consumer preferences",
-      "individual expression",
-      "cultural diversity and expression",
-      "urban lifestyles"
+      "large-scale philanthropy",
+      "humanitarian impact",
+      "charitable endowments",
+      "financial capacity"
     ]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: NEGATIVE ASPECTS (BODY PARAS 2 & 3 — OPINION SIDE)
+   STUDENT IDEA BANK: DISAGREE SIDE (SUCCESS GOES BEYOND MONEY — MODEL STANCE)
    ========================================================================== */
 export const DISADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "neg-1",
-    badge: "Negative 01 • Loss of Cultural Identity",
-    title: "Gradual Loss of Cultural Identity and Regional Heritage",
+    id: "disagree-1",
+    badge: "Disagree 01 • Personal Fulfilment & Well-Being",
+    title: "Emotional Contentment and Mental Well-Being",
     mainIdea:
-      "Traditional clothing represents a community's history, customs and cultural identity. If younger generations stop wearing it, these cultural symbols may gradually lose their relevance.",
+      "Financial affluence does not guarantee genuine happiness, inner peace, or psychological well-being, which are essential pillars of a successful life.",
     supportingReason:
-      "Native clothing communicates historical heritage, regional identity, and community belonging. When Western apparel completely displaces indigenous garments in daily routines, the tangible markers of cultural distinctiveness fade.",
+      "While income covers material necessities, pursuing wealth above all else frequently triggers chronic stress, anxiety, and occupational burnout, leaving affluent individuals emotionally unfulfilled.",
     example:
-      "Traditional Indian garments such as sarees, dhotis, and regional turbans are rapidly disappearing from everyday life, being relegated strictly to weddings.",
+      "High-earning corporate executives who sacrifice their mental health and leisure for lucrative careers often report lower life satisfaction than modest earners living balanced, purposeful lives.",
     collocations: [
-      "cultural identity and heritage",
-      "erosion of traditional practices",
-      "preservation of cultural heritage",
-      "cultural distinctiveness"
+      "emotional contentment",
+      "psychological well-being",
+      "occupational burnout",
+      "purposeful lifestyle"
     ]
   },
   {
-    id: "neg-2",
-    badge: "Negative 02 • Decline of Traditional Textile Industries",
-    title: "Economic Collapse of Artisanal and Handloom Industries",
+    id: "disagree-2",
+    badge: "Disagree 02 • Societal Contribution & Impact",
+    title: "Meaningful Contribution to Society and Humanity",
     mainIdea:
-      "Reduced demand for traditional garments severely harms local weavers, artisans and small-scale textile businesses that depend on these products for their livelihood.",
+      "True success is far more accurately measured by the positive difference a person makes in the lives of others than by the size of their bank account.",
     supportingReason:
-      "Traditional textile creation relies on intricate hand-weaving, embroidery, and natural dyeing techniques passed down across generations. A shrinking consumer base plunges artisan communities into financial ruin and forces them to abandon ancestral crafts.",
+      "Many professions vital to human progress offer modest financial rewards; judging these individuals solely by monetary earnings severely undervalues their enduring social contributions.",
     example:
-      "Handloom weavers and rural textile co-operatives struggle to survive financially as domestic consumers overwhelmingly favor cheap, factory-made Western clothing.",
+      "Dedicated schoolteachers, biomedical researchers, and community nurses rarely amass immense personal fortunes, yet they educate future generations, cure illnesses, and strengthen communities.",
     collocations: [
-      "traditional craftsmanship",
-      "regional textile industries",
-      "handloom workers",
-      "ancestral crafts"
+      "meaningful contribution",
+      "enduring social impact",
+      "public service",
+      "altruistic dedication"
     ]
   },
   {
-    id: "neg-3",
-    badge: "Negative 03 • Weakening of Cultural Traditions & Rituals",
-    title: "Weakening of Ceremonial Significance and Social Traditions",
+    id: "disagree-3",
+    badge: "Disagree 03 • Meaningful Relationships & Family",
+    title: "Strong Personal Relationships and Social Bonds",
     mainIdea:
-      "Clothing is intimately linked with festivals, religious rituals and important social rites of passage. Reduced familiarity with traditional attire weakens its spiritual and cultural role.",
+      "Nurturing loving family relationships, loyal friendships, and a supportive community represents a profound form of success that wealth cannot purchase.",
     supportingReason:
-      "When younger citizens rarely wear ethnic clothing, they lose the practical knowledge and emotional reverence associated with dressing for communal ceremonies, reducing sacred garments to mere ornamental costumes.",
+      "Human beings are inherently social; longitudinal studies consistently demonstrate that deep interpersonal connections predict long-term happiness and longevity far more reliably than net worth.",
     example:
-      "Ancestral garments worn during national celebrations and religious rites are increasingly treated by youth as theatrical props rather than revered heritage.",
+      "A devoted parent who raises compassionate, resilient children achieves a deeply meaningful milestone regardless of their household income bracket.",
     collocations: [
-      "intergenerational traditions",
-      "ceremonial significance",
-      "cultural continuity",
-      "social occasions"
+      "interpersonal connections",
+      "supportive community",
+      "social capital",
+      "long-term happiness"
     ]
   },
   {
-    id: "neg-4",
-    badge: "Negative 04 • Fast-Fashion Consumerism & Superficial Trends",
-    title: "Escalating Consumerism and Fast-Fashion Pressures",
+    id: "disagree-4",
+    badge: "Disagree 04 • Mastery, Passion & Self-Actualisation",
+    title: "Personal Growth, Artistic Mastery, and Intellectual Excellence",
     mainIdea:
-      "Constant exposure to international fashion cycles encourages wasteful consumerism, compelling people to buy new clothes frequently to keep up with transient trends.",
+      "Achieving excellence in a creative, athletic, or scholarly pursuit provides intrinsic satisfaction independent of commercial profit.",
     supportingReason:
-      "Unlike traditional garments designed for longevity, heirloom value, and regional durability, mass-market Western apparel promotes a throwaway mentality where garments are discarded after only a handful of wears.",
+      "True mastery reflects discipline, curiosity, and resilience—qualities that define personal achievement even when a discipline does not command high market salaries.",
     example:
-      "Young consumers repeatedly purchase cheap, synthetic outfits promoted by social media influencers, abandoning perfectly wearable clothes to chase fleeting micro-trends.",
+      "Classical musicians, independent authors, and Olympic athletes in non-commercial sports dedicate decades to perfecting their craft, earning global admiration without necessarily becoming wealthy.",
     collocations: [
-      "transient fashion trends",
-      "commercialisation of fashion",
-      "unsustainable consumerism",
-      "throwaway mentality"
+      "intrinsic satisfaction",
+      "intellectual excellence",
+      "artistic mastery",
+      "self-actualisation"
+    ]
+  },
+  {
+    id: "disagree-5",
+    badge: "Disagree 05 • Physical Health & Work-Life Balance",
+    title: "Physical Vitality and Sustainable Work-Life Balance",
+    mainIdea:
+      "Accumulating wealth at the expense of physical health and daily well-being undermines the very quality of life that success is meant to secure.",
+    supportingReason:
+      "Extreme working hours, sleep deprivation, and relentless financial pressure erode long-term vitality; an individual who cannot enjoy their life in good health cannot genuinely be considered successful.",
+    example:
+      "Entrepreneurs who suffer stress-induced cardiovascular illness in their forties often realise too late that sustainable health is far more valuable than excess capital.",
+    collocations: [
+      "work-life balance",
+      "physical vitality",
+      "quality of life",
+      "sustainable well-being"
+    ]
+  },
+  {
+    id: "disagree-6",
+    badge: "Disagree 06 • Moral Integrity & Lasting Legacy",
+    title: "Ethical Character and Enduring Legacy",
+    mainIdea:
+      "Wealth can be inherited effortlessly or acquired unethically, whereas moral integrity and a respected legacy must be genuinely earned.",
+    supportingReason:
+      "Measuring success solely by money falsely elevates individuals who inherit fortunes or engage in exploitative practices, while overlooking people of exemplary character whose influence endures for generations.",
+    example:
+      "Humanitarian leaders and ethical reformers are remembered with reverence centuries later, whereas countless wealthy industrialists who neglected public welfare fade from historical memory.",
+    collocations: [
+      "moral integrity",
+      "enduring legacy",
+      "inherited wealth",
+      "ethical character"
     ]
   }
 ];
 
-// Aliases for compatibility
+// Aliases for compatibility across components
 export const CAUSES_IDEA_BANK = ADVANTAGES_IDEA_BANK;
 export const OPINION_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 export const NON_OPINION_IDEA_BANK = ADVANTAGES_IDEA_BANK;
 export const SOLUTIONS_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
+export const POSITIVE_ASPECTS_IDEA_BANK = ADVANTAGES_IDEA_BANK;
 
 /* ==========================================================================
-   STUDENT IDEA BANK: POSITIVE ASPECTS OF WESTERN CLOTHING (6 POINTS)
-   ========================================================================== */
-export const POSITIVE_ASPECTS_IDEA_BANK: IdeaBankItem[] = [
-  {
-    id: "pos-1",
-    badge: "Positive 01 • Personal Expression",
-    title: "Greater freedom of personal expression",
-    mainIdea:
-      "Western fashion offers people a wider variety of styles, allowing them to express their personalities, preferences and individuality rather than feeling restricted by traditional dress expectations.",
-    supportingReason:
-      "Unlike strict traditional clothing expectations that enforce uniformity, modern Western fashion provides a diverse array of cuts, colors, and garments for individual styling.",
-    example:
-      "Young adults can experiment with different combinations of jeans, shirts, jackets and accessories to develop their own appearance.",
-    collocations: [
-      "freedom of personal expression",
-      "express individuality",
-      "wider variety of styles",
-      "traditional dress expectations"
-    ]
-  },
-  {
-    id: "pos-2",
-    badge: "Positive 02 • Professional Environments",
-    title: "Better compatibility with modern professional environments",
-    mainIdea:
-      "Western formal clothing is widely recognised in international workplaces, making it easier for employees to follow professional dress codes and adapt to corporate environments.",
-    supportingReason:
-      "Standardized corporate attire provides a neutral, globally accepted aesthetic standard across multinational teams and cross-border commercial meetings.",
-    example:
-      "Business suits, shirts and formal trousers are commonly accepted in multinational companies and international business meetings.",
-    collocations: [
-      "professional environments",
-      "international workplaces",
-      "professional dress codes",
-      "corporate environments"
-    ]
-  },
-  {
-    id: "pos-3",
-    badge: "Positive 03 • Practicality & Mobility",
-    title: "Practicality for increasingly mobile lifestyles",
-    mainIdea:
-      "As people travel more frequently, commute longer distances and live in dynamic urban settings, Western clothing tends to be more practical, versatile and easier to wear during daily routines.",
-    supportingReason:
-      "Fast-paced urban commutes and active schedules demand durable, machine-washable clothes that withstand weather and movement without cumbersome maintenance.",
-    example:
-      "Jeans, casual jackets and comfortable footwear are suitable for commuting, cycling and long-distance travel without requiring frequent changes.",
-    collocations: [
-      "mobile lifestyles",
-      "practical and versatile",
-      "daily routines",
-      "long-distance travel"
-    ]
-  },
-  {
-    id: "pos-4",
-    badge: "Positive 04 • Cultural Exchange",
-    title: "Encourages cultural exchange and global integration",
-    mainIdea:
-      "Wearing similar styles can create a sense of global connection, making people feel part of an international community and encouraging greater openness to other cultures.",
-    supportingReason:
-      "A shared visual aesthetic helps dissolve international barriers and foster a welcoming, inclusive environment in diverse colleges and global workspaces.",
-    example:
-      "International university students or young professionals from diverse backgrounds often share similar casual fashion aesthetics, fostering a common sense of belonging.",
-    collocations: [
-      "cultural exchange",
-      "global integration",
-      "international community",
-      "sense of belonging"
-    ]
-  },
-  {
-    id: "pos-5",
-    badge: "Positive 05 • Affordability & Accessibility",
-    title: "Greater affordability and accessibility",
-    mainIdea:
-      "Mass production and competitive global retail markets make Western clothing widely available across various price ranges, allowing consumers to purchase durable and stylish garments economically.",
-    supportingReason:
-      "Modern automated manufacturing lines and efficient distribution supply chains keep retail costs affordable, ensuring everyday families can dress comfortably without heavy expenses.",
-    example:
-      "High-street retail brands offer ready-to-wear shirts, denim, and knitwear that are substantially more accessible than hand-tailored regional attire.",
-    collocations: [
-      "affordability and accessibility",
-      "mass production",
-      "ready-to-wear apparel",
-      "competitive retail markets"
-    ]
-  },
-  {
-    id: "pos-6",
-    badge: "Positive 06 • Flexibility in Choices",
-    title: "Greater flexibility in clothing choices",
-    mainIdea:
-      "Western casual styles can easily adapt to different occasions, seasons and personal preferences, giving people more flexibility compared with rigid traditional clothing rules.",
-    supportingReason:
-      "A versatile wardrobe of interchangeable staples allows people to transition effortlessly between domestic tasks, commercial work, and social engagements.",
-    example:
-      "People can wear the same basic jeans or t-shirt at home, while shopping, or when meeting friends, simply changing a jacket or shoes to suit the situation.",
-    collocations: [
-      "flexibility in clothing choices",
-      "adapt to different occasions",
-      "casual styles",
-      "modular wardrobe"
-    ]
-  }
-];
-
-/* ==========================================================================
-   FACULTY IDEA BANKS: 6 POSITIVE ASPECTS & SOPHISTICATED PERSPECTIVES
+   FACULTY DEEPER IDEA BANKS: AGREE VS DISAGREE ANALYTICAL ANGLES
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Greater freedom of personal expression",
+    name: "Quantifiable proxy in meritocratic markets",
     development:
-      "Western fashion offers a wide variety of styles, allowing individuals to express their personalities, preferences and individuality rather than feeling restricted by traditional dress expectations (e.g. young adults experimenting with combinations of jeans, shirts and jackets)."
+      "In market-driven economies, high remuneration often serves as a transparent proxy for specialised expertise, institutional trust, and economic value creation."
   },
   {
-    name: "Better compatibility with modern professional environments",
+    name: "Economic autonomy and crisis resilience",
     development:
-      "Western formal clothing is widely recognised in international workplaces, making it easier for employees to follow professional dress codes and adapt to corporate environments (e.g. business suits and shirts in multinational companies)."
+      "Substantial financial reserves insulate individuals from macroeconomic shocks, enabling long-term strategic freedom rather than day-to-day financial vulnerability."
   },
   {
-    name: "Practicality for increasingly mobile lifestyles",
+    name: "Material foundation for self-actualisation",
     development:
-      "As people commute longer distances and travel frequently, Western clothing is versatile, durable and easier to wear during daily routines without requiring frequent changes (e.g. jeans and comfortable footwear for commuting and cycling)."
+      "Once basic physiological and safety needs are met through stable income, individuals gain the bandwidth and capital required to pursue intellectual, artistic, or civic ambitions."
   },
   {
-    name: "Encourages cultural exchange and global integration",
+    name: "Philanthropic leverage and systemic change",
     development:
-      "Wearing similar styles creates a sense of global connection, making people feel part of an international community and encouraging greater openness to other cultures (e.g. international students sharing common aesthetics)."
+      "Concentrated wealth empowers visionary donors to underwrite medical research, conservation projects, and educational scholarships at a scale impossible through individual volunteering alone."
   },
   {
-    name: "Greater affordability and accessibility",
+    name: "Intergenerational upward mobility",
     development:
-      "Mass production and global retail markets make durable, stylish garments available across various price ranges, offering ready-to-wear items that are far more accessible than hand-tailored regional attire."
+      "For individuals from disadvantaged backgrounds, building wealth breaks cycles of poverty and secures generational stability and opportunity for their descendants."
   },
   {
-    name: "Greater flexibility in clothing choices",
+    name: "Cultural dominance of consumer status markers",
     development:
-      "Western casual wear easily adapts to varied occasions and seasons, granting people practical flexibility where basic jeans or t-shirts can transition effortlessly between home, shopping, and social gatherings."
+      "Contemporary media and corporate culture reinforce material assets as immediately legible symbols of competence, influencing how society instinctively assesses status."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "Cultural homogenisation",
+    name: "The Easterlin Paradox (diminishing returns of wealth)",
     development:
-      "The ubiquitous adoption of identical Western apparel flattens visual diversity, causing global cities to look indistinguishable from one another."
+      "Economic research demonstrates that beyond a comfortable income threshold covering essential needs, additional wealth yields sharply diminishing gains in subjective happiness."
   },
   {
-    name: "Intergenerational disconnect",
+    name: "Inherited wealth versus earned merit",
     development:
-      "A growing divide emerges when youth disregard ancestral clothing, alienating them from the cultural traditions and memories of their elders."
+      "Equating bank balances with personal success ignores structural privilege and inheritance; an individual born into vast fortune has not necessarily demonstrated capability or perseverance."
   },
   {
-    name: "Commercial dominance of global conglomerates",
+    name: "Intangible social capital and belonging",
     development:
-      "Multi-billion-dollar Western fashion empires out-market local artisans, monopolizing shopping malls and marginalizing regional textile economies."
+      "Trustworthy relationships, familial harmony, and community respect represent forms of intangible wealth that buffer human beings against loneliness and psychological decline."
   },
   {
-    name: "Loss of symbolic and spiritual meaning",
+    name: "Intrinsic versus extrinsic validation",
     development:
-      "Traditional garments encode regional folklore, marital status, and seasonal cycles; replacing them strips clothing of its profound symbolic depth."
+      "Relying on extrinsic benchmarks such as salary fosters perpetual status anxiety and social comparison, whereas intrinsic fulfilment rooted in purpose delivers stable contentment."
   },
   {
-    name: "Cultural adaptation vs cultural replacement",
+    name: "Civic and humanitarian legacy",
     development:
-      "Borrowing practical Western items can enrich daily style, but wholesale abandonment of native attire completely severs cultural continuity."
+      "History honours innovators, educators, healers, and reformers for their enduring contributions to human dignity rather than the personal fortunes they accumulated."
   },
   {
-    name: "Distorted perceptions of modernity",
+    name: "Psychological cost of hyper-materialism",
     development:
-      "Colonial or Eurocentric mindsets falsely equate Western suits with progress and intelligence, while unjustly stigmatizing traditional attire as backward."
-  },
-  {
-    name: "Extinction of irreplaceable artisanal skills",
-    development:
-      "Hand-spinning, natural indigo vat-dyeing, and intricate loom weaving cannot survive without steady patronage, risking permanent cultural extinction."
-  },
-  {
-    name: "Fashion as soft imperialist influence",
-    development:
-      "Globalized entertainment and digital advertising subtly condition youth to accept Western aesthetic hegemony as universally superior."
+      "Societies that reduce human worth to net worth normalize chronic overwork, ethical shortcuts, and consumerist debt, eroding collective well-being."
   }
 ];
 
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Chain A — Cultural Homogenisation",
-    subtitle: "From media exposure to erosion of visible heritage",
+    title: "Chain A — Why Money Alone Fails to Define Success",
+    subtitle: "From relentless wealth pursuit to emotional emptiness",
     steps: [
-      "Global media & influencers promote Western fashion as modern",
-      "Younger generations adopt jeans, t-shirts & corporate suits",
-      "Traditional garments abandoned in everyday public life",
-      "Cultural homogenisation and erosion of distinct regional heritage"
+      "Society equates personal worth primarily with financial accumulation",
+      "Individuals prioritise lucrative earnings over health and family",
+      "Chronic stress, occupational burnout, and social isolation intensify",
+      "High net worth coexists with low life satisfaction and hollow achievement"
     ]
   },
   {
     id: "chain-b",
-    title: "Chain B — Artisanal & Economic Collapse",
-    subtitle: "From fast-fashion convenience to artisanal ruin",
+    title: "Chain B — Purposeful Impact as Authentic Success",
+    subtitle: "From intrinsic dedication to enduring social legacy",
     steps: [
-      "Inexpensive, mass-produced Western apparel saturates retail markets",
-      "Consumer demand for handmade traditional attire sharply declines",
-      "Traditional handloom weavers & craftspeople suffer financial distress",
-      "Loss of intergenerational craftsmanship and sustainable local industries"
+      "Individuals pursue meaningful vocations aligned with personal values",
+      "Sustained dedication builds mastery, ethical integrity, and public trust",
+      "Work uplifts students, patients, or communities in tangible ways",
+      "Deep personal fulfilment and an enduring societal legacy emerge"
     ]
   }
 ];
 
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Introducing Reasons for Western Fashion Adoption (Why is this?)",
+    purpose: "Stating a Clear Opinion (Introduction & Thesis)",
     expressions: [
-      "One major explanation for this global shift is…",
-      "This worldwide trend can largely be attributed to…",
-      "Foremost among the drivers behind this transition is…",
-      "A primary catalyst for the widespread adoption of Western attire is…"
+      "I firmly disagree with the view that financial wealth is the primary measure of success.",
+      "While monetary prosperity provides undeniable security, I contend that true success encompasses far broader dimensions.",
+      "From my perspective, reducing human achievement to income alone represents a narrowly materialistic outlook.",
+      "I strongly oppose the notion that an individual's net worth adequately captures their life accomplishments."
     ]
   },
   {
-    purpose: "Explaining Global & Media Influence",
+    purpose: "Introducing the First Main Reason (Body Paragraph 1)",
     expressions: [
-      "The growing influence of international media and entertainment has…",
-      "Greater exposure to transnational lifestyle marketing encourages…",
-      "Through the pervasive reach of global fashion campaigns, consumers are…",
-      "Celebrities and digital influencers consistently popularise Western aesthetics by…"
+      "One compelling reason why money is an inadequate benchmark of success is that…",
+      "Foremost among the arguments against this view is the fact that…",
+      "A primary justification for rejecting a purely financial definition of success lies in…",
+      "First and foremost, genuine accomplishment cannot be divorced from…"
     ]
   },
   {
-    purpose: "Introducing Additional Contributing Factors",
+    purpose: "Developing Supporting Reasons & Analytical Depth",
     expressions: [
-      "Another contributing factor is the sheer utilitarian practicality of…",
-      "Equally important is the standardization of corporate workplace dress codes, which…",
-      "Compounding this trend, mass-production has made ready-made Western clothing…",
-      "Furthermore, the rapid pace of urbanisation has accelerated the demand for…"
+      "This is largely because financial accumulation fails to address…",
+      "In many cases, the relentless pursuit of material affluence comes at the direct expense of…",
+      "More specifically, individuals who prioritise monetary gain above all else frequently experience…",
+      "Consequently, material abundance without psychological contentment yields only a superficial form of achievement."
     ]
   },
   {
-    purpose: "Acknowledging Practical Advantages (Concession)",
+    purpose: "Introducing Concrete Examples (Formal Academic Register)",
     expressions: [
-      "From a practical perspective, modern Western clothing affords undeniable convenience…",
-      "It must be acknowledged that jeans and casual wear offer superior comfort for…",
-      "Undoubtedly, adhering to common business dress standards simplifies…",
-      "There is no denying that ready-made apparel provides an accessible, cost-effective option for…"
+      "For instance, high-earning corporate executives who neglect their well-being often…",
+      "A clear illustration of this can be observed in the careers of…",
+      "Consider, for example, dedicated educators and biomedical researchers who…",
+      "This principle is vividly demonstrated by public servants whose work…"
     ]
   },
   {
-    purpose: "Introducing the Predominantly Negative Opinion (Thesis & Topic Shift)",
+    purpose: "Introducing the Second Main Reason (Body Paragraph 2)",
     expressions: [
-      "Despite these practical advantages, I contend that this shift is predominantly negative because…",
-      "However, a far more concerning repercussion is the gradual erosion of…",
-      "Notwithstanding the utilitarian benefits, the wholesale replacement of traditional wear constitutes…",
-      "On balance, I would regard this trajectory as predominantly detrimental due to…"
+      "Furthermore, authentic success is far more meaningfully evaluated through…",
+      "Equally significant is the enduring contribution an individual makes to…",
+      "Another decisive reason to look beyond monetary metrics is that…",
+      "In addition to personal fulfilment, true achievement is defined by…"
     ]
   },
   {
-    purpose: "Explaining Cultural Impact & Identity Loss",
+    purpose: "Conceding & Refuting the Opposing View",
     expressions: [
-      "This gradual displacement inevitably leads to the weakening of cultural identity…",
-      "Over time, such practices contribute to irreversible cultural homogenisation…",
-      "By abandoning indigenous attire, younger generations risk severing their connection to…",
-      "When traditional garments are relegated exclusively to festivals, they lose their organic relevance…"
+      "Admittedly, a substantial income affords material comfort and financial security; nevertheless, …",
+      "While it is undeniable that wealth offers an easily quantifiable metric, it fails to account for…",
+      "Although financial prosperity can facilitate personal autonomy, it remains a means to an end rather than…",
+      "Notwithstanding the practical advantages of affluence, measuring human worth purely through earnings overlooks…"
     ]
   },
   {
-    purpose: "Explaining Economic & Artisanal Repercussions",
+    purpose: "Synthesising Main Reasons (Conclusion)",
     expressions: [
-      "Compounding this cultural crisis is the severe financial distress inflicted upon…",
-      "The plummeting demand for indigenous handlooms threatens the livelihoods of…",
-      "Unlike mass-manufactured fast fashion, traditional craftsmanship relies upon…",
-      "This shift fosters an unsustainable consumer culture characterized by transient fashion cycles…"
-    ]
-  },
-  {
-    purpose: "Delivering a Balanced Synthesis & Concluding Recommendation",
-    expressions: [
-      "While adopting contemporary styles is understandable, it should not come at the expense of…",
-      "Cultural modernisation does not necessitate cultural abandonment…",
-      "A harmonious balance must be struck where modern fashion complements rather than displaces…",
-      "Society ought to celebrate the practicality of modern attire while actively patronizing ancestral craftsmanship."
+      "In conclusion, I remain convinced that financial wealth is an incomplete and flawed measure of success.",
+      "To summarise, genuine accomplishment is defined by emotional fulfilment and societal contribution rather than net worth alone.",
+      "Ultimately, while money ensures basic stability, a truly successful life is measured by well-being, integrity, and lasting impact.",
+      "Therefore, success ought to be assessed through the richness of one's character and contributions rather than the size of one's fortune."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATASET: WESTERN CLOTHING VS TRADITIONAL CLOTHING
+   MASTER TASK 2 DATASET: MEASURING SUCCESS BY MONEY (OPINION ESSAY)
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "western-clothing-vs-traditional-clothing",
+  id: "success-measured-by-money",
 
-  taskType: "Two-Part Question + Opinion Essay",
+  taskType: "Opinion Essay (Agree or Disagree)",
 
-  title: "IELTS Writing Task 2 — Western Clothing vs Traditional Clothing",
+  title: "IELTS Writing Task 2 — Measuring Success by Money",
 
   questionText:
-    "In many countries, people now wear Western styles such as suits and jeans rather than traditional clothing.\n\n- Why is this?\n- Is this a positive or negative development?",
+    "Some people think that success is mainly measured by how much money a person has.\n\n- Do you agree or disagree?",
 
   audioUrl: "materials/Redesigning_High_Streets_for_Growing_Towns.mp4",
 
   timingSeconds: 180,
 
   recommendedPosition:
-    "A mixed development, but predominantly negative. While Western attire offers undeniable comfort, convenience, and workplace utility, its gradual replacement of traditional garments erodes cultural identity, weakens historical heritage, and threatens the livelihoods of local textile artisans.",
+    "Strongly Disagree. While financial resources provide basic security and material comfort, measuring success primarily by wealth overlooks far deeper benchmarks of a well-lived life: personal fulfilment, mental and physical well-being, meaningful relationships, and lasting contributions to society.",
 
   strongestArgument:
-    "Cultural modernisation does not necessarily require cultural abandonment. A society can adopt contemporary lifestyles and practical clothing while preserving its traditional clothing and craftsmanship.",
+    "Money is a useful means to secure stability, not an ultimate measure of human worth. True success is reflected in emotional contentment, ethical integrity, and the positive impact an individual leaves on others.",
 
   introPlanningPoints: [
-    "Sentence 1 (Paraphrase Prompt): The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world.",
-    "Sentence 2 (Answer Question 1 — Causes): This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion.",
-    "Sentence 3 (Answer Question 2 — Direct Opinion): Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries."
+    "Sentence 1 (Paraphrase the question): It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates.",
+    "Sentence 2 (State direct opinion): I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone."
   ],
 
   sampleIntro:
-    "The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world. This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion. Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.",
+    "It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates. I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.",
 
   sampleConclusion:
-    "In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.",
+    "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.",
 
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "cause-1",
-        label: "Globalisation & international influence",
-        note: "Global media, travel, multinational corporations, and Western fashion brand dominance."
+        id: "agree-1",
+        label: "Objective & quantifiable benchmark",
+        note: "Income and net worth provide a clear, universally understood metric."
       },
       {
-        id: "cause-2",
-        label: "Comfort and practicality",
-        note: "Jeans and casual shirts are low-maintenance, flexible, and suited for commuting."
+        id: "agree-2",
+        label: "Financial security & freedom of choice",
+        note: "Wealth ensures access to healthcare, education, and personal autonomy."
       },
       {
-        id: "cause-3",
-        label: "Influence of social media & entertainment",
-        note: "Celebrities, movies, and online influencers depict Western wear as modern and aspirational."
+        id: "agree-3",
+        label: "Reflection of competence & effort",
+        note: "High salaries often reward scarce skills, innovation, and dedication."
       },
       {
-        id: "cause-4",
-        label: "Changing workplace requirements",
-        note: "Multinational corporate dress codes require formal business suits, shirts, and trousers."
+        id: "agree-4",
+        label: "Social prestige & influence",
+        note: "Consumer-driven societies frequently confer status on affluent individuals."
       },
       {
-        id: "cause-5",
-        label: "Availability and affordability",
-        note: "Mass-produced fast fashion is cheap, ready-made, and instantly accessible online."
-      },
-      {
-        id: "cause-6",
-        label: "Changing lifestyles & personal preference",
-        note: "Urbanisation empowers younger people to express individuality rather than ancestral customs."
+        id: "agree-5",
+        label: "Capacity for philanthropy",
+        note: "Substantial capital enables charitable endowments and social initiatives."
       }
     ],
     solutions: [
       {
-        id: "neg-1",
-        label: "Gradual loss of cultural identity",
-        note: "Tangible symbols of ancestral heritage fade as native dress disappears from daily life."
+        id: "disagree-1",
+        label: "Personal fulfilment & well-being",
+        note: "Wealth cannot buy inner peace, mental health, or freedom from burnout."
       },
       {
-        id: "neg-2",
-        label: "Decline of traditional textile industries",
-        note: "Local handloom weavers and small-scale artisans face bankruptcy and unemployment."
+        id: "disagree-2",
+        label: "Meaningful contribution to society",
+        note: "Teachers, scientists, and nurses transform lives despite modest incomes."
       },
       {
-        id: "neg-3",
-        label: "Weakening of cultural traditions",
-        note: "Ceremonial garments are treated as occasional costumes rather than living cultural symbols."
+        id: "disagree-3",
+        label: "Strong relationships & family bonds",
+        note: "Deep interpersonal connections define long-term happiness and longevity."
       },
       {
-        id: "neg-4",
-        label: "Increased consumerism & fashion pressure",
-        note: "Rapid fast-fashion turnover promotes wasteful consumption and transient aesthetic trends."
+        id: "disagree-4",
+        label: "Personal mastery & ethical legacy",
+        note: "Artistic excellence, moral integrity, and lasting impact outlive net worth."
       }
     ],
     teachingRecommendation:
-      "Master the 5-paragraph architecture: INTRODUCTION (Paraphrase the question + Opinion), BODY 1 (Answer the First question), BODY 2 (Reasons for \"OPINION SIDE\"), BODY 3 (Reasons for \"OPINION SIDE\"), CON (Sum-up all the main points)."
+      "Master the 4-paragraph Opinion Essay architecture: INTRO (Paraphrase the question + Opinion), BODY 1 (1 Main reason + Supporting reasons + Example), BODY 2 (1 Main reason + Supporting reasons + Example), CON (Sum-up all the main reasons)."
   },
 
   causesIdeaBank: ADVANTAGES_IDEA_BANK,
   solutionsIdeaBank: DISADVANTAGES_IDEA_BANK,
 
   /* ==========================================================================
-     MANDATORY 5-PARAGRAPH ARCHITECTURE:
-     - Intro: Paraphrase + Opinion
-     - Body 1: Answer Question 1 ("Why is this?")
-     - Body 2: Opinion Side Reason 1 (Loss of cultural identity & homogenisation)
-     - Body 3: Opinion Side Reason 2 (Decline of traditional artisans & consumerism)
-     - Conclusion: Sum up main points + Final takeaway
+     MANDATORY 4-PARAGRAPH ARCHITECTURE:
+     - INTRO: Paraphrase the question + Opinion
+     - BODY 1: 1 Main reason + Supporting reasons + Example
+     - BODY 2: 1 Main reason + Supporting reasons + Example
+     - CON: Sum-up all the main reasons
      ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
-      side: "advantages",
-      title: "Body Paragraph 1 — Answering Question 1: Why is this happening?",
-      theme: "Globalisation, Corporate Norms, Practicality & Mass Affordability",
+      side: "strong_opinion",
+      title: "Body Paragraph 1 — Main Reason 1: Personal Fulfilment & Well-Being",
+      theme: "Emotional Contentment, Health & Meaningful Relationships",
       mainReason:
-        "There are several compelling reasons why Western-style attire has become pervasive worldwide, principally driven by globalisation, corporate requirements, and everyday convenience.",
+        "One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships.",
       supportingReasons:
-        "International media and social platforms heavily popularise Western aesthetics, framing jeans and t-shirts as symbols of modern, cosmopolitan lifestyles. Simultaneously, multinational enterprises standardise business suits as mandatory professional attire. Furthermore, mass-produced ready-to-wear garments are affordable, easily washable, and far more practical for fast-paced urban commutes than intricate traditional robes.",
+        "While a substantial income can provide material comfort and security, individuals who prioritise wealth accumulation above all else frequently experience chronic stress, occupational burnout, and social isolation. True achievement involves attaining emotional contentment, maintaining physical health, and nurturing supportive bonds with family and friends—elements that cannot simply be purchased.",
       example:
-        "Young students and corporate employees choose ready-made jeans and business suits because they are cheap, durable, and universally accepted in modern workplaces.",
+        "For instance, high-earning corporate executives who sacrifice their health and family life for lucrative careers often report lower life satisfaction than modest earners who enjoy a balanced, purposeful lifestyle.",
       band9Snippet:
-        "“There are several compelling reasons why Western-style attire has become pervasive worldwide, principally driven by globalisation, corporate requirements, and everyday convenience.”",
+        "“One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships.”",
       alternativeReasons: [
         {
-          id: "body1-full-model",
-          badge: "Body 1 • Band 9 Model Paragraph",
-          title: "Answering 'Why is this?' with Causal Multi-Layering",
-          category: "standard",
+          id: "b1-opt1",
+          badge: "Disagree Angle 1 • Fulfilment & Relationships",
+          title: "Emotional Well-Being Outweighs Material Wealth",
           mainReason:
-            "Explain the social, economic and cultural drivers: international media prestige, multinational workplace codes, and the utilitarian convenience of ready-made apparel.",
+            "Financial affluence fails to guarantee inner contentment, physical vitality, or supportive family bonds.",
           supportingReasons:
-            "Globalisation exposes populations to international trends through digital media, establishing Western attire as a universal benchmark of modernity. Concurrently, fast-fashion manufacturing ensures that denim and tailored shirts are drastically cheaper and easier to maintain than handmade cultural garments.",
+            "Pursuing excessive wealth frequently triggers burnout and loneliness, proving that net worth alone cannot deliver genuine life satisfaction.",
           example:
-            "Corporate offices mandating formal suits while youth universally embrace denim for comfort and informal socialising.",
-          band9Snippet:
-            "“There are several compelling reasons why Western-style attire has become pervasive worldwide, principally driven by globalisation, corporate requirements, and everyday convenience.”",
-          modelParagraph:
-            "There are several compelling reasons why Western-style attire has become pervasive worldwide. Foremost among these is globalisation and the extensive reach of international media, which consistently portray Western fashion as modern, sophisticated, and aspirational. Popular television programmes, films, and social media influencers heavily popularise casual garments like denim jeans and t-shirts, encouraging younger demographics to emulate international aesthetic standards. Additionally, the rise of multinational corporations has established Western business suits as the universal benchmark for professional competence. Coupled with the sheer convenience, durability, and cost-effectiveness of mass-produced ready-made apparel, modern consumers naturally gravitate towards Western styles that seamlessly accommodate fast-paced urban routines.",
-          examinerNotes:
-            "Directly and exhaustively answers the first task prompt: addresses cultural, economic, professional, and practical dimensions with high-precision vocabulary."
+            "Burned-out corporate executives reporting lower well-being than modest earners with strong family ties."
+        },
+        {
+          id: "b1-opt2",
+          badge: "Agree Angle 1 • Security & Autonomy",
+          title: "Financial Stability Provides Measurable Freedom",
+          mainReason:
+            "For those who agree, money serves as an objective benchmark that directly secures autonomy, healthcare, and educational opportunities.",
+          supportingReasons:
+            "Without financial resources, personal choices remain constrained, whereas accumulated wealth enables security and upward mobility.",
+          example:
+            "Financially independent families able to fund higher education and quality medical care."
         }
       ]
     },
     {
       paraNumber: 2,
-      side: "disadvantages",
-      title: "Body Paragraph 2 — Opinion Side Reason 1: Loss of Cultural Identity",
-      theme: "Cultural Homogenisation & Weakening of Ancestral Traditions",
+      side: "strong_opinion",
+      title: "Body Paragraph 2 — Main Reason 2: Societal Contribution & Lasting Legacy",
+      theme: "Public Impact, Craft Mastery & Enduring Legacy",
       mainReason:
-        "Despite practical benefits, this shift is predominantly negative because it precipitates the gradual erosion of cultural identity and regional diversity.",
+        "Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance.",
       supportingReasons:
-        "Traditional clothing represents more than mere fabric; it embodies centuries of local customs, religious significance, and ancestral craftsmanship. When younger generations abandon their indigenous dress in everyday life, visible cultural diversity is replaced by global homogenisation, reducing meaningful heritage garments to occasional ceremonial costumes.",
+        "Throughout history, some of the most respected and influential figures have earned modest salaries yet transformed countless lives through dedication, creativity, and public service. Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate.",
       example:
-        "Traditional Indian sarees and dhotis, Japanese kimonos, or African dashikis disappearing from daily use and being treated merely as festival costumes.",
+        "Consider dedicated schoolteachers, biomedical researchers, or community healthcare workers: although they rarely amass immense personal fortunes, their work educates future generations, cures diseases, and uplifts entire communities, representing an enduring form of success that financial metrics fail to capture.",
       band9Snippet:
-        "“Despite practical benefits, this shift is predominantly negative because it precipitates the gradual erosion of cultural identity and regional diversity.”",
+        "“Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance.”",
       alternativeReasons: [
         {
-          id: "body2-full-model",
-          badge: "Body 2 • Band 9 Model Paragraph",
-          title: "Developing the Cultural Erosion Argument",
-          category: "standard",
+          id: "b2-opt1",
+          badge: "Disagree Angle 2 • Societal Contribution",
+          title: "Enduring Social Impact & Public Service",
           mainReason:
-            "Establish that clothing is a foundational tangible symbol of cultural heritage, and that its displacement leads directly to cultural homogenisation.",
+            "Genuine success is best reflected in how positively an individual shapes their community and advances human well-being.",
           supportingReasons:
-            "When indigenous garments are discarded, the intergenerational transmission of customs is severed, causing unique cultural expressions to be swallowed by Western monoculture.",
+            "Vital vocations such as teaching, nursing, and scientific research rarely generate extreme wealth yet leave transformative legacies.",
           example:
-            "Younger generations regarding ethnic clothing as an inconvenient costume rather than an authentic expression of cultural belonging.",
-          band9Snippet:
-            "“Despite practical benefits, this shift is predominantly negative because it precipitates the gradual erosion of cultural identity and regional diversity.”",
-          modelParagraph:
-            "Despite these practical advantages, I contend that this shift is predominantly negative because it precipitates the gradual erosion of cultural identity. Traditional clothing is far more than mere utility; it embodies a community's historical memory, religious customs, and regional authenticity. When successive generations abandon native garments, such as Indian sarees, Japanese kimonos, or West African dashikis, in favour of ubiquitous Western attire, cultural diversity is inevitably compromised. Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks being perceived merely as an exotic costume rather than an active, living expression of community belonging, culminating in distressing cultural homogenisation.",
-          examinerNotes:
-            "Flawless development of the opinion side: demonstrates deep sociological understanding using Band 9 phrasing ('living expression of community belonging', 'distressing cultural homogenisation')."
-        }
-      ]
-    },
-    {
-      paraNumber: 3,
-      side: "disadvantages",
-      title: "Body Paragraph 3 — Opinion Side Reason 2: Economic & Artisanal Collapse",
-      theme: "Economic Ruin of Weavers, Artisanal Skills Loss & Fast-Fashion Pressures",
-      mainReason:
-        "Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and the proliferation of unsustainable fast-fashion consumerism.",
-      supportingReasons:
-        "Local weavers, handloom co-operatives, and specialized textile artisans rely directly on domestic patronage. As market demand evaporates in favor of multinational fashion conglomerates, ancient craft techniques face permanent extinction. Concurrently, transient Western fashion cycles foster wasteful, disposable consumer habits.",
-      example:
-        "Handloom weavers struggling for survival as consumers prioritize cheap synthetic fast fashion over heirloom-quality handmade textiles.",
-      band9Snippet:
-        "“Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and the proliferation of unsustainable fast-fashion consumerism.”",
-      alternativeReasons: [
+            "Biomedical researchers developing life-saving vaccines and teachers inspiring generations of learners."
+        },
         {
-          id: "body3-full-model",
-          badge: "Body 3 • Band 9 Model Paragraph",
-          title: "Developing the Artisanal & Fast-Fashion Economic Dilemma",
-          category: "standard",
+          id: "b2-opt2",
+          badge: "Disagree Angle 3 • Inherited Wealth vs Merit",
+          title: "Wealth Does Not Always Reflect Earned Merit",
           mainReason:
-            "Detail the economic ruin of traditional textile craftspeople alongside the environmental and consumerist costs of fast fashion.",
+            "Money can be inherited effortlessly or gained through unethical practices, disqualifying it as a fair measure of true achievement.",
           supportingReasons:
-            "Unlike durable artisanal garments, fast-fashion Western clothing creates relentless consumerist pressure to purchase transient outfits, depleting resources while starving local handloom economies.",
+            "Equating net worth with success rewards structural privilege rather than resilience, skill mastery, or moral integrity.",
           example:
-            "Decimation of indigenous weaving communities unable to compete with low-cost multinational synthetic clothing brands.",
-          band9Snippet:
-            "“Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and the proliferation of unsustainable fast-fashion consumerism.”",
-          modelParagraph:
-            "Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and regional craft industries. The plummeting domestic demand for hand-woven textiles directly undermines the livelihoods of local weavers, embroiderers, and small-scale tailors who preserve century-old techniques. Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing often relies on sustainable, artisanal craftsmanship that cannot survive without a stable consumer base. Moreover, the relentless pressure to keep pace with transient Western fashion cycles fuels unsustainable consumerism, shifting societal values from lasting craftsmanship toward disposable, trend-driven consumption.",
-          examinerNotes:
-            "Provides a distinct second pillar of the negative opinion: bridges economic impact with environmental and societal critique, satisfying the 5-paragraph architecture."
+            "Heirs to family fortunes compared with self-disciplined scholars or community leaders."
         }
       ]
     }
@@ -722,300 +580,386 @@ export const TASK2_DATA: Task2Data = {
   // 18 Genuine High-Band Vocabulary Items
   vocabList: [
     {
-      word: "Pervasive",
-      definition: "Existing in all parts of a place or thing; spreading widely throughout an area or group of people.",
-      phonetic: "/pəˈveɪ.sɪv/",
-      term: "Pervasive",
-      meaning: "Widespread; present in all areas of society.",
-      example: "Western fashion has become pervasive among younger generations.",
-      sampleSentence: "Western fashion has become pervasive among younger generations.",
-      collocations: ["pervasive presence", "become pervasive", "pervasive influence"]
+      word: "Affluence",
+      definition: "The state of having a great deal of money; wealth and material abundance.",
+      phonetic: "/ˈæf.lu.əns/",
+      term: "Affluence",
+      meaning: "Abundant financial wealth and material prosperity.",
+      example: "Material affluence alone does not guarantee lasting emotional contentment.",
+      sampleSentence: "Material affluence alone does not guarantee lasting emotional contentment.",
+      collocations: ["material affluence", "financial affluence", "era of affluence"]
     },
     {
-      word: "Ubiquitous",
-      definition: "Present, appearing, or found everywhere at the same time.",
-      phonetic: "/juːˈbɪk.wɪ.təs/",
-      term: "Ubiquitous",
-      meaning: "Present almost everywhere.",
-      example: "Western-style clothing is now ubiquitous in many urban environments.",
-      sampleSentence: "Western-style clothing is now ubiquitous in many urban environments.",
-      collocations: ["ubiquitous presence", "ubiquitous attire", "increasingly ubiquitous"]
+      word: "Materialism",
+      definition: "A tendency to consider material possessions and physical comfort as more important than spiritual or personal values.",
+      phonetic: "/məˈtɪə.ri.ə.lɪ.zəm/",
+      term: "Materialism",
+      meaning: "Excessive focus on money and physical possessions as measures of worth.",
+      example: "Equating success solely with income reflects a culture of narrow materialism.",
+      sampleSentence: "Equating success solely with income reflects a culture of narrow materialism.",
+      collocations: ["narrow materialism", "culture of materialism", "consumer materialism"]
     },
     {
-      word: "Assimilation",
-      definition: "The process of absorbing and integrating people, ideas, or culture into a wider society or group.",
-      phonetic: "/əˌsɪm.ɪˈleɪ.ʃən/",
-      term: "Assimilation",
-      meaning: "Adoption of another culture's characteristics and practices.",
-      example: "Cultural assimilation can influence people's everyday clothing choices.",
-      sampleSentence: "Cultural assimilation can influence people's everyday clothing choices.",
-      collocations: ["cultural assimilation", "process of assimilation", "gradual assimilation"]
+      word: "Fulfilment",
+      definition: "The achievement of something desired, promised, or predicted; deep satisfaction and happiness from developing one's abilities.",
+      phonetic: "/fʊlˈfɪl.mənt/",
+      term: "Fulfilment",
+      meaning: "Deep personal satisfaction and sense of purpose in life.",
+      example: "Many people find greater personal fulfilment in meaningful work than in high salaries.",
+      sampleSentence: "Many people find greater personal fulfilment in meaningful work than in high salaries.",
+      collocations: ["personal fulfilment", "sense of fulfilment", "emotional fulfilment"]
     },
     {
-      word: "Homogenisation",
-      definition: "The process of making things uniform, similar, or of a uniform nature throughout.",
-      phonetic: "/həˌmɒdʒ.ɪ.naɪˈzeɪ.ʃən/",
-      term: "Homogenisation",
-      meaning: "Becoming increasingly similar; loss of distinct diversity.",
-      example: "Global fashion trends may contribute to cultural homogenisation.",
-      sampleSentence: "Global fashion trends may contribute to cultural homogenisation.",
-      collocations: ["cultural homogenisation", "global homogenisation", "aesthetic homogenisation"]
+      word: "Benchmark",
+      definition: "A standard or point of reference against which things may be compared or assessed.",
+      phonetic: "/ˈbentʃ.mɑːk/",
+      term: "Benchmark",
+      meaning: "A standard criterion used to judge or measure achievement.",
+      example: "Financial wealth should not serve as the sole benchmark of human achievement.",
+      sampleSentence: "Financial wealth should not serve as the sole benchmark of human achievement.",
+      collocations: ["primary benchmark", "sole benchmark", "serve as a benchmark"]
     },
     {
-      word: "Erosion",
-      definition: "The gradual destruction, weakening, or diminution of something over time.",
-      phonetic: "/ɪˈrəʊ.ʒən/",
-      term: "Erosion",
-      meaning: "Gradual weakening or disappearance of values or practices.",
-      example: "The decline of traditional attire may contribute to the erosion of cultural identity.",
-      sampleSentence: "The decline of traditional attire may contribute to the erosion of cultural identity.",
-      collocations: ["erosion of cultural identity", "gradual erosion", "erosion of traditional practices"]
+      word: "Quantifiable",
+      definition: "Able to be expressed or measured as a precise numerical quantity.",
+      phonetic: "/ˈkwɒn.tɪ.faɪ.ə.bəl/",
+      term: "Quantifiable",
+      meaning: "Capable of being measured in exact numerical terms.",
+      example: "Income appeals to many people because it offers an easily quantifiable indicator of status.",
+      sampleSentence: "Income appeals to many people because it offers an easily quantifiable indicator of status.",
+      collocations: ["quantifiable indicator", "quantifiable metric", "easily quantifiable"]
     },
     {
-      word: "Transient",
-      definition: "Lasting only for a short time; impermanent and fleeting.",
-      phonetic: "/ˈtræn.zi.ənt/",
-      term: "Transient",
-      meaning: "Temporary or short-lived.",
-      example: "Fashion trends are often transient, changing within relatively short periods.",
-      sampleSentence: "Fashion trends are often transient, changing within relatively short periods.",
-      collocations: ["transient trends", "transient nature", "transient popularity"]
+      word: "Intangible",
+      definition: "Unable to be touched or measured physically, yet possessing real personal or social value.",
+      phonetic: "/ɪnˈtæn.dʒə.bəl/",
+      term: "Intangible",
+      meaning: "Not measurable in monetary terms, such as trust, love, or peace of mind.",
+      example: "True success relies heavily on intangible assets such as family harmony and self-respect.",
+      sampleSentence: "True success relies heavily on intangible assets such as family harmony and self-respect.",
+      collocations: ["intangible assets", "intangible rewards", "intangible value"]
     },
     {
-      word: "Discernible",
-      definition: "Able to be detected, perceived, or recognized by the mind or eye.",
-      phonetic: "/dɪˈsɜː.nə.bəl/",
-      term: "Discernible",
-      meaning: "Noticeable or clearly recognizable.",
-      example: "There has been a discernible shift towards Western clothing among urban youth.",
-      sampleSentence: "There has been a discernible shift towards Western clothing among urban youth.",
-      collocations: ["discernible shift", "discernible trend", "clearly discernible"]
+      word: "Lucrative",
+      definition: "Producing a great deal of profit or financial reward.",
+      phonetic: "/ˈluː.krə.tɪv/",
+      term: "Lucrative",
+      meaning: "Highly profitable or well-paid.",
+      example: "Sacrificing personal health for a lucrative corporate career frequently leads to regret.",
+      sampleSentence: "Sacrificing personal health for a lucrative corporate career frequently leads to regret.",
+      collocations: ["lucrative career", "lucrative income", "lucrative profession"]
     },
     {
-      word: "Prevalent",
-      definition: "Widespread in a particular area or at a particular time; common.",
-      phonetic: "/ˈprev.əl.ənt/",
-      term: "Prevalent",
-      meaning: "Common or widely accepted.",
-      example: "Jeans and T-shirts have become prevalent forms of everyday clothing.",
-      sampleSentence: "Jeans and T-shirts have become prevalent forms of everyday clothing.",
-      collocations: ["prevalent style", "highly prevalent", "prevalent practice"]
+      word: "Altruism",
+      definition: "Disinterested and selfless concern for the well-being of others.",
+      phonetic: "/ˈæl.tru.ɪ.zəm/",
+      term: "Altruism",
+      meaning: "Selfless dedication to helping other people without expecting financial gain.",
+      example: "Humanitarian workers demonstrate that altruism can define a remarkably successful life.",
+      sampleSentence: "Humanitarian workers demonstrate that altruism can define a remarkably successful life.",
+      collocations: ["genuine altruism", "spirit of altruism", "altruistic dedication"]
     },
     {
-      word: "Resilient",
-      definition: "Able to withstand or recover quickly from difficult conditions or changes.",
-      phonetic: "/rɪˈzɪl.i.ənt/",
-      term: "Resilient",
-      meaning: "Able to withstand change or adversity.",
-      example: "Traditional textile industries must remain resilient amid changing consumer preferences.",
-      sampleSentence: "Traditional textile industries must remain resilient amid changing consumer preferences.",
-      collocations: ["remain resilient", "resilient heritage", "culturally resilient"]
+      word: "Autonomy",
+      definition: "The right or condition of self-government; personal independence and freedom of choice.",
+      phonetic: "/ɔːˈtɒn.ə.mi/",
+      term: "Autonomy",
+      meaning: "Independence and control over one's own decisions and lifestyle.",
+      example: "Financial stability is valuable largely because it affords individuals greater personal autonomy.",
+      sampleSentence: "Financial stability is valuable largely because it affords individuals greater personal autonomy.",
+      collocations: ["personal autonomy", "financial autonomy", "greater autonomy"]
     },
     {
-      word: "Predominantly",
-      definition: "Mainly; for the most part; with overwhelming frequency.",
-      phonetic: "/prɪˈdɒm.ɪ.nənt.li/",
-      term: "Predominantly",
-      meaning: "Mainly or primarily.",
-      example: "Western clothing is predominantly worn in many modern corporate environments.",
-      sampleSentence: "Western clothing is predominantly worn in many modern corporate environments.",
-      collocations: ["predominantly negative", "predominantly worn", "predominantly urban"]
+      word: "Intrinsic",
+      definition: "Belonging naturally; essential and arising from internal satisfaction rather than external rewards.",
+      phonetic: "/ɪnˈtrɪn.zɪk/",
+      term: "Intrinsic",
+      meaning: "Inherent and internally motivated rather than driven by external prizes.",
+      example: "Intrinsic satisfaction from mastering a craft often outlasts the thrill of a pay rise.",
+      sampleSentence: "Intrinsic satisfaction from mastering a craft often outlasts the thrill of a pay rise.",
+      collocations: ["intrinsic satisfaction", "intrinsic motivation", "intrinsic worth"]
     },
     {
-      word: "Cultural heritage",
-      definition: "The traditions, monuments, objects, and culture passed down through generations.",
-      phonetic: "/ˈkʌl.tʃər.əl ˈher.ɪ.tɪdʒ/",
-      term: "Cultural heritage",
-      meaning: "Traditions and practices passed down through history.",
-      example: "Traditional garments form an important part of a nation's cultural heritage.",
-      sampleSentence: "Traditional garments form an important part of a nation's cultural heritage.",
-      collocations: ["preserve cultural heritage", "intangible cultural heritage", "rich cultural heritage"]
+      word: "Extrinsic",
+      definition: "Not part of the essential nature of someone or something; coming or operating from outside.",
+      phonetic: "/ɪkˈstrɪn.zɪk/",
+      term: "Extrinsic",
+      meaning: "Driven by external rewards such as money, status, or public praise.",
+      example: "Relying solely on extrinsic validation such as wealth can breed chronic status anxiety.",
+      sampleSentence: "Relying solely on extrinsic validation such as wealth can breed chronic status anxiety.",
+      collocations: ["extrinsic validation", "extrinsic rewards", "extrinsic markers"]
     },
     {
-      word: "Intergenerational",
-      definition: "Relating to, involving, or affecting several generations of people.",
-      phonetic: "/ˌɪn.təˌdʒen.əˈreɪ.ʃən.əl/",
-      term: "Intergenerational",
-      meaning: "Occurring between different generations.",
-      example: "Fashion preferences can create an intergenerational divide between youth and elders.",
-      sampleSentence: "Fashion preferences can create an intergenerational divide between youth and elders.",
-      collocations: ["intergenerational divide", "intergenerational transmission", "intergenerational traditions"]
+      word: "Contentment",
+      definition: "A state of peaceful happiness and satisfaction with one's life and circumstances.",
+      phonetic: "/kənˈtent.mənt/",
+      term: "Contentment",
+      meaning: "Quiet, lasting emotional satisfaction and peace of mind.",
+      example: "Emotional contentment and strong friendships are far truer indicators of a successful life.",
+      sampleSentence: "Emotional contentment and strong friendships are far truer indicators of a successful life.",
+      collocations: ["emotional contentment", "lasting contentment", "inner contentment"]
     },
     {
-      word: "Marginalisation",
-      definition: "Treatment of a person, group, or concept as insignificant or peripheral.",
-      phonetic: "/ˌmɑː.dʒɪ.nəl.aɪˈzeɪ.ʃən/",
-      term: "Marginalisation",
-      meaning: "Being pushed to the edge or made unimportant.",
-      example: "The popularity of global brands may contribute to the marginalisation of local designers.",
-      sampleSentence: "The popularity of global brands may contribute to the marginalisation of local designers.",
-      collocations: ["marginalisation of artisans", "economic marginalisation", "cultural marginalisation"]
+      word: "Meritocracy",
+      definition: "A society or system in which advancement and reward are based on individual ability and effort.",
+      phonetic: "/ˌmer.ɪˈtɒk.rə.si/",
+      term: "Meritocracy",
+      meaning: "A system rewarding talent and hard work rather than inherited privilege.",
+      example: "Because fortunes can be inherited, wealth does not always reflect genuine meritocracy.",
+      sampleSentence: "Because fortunes can be inherited, wealth does not always reflect genuine meritocracy.",
+      collocations: ["true meritocracy", "ideals of meritocracy", "meritocratic system"]
     },
     {
-      word: "Authenticity",
-      definition: "The quality of being real, true, or what someone claims to be; genuineness.",
-      phonetic: "/ˌɔː.θenˈtɪs.ə.ti/",
-      term: "Authenticity",
-      meaning: "Genuineness, originality, and cultural fidelity.",
-      example: "Handcrafted traditional clothing preserves a sense of cultural authenticity.",
-      sampleSentence: "Handcrafted traditional clothing preserves a sense of cultural authenticity.",
-      collocations: ["cultural authenticity", "historical authenticity", "preserve authenticity"]
+      word: "Philanthropy",
+      definition: "The desire to promote the welfare of others, expressed especially by generous donations to charitable causes.",
+      phonetic: "/fɪˈlæn.θrə.pi/",
+      term: "Philanthropy",
+      meaning: "Using financial resources generously to improve society and support worthy causes.",
+      example: "Supporters of the financial view note that wealth enables large-scale philanthropy.",
+      sampleSentence: "Supporters of the financial view note that wealth enables large-scale philanthropy.",
+      collocations: ["large-scale philanthropy", "strategic philanthropy", "philanthropic impact"]
     },
     {
-      word: "Commercialisation",
-      definition: "The process of managing or exploiting something primarily for financial gain.",
-      phonetic: "/kəˌmɜː.ʃəl.aɪˈzeɪ.ʃən/",
-      term: "Commercialisation",
-      meaning: "Turning cultural heritage or apparel into mass-market commodities.",
-      example: "The commercialisation of fashion can encourage constant, wasteful consumer purchases.",
-      sampleSentence: "The commercialisation of fashion can encourage constant, wasteful consumer purchases.",
-      collocations: ["commercialisation of culture", "rapid commercialisation", "commercial dominance"]
+      word: "Superficial",
+      definition: "Existing or occurring at or on the surface; lacking depth of character or genuine substance.",
+      phonetic: "/ˌsuː.pəˈfɪʃ.əl/",
+      term: "Superficial",
+      meaning: "Shallow; concerned only with outward appearances rather than deeper meaning.",
+      example: "Judging an individual purely by luxury possessions is an inherently superficial approach.",
+      sampleSentence: "Judging an individual purely by luxury possessions is an inherently superficial approach.",
+      collocations: ["superficial measure", "superficial status", "superficial outlook"]
     },
     {
-      word: "Assimilate",
-      definition: "To absorb and integrate people, concepts, or customs into a wider society or culture.",
-      phonetic: "/əˈsɪm.ɪ.leɪt/",
-      term: "Assimilate",
-      meaning: "Absorb or adopt into another cultural system.",
-      example: "Younger generations readily assimilate international fashion trends into their wardrobes.",
-      sampleSentence: "Younger generations readily assimilate international fashion trends into their wardrobes.",
-      collocations: ["assimilate trends", "assimilate into society", "rapidly assimilate"]
+      word: "Burnout",
+      definition: "Physical or mental collapse caused by prolonged overwork, exhaustion, or relentless stress.",
+      phonetic: "/ˈbɜːn.aʊt/",
+      term: "Burnout",
+      meaning: "Severe emotional and physical exhaustion resulting from chronic work pressure.",
+      example: "The relentless pursuit of high earnings frequently culminates in occupational burnout.",
+      sampleSentence: "The relentless pursuit of high earnings frequently culminates in occupational burnout.",
+      collocations: ["occupational burnout", "chronic burnout", "risk of burnout"]
     },
     {
-      word: "Conformity",
-      definition: "Behavior in accordance with socially accepted conventions, rules, or standards.",
-      phonetic: "/kənˈfɔː.mə.ti/",
-      term: "Conformity",
-      meaning: "Behaving to match accepted social expectations.",
-      example: "Workplace dress codes demand strict conformity to Western business attire.",
-      sampleSentence: "Workplace dress codes demand strict conformity to Western business attire.",
-      collocations: ["social conformity", "conformity to trends", "demand conformity"]
+      word: "Legacy",
+      definition: "The long-lasting impact of particular events, actions, or contributions that took place in a person's life.",
+      phonetic: "/ˈleɡ.ə.si/",
+      term: "Legacy",
+      meaning: "What a person leaves behind in the memory and progress of society.",
+      example: "Teachers and scientists leave an enduring legacy that transcends personal bank balances.",
+      sampleSentence: "Teachers and scientists leave an enduring legacy that transcends personal bank balances.",
+      collocations: ["enduring legacy", "lasting legacy", "social legacy"]
     },
     {
-      word: "Cultural continuity",
-      definition: "The uninterrupted transmission and preservation of cultural values across generations.",
-      phonetic: "/ˈkʌl.tʃər.əl ˌkɒn.tɪˈnjuː.ə.ti/",
-      term: "Cultural continuity",
-      meaning: "Preserving historical traditions across successive generations.",
-      example: "Wearing traditional garments helps maintain cultural continuity across generations.",
-      sampleSentence: "Wearing traditional garments helps maintain cultural continuity across generations.",
-      collocations: ["maintain cultural continuity", "ensure cultural continuity", "vital cultural continuity"]
+      word: "Enduring",
+      definition: "Continuing or long-lasting; remaining meaningful and resilient over a long period of time.",
+      phonetic: "/ɪnˈdjʊə.rɪŋ/",
+      term: "Enduring",
+      meaning: "Long-lasting and permanent in value or significance.",
+      example: "Contribution to human knowledge represents an enduring form of accomplishment.",
+      sampleSentence: "Contribution to human knowledge represents an enduring form of accomplishment.",
+      collocations: ["enduring impact", "enduring legacy", "enduring form of success"]
     }
   ],
 
   vocabHunt: [
-    "pervasive",
-    "ubiquitous",
-    "assimilation",
-    "homogenisation",
-    "erosion",
-    "transient",
-    "discernible",
-    "prevalent",
-    "resilient",
-    "predominantly",
-    "cultural heritage",
-    "intergenerational",
-    "marginalisation",
-    "authenticity",
-    "commercialisation",
-    "assimilate",
-    "conformity",
-    "cultural continuity"
+    "affluence",
+    "materialism",
+    "fulfilment",
+    "benchmark",
+    "quantifiable",
+    "intangible",
+    "lucrative",
+    "altruism",
+    "autonomy",
+    "intrinsic",
+    "extrinsic",
+    "contentment",
+    "meritocracy",
+    "philanthropy",
+    "superficial",
+    "burnout",
+    "legacy",
+    "enduring"
   ],
 
   connectorsTier: {
     sTier: [
-      "This worldwide trend can largely be attributed to...",
-      "Despite these practical advantages, I contend that this shift is predominantly negative because...",
-      "Traditional clothing is far more than mere utility; it embodies...",
-      "Compounding this cultural loss is the severe economic devastation inflicted upon..."
+      "I strongly disagree with this perspective, as genuine success is more accurately reflected in...",
+      "One compelling reason why money is an inadequate measure of success is that...",
+      "Furthermore, true success is far more meaningfully gauged by...",
+      "Although money ensures basic material security, authentic accomplishment is ultimately defined by..."
     ],
     aTier: [
-      "Foremost among the drivers behind this transition is...",
-      "Equally important is the standardization of corporate workplace dress codes, which...",
-      "Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks...",
-      "Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing..."
+      "While a substantial income can provide material comfort and security, individuals who...",
+      "Measuring their achievements purely through monetary earnings would grossly undervalue...",
+      "Consider, for example, dedicated schoolteachers, biomedical researchers, or...",
+      "Admittedly, wealth provides an objective metric; nevertheless, it fails to capture..."
     ],
     bTier: [
-      "Another contributing factor is the sheer utilitarian practicality of...",
-      "From a practical perspective, modern Western clothing affords...",
-      "Over time, such practices contribute to irreversible cultural homogenisation...",
-      "Therefore, modern fashion should complement rather than replace cultural attire."
+      "For instance, high-earning corporate executives who sacrifice their health often...",
+      "In addition to emotional well-being, an individual's societal impact...",
+      "Consequently, material abundance without personal contentment yields...",
+      "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success."
     ]
   },
+
+  strategicLinkers: [
+    {
+      zone: "Zone 1: Introduction — Paraphrase & Clear Opinion",
+      badge: "Opening Stance",
+      placementRule: "Use in Sentence 1 and Sentence 2 of the Introduction to reframe the prompt neutrally and declare an unambiguous thesis.",
+      items: [
+        {
+          phrase: "It is widely believed by some individuals that…",
+          functionDesc: "Formal academic paraphrase of 'Some people think that…'",
+          example: "It is widely believed by some individuals that personal success is primarily determined by accumulated wealth."
+        },
+        {
+          phrase: "I strongly disagree with this perspective, as…",
+          functionDesc: "Direct, unmistakable opinion immediately followed by your two core pillars.",
+          example: "I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and societal contribution."
+        },
+        {
+          phrase: "Reducing human achievement to financial accumulation alone…",
+          functionDesc: "Sophisticated nominalisation to critique the prompt's premise cleanly.",
+          example: "Reducing human achievement to financial accumulation alone overlooks the most meaningful dimensions of life."
+        }
+      ]
+    },
+    {
+      zone: "Zone 2: Body Paragraph 1 — Main Reason 1 & Elaboration",
+      badge: "Body 1 Architecture",
+      placementRule: "Open Body Paragraph 1 with your primary reason, unpack supporting logic, and anchor with a specific example.",
+      items: [
+        {
+          phrase: "One compelling reason why money is an inadequate measure of success is that…",
+          functionDesc: "Crystal-clear topic sentence linking directly back to the exam prompt.",
+          example: "One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness."
+        },
+        {
+          phrase: "While a substantial income can provide…, individuals who prioritise…",
+          functionDesc: "Concessive clause showing nuanced awareness before reinforcing your argument.",
+          example: "While a substantial income can provide material security, individuals who prioritise wealth above all else frequently experience burnout."
+        },
+        {
+          phrase: "For instance, high-earning professionals who… often report…",
+          functionDesc: "Formal written exemplification grounded in realistic adult contexts.",
+          example: "For instance, high-earning corporate executives who sacrifice their health and family life often report lower life satisfaction."
+        }
+      ]
+    },
+    {
+      zone: "Zone 3: Body Paragraph 2 — Main Reason 2 & Societal Proof",
+      badge: "Body 2 Architecture",
+      placementRule: "Transition cleanly to your second distinct reason and reinforce it with concrete real-world professions or evidence.",
+      items: [
+        {
+          phrase: "Furthermore, true success is far more meaningfully gauged by…",
+          functionDesc: "Smooth additive transition introducing the second core pillar.",
+          example: "Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society."
+        },
+        {
+          phrase: "Measuring their achievements purely through monetary earnings would grossly undervalue…",
+          functionDesc: "Evaluative conditional phrasing elevating grammatical range to Band 9.",
+          example: "Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate."
+        },
+        {
+          phrase: "Consider dedicated [group]: although they rarely…, their work…",
+          functionDesc: "High-impact academic illustration pattern for Body Paragraph 2.",
+          example: "Consider dedicated schoolteachers and biomedical researchers: although they rarely amass immense fortunes, their work uplifts entire communities."
+        }
+      ]
+    },
+    {
+      zone: "Zone 4: Conclusion — Synthesising Main Reasons",
+      badge: "Closing Synthesis",
+      placementRule: "Restate your opinion decisively and summarise both main reasons without introducing brand-new arguments.",
+      items: [
+        {
+          phrase: "In conclusion, I firmly disagree with the notion that…",
+          functionDesc: "Clear closing signpost reaffirming the exact thesis from the introduction.",
+          example: "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success."
+        },
+        {
+          phrase: "Although money ensures…, authentic accomplishment is ultimately defined by…",
+          functionDesc: "Balanced final synthesis uniting Body 1 and Body 2 in one polished complex sentence.",
+          example: "Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment and meaningful contributions to society."
+        }
+      ]
+    }
+  ],
 
   // 14 Particularly Useful Collocations
   powerExpressions: [
     {
-      expression: "Cultural identity and heritage",
-      meaning: "The distinct customs, historical traditions, and values that define a community.",
-      example: "Traditional clothing plays an indispensable role in safeguarding cultural identity and heritage."
+      expression: "Financial accumulation",
+      meaning: "The ongoing process of gathering money, savings, and monetary assets.",
+      example: "Genuine achievement cannot be reduced to mere financial accumulation."
     },
     {
-      expression: "Traditional craftsmanship",
-      meaning: "Skilled hand techniques passed down through generations to create textiles and garments.",
-      example: "The decline of ethnic clothing threatens the survival of centuries-old traditional craftsmanship."
+      expression: "Material affluence",
+      meaning: "Having an abundance of money, luxury goods, and comfortable possessions.",
+      example: "Material affluence provides comfort, yet it cannot buy genuine emotional peace."
     },
     {
-      expression: "Global fashion trends",
-      meaning: "Worldwide aesthetic styles promoted by international brands, media, and designers.",
-      example: "Young urban consumers are heavily swayed by fast-changing global fashion trends."
+      expression: "Personal fulfilment",
+      meaning: "A deep feeling of happiness and purpose derived from living meaningfully.",
+      example: "Many professionals prioritise personal fulfilment and work-life balance over executive bonuses."
     },
     {
-      expression: "Westernisation of lifestyles",
-      meaning: "The widespread adoption of Western consumer habits, clothing, and social norms.",
-      example: "The rapid Westernisation of lifestyles has transformed city dress codes across Asia and Africa."
+      expression: "Emotional contentment",
+      meaning: "A stable sense of inner peace and satisfaction with one's daily life.",
+      example: "Strong family ties foster emotional contentment far more reliably than luxury purchases."
     },
     {
-      expression: "Cultural homogenisation",
-      meaning: "The process whereby diverse local cultures become uniform and indistinguishable.",
-      example: "The universal popularity of denim and suits has contributed to visible cultural homogenisation."
+      expression: "Occupational burnout",
+      meaning: "Severe physical and mental exhaustion caused by prolonged workplace stress.",
+      example: "Pursuing lucrative salaries at any cost frequently triggers occupational burnout."
     },
     {
-      expression: "Changing consumer preferences",
-      meaning: "Shifts in what buyers choose to purchase due to lifestyle changes or marketing.",
-      example: "Changing consumer preferences have caused demand for custom-tailored garments to decline."
+      expression: "Quantifiable benchmark",
+      meaning: "A concrete numerical standard used to measure performance or rank outcomes.",
+      example: "Wealth appeals to observers primarily because it serves as an easily quantifiable benchmark."
     },
     {
-      expression: "Intergenerational traditions",
-      meaning: "Practices and rituals passed down from grandparents and parents to children.",
-      example: "Dressing in native garments for ceremonies reinforces valuable intergenerational traditions."
+      expression: "Meaningful contribution",
+      meaning: "Work or service that creates genuine, lasting improvements for other people.",
+      example: "Teachers and nurses make a meaningful contribution to society despite modest wages."
     },
     {
-      expression: "Regional textile industries",
-      meaning: "Local manufacturers, weavers, and craft cooperatives producing indigenous fabrics.",
-      example: "Governments must offer subsidies to protect struggling regional textile industries."
+      expression: "Enduring legacy",
+      meaning: "A positive influence or achievement that continues to matter long after one's lifetime.",
+      example: "Scientific breakthroughs and humanitarian service create an enduring legacy."
     },
     {
-      expression: "Preservation of cultural heritage",
-      meaning: "Active efforts to protect and sustain historical customs and tangible arts.",
-      example: "Wearing native attire on public holidays is vital for the preservation of cultural heritage."
+      expression: "Interpersonal connections",
+      meaning: "Supportive, trusting relationships with family members, friends, and peers.",
+      example: "Deep interpersonal connections are among the strongest predictors of lifelong happiness."
     },
     {
-      expression: "Fashion-conscious younger generations",
-      meaning: "Youth who pay keen attention to modern aesthetic trends and style prestige.",
-      example: "Fashion-conscious younger generations frequently look to social media for style cues."
+      expression: "Intrinsic satisfaction",
+      meaning: "Internal joy derived from doing meaningful work well, independent of external pay.",
+      example: "Artisans and scholars often derive immense intrinsic satisfaction from mastering their craft."
     },
     {
-      expression: "Growing influence of popular culture",
-      meaning: "The expanding impact of movies, music, and streaming on public tastes.",
-      example: "The growing influence of popular culture has made Western streetwear aspirational worldwide."
+      expression: "Personal autonomy",
+      meaning: "The freedom to direct one's own life choices without economic coercion.",
+      example: "A stable income is valuable insofar as it secures basic safety and personal autonomy."
     },
     {
-      expression: "Commercial dominance of global brands",
-      meaning: "The overwhelming market power of multinational retail clothing chains.",
-      example: "The commercial dominance of global brands has pushed local tailors to the margins."
+      expression: "Narrow materialism",
+      meaning: "A restricted worldview that values money and possessions above character or happiness.",
+      example: "Treating net worth as the supreme goal encourages narrow materialism among youth."
     },
     {
-      expression: "Erosion of traditional practices",
-      meaning: "The gradual loss and weakening of age-old social rituals and customs.",
-      example: "The abandonment of cultural dress accelerates the erosion of traditional practices."
+      expression: "Moral integrity",
+      meaning: "Adherence to honest, ethical principles regardless of financial temptation.",
+      example: "Public respect is ultimately earned through moral integrity rather than inherited wealth."
     },
     {
-      expression: "Cultural diversity and expression",
-      meaning: "The rich variety of human cultural identities and their visible manifestations.",
-      example: "Preserving national dress codes enriches global cultural diversity and expression."
+      expression: "Quality of life",
+      meaning: "The overall standard of health, comfort, relationships, and happiness a person enjoys.",
+      example: "Excessive working hours can expand a bank balance while eroding overall quality of life."
     }
   ],
 
@@ -1024,258 +968,230 @@ export const TASK2_DATA: Task2Data = {
     {
       id: "card-1",
       stepNum: 1,
-      badge: "Cause 01 • Globalisation & Media",
-      title: "Globalisation & Celebrity Influence",
+      badge: "Agree Angle 01 • Quantifiable Benchmark",
+      title: "Why Do People Link Wealth to Success?",
       question:
-        "Why has Western casual fashion like denim and T-shirts spread so rapidly among international youth?",
+        "Why do many individuals instinctively use money as the primary yardstick for measuring success?",
       thinkingLens:
-        "Examine how digital entertainment, music videos, and social media influencers portray Western clothing as cool, modern, and aspirational.",
+        "Consider how easily income can be counted and compared compared to abstract qualities like happiness, integrity, or personal growth.",
       selfCheck:
-        "Did you mention international media, celebrity influence, and aspirational associations with modernity?",
+        "Did you mention that wealth is an objective, quantifiable benchmark and often signals market demand or career competence?",
       idea:
-        "Greater international interaction and digital media exposure present Western clothing as stylish and modern, prompting youth to emulate global trends.",
+        "Money provides an objective, universally understood metric that visibly reflects economic value, career seniority, and material stability.",
       promptInsight:
-        "Global entertainment and influencers condition consumers to associate Western styles with modernity and prestige.",
+        "Unlike subjective feelings of happiness, financial earnings can be measured instantly and compared across professions.",
       collocations: [
-        "global fashion trends",
-        "Westernisation of lifestyles",
-        "popular culture"
+        "quantifiable benchmark",
+        "objective indicator",
+        "material affluence"
       ],
       example:
-        "Young people following international celebrities and fashion influencers on social media adopting similar streetwear."
+        "Annual income rankings and business revenue figures serving as quick public indicators of commercial achievement."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "Cause 02 • Workplace & Practicality",
-      title: "Corporate Decorum & Everyday Convenience",
+      badge: "Agree Angle 02 • Security & Autonomy",
+      title: "Financial Security & Freedom of Choice",
       question:
-        "How do modern corporate workplace norms and urban commuting drive the adoption of Western garments?",
+        "How does having substantial financial resources tangibly improve an individual's opportunities and autonomy?",
       thinkingLens:
-        "Analyze the requirements of multinational firms for standardized suits alongside the utilitarian comfort of ready-made apparel.",
+        "Think about the practical doors wealth opens—quality healthcare, higher education, crisis protection, and large-scale philanthropy.",
       selfCheck:
-        "Did you connect corporate dress codes with the practical ease of washing, wearing, and commuting in Western clothes?",
+        "Did you connect financial stability with personal autonomy, family security, and the capacity to fund charitable causes?",
       idea:
-        "Multinational corporate workplaces require formal Western suits for professional neutrality, while casual Western apparel offers unmatched convenience for busy commutes.",
+        "Adequate wealth liberates people from daily survival stress, affording superior healthcare, education, autonomy, and philanthropic capacity.",
       promptInsight:
-        "Suits provide universal corporate compatibility, while ready-made apparel is far more practical for fast-paced urban life.",
+        "Money is undeniably useful as a foundation for security and freedom, even if it is not the sole definition of success.",
       collocations: [
-        "workplace requirements",
-        "professional environments",
-        "practical convenience"
+        "financial security",
+        "personal autonomy",
+        "large-scale philanthropy"
       ],
       example:
-        "Employees in international banking offices wearing suits to project executive decorum and students wearing jeans for ease."
+        "Financially secure parents funding university tuition and philanthropists endowing hospitals or scholarships."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "Negative Reason 01 • Cultural Identity",
-      title: "Loss of Cultural Identity & Heritage",
+      badge: "Disagree Reason 01 • Personal Fulfilment",
+      title: "Happiness, Well-Being & Relationships",
       question:
-        "Why is the displacement of traditional clothing considered predominantly negative for cultural diversity?",
+        "Why can a very wealthy person still fail to be genuinely successful in life?",
       thinkingLens:
-        "Reflect on how clothing acts as a living, visual carrier of community history, religious customs, and regional identity.",
+        "Contrast bank balances with emotional contentment, physical health, work-life balance, and supportive family relationships.",
       selfCheck:
-        "Did you emphasize that traditional garments lose their everyday relevance and become reduced to mere ceremonial costumes?",
+        "Did you highlight chronic stress, occupational burnout, and the fact that genuine happiness and loyal relationships cannot be bought?",
       idea:
-        "Traditional clothing embodies a nation's history, customs, and community identity; abandoning it leads to cultural homogenisation and loss of heritage.",
+        "Financial affluence cannot buy emotional contentment, physical vitality, or loving relationships; pursuing wealth recklessly often produces burnout and isolation.",
       promptInsight:
-        "When traditional garments disappear from daily use, visible cultural distinctiveness fades into global uniformity.",
+        "A high income paired with chronic stress, poor health, and broken family ties represents a hollow form of achievement.",
       collocations: [
-        "cultural identity and heritage",
-        "cultural homogenisation",
-        "erosion of traditional practices"
+        "personal fulfilment",
+        "occupational burnout",
+        "emotional contentment"
       ],
       example:
-        "Traditional garments like sarees, kimonos, or dhotis becoming rare in daily life and treated solely as festival attire."
+        "High-earning corporate executives experiencing lower life satisfaction than modest earners who maintain healthy, balanced lives."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Negative Reason 02 • Artisanal Collapse",
-      title: "Decline of Artisans & Fast-Fashion Waste",
+      badge: "Disagree Reason 02 • Societal Contribution",
+      title: "Social Impact, Mastery & Enduring Legacy",
       question:
-        "What economic and societal damage occurs when domestic populations stop purchasing traditional textiles?",
+        "Which respected professions prove that true success cannot be judged solely by salary?",
       thinkingLens:
-        "Contrast the sustainable, generational skills of handloom weavers with the cheap, disposable consumerism of multinational fast fashion.",
+        "Reflect on teachers, scientists, healthcare workers, artists, and reformers whose contributions uplift society despite modest financial earnings.",
       selfCheck:
-        "Did you address the economic collapse of artisanal weavers alongside the rise of wasteful, trend-driven consumerism?",
+        "Did you demonstrate how societal impact, mastery of a craft, and moral legacy outlast monetary wealth?",
       idea:
-        "Plummeting demand for traditional garments financially devastates local weavers and tailors, while fast fashion promotes wasteful, transient consumption.",
+        "True success is more meaningfully measured by positive impact on society and mastery of a worthwhile vocation than by personal net worth.",
       promptInsight:
-        "Handloom textile industries collapse without consumer patronage, while transient fashion cycles fuel unsustainable shopping habits.",
+        "Measuring teachers, nurses, or biomedical researchers solely by their salaries would severely undervalue their transformative societal legacy.",
       collocations: [
-        "traditional craftsmanship",
-        "regional textile industries",
-        "transient fashion trends"
+        "meaningful contribution",
+        "enduring legacy",
+        "intrinsic satisfaction"
       ],
       example:
-        "Handloom workers struggling financially as youth purchase cheap synthetic clothes from international fast-fashion brands."
+        "Dedicated schoolteachers and biomedical researchers shaping future generations and curing diseases without amassing personal fortunes."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Cultural homogenisation",
+      word: "Personal fulfilment",
       pos: "noun phrase",
-      meaning: "The process whereby diverse local cultures become uniform and indistinguishable under global influence.",
-      naturalCollocation: "contribute to cultural homogenisation",
-      organicExample: "The universal proliferation of denim and corporate suits has accelerated global cultural homogenisation.",
-      mechanicalPitfall: "Avoid 'making all cultures the same'; use the recognized sociological term 'cultural homogenisation'.",
-      examinerInsight: "A high-register sociological concept that directly addresses the prompt's evaluation question."
+      meaning: "Deep emotional satisfaction achieved by living purposefully and developing one's true potential.",
+      naturalCollocation: "attain lasting personal fulfilment",
+      organicExample: "Authentic success depends far more on attaining lasting personal fulfilment than on accumulating luxury assets.",
+      mechanicalPitfall: "Avoid vague phrases like 'feeling good inside'; 'personal fulfilment' is the precise Band 9 expression.",
+      examinerInsight: "Anchor concept for Body Paragraph 1 when contrasting internal well-being against financial wealth."
     },
     {
-      word: "Cultural assimilation",
+      word: "Quantifiable benchmark",
       pos: "noun phrase",
-      meaning: "The absorption of individuals or groups into a dominant, prevailing cultural framework.",
-      naturalCollocation: "pressures of cultural assimilation",
-      organicExample: "Young urban professionals frequently experience cultural assimilation through multinational corporate dress codes.",
-      mechanicalPitfall: "Do not confuse assimilation (becoming absorbed) with accommodation (making room for both).",
-      examinerInsight: "Demonstrates advanced grasp of sociology and intercultural dynamics."
+      meaning: "A numerical, objectively verifiable standard used to judge performance or status.",
+      naturalCollocation: "serve as a quantifiable benchmark",
+      organicExample: "Money often serves as a convenient, quantifiable benchmark in competitive consumer societies.",
+      mechanicalPitfall: "Do not write 'easy number to count'; use 'quantifiable benchmark' or 'objective metric'.",
+      examinerInsight: "Signals sophisticated academic precision when conceding why people equate wealth with success."
     },
     {
-      word: "Intergenerational divide",
+      word: "Occupational burnout",
       pos: "noun phrase",
-      meaning: "A significant divergence in values, habits, or aesthetic preferences between older and younger generations.",
-      naturalCollocation: "widen the intergenerational divide",
-      organicExample: "The abandonment of heirloom garments by youth threatens to widen the intergenerational divide within families.",
-      mechanicalPitfall: "Avoid 'gap between old and young people'; 'intergenerational divide' is the academic standard.",
-      examinerInsight: "Captures the emotional and social rift created by shifting cultural habits."
+      meaning: "Chronic physical and emotional exhaustion triggered by relentless workplace pressure.",
+      naturalCollocation: "culminate in occupational burnout",
+      organicExample: "Prioritising lucrative earnings above personal boundaries frequently culminates in severe occupational burnout.",
+      mechanicalPitfall: "Avoid informal phrases like 'getting super tired from work'; 'occupational burnout' elevates lexical register.",
+      examinerInsight: "Creates strong cause-and-effect depth in arguments about the hidden cost of chasing money."
     },
     {
-      word: "Cultural continuity",
+      word: "Enduring legacy",
       pos: "noun phrase",
-      meaning: "The preservation and uninterrupted transmission of cultural traditions and identity across generations.",
-      naturalCollocation: "maintain vital cultural continuity",
-      organicExample: "Regularly wearing traditional attire during community gatherings maintains vital cultural continuity.",
-      mechanicalPitfall: "Do not write 'keeping culture going'; 'cultural continuity' is the precise academic collocate.",
-      examinerInsight: "High-value lexical asset for Task 2 essays discussing tradition versus modernity."
+      meaning: "A lasting positive impact on society or future generations that outlives material possessions.",
+      naturalCollocation: "leave an enduring legacy",
+      organicExample: "Educators and medical pioneers leave an enduring legacy that financial metrics fail to capture.",
+      mechanicalPitfall: "Avoid 'being remembered for a long time'; 'leave an enduring legacy' is concise and idiomatic.",
+      examinerInsight: "Ideal high-band phrase for Body Paragraph 2 and the final concluding synthesis."
     }
   ],
 
   consequences: [
     {
       type: "positive",
-      title: "Factor 01: Globalisation & Media Prestige",
+      title: "Agree Point 01: Objective & Quantifiable Metric",
       category: "standard",
-      desc: "International media, streaming services, and social platforms portray Western fashion as modern, aspirational, and cosmopolitan.",
-      example: "Young consumers following international influencers and musicians adopting similar casual outfits.",
-      level: "Adoption Driver",
-      simpleTakeaway: "Global media and celebrity culture make Western clothing look stylish, modern, and desirable.",
-      collocation: "global fashion trends"
+      desc: "Income and net worth provide a clear, universally understood standard for comparing achievements across professions.",
+      example: "Business revenues and executive salaries offering transparent, countable indicators of commercial success.",
+      level: "Agree Argument",
+      simpleTakeaway: "Money is easy to count and compare, unlike subjective feelings such as happiness.",
+      collocation: "quantifiable benchmark"
     },
     {
       type: "positive",
-      title: "Factor 02: Utilitarian Comfort & Practicality",
+      title: "Agree Point 02: Financial Security & Autonomy",
       category: "standard",
-      desc: "Jeans, T-shirts, and sneakers require minimal maintenance and allow effortless mobility in daily urban routines.",
-      example: "Students preferring denim and cotton shirts for university transit and social activities.",
-      level: "Adoption Driver",
-      simpleTakeaway: "Western casual wear is comfortable, easy to wash, and practical for busy daily routines.",
-      collocation: "practical convenience"
+      desc: "Substantial earnings unlock access to superior healthcare, education, safe housing, and personal freedom.",
+      example: "Financially independent families safeguarding their children's future against economic shocks.",
+      level: "Agree Argument",
+      simpleTakeaway: "Wealth buys stability, opportunity, and freedom of choice.",
+      collocation: "personal autonomy"
     },
     {
-      type: "positive",
-      title: "Factor 03: Corporate Workplace Protocols",
+      type: "negative",
+      title: "Disagree Point 01: Personal Fulfilment & Well-Being",
       category: "standard",
-      desc: "Multinational companies establish business suits and tailored shirts as standard neutral attire for professional decorum.",
-      example: "Corporate employees in global banking and commercial law wearing formal suits to maintain professional standards.",
-      level: "Adoption Driver",
-      simpleTakeaway: "International business standards require formal Western suits for workplace credibility.",
-      collocation: "workplace requirements"
+      desc: "Affluence cannot purchase mental health, peace of mind, or protection from occupational burnout and isolation.",
+      example: "Overworked corporate executives reporting lower life satisfaction than balanced modest earners.",
+      level: "Disagree Argument (Model Stance)",
+      simpleTakeaway: "Money does not guarantee happiness, health, or genuine contentment.",
+      collocation: "emotional contentment"
     },
     {
-      type: "positive",
-      title: "Factor 04: Mass Availability & Affordability",
+      type: "negative",
+      title: "Disagree Point 02: Meaningful Societal Contribution",
       category: "standard",
-      desc: "Fast-fashion retailers mass-produce ready-made garments at prices accessible to all socioeconomic brackets.",
-      example: "Affordable ready-made jeans and shirts readily available in retail malls and e-commerce apps.",
-      level: "Adoption Driver",
-      simpleTakeaway: "Factory-made clothes are cheap, readily available, and easy to replace.",
-      collocation: "mass-produced clothing"
-    },
-    {
-      type: "positive",
-      title: "Factor 05: Evolving Lifestyles & Individuality",
-      category: "standard",
-      desc: "Urbanisation empowers younger generations to express individual taste rather than adhering to community traditions.",
-      example: "Young professionals curating eclectic wardrobes to reflect their personal personality.",
-      level: "Adoption Driver",
-      simpleTakeaway: "Urban life encourages personal expression and freedom of choice in style.",
-      collocation: "changing consumer preferences"
+      desc: "Teachers, researchers, and healthcare workers transform lives and leave lasting legacies despite modest incomes.",
+      example: "Biomedical researchers curing diseases and educators inspiring generations without amassing fortunes.",
+      level: "Disagree Argument (Model Stance)",
+      simpleTakeaway: "True success is defined by positive social impact rather than bank balances.",
+      collocation: "enduring legacy"
     }
   ],
 
   evaluationArguments: [
     {
-      title: "Negative Reason 01: Erosion of Cultural Identity",
-      category: "standard",
-      reason:
-        "Traditional clothing represents a community's historical roots, customs, and unique heritage; discarding it erodes distinct cultural identity.",
-      development:
-        "When traditional clothing is replaced by ubiquitous Western wear, societies lose their visible distinctiveness, resulting in cultural homogenisation.",
-      example:
-        "Traditional garments such as sarees, dhotis, and kimonos disappearing from daily life.",
       type: "argument",
-      level: "Core Opinion Pillar",
-      simpleTakeaway: "When people stop wearing cultural clothes, tangible markers of heritage and identity disappear.",
-      collocation: "cultural identity and heritage"
+      title: "Emotional Well-Being Outweighs Material Wealth",
+      reason: "Money covers basic necessities, yet excess wealth yields diminishing returns in life satisfaction.",
+      development:
+        "Individuals who sacrifice mental health, physical vitality, and family relationships in pursuit of high salaries frequently suffer chronic stress and burnout.",
+      example:
+        "High-earning executives experiencing isolation compared with modest earners enjoying strong community ties.",
+      level: "Body 1 Model Pillar",
+      simpleTakeaway: "A prosperous bank balance cannot compensate for an unfulfilled or unhealthy life.",
+      collocation: "occupational burnout"
     },
     {
-      title: "Negative Reason 02: Economic Collapse of Local Artisans",
-      category: "standard",
-      reason:
-        "Shrinking demand for handwoven garments pushes traditional weavers, tailors, and textile cooperatives into severe financial crisis.",
-      development:
-        "Handloom craftsmanship cannot survive without steady domestic buyers; its decline forces artisans to abandon ancestral trades.",
-      example:
-        "Handloom workers facing poverty as fast fashion replaces artisanal fabrics.",
       type: "argument",
-      level: "Core Opinion Pillar",
-      simpleTakeaway: "Cheap factory clothes ruin traditional weavers and artisans who depend on handmade textiles.",
-      collocation: "traditional craftsmanship"
+      title: "Societal Impact Defines Lasting Achievement",
+      reason: "Human progress relies heavily on vocations whose social value far exceeds their financial remuneration.",
+      development:
+        "Judging educators, nurses, scientists, and artists strictly by salary fails to recognise the enduring cultural, intellectual, and humanitarian progress they generate.",
+      example:
+        "Public schoolteachers and biomedical scientists uplifting communities while earning modest salaries.",
+      level: "Body 2 Model Pillar",
+      simpleTakeaway: "Contribution to others represents a deeper, longer-lasting form of success than wealth.",
+      collocation: "meaningful contribution"
     },
     {
-      title: "Negative Reason 03: Weakening of Ceremonial Significance",
-      category: "standard",
-      reason:
-        "Relegating traditional garments strictly to weddings reduces sacred heritage clothing to occasional decorative costumes.",
+      type: "counterpoint",
+      title: "Financial Stability Remains an Important Foundation",
+      reason: "Money provides material security, healthcare access, and personal autonomy.",
       development:
-        "Youth lose touch with the symbolism and respect tied to traditional attire, treating ancestral dress as theatrical props.",
+        "Although financial stability is valuable for meeting essential needs and enabling philanthropy, it functions as a supportive tool rather than the ultimate measure of human worth.",
       example:
-        "Ethnic garments worn only on holidays being viewed by youth as uncomfortable ceremonial costumes.",
-      type: "argument",
-      level: "Core Opinion Pillar",
-      simpleTakeaway: "Treating cultural dress only as a party costume weakens genuine traditions and respect.",
-      collocation: "intergenerational traditions"
-    },
-    {
-      title: "Negative Reason 04: Unsustainable Fast-Fashion Consumerism",
-      category: "standard",
-      reason:
-        "Constant exposure to Western micro-trends encourages hyper-consumerism and disposable clothing habits.",
-      development:
-        "Traditional garments are built for lifetime wear and repair, whereas fast-fashion promotes constant buying and rapid disposal.",
-      example:
-        "Young consumers discarding wearable clothes to chase influencer-promoted trends.",
-      type: "argument",
-      level: "Core Opinion Pillar",
-      simpleTakeaway: "Chasing Western fashion trends creates wasteful consumerism and disposable habits.",
-      collocation: "transient fashion trends"
+        "Modest financial security allowing a person to pursue purposeful community work without poverty stress.",
+      level: "Balanced Nuance",
+      simpleTakeaway: "Wealth is a useful means to security, not the final definition of success.",
+      collocation: "financial security"
     }
   ],
 
   facultyAngles: [
     {
-      title: "Cultural Modernisation vs Cultural Abandonment (Core Argument)",
+      type: "negative",
+      title: "Means vs End Distinction",
       development:
-        "Cultural modernisation does not necessarily require cultural abandonment. A society can adopt contemporary lifestyles and practical clothing while preserving its traditional clothing and craftsmanship."
+        "Money is an instrumental resource—a means to secure shelter, education, and autonomy—rather than an intrinsic end in itself. Confusing the tool with the ultimate goal distorts how people measure a well-lived life."
     },
     {
-      title: "Cultural Adaptation vs Cultural Replacement",
+      type: "negative",
+      title: "Inherited Privilege vs Genuine Merit",
       development:
-        "Borrowing elements of Western fashion can enrich personal style, but completely abandoning local attire weakens cultural continuity. The concern arises when Western fashion replaces traditional clothing rather than coexisting with it."
+        "Equating financial holdings with success ignores inherited fortunes and systemic advantages, unfairly rewarding wealth acquired without personal effort while overlooking disciplined, ethical service."
     }
   ],
 
@@ -1285,42 +1201,42 @@ export const TASK2_DATA: Task2Data = {
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
 
   smartboardBrainstormMap: {
-    title: "Western Clothing vs Traditional Clothing: Causes → Repercussions",
+    title: "Measuring Success by Money: Agree Side vs Disagree Side",
     problems: [
-      "Globalisation & media",
-      "Workplace suit standards",
-      "Utilitarian convenience",
-      "Fast-fashion affordability",
-      "Urban individualism"
+      "Objective & quantifiable metric",
+      "Financial security & autonomy",
+      "Reward for scarce skills",
+      "Social prestige & influence",
+      "Capacity for philanthropy"
     ],
     solutions: [
-      "Loss of cultural identity",
-      "Artisan industry collapse",
-      "Cultural homogenisation",
-      "Intergenerational divide",
-      "Fast-fashion consumerism"
+      "Personal fulfilment & well-being",
+      "Meaningful societal contribution",
+      "Strong family & social bonds",
+      "Artistic & intellectual mastery",
+      "Moral integrity & enduring legacy"
     ],
     centralMessage:
-      "Modern fashion should complement rather than replace traditional garments and artisanal craftsmanship."
+      "Money is a valuable means to basic security, but true success is measured by personal fulfilment, healthy relationships, and meaningful contributions to society."
   },
 
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Why do so many international companies mandate Western business suits rather than traditional attire?",
-      "How does the widespread use of denim and t-shirts affect local handloom weavers and artisans?",
-      "In your country, are traditional garments worn in everyday life, or only during special ceremonies?",
-      "Can a country modernize its economy and infrastructure without abandoning its traditional dress?"
+      "Can a person who earns a modest salary as a teacher or nurse still be considered highly successful? Why?",
+      "Why do many societies treat wealth as the quickest way to judge someone's accomplishments?",
+      "If someone inherits a vast fortune without working for it, does their money make them successful?",
+      "What non-financial milestones matter most to you when defining a successful life?"
     ],
     discussionQuestion:
-      "If Western clothing is more practical and affordable for daily life, why is its dominance considered predominantly negative?",
+      "If money provides comfort, security, and freedom of choice, why is it still an incomplete measure of true success?",
     discussionContext:
-      "This question prompts students to balance practical utilitarian benefits against the deeper losses of cultural identity, heritage, and local artisanal livelihoods."
+      "This question helps students distinguish between money as a practical means for security versus deeper measures of success such as emotional fulfilment, integrity, and positive societal impact."
   },
 
   teachingRecommendation: {
-    bestProblems: "Globalisation + Workplace norms + Utilitarian convenience",
-    bestSolutions: "Erosion of cultural identity + Collapse of artisanal handloom industries",
+    bestProblems: "Quantifiable benchmark + Financial security & autonomy",
+    bestSolutions: "Personal fulfilment & well-being (Body 1) + Meaningful societal contribution & legacy (Body 2)",
     recyclingVsReducingDistinction:
-      "Cultural modernisation does not require cultural abandonment. Adopting Western clothing is not harmful in itself; the crisis emerges when it completely displaces native dress rather than coexisting with it."
+      "Distinguish money as a means versus an end: financial stability supports a good life, yet true success is defined by emotional contentment, ethical character, and lasting impact on others."
   }
 };

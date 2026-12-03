@@ -4,27 +4,27 @@ import { CheckCircle2, Award, Copy, Check } from "lucide-react";
 const CONCLUSION_VARIATIONS = [
   {
     id: "standard",
-    title: "Style 1: Official Curriculum Model (3 Sentences • 52 Words)",
+    title: "Style 1: Official Curriculum Model (2 Sentences • 44 Words)",
     badge: "Band 9 • Exact Curriculum Model",
-    summary: "Sums up drivers of Western clothing (globalisation, media, practicality) + reaffirms predominantly negative opinion (cultural erosion, artisan decline) + provides forward-looking takeaway.",
-    text: "In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.",
-    breakdown: "Sentence 1 — Restate Causes: Globalisation, media influence & practical considerations | Sentence 2 — Reiterate Negative Opinion: Erosion of cultural identity & traditional craftsmanship | Sentence 3 — Concluding Takeaway: Modern fashion should complement rather than replace cultural attire."
+    summary: "Reaffirms strong disagreement with measuring success mainly by money and sums up both main reasons (personal fulfilment & societal contribution).",
+    text: "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.",
+    breakdown: "Sentence 1 — Reaffirm Direct Opinion | Sentence 2 — Sum-up Main Reasons (Personal Fulfilment, Healthy Relationships & Societal Contribution)."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Sociological Synthesis & Heritage Preservation",
+    title: "Style 2: Academic Philosophical Synthesis",
     badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated academic syntax contrasting utilitarian convenience with irreversible cultural homogenisation and artisanal economic collapse.",
-    text: "To conclude, while the global shift towards Western apparel affords undeniable utilitarian convenience and workplace standardisation, its unchecked dominance poses an existential threat to tangible cultural heritage. Because the wholesale abandonment of indigenous attire precipitates profound cultural homogenisation and undermines regional textile artisans, I maintain that this transition is predominantly detrimental. Future fashion norms must therefore champion the coexistence of modern practicality with ancestral craftsmanship.",
-    breakdown: "Sentence 1: Sociological contrast between convenience and heritage risk | Sentence 2: Unambiguous reaffirmation of the negative thesis citing homogenisation and artisan ruin | Sentence 3: Principled recommendation for coexistence over replacement."
+    summary: "Elevated academic register distinguishing money as a practical means from emotional contentment and enduring civic legacy as true ends.",
+    text: "To conclude, reducing human achievement to financial accumulation represents a narrow and flawed perspective. While monetary affluence provides practical autonomy, genuine success is far more accurately captured by emotional contentment, physical vitality, and an enduring positive legacy that enriches the lives of others.",
+    breakdown: "Sentence 1 — Critique of narrow materialism | Sentence 2 — Balanced synthesis uniting emotional contentment and enduring social legacy."
   },
   {
     id: "rapid-exam",
-    title: "Style 3: Rapid 2-Sentence Exam Model (Under 45 Words)",
+    title: "Style 3: Rapid 2-Sentence Exam Model (Under 40 Words)",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "High-speed concise model balancing adoption causes against cultural and artisanal losses under strict test-day time constraints.",
-    text: "In conclusion, although Western fashion has become widespread due to global media and practical convenience, I regard this development as predominantly negative. The displacement of traditional clothing erodes invaluable cultural identity and severely damages the livelihoods of local textile artisans.",
-    breakdown: "Sentence 1: Rapid 2-part summary of causes + explicit negative stance | Sentence 2: Crisp justification summarizing cultural identity loss and artisanal damage."
+    summary: "Concise, high-scoring conclusion ideal when only 3 minutes remain in the official exam.",
+    text: "In conclusion, I strongly disagree that money is the main indicator of success. True accomplishment depends far more on personal happiness, strong relationships, and meaningful contributions to society than on the size of a person's bank balance.",
+    breakdown: "Sentence 1 — Crisp restatement of disagreement | Sentence 2 — Direct recap of Body 1 and Body 2 main reasons."
   }
 ];
 
@@ -45,9 +45,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up Main Points + Reaffirm Negative Opinion</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up All the Main Reasons</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Restate causes of Western clothing adoption + Reaffirm why replacing cultural garments is predominantly negative + Provide balanced concluding recommendation</strong>.
+          Mandatory Conclusion Format: <strong>Sum-up all the main reasons</strong> while reaffirming your clear opinion without introducing new arguments.
         </p>
       </div>
 
@@ -184,24 +184,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Re-Synthesize Both Prompt Questions",
-                  desc: "Explicitly touch upon why Western clothing is preferred (convenience, media) before reaffirming your stance on its negative fallout.",
-                  status: "checked"
+                  title: "1. Reaffirm Your Opinion Clearly",
+                  desc: "Ensure your closing stance matches your Introduction 100%—never contradict or soften a strong disagreement at the end."
                 },
                 {
-                  title: "2. Reiterate Your Position Without Hedging",
-                  desc: "Leave zero ambiguity: reaffirm that the transition is predominantly negative due to cultural erosion and artisanal ruin.",
-                  status: "checked"
+                  title: "2. Sum-Up Both Body Paragraph Reasons",
+                  desc: "Synthesise your Body 1 reason (personal fulfilment and healthy relationships) and Body 2 reason (meaningful societal contributions) in fresh wording."
                 },
                 {
                   title: "3. Never Introduce Brand New Arguments",
-                  desc: "Do not bring in new unrelated points (like environmental chemical dyes); synthesize only what was argued in Body Paragraphs 1, 2, and 3.",
-                  status: "checked"
+                  desc: "Do not introduce new topics (such as government taxation or inflation); summarise strictly what you argued in Body 1 and Body 2."
                 },
                 {
-                  title: "4. Offer a High-Level Final Perspective",
-                  desc: "Conclude with the central thesis: modern fashion should coexist with and complement cultural attire, rather than completely replace it.",
-                  status: "checked"
+                  title: "4. Paraphrase Rather Than Copy-Paste",
+                  desc: "Use varied academic phrasing ('authentic accomplishment', 'financial accumulation', 'primary benchmark') to demonstrate strong Lexical Resource."
                 }
               ].map((item, idx) => (
                 <div

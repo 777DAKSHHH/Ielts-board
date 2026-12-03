@@ -1,18 +1,20 @@
 import React, { useState } from "react";
-import { AlertOctagon, CircleCheck, Copy, Check, Lightbulb, Sparkles, ArrowRight, ShieldAlert, Shirt, Globe } from "lucide-react";
+import { Copy, Check, ArrowRight, DollarSign, Scale, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
 import { ADVANTAGES_IDEA_BANK, FACULTY_DEEPER_PROBLEMS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import { SpotlightDeck } from "../common/SpotlightDeck";
 
 export const Step6ConsequencesT2: React.FC = () => {
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [activeFilter, setActiveFilter] = useState<string>("all");
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
+  const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
-  const causes = ADVANTAGES_IDEA_BANK;
+  const agreeIdeas = ADVANTAGES_IDEA_BANK;
   const chainA = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-a") || CAUSE_AND_EFFECT_CHAINS[0];
 
-  const filteredCauses = activeFilter === "all"
-    ? causes
-    : causes.filter((c) => c.id === activeFilter);
+  const filteredIdeas = activeFilter === "all"
+    ? agreeIdeas
+    : agreeIdeas.filter((c) => c.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -28,17 +30,17 @@ export const Step6ConsequencesT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#eff6ff", color: "#1e40af" }}
         >
-          Step 06 / 09 • Why is Western Clothing Becoming Popular? (Body Para 1)
+          Step 06 / 09 • Agree Side: Money as a Measure of Success
         </span>
         <h2 className="stage-title">
-          Why is this happening? (Body Paragraph 1: Causes) — Idea Banks
+          Agree Side Idea Bank — Why Some Measure Success by Money
         </h2>
         <p className="stage-subtitle">
-          Explore 6 core student causes and 6 positive practical perspectives covering globalisation, everyday comfort, corporate workplace requirements, social media prestige, mass affordability, and evolving urban lifestyles.
+          Explore 5 core student arguments and 6 deeper faculty perspectives for students choosing the Agree stance (or building strong concessions before refuting).
         </p>
       </div>
 
-      {/* Cause-and-Effect Chain A Banner */}
+      {/* Logical Chain A Banner */}
       <div
         style={{
           background: "linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%)",
@@ -53,13 +55,13 @@ export const Step6ConsequencesT2: React.FC = () => {
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "6px" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-            <Globe size={16} color="#2563eb" />
+            <Scale size={16} color="#2563eb" />
             <strong style={{ fontSize: "0.88rem", color: "#1e40af" }}>
-              Strong Causal Chain A: {chainA.title}
+              Logical Reasoning Chain A: {chainA.title}
             </strong>
           </div>
           <span style={{ fontSize: "0.72rem", background: "#dbeafe", color: "#1e40af", fontWeight: 800, padding: "2px 8px", borderRadius: "5px" }}>
-            Causal Reasoning Architecture
+            Causal Development Architecture
           </span>
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: "8px", overflowX: "auto", paddingBottom: "4px" }}>
@@ -117,7 +119,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank (6 Causes for Western Attire)
+          Student Idea Bank (5 Agree Points)
         </button>
         <button
           type="button"
@@ -136,7 +138,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Positive Aspects Bank (6 Practical Benefits)
+          Faculty Deeper Angles (6 Analytical Perspectives)
         </button>
       </div>
 
@@ -160,7 +162,7 @@ export const Step6ConsequencesT2: React.FC = () => {
           >
             <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
               <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#475569", display: "flex", alignItems: "center", gap: "4px" }}>
-                <Shirt size={14} color="#2563eb" /> Quick Jump:
+                <DollarSign size={14} color="#2563eb" /> Quick Jump:
               </span>
               <button
                 type="button"
@@ -177,9 +179,9 @@ export const Step6ConsequencesT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All 6 Causes
+                All 5 Agree Points
               </button>
-              {causes.map((c, idx) => (
+              {agreeIdeas.map((c, idx) => (
                 <button
                   key={c.id}
                   type="button"
@@ -196,15 +198,124 @@ export const Step6ConsequencesT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Cause {idx + 1}
+                  Point {idx + 1}
                 </button>
               ))}
             </div>
+
+            {/* Inversa Spotlight Deck View Switcher */}
+            <div style={{ display: "inline-flex", gap: "4px", background: "#f1f5f9", padding: "3px", borderRadius: "9px", border: "1px solid #e2e8f0" }}>
+              <button
+                type="button"
+                onClick={() => setViewMode("grid")}
+                style={{
+                  padding: "5px 10px",
+                  borderRadius: "6px",
+                  border: "none",
+                  background: viewMode === "grid" ? "#ffffff" : "transparent",
+                  color: viewMode === "grid" ? "#0f172a" : "#64748b",
+                  fontSize: "0.75rem",
+                  fontWeight: 750,
+                  cursor: "pointer",
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "4px"
+                }}
+              >
+                <LayoutGrid size={13} /> Grid
+              </button>
+              <button
+                type="button"
+                onClick={() => setViewMode("spotlight")}
+                style={{
+                  padding: "5px 10px",
+                  borderRadius: "6px",
+                  border: "none",
+                  background: viewMode === "spotlight" ? "#2563eb" : "transparent",
+                  color: viewMode === "spotlight" ? "#ffffff" : "#64748b",
+                  fontSize: "0.75rem",
+                  fontWeight: 750,
+                  cursor: "pointer",
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "4px"
+                }}
+              >
+                <GalleryHorizontalEnd size={13} /> Spotlight Deck
+              </button>
+            </div>
           </div>
 
-          {/* Cards Grid */}
+          {/* Spotlight Deck OR Cards Grid */}
+          {viewMode === "spotlight" ? (
+            <SpotlightDeck
+              items={filteredIdeas}
+              accentColor="#2563eb"
+              deckLabel="Agree Side — 1-Card Smartboard Spotlight"
+              renderCard={(c) => (
+                <div
+                  style={{
+                    background: "#ffffff",
+                    border: "2px solid #93c5fd",
+                    borderRadius: "22px",
+                    padding: "28px 32px",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "16px",
+                    boxShadow: "0 10px 28px rgba(15, 23, 42, 0.06)"
+                  }}
+                >
+                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "8px" }}>
+                    <span style={{ fontSize: "0.84rem", fontWeight: 850, background: "#eff6ff", color: "#1e40af", padding: "5px 12px", borderRadius: "8px", border: "1px solid #bfdbfe" }}>
+                      {c.badge}
+                    </span>
+                    <button
+                      onClick={() => handleCopy(c.id, `${c.mainIdea} ${c.supportingReason} Example: ${c.example}`)}
+                      style={{
+                        background: copiedId === c.id ? "#dcfce7" : "#f8fafc",
+                        border: "1.5px solid #cbd5e1",
+                        borderRadius: "9px",
+                        padding: "6px 14px",
+                        fontSize: "0.82rem",
+                        fontWeight: 750,
+                        color: copiedId === c.id ? "#166534" : "#334155",
+                        cursor: "pointer",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "6px"
+                      }}
+                    >
+                      {copiedId === c.id ? <Check size={14} /> : <Copy size={14} />}
+                      <span>{copiedId === c.id ? "Copied" : "Copy Idea"}</span>
+                    </button>
+                  </div>
+                  <h3 style={{ fontSize: "1.65rem", fontWeight: 900, color: "#0f172a", margin: 0, lineHeight: 1.25 }}>
+                    {c.title}
+                  </h3>
+                  <p style={{ fontSize: "1.14rem", color: "#1e293b", margin: 0, lineHeight: 1.55, fontWeight: 600 }}>
+                    <strong>Main Reason: </strong>{c.mainIdea}
+                  </p>
+                  <div style={{ background: "#f8fafc", borderLeft: "4px solid #2563eb", borderRadius: "0 12px 12px 0", padding: "14px 18px", fontSize: "1.02rem", color: "#334155", lineHeight: 1.55 }}>
+                    <strong style={{ color: "#0f172a" }}>Supporting Reasons: </strong>{c.supportingReason}
+                  </div>
+                  <div style={{ background: "#eff6ff", border: "1.5px dashed #93c5fd", borderRadius: "12px", padding: "14px 18px", fontSize: "1.02rem", color: "#1e40af", fontWeight: 600 }}>
+                    <strong>Real-World Example: </strong>{c.example}
+                  </div>
+                  {c.collocations && (
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+                      {c.collocations.map((col) => (
+                        <span key={col} style={{ fontSize: "0.82rem", background: "#f1f5f9", padding: "4px 11px", borderRadius: "999px", color: "#334155", fontWeight: 750 }}>
+                          • {col}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            />
+          ) : (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "16px" }}>
-            {filteredCauses.map((c, idx) => (
+            {filteredIdeas.map((c) => (
               <div
                 key={c.id}
                 style={{
@@ -258,15 +369,16 @@ export const Step6ConsequencesT2: React.FC = () => {
                 </h4>
 
                 <p style={{ fontSize: "0.88rem", color: "#334155", margin: 0, lineHeight: 1.55 }}>
+                  <strong>Main Reason: </strong>
                   {c.mainIdea}
                 </p>
 
                 <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: "10px", padding: "10px 12px", fontSize: "0.82rem", color: "#475569", lineHeight: 1.5 }}>
-                  <strong style={{ color: "#0f172a" }}>Why it leads to Western styles: </strong>
+                  <strong style={{ color: "#0f172a" }}>Supporting Reasons: </strong>
                   {c.supportingReason}
                 </div>
 
-                <div style={{ background: "#eff6ff", border: "1px dashed #93c5fd", borderRadius: "10px", padding: "8px 12px", fontSize: "0.80rem", color: "#1e3a8a", marginTop: "auto" }}>
+                <div style={{ background: "#eff6ff", border: "1px dashed #93c5fd", borderRadius: "10px", padding: "8px 12px", fontSize: "0.80rem", color: "#1e40af", marginTop: "auto" }}>
                   <strong>Real-World Example: </strong>
                   {c.example}
                 </div>
@@ -283,10 +395,11 @@ export const Step6ConsequencesT2: React.FC = () => {
               </div>
             ))}
           </div>
+          )}
         </>
       )}
 
-      {/* TAB 2: FACULTY DEEPER / POSITIVE ASPECTS */}
+      {/* TAB 2: FACULTY DEEPER ANALYTICAL ANGLES */}
       {activeTab === "faculty" && (
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "16px" }}>
           {FACULTY_DEEPER_PROBLEMS.map((fp, idx) => (
@@ -294,7 +407,7 @@ export const Step6ConsequencesT2: React.FC = () => {
               key={fp.name}
               style={{
                 background: "#ffffff",
-                border: "1.5px solid #fed7aa",
+                border: "1.5px solid #bfdbfe",
                 borderRadius: "16px",
                 padding: "18px 20px",
                 display: "flex",
@@ -304,31 +417,31 @@ export const Step6ConsequencesT2: React.FC = () => {
               }}
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
-                  Benefit 0{idx + 1} • Positive Perspective
+                <span style={{ fontSize: "0.72rem", background: "#eff6ff", color: "#1e40af", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
+                  Faculty Angle 0{idx + 1} • Agree Perspective
                 </span>
                 <button
-                  onClick={() => handleCopy(`benefit-${idx}`, `${fp.name}: ${fp.development}`)}
+                  onClick={() => handleCopy(`agree-faculty-${idx}`, `${fp.name}: ${fp.development}`)}
                   style={{
-                    background: copiedId === `benefit-${idx}` ? "#dcfce7" : "#f8fafc",
+                    background: copiedId === `agree-faculty-${idx}` ? "#dcfce7" : "#f8fafc",
                     border: "1px solid #cbd5e1",
                     borderRadius: "6px",
                     padding: "3px 8px",
                     fontSize: "0.72rem",
                     fontWeight: 700,
-                    color: copiedId === `benefit-${idx}` ? "#166534" : "#475569",
+                    color: copiedId === `agree-faculty-${idx}` ? "#166534" : "#475569",
                     cursor: "pointer",
                     display: "flex",
                     alignItems: "center",
                     gap: "4px"
                   }}
                 >
-                  {copiedId === `benefit-${idx}` ? <Check size={12} /> : <Copy size={12} />}
-                  <span>{copiedId === `benefit-${idx}` ? "Copied" : "Copy"}</span>
+                  {copiedId === `agree-faculty-${idx}` ? <Check size={12} /> : <Copy size={12} />}
+                  <span>{copiedId === `agree-faculty-${idx}` ? "Copied" : "Copy"}</span>
                 </button>
               </div>
 
-              <h4 style={{ fontSize: "1.02rem", fontWeight: 800, color: "#9a3412", margin: 0 }}>
+              <h4 style={{ fontSize: "1.02rem", fontWeight: 800, color: "#1e3a8a", margin: 0 }}>
                 {fp.name}
               </h4>
 

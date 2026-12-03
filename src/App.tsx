@@ -13,6 +13,8 @@ import { GatekeeperModal } from "./components/layout/GatekeeperModal";
 import { IslandHeader } from "./components/layout/IslandHeader";
 import { TouchDock } from "./components/layout/TouchDock";
 import { QuickJumpMenu } from "./components/layout/QuickJumpMenu";
+import { TeacherEdgeRail } from "./components/layout/TeacherEdgeRail";
+import { ClassroomCurtain } from "./components/layout/ClassroomCurtain";
 import { TopographicBackground } from "./components/common/TopographicBackground";
 
 // Modals
@@ -58,8 +60,10 @@ export function App() {
   const [direction, setDirection] = useState<number>(1);
   const [originModuleForNuance, setOriginModuleForNuance] = useState<"task1" | "task2">("task1");
 
-  // Aux Modals
+  // Aux Modals & Smartboard Focus / Curtain Modes
   const [isQuickJumpOpen, setIsQuickJumpOpen] = useState<boolean>(false);
+  const [isPresenterFocus, setIsPresenterFocus] = useState<boolean>(false);
+  const [isCurtainOpen, setIsCurtainOpen] = useState<boolean>(false);
   const [isQuizOpen, setIsQuizOpen] = useState<boolean>(false);
   const [isReportOpen, setIsReportOpen] = useState<boolean>(false);
 
@@ -239,24 +243,56 @@ export function App() {
       {/* ReactDrops-Inspired Ambient Topographic Terrain */}
       <TopographicBackground opacity={0.65} />
 
-      {/* Master Teaching Header */}
+      {/* Master Teaching Header (Morphing Top Bar + Flowty Ambient Timer + Focus Mode) */}
       <IslandHeader
         currentModule={currentModule}
         onSelectModule={handleSelectModule}
         currentStep={currentStep}
         totalSteps={totalSteps}
         stepTitle={currentStepTitle}
-        onOpenQuickJump={() => setIsQuickJumpOpen(true)}
+        isQuickJumpOpen={isQuickJumpOpen}
+        onToggleQuickJump={() => setIsQuickJumpOpen((prev) => !prev)}
         onLock={lock}
         formattedTime={timer.formatTime()}
+        timerProgressPercent={timer.progressPercent}
         isTimerRunning={timer.isRunning}
+        isTimerFinished={timer.isFinished}
         onTimerToggle={timer.toggle}
+        onTimerReset={() => timer.reset(180)}
+        onStartPreset={timer.startPreset}
         boardScale={boardScale}
         originModuleForNuance={originModuleForNuance}
+        isPresenterFocus={isPresenterFocus}
+        onTogglePresenterFocus={() => setIsPresenterFocus((prev) => !prev)}
+        onOpenCurtain={() => setIsCurtainOpen(true)}
+      />
+
+      {/* Dual-Edge Collapsible Teacher Rail (CoMinVi Precision + Left & Right Reach) */}
+      <TeacherEdgeRail
+        isStepModule={isStepModule}
+        currentStep={currentStep}
+        totalSteps={totalSteps}
+        canPrev={currentStep > 1}
+        canNext={currentStep < totalSteps}
+        onPrev={handlePrev}
+        onNext={handleNext}
+        formattedTime={timer.formatTime()}
+        isTimerRunning={timer.isRunning}
+        isTimerFinished={timer.isFinished}
+        onTimerToggle={timer.toggle}
+        onTimerReset={() => timer.reset(180)}
+        onStartPreset={timer.startPreset}
+        boardScale={boardScale}
+        isPresenterFocus={isPresenterFocus}
+        onTogglePresenterFocus={() => setIsPresenterFocus((prev) => !prev)}
+        onOpenStages={() => setIsQuickJumpOpen(true)}
+        onOpenCurtain={() => setIsCurtainOpen(true)}
+        onOpenQuiz={() => setIsQuizOpen(true)}
+        onLock={lock}
       />
 
       {/* Center Stage Viewport with Tactile Spring Motion */}
-      <main className={`stage-viewport ${!isStepModule ? "standalone-mode" : ""}`}>
+      <main className={`stage-viewport ${!isStepModule ? "standalone-mode" : ""} ${isPresenterFocus ? "focus-mode" : ""}`}>
         <AnimatePresence mode="wait" custom={direction}>
           <motion.div
             key={`${currentModule}-${currentStep}`}
@@ -279,11 +315,14 @@ export function App() {
         </AnimatePresence>
       </main>
 
-      {/* Floating Bottom Touch Dock (Only on multi-step modules Task 1 & Task 2) */}
+      {/* Floating Bottom Touch Dock with Large Numbered Pills + Upward Stage Preview */}
       {isStepModule && (
         <TouchDock
+          currentModule={currentModule}
+          onSelectModule={handleSelectModule}
           currentStep={currentStep}
           totalSteps={totalSteps}
+          stepTitles={stepTitles}
           onPrev={handlePrev}
           onNext={handleNext}
           onSelectStep={handleSelectStep}
@@ -292,15 +331,35 @@ export function App() {
         />
       )}
 
-      {/* Stage Navigation Quick Jump Drawer */}
+      {/* 4-Phase Visual Roadmap + Split Live Preview + Intent Hub */}
       <QuickJumpMenu
         isOpen={isQuickJumpOpen}
         onClose={() => setIsQuickJumpOpen(false)}
+        currentModule={currentModule}
+        onSelectModule={handleSelectModule}
         currentStep={currentStep}
         stepTitles={stepTitles}
         onSelectStep={handleSelectStep}
         onOpenQuiz={() => setIsQuizOpen(true)}
         onOpenReport={() => setIsReportOpen(true)}
+        onOpenCurtain={() => setIsCurtainOpen(true)}
+        isPresenterFocus={isPresenterFocus}
+        onTogglePresenterFocus={() => setIsPresenterFocus((prev) => !prev)}
+        onLock={lock}
+      />
+
+      {/* Exo Ape-Inspired Fullscreen Classroom Think Curtain */}
+      <ClassroomCurtain
+        isOpen={isCurtainOpen}
+        onClose={() => setIsCurtainOpen(false)}
+        formattedTime={timer.formatTime()}
+        progressPercent={timer.progressPercent}
+        isTimerRunning={timer.isRunning}
+        isTimerFinished={timer.isFinished}
+        onTimerToggle={timer.toggle}
+        onTimerReset={() => timer.reset(180)}
+        onStartPreset={timer.startPreset}
+        stepTitle={currentStepTitle}
       />
 
       {/* Auxiliary Modals */}

@@ -1,5 +1,7 @@
 import React, { useState } from "react";
-import { CheckCircle2, Copy, Check, ChevronDown, ChevronUp, Layers, ShieldCheck, Sparkles, ArrowRight, Shirt } from "lucide-react";
+import { Copy, Check, ChevronDown, ChevronUp, Layers, ShieldCheck, Sparkles, ArrowRight, Scale } from "lucide-react";
+import { SectionJumpBar } from "../common/SectionJumpBar";
+import { ExamTelemetryStrip } from "../common/ExamTelemetryStrip";
 
 interface Step9SubmissionT2Props {
   onNavigateToNuanceLab?: () => void;
@@ -11,15 +13,13 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const [copied, setCopied] = useState(false);
   const [showEssay, setShowEssay] = useState(false);
 
-  const fullModelEssay = `The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world. This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion. Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.
+  const fullModelEssay = `It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates. I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.
 
-There are several compelling reasons why Western-style attire has become pervasive worldwide. Foremost among these is globalisation and the extensive reach of international media, which consistently portray Western fashion as modern, sophisticated, and aspirational. Popular television programmes, films, and social media influencers heavily popularise casual garments like denim jeans and t-shirts, encouraging younger demographics to emulate international aesthetic standards. Additionally, the rise of multinational corporations has established Western business suits as the universal benchmark for professional competence. Coupled with the sheer convenience, durability, and cost-effectiveness of mass-produced ready-made apparel, modern consumers naturally gravitate towards Western styles that seamlessly accommodate fast-paced urban routines.
+One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships. While a substantial income can provide material comfort and security, individuals who prioritise wealth accumulation above all else frequently experience chronic stress, occupational burnout, and social isolation. True achievement involves attaining emotional contentment, maintaining physical health, and nurturing supportive bonds with family and friends, elements that cannot simply be purchased. For instance, high-earning corporate executives who sacrifice their health and family life for lucrative careers often report lower life satisfaction than modest earners who enjoy a balanced, purposeful lifestyle.
 
-Despite these practical advantages, I contend that this shift is predominantly negative because it precipitates the gradual erosion of cultural identity. Traditional clothing is far more than mere utility; it embodies a community's historical memory, religious customs, and regional authenticity. When successive generations abandon native garments, such as Indian sarees, Japanese kimonos, or West African dashikis, in favour of ubiquitous Western attire, cultural diversity is inevitably compromised. Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks being perceived merely as an exotic costume rather than an active, living expression of community belonging, culminating in distressing cultural homogenisation.
+Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance. Throughout history, some of the most respected and influential figures have earned modest salaries yet transformed countless lives through dedication, creativity, and public service. Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate. Consider dedicated schoolteachers, biomedical researchers, or community healthcare workers: although they rarely amass immense personal fortunes, their work educates future generations, cures diseases, and uplifts entire communities, representing an enduring form of success that financial metrics fail to capture.
 
-Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and regional craft industries. The plummeting domestic demand for hand-woven textiles directly undermines the livelihoods of local weavers, embroiderers, and small-scale tailors who preserve century-old techniques. Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing often relies on sustainable, artisanal craftsmanship that cannot survive without a stable consumer base. Moreover, the relentless pressure to keep pace with transient Western fashion cycles fuels unsustainable consumerism, shifting societal values from lasting craftsmanship toward disposable, trend-driven consumption.
-
-In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.`;
+In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.`;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -37,7 +37,7 @@ In conclusion, the increasing preference for Western clothing is largely driven 
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Extreme concise one-liner revision checks for your Band 9 Two-Part + Opinion response (Western vs Traditional Clothing).
+            Concise one-liner revision checks for your Band 9 Opinion Essay (Measuring Success by Money).
           </p>
         </div>
 
@@ -102,9 +102,33 @@ In conclusion, the increasing preference for Western clothing is largely driven 
         </div>
       </div>
 
-      {/* SECTION 1: 5-PARAGRAPH TWO-PART + OPINION ARCHITECTURE (STRICT ONE-LINERS) */}
+      {/* Sunday-Style Sticky Section Jump Bar */}
+      <SectionJumpBar
+        sections={[
+          { id: "t2-s9-arch", num: "01", label: "4-Para Architecture" },
+          { id: "t2-s9-checks", num: "02", label: "Band 9 Checkpoints" },
+          { id: "t2-s9-model", num: "03", label: "300-Word Model Essay" },
+          ...(onNavigateToNuanceLab ? [{ id: "t2-s9-nuance", num: "04", label: "Nuance Lab" }] : [])
+        ]}
+      />
+
+      {/* Joby-Style Model Essay Telemetry Strip */}
+      <div style={{ marginBottom: "14px" }}>
+        <ExamTelemetryStrip
+          metrics={[
+            { label: "Model Length", value: "300 Words", sublabel: "Band 9 Target Range", accent: "#2563eb" },
+            { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · B1 · B2 · Con", accent: "#7c3aed" },
+            { label: "Stance", value: "Disagree", sublabel: "Consistent throughout", accent: "#dc2626" },
+            { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
+          ]}
+        />
+      </div>
+
+      {/* SECTION 1: 4-PARAGRAPH OPINION ARCHITECTURE (STRICT ONE-LINERS) */}
       <div
+        id="t2-s9-arch"
         style={{
+          scrollMarginTop: "56px",
           background: "#ffffff",
           border: "1.5px solid var(--border-subtle)",
           borderRadius: "16px",
@@ -119,7 +143,7 @@ In conclusion, the increasing preference for Western clothing is largely driven 
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            5-Paragraph Two-Part + Opinion Architecture (One-Liner Revision)
+            4-Paragraph Opinion Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -128,12 +152,12 @@ In conclusion, the increasing preference for Western clothing is largely driven 
           <div style={{ background: "#faf5ff", border: "1px solid #e9d5ff", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                1. INTRODUCTION
+                1. INTRO
               </span>
               <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + Opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Paraphrase the growing trend of Western attire (suits and jeans) and declare a clear direct opinion (predominantly negative due to cultural and artisanal erosion).
+              Paraphrase the claim that success is primarily measured by wealth and state a clear direct opinion (strongly disagree).
             </p>
           </div>
 
@@ -143,10 +167,10 @@ In conclusion, the increasing preference for Western clothing is largely driven 
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>Answer the First question</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 Main reason + Supporting reasons + Example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
-              Explain why people are adopting Western styles: international exposure, corporate dress codes, and everyday utilitarian practicality.
+              Wealth does not guarantee happiness, health, or strong relationships → Pursuing money relentlessly triggers burnout and isolation → Example: burned-out executives vs fulfilled modest earners.
             </p>
           </div>
 
@@ -156,23 +180,10 @@ In conclusion, the increasing preference for Western clothing is largely driven 
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>Reasons for "OPINION SIDE"</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>1 Main reason + Supporting reasons + Example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
-              Develop the primary reason for the negative stance: gradual loss of cultural identity, heritage traditions, and visible diversity.
-            </p>
-          </div>
-
-          {/* Body 3 */}
-          <div style={{ background: "#fff7ed", border: "1px solid #fed7aa", borderRadius: "10px", padding: "10px 14px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#ea580c", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. BODY 3
-              </span>
-              <strong style={{ fontSize: "0.86rem", color: "#9a3412" }}>Reasons for "OPINION SIDE"</strong>
-            </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7c2d12", lineHeight: 1.45 }}>
-              Develop the secondary reason for the negative stance: economic collapse of traditional handloom weavers and artisanal craft extinction.
+              True success is gauged by positive societal contribution and mastery → Monetary earnings undervalue enduring social progress → Example: teachers, biomedical researchers, and healthcare workers.
             </p>
           </div>
 
@@ -180,12 +191,12 @@ In conclusion, the increasing preference for Western clothing is largely driven 
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                5. CON
+                4. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main points</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main reasons</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Summarize key drivers and reaffirm that the overall development is predominantly negative when modern fashion completely displaces native heritage.
+              Reaffirm disagreement and synthesise personal fulfilment, healthy relationships, and societal contribution as the authentic benchmarks of success.
             </p>
           </div>
         </div>
@@ -193,7 +204,9 @@ In conclusion, the increasing preference for Western clothing is largely driven 
 
       {/* SECTION 2: BAND 9 EXAMINER REVISION CHECKPOINTS (STRICT ONE-LINERS) */}
       <div
+        id="t2-s9-checks"
         style={{
+          scrollMarginTop: "56px",
           background: "#ffffff",
           border: "1.5px solid var(--border-subtle)",
           borderRadius: "16px",
@@ -214,10 +227,10 @@ In conclusion, the increasing preference for Western clothing is largely driven 
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Achievement", rule: "Addressed both prompt questions fully: 'Why is this?' in Body 1, and 'Positive or Negative?' across Body 2 and Body 3 with a clear thesis." },
-            { tag: "Coherence & Cohesion", rule: "5-Paragraph Architecture flows logically: Introduction → Body 1 (Answer first question) → Body 2 (Reasons for opinion) → Body 3 (Reasons for opinion) → Conclusion." },
-            { tag: "Lexical Resource", rule: "Natural integration of high-register collocations: 'cultural homogenisation', 'tangible cultural heritage', 'intergenerational divide', 'transient fashion trends'." },
-            { tag: "Grammatical Range", rule: "Varied complex syntax: concessive subordinate clauses ('Although adopting Western attire...'), participle phrases, and formal nominalisation ('culminating in distressing cultural homogenisation')." }
+            { tag: "Task Response", rule: "Clear, consistent stance maintained throughout all 4 paragraphs with 2 deeply developed, distinct reasons and concrete examples." },
+            { tag: "Coherence & Cohesion", rule: "4-Paragraph Architecture flows seamlessly: Intro → Body 1 (Main reason + Support + Example) → Body 2 (Main reason + Support + Example) → Conclusion." },
+            { tag: "Lexical Resource", rule: "Natural integration of high-register collocations: 'financial affluence', 'occupational burnout', 'emotional contentment', 'enduring form of success'." },
+            { tag: "Grammatical Range", rule: "Varied complex syntax: concessive clauses ('While a substantial income...'), gerund subjects ('Measuring their achievements...'), and relative clauses." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -244,7 +257,9 @@ In conclusion, the increasing preference for Western clothing is largely driven 
 
       {/* SECTION 3: EXPANDABLE COMPLETE BAND 9 MODEL ESSAY */}
       <div
+        id="t2-s9-model"
         style={{
+          scrollMarginTop: "56px",
           background: "#ffffff",
           border: "1.5px solid var(--border-subtle)",
           borderRadius: "16px",
@@ -263,9 +278,9 @@ In conclusion, the increasing preference for Western clothing is largely driven 
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-            <Shirt size={16} color="var(--apple-blue)" />
+            <Scale size={16} color="var(--apple-blue)" />
             <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-              Complete Band 9 Model Essay (404 Words • 5 Paragraphs)
+              Complete Band 9 Model Essay (300 Words • 4 Paragraphs)
             </h3>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
@@ -289,19 +304,16 @@ In conclusion, the increasing preference for Western clothing is largely driven 
             }}
           >
             <p style={{ margin: 0 }}>
-              <strong>1. Intro (68 Words):</strong> The growing popularity of Western-style clothing, such as jeans and formal suits, has become increasingly noticeable in many parts of the world. This trend can largely be attributed to globalisation, social media and the practical convenience of modern fashion. Although adopting Western attire offers certain advantages, I believe that its gradual replacement of traditional clothing is predominantly a negative development because it can weaken cultural identity and threaten local textile industries.
+              <strong>1. Intro (47 Words):</strong> It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates. I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body Para 1 — Why is this happening? (105 Words):</strong> There are several compelling reasons why Western-style attire has become pervasive worldwide. Foremost among these is globalisation and the extensive reach of international media, which consistently portray Western fashion as modern, sophisticated, and aspirational. Popular television programmes, films, and social media influencers heavily popularise casual garments like denim jeans and t-shirts, encouraging younger demographics to emulate international aesthetic standards. Additionally, the rise of multinational corporations has established Western business suits as the universal benchmark for professional competence. Coupled with the sheer convenience, durability, and cost-effectiveness of mass-produced ready-made apparel, modern consumers naturally gravitate towards Western styles that seamlessly accommodate fast-paced urban routines.
+              <strong>2. Body 1 (103 Words):</strong> One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships. While a substantial income can provide material comfort and security, individuals who prioritise wealth accumulation above all else frequently experience chronic stress, occupational burnout, and social isolation. True achievement involves attaining emotional contentment, maintaining physical health, and nurturing supportive bonds with family and friends, elements that cannot simply be purchased. For instance, high-earning corporate executives who sacrifice their health and family life for lucrative careers often report lower life satisfaction than modest earners who enjoy a balanced, purposeful lifestyle.
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body Para 2 — Opinion Reason 1: Cultural Identity Loss (88 Words):</strong> Despite these practical advantages, I contend that this shift is predominantly negative because it precipitates the gradual erosion of cultural identity. Traditional clothing is far more than mere utility; it embodies a community's historical memory, religious customs, and regional authenticity. When successive generations abandon native garments, such as Indian sarees, Japanese kimonos, or West African dashikis, in favour of ubiquitous Western attire, cultural diversity is inevitably compromised. Furthermore, as traditional dress is relegated strictly to ceremonial occasions, it risks being perceived merely as an exotic costume rather than an active, living expression of community belonging, culminating in distressing cultural homogenisation.
+              <strong>3. Body 2 (106 Words):</strong> Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance. Throughout history, some of the most respected and influential figures have earned modest salaries yet transformed countless lives through dedication, creativity, and public service. Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate. Consider dedicated schoolteachers, biomedical researchers, or community healthcare workers: although they rarely amass immense personal fortunes, their work educates future generations, cures diseases, and uplifts entire communities, representing an enduring form of success that financial metrics fail to capture.
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Body Para 3 — Opinion Reason 2: Artisanal &amp; Economic Ruin (91 Words):</strong> Compounding this cultural loss is the severe economic devastation inflicted upon traditional textile artisans and regional craft industries. The plummeting domestic demand for hand-woven textiles directly undermines the livelihoods of local weavers, embroiderers, and small-scale tailors who preserve century-old techniques. Unlike mass-manufactured synthetic garments produced by global conglomerates, indigenous clothing often relies on sustainable, artisanal craftsmanship that cannot survive without a stable consumer base. Moreover, the relentless pressure to keep pace with transient Western fashion cycles fuels unsustainable consumerism, shifting societal values from lasting craftsmanship toward disposable, trend-driven consumption.
-            </p>
-            <p style={{ margin: 0 }}>
-              <strong>5. Conclusion (52 Words):</strong> In conclusion, the increasing preference for Western clothing is largely driven by globalisation, media influence and practical considerations. Although this development offers greater convenience and personal choice, I believe its overall impact is negative when it leads to the gradual erosion of cultural identity and traditional craftsmanship. Therefore, modern fashion should complement rather than replace cultural attire.
+              <strong>4. Conclusion (44 Words):</strong> In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.
             </p>
           </div>
         )}
@@ -310,7 +322,9 @@ In conclusion, the increasing preference for Western clothing is largely driven 
       {/* SECTION 4: ENGLISH NUANCE LAB EXTENSION LAUNCHPAD */}
       {onNavigateToNuanceLab && (
         <div
+          id="t2-s9-nuance"
           style={{
+            scrollMarginTop: "56px",
             background: "linear-gradient(135deg, #ffffff 0%, #f8fafc 100%)",
             border: "1.5px solid var(--border-subtle)",
             borderRadius: "18px",

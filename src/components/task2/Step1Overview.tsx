@@ -1,8 +1,8 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Shirt, ArrowRight, BookOpen, Scale, AlertTriangle, ShieldCheck, Globe } from "lucide-react";
-import { TASK2_DATA } from "../../data/task2Data";
+import { Scale, ArrowRight, ShieldCheck } from "lucide-react";
 import { tactilePress } from "../../motion";
+import { ExamTelemetryStrip } from "../common/ExamTelemetryStrip";
 
 interface Step1OverviewProps {
   onUnlockBypass: () => void;
@@ -16,9 +16,9 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 01 / 09 • Question Briefing &amp; Topic Overview
         </span>
-        <h2 className="stage-title">IELTS Writing Task 2 — Western Clothing vs Traditional Clothing</h2>
+        <h2 className="stage-title">IELTS Writing Task 2 — Measuring Success by Money</h2>
         <p className="stage-subtitle">
-          Examine the prompt, identify the Two-Part Question + Opinion essay task, and master the 5-paragraph analytical architecture.
+          Examine the prompt, identify the Opinion (Agree or Disagree) essay task, and master the 4-paragraph analytical architecture.
         </p>
       </div>
 
@@ -50,14 +50,14 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                   justifyContent: "center"
                 }}
               >
-                <Shirt size={24} />
+                <Scale size={24} />
               </div>
               <div>
                 <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#2563eb", textTransform: "uppercase" }}>
                   Task 2 Essay Type
                 </span>
                 <h4 style={{ fontSize: "1.15rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  Two-Part Question + Opinion Essay
+                  Opinion Essay (Agree or Disagree)
                 </h4>
               </div>
             </div>
@@ -76,9 +76,19 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 gap: "5px"
               }}
             >
-              <ShieldCheck size={14} /> 5-Paragraph Two-Part + Opinion Architecture
+              <ShieldCheck size={14} /> 4-Paragraph Opinion Architecture
             </span>
           </div>
+
+          {/* Joby-Style Exam KPI Telemetry Strip */}
+          <ExamTelemetryStrip
+            metrics={[
+              { label: "Min Length", value: "250+ Words", sublabel: "Aim for 280–310", accent: "#2563eb" },
+              { label: "Time Budget", value: "40 Mins", sublabel: "5m Plan · 30m Write", accent: "#7c3aed" },
+              { label: "Structure", value: "4 Paragraphs", sublabel: "Intro · B1 · B2 · Con", accent: "#dc2626" },
+              { label: "Score Weight", value: "66% Task 2", sublabel: "Double Task 1 weight", accent: "#15803d" }
+            ]}
+          />
 
           {/* Official Prompt Box */}
           <div
@@ -96,22 +106,18 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               Official Exam Prompt
             </span>
             <p style={{ margin: 0, fontSize: "1.18rem", fontWeight: 750, color: "#0f172a", lineHeight: 1.5 }}>
-              “In many countries, people now wear Western styles such as suits and jeans rather than traditional clothing.”
+              “Some people think that success is mainly measured by how much money a person has.”
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "4px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#2563eb", fontWeight: 700, fontSize: "0.95rem" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2563eb" }} />
-                <span>Why is this?</span>
-              </div>
-              <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#dc2626", fontWeight: 700, fontSize: "0.95rem" }}>
-                <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#dc2626" }} />
-                <span>Is this a positive or negative development?</span>
+                <span>Do you agree or disagree?</span>
               </div>
             </div>
           </div>
 
-          {/* Core Essay Architecture Breakdown (5-Paragraph Format) */}
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))", gap: "10px" }}>
+          {/* Core Essay Architecture Breakdown (4-Paragraph Format) */}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "10px" }}>
             <div
               style={{
                 background: "#faf5ff",
@@ -124,7 +130,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               }}
             >
               <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#7e22ce", textTransform: "uppercase" }}>
-                INTRODUCTION
+                INTRO
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#581c87", fontWeight: 700, lineHeight: 1.4 }}>
                 Paraphrase the question + Opinion
@@ -146,7 +152,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 BODY 1
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e3a8a", fontWeight: 700, lineHeight: 1.4 }}>
-                Answer the First question
+                1 Main reason + Supporting reasons + Example
               </p>
             </div>
 
@@ -165,26 +171,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 BODY 2
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#7f1d1d", fontWeight: 700, lineHeight: 1.4 }}>
-                Reasons for "OPINION SIDE"
-              </p>
-            </div>
-
-            <div
-              style={{
-                background: "#fff7ed",
-                border: "1px solid #fed7aa",
-                borderRadius: "14px",
-                padding: "12px 14px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "4px"
-              }}
-            >
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#9a3412", textTransform: "uppercase" }}>
-                BODY 3
-              </span>
-              <p style={{ margin: 0, fontSize: "0.84rem", color: "#7c2d12", fontWeight: 700, lineHeight: 1.4 }}>
-                Reasons for "OPINION SIDE"
+                1 Main reason + Supporting reasons + Example
               </p>
             </div>
 
@@ -203,7 +190,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 CON
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e293b", fontWeight: 700, lineHeight: 1.4 }}>
-                Sum-up all the main points
+                Sum-up all the main reasons
               </p>
             </div>
           </div>

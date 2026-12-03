@@ -716,10 +716,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Why do so many international companies mandate Western business suits rather than traditional attire?",
-                "How does the widespread use of denim and t-shirts affect local handloom weavers and artisans?",
-                "In your country, are traditional garments worn in everyday life, or only during special ceremonies?",
-                "Can a country modernize its economy and infrastructure without abandoning its traditional dress?"
+                "Can a person who earns a modest salary as a teacher or nurse still be considered highly successful? Why?",
+                "Why do many societies treat wealth as the quickest way to judge someone's accomplishments?",
+                "If someone inherits a vast fortune without working for it, does their money make them successful?",
+                "What non-financial milestones matter most to you when defining a successful life?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -745,15 +745,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“If Western clothing is more practical and affordable for daily life, why is its dominance considered predominantly negative?”"}
+                "“If money provides comfort, security, and freedom of choice, why is it still an incomplete measure of true success?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Convenience vs Identity</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Artisanal Livelihoods</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Cultural Homogenisation</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Coexistence vs Replacement</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Wealth vs Well-Being</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Societal Impact</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Inherited Fortune vs Merit</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Means vs End</span>
               </div>
             </div>
           </div>

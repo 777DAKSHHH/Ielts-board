@@ -1,15 +1,18 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 
 export function useTimer(initialSeconds: number = 180) {
+  const [totalSeconds, setTotalSeconds] = useState<number>(initialSeconds);
   const [secondsLeft, setSecondsLeft] = useState<number>(initialSeconds);
   const [isRunning, setIsRunning] = useState<boolean>(false);
   const [isFinished, setIsFinished] = useState<boolean>(false);
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   // Synthesize Apple-like gentle audio chime via Web Audio API
   const playChime = useCallback(() => {
     try {
-      const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
+      const AudioCtx =
+        window.AudioContext ||
+        (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
       if (!AudioCtx) return;
       const ctx = new AudioCtx();
       const osc = ctx.createOscillator();
@@ -55,6 +58,9 @@ export function useTimer(initialSeconds: number = 180) {
   }, [isRunning, secondsLeft, playChime]);
 
   const start = () => {
+    if (secondsLeft <= 0) {
+      setSecondsLeft(totalSeconds);
+    }
     setIsFinished(false);
     setIsRunning(true);
   };
@@ -67,9 +73,18 @@ export function useTimer(initialSeconds: number = 180) {
   };
 
   const reset = (customSeconds?: number) => {
+    const target = customSeconds ?? initialSeconds;
     setIsRunning(false);
     setIsFinished(false);
-    setSecondsLeft(customSeconds ?? initialSeconds);
+    setTotalSeconds(target);
+    setSecondsLeft(target);
+  };
+
+  const startPreset = (presetSeconds: number) => {
+    setIsFinished(false);
+    setTotalSeconds(presetSeconds);
+    setSecondsLeft(presetSeconds);
+    setIsRunning(true);
   };
 
   const formatTime = () => {
@@ -78,14 +93,20 @@ export function useTimer(initialSeconds: number = 180) {
     return `${mins.toString().padStart(2, "0")}:${secs.toString().padStart(2, "0")}`;
   };
 
+  const progressPercent =
+    totalSeconds > 0 ? Math.max(0, Math.min(100, (secondsLeft / totalSeconds) * 100)) : 0;
+
   return {
+    totalSeconds,
     secondsLeft,
+    progressPercent,
     isRunning,
     isFinished,
     formatTime,
     start,
     pause,
     toggle,
-    reset
+    reset,
+    startPreset
   };
 }

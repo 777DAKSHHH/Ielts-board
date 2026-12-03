@@ -9,10 +9,13 @@ import {
   Check,
   CheckCircle2,
   AlertTriangle,
-  Layers
+  Layers,
+  LayoutGrid,
+  GalleryHorizontalEnd
 } from "lucide-react";
 import { TASK2_DATA, USEFUL_LINKERS_BY_FUNCTION } from "../../data/task2Data";
 import { VocabCard } from "../common/VocabCard";
+import { SpotlightDeck } from "../common/SpotlightDeck";
 
 interface Step4VocabProps {
   onSpeak: (text: string) => void;
@@ -26,6 +29,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
   const [activeTab, setActiveTab] = useState<TabType>("collocations");
   const [copiedText, setCopiedText] = useState<string | null>(null);
   const [collocSubTab, setCollocSubTab] = useState<"vocab" | "expressions">("vocab");
+  const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
   const handleCopy = (text: string) => {
     navigator.clipboard.writeText(text);
@@ -317,23 +321,213 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Academic Power Collocations ({TASK2_DATA.powerExpressions.length})
               </button>
             </div>
-            <span style={{ fontSize: "0.82rem", color: "var(--slate-500)", fontStyle: "italic" }}>
-              Tap any phrase to listen with high-fidelity speech synthesis
-            </span>
+            <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
+              {/* Inversa Spotlight Deck View Switcher */}
+              <div
+                style={{
+                  display: "inline-flex",
+                  gap: "4px",
+                  background: "#f1f5f9",
+                  padding: "3px",
+                  borderRadius: "10px",
+                  border: "1px solid #e2e8f0"
+                }}
+              >
+                <button
+                  onClick={() => setViewMode("grid")}
+                  style={{
+                    padding: "5px 11px",
+                    borderRadius: "7px",
+                    border: "none",
+                    background: viewMode === "grid" ? "#ffffff" : "transparent",
+                    color: viewMode === "grid" ? "#0f172a" : "#64748b",
+                    fontSize: "0.78rem",
+                    fontWeight: 750,
+                    cursor: "pointer",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "5px",
+                    boxShadow: viewMode === "grid" ? "0 1px 3px rgba(0,0,0,0.08)" : "none"
+                  }}
+                >
+                  <LayoutGrid size={13} /> Grid
+                </button>
+                <button
+                  onClick={() => setViewMode("spotlight")}
+                  style={{
+                    padding: "5px 11px",
+                    borderRadius: "7px",
+                    border: "none",
+                    background: viewMode === "spotlight" ? "#0f172a" : "transparent",
+                    color: viewMode === "spotlight" ? "#ffffff" : "#64748b",
+                    fontSize: "0.78rem",
+                    fontWeight: 750,
+                    cursor: "pointer",
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "5px"
+                  }}
+                >
+                  <GalleryHorizontalEnd size={13} /> Spotlight Deck
+                </button>
+              </div>
+            </div>
           </div>
 
           {collocSubTab === "vocab" ? (
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "1fr 1fr",
-                gap: "18px"
-              }}
-            >
-              {TASK2_DATA.vocabList.map((vocab, index) => (
-                <VocabCard key={vocab.word} vocab={vocab} onSpeak={onSpeak} index={index} />
-              ))}
-            </div>
+            viewMode === "spotlight" ? (
+              <SpotlightDeck
+                items={TASK2_DATA.vocabList}
+                accentColor="#2563eb"
+                deckLabel="Band 9 Vocabulary Spotlight"
+                renderCard={(vocab, idx) => (
+                  <div
+                    style={{
+                      background: "#ffffff",
+                      border: "2px solid #bfdbfe",
+                      borderRadius: "22px",
+                      padding: "28px 32px",
+                      boxShadow: "0 10px 28px rgba(15, 23, 42, 0.06)",
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: "16px"
+                    }}
+                  >
+                    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "12px" }}>
+                      <div style={{ display: "flex", alignItems: "baseline", gap: "12px", flexWrap: "wrap" }}>
+                        <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.84rem", fontWeight: 850, color: "#2563eb", background: "#eff6ff", padding: "4px 10px", borderRadius: "8px" }}>
+                          ITEM {String(idx + 1).padStart(2, "0")}
+                        </span>
+                        <h3 style={{ fontSize: "2.1rem", fontWeight: 900, color: "#0f172a", margin: 0, letterSpacing: "-0.02em" }}>
+                          {vocab.word}
+                        </h3>
+                        {vocab.phonetic && (
+                          <span style={{ fontFamily: "var(--font-mono)", fontSize: "1.05rem", color: "#64748b", fontWeight: 600 }}>
+                            {vocab.phonetic}
+                          </span>
+                        )}
+                      </div>
+
+                      <button
+                        onClick={() => onSpeak(vocab.word)}
+                        style={{
+                          minHeight: "44px",
+                          padding: "0 18px",
+                          borderRadius: "12px",
+                          border: "1.5px solid #bfdbfe",
+                          background: "#eff6ff",
+                          color: "#1d4ed8",
+                          fontSize: "0.88rem",
+                          fontWeight: 800,
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "8px",
+                          cursor: "pointer"
+                        }}
+                      >
+                        <Volume2 size={18} /> Pronounce
+                      </button>
+                    </div>
+
+                    <p style={{ fontSize: "1.18rem", color: "#1e293b", margin: 0, lineHeight: 1.55, fontWeight: 600 }}>
+                      {vocab.definition || vocab.meaning}
+                    </p>
+
+                    <div
+                      style={{
+                        background: "#f8fafc",
+                        borderLeft: "4px solid #2563eb",
+                        borderRadius: "0 12px 12px 0",
+                        padding: "14px 18px",
+                        fontSize: "1.1rem",
+                        color: "#0f172a",
+                        fontStyle: "italic",
+                        fontWeight: 600,
+                        lineHeight: 1.55
+                      }}
+                    >
+                      “{vocab.example}”
+                    </div>
+
+                    {vocab.collocations && vocab.collocations.length > 0 && (
+                      <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+                        {vocab.collocations.map((c) => (
+                          <span key={c} style={{ background: "#eff6ff", color: "#1e40af", border: "1px solid #bfdbfe", padding: "5px 12px", borderRadius: "999px", fontSize: "0.86rem", fontWeight: 750 }}>
+                            • {c}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )}
+              />
+            ) : (
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "1fr 1fr",
+                  gap: "18px"
+                }}
+              >
+                {TASK2_DATA.vocabList.map((vocab, index) => (
+                  <VocabCard key={vocab.word} vocab={vocab} onSpeak={onSpeak} index={index} />
+                ))}
+              </div>
+            )
+          ) : viewMode === "spotlight" ? (
+            <SpotlightDeck
+              items={TASK2_DATA.powerExpressions}
+              accentColor="#7c3aed"
+              deckLabel="Power Collocations Spotlight"
+              renderCard={(item, idx) => (
+                <div
+                  style={{
+                    background: "#ffffff",
+                    border: "2px solid #d8b4fe",
+                    borderRadius: "22px",
+                    padding: "28px 32px",
+                    boxShadow: "0 10px 28px rgba(15, 23, 42, 0.06)",
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "16px"
+                  }}
+                >
+                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "10px" }}>
+                    <span style={{ fontFamily: "var(--font-mono)", fontSize: "0.84rem", fontWeight: 850, color: "#7c3aed", background: "#faf5ff", padding: "4px 10px", borderRadius: "8px" }}>
+                      COLLOCATION {String(idx + 1).padStart(2, "0")}
+                    </span>
+                    <button
+                      onClick={() => onSpeak(item.expression)}
+                      style={{
+                        minHeight: "42px",
+                        padding: "0 16px",
+                        borderRadius: "11px",
+                        border: "1.5px solid #d8b4fe",
+                        background: "#faf5ff",
+                        color: "#7e22ce",
+                        fontSize: "0.86rem",
+                        fontWeight: 800,
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "7px",
+                        cursor: "pointer"
+                      }}
+                    >
+                      <Volume2 size={17} /> Listen
+                    </button>
+                  </div>
+                  <h3 style={{ fontSize: "1.95rem", fontWeight: 900, color: "#0f172a", margin: 0 }}>
+                    {item.expression}
+                  </h3>
+                  <p style={{ fontSize: "1.14rem", color: "#334155", margin: 0, lineHeight: 1.55, fontWeight: 600 }}>
+                    {item.meaning}
+                  </p>
+                  <div style={{ background: "#faf5ff", borderLeft: "4px solid #7c3aed", borderRadius: "0 12px 12px 0", padding: "14px 18px", fontSize: "1.08rem", color: "#0f172a", fontStyle: "italic", fontWeight: 600 }}>
+                    “{item.example}”
+                  </div>
+                </div>
+              )}
+            />
           ) : (
             <div
               style={{
@@ -418,7 +612,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Strategic Linker Placement Principle
               </h4>
               <p style={{ fontSize: "0.88rem", color: "var(--slate-700)", lineHeight: 1.5, margin: 0 }}>
-                Position discourse markers purposefully across the paragraph structure to open core arguments, unpack causal logic, bridge from problem to solution, and ground ideas with verified precedents.
+                Position discourse markers purposefully across the 4-paragraph opinion structure to declare a clear stance, introduce each main reason, elaborate supporting logic, and anchor arguments with verified examples.
               </p>
             </div>
           </div>
@@ -436,7 +630,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
             <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
               <Sparkles size={18} color="#c2410c" />
               <h4 style={{ fontSize: "1rem", fontWeight: 800, color: "#9a3412", margin: 0 }}>
-                Essential Linkers by Functional Purpose (Problems &amp; Solutions Bank)
+                Essential Linkers by Functional Purpose (Opinion Essay Bank)
               </h4>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "12px" }}>

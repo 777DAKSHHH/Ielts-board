@@ -22,51 +22,87 @@ html, body {
   transform: translateZ(0);
 }
 
-/* Master Header Bar (100% Opaque Solid Surface) */
-.island-header {
+/* Master Header Bar (Crisp Light Surface, Smartboard Anti-Glare Ready) */
+.island-header-anchor {
   position: absolute;
   top: 10px;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
+  left: 0;
+  right: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+.island-header {
+  pointer-events: auto;
   width: min(98vw, 1640px);
-  height: var(--header-height);
-  z-index: 50;
+  min-height: var(--header-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 16px;
+  gap: 12px;
+  padding: 6px 14px;
   background: #ffffff;
   border: 1.5px solid var(--border-subtle);
-  border-radius: var(--touch-radius);
-  box-shadow: var(--shadow-md);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04);
   box-sizing: border-box;
+}
+
+.island-header-focus-pill {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px 6px 14px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12), 0 1px 2px rgba(15, 23, 42, 0.06);
 }
 
 /* Center Stage Viewport */
 .stage-viewport {
   flex: 1;
   position: relative;
-  margin-top: calc(var(--header-height) + 14px);
-  margin-bottom: calc(var(--dock-height) + 16px);
-  height: calc(100vh - var(--header-height) - var(--dock-height) - 30px);
-  max-height: calc(100vh - var(--header-height) - var(--dock-height) - 30px);
+  margin-top: calc(var(--header-height) + 16px);
+  margin-bottom: calc(var(--dock-height) + 18px);
+  height: calc(100vh - var(--header-height) - var(--dock-height) - 34px);
+  max-height: calc(100vh - var(--header-height) - var(--dock-height) - 34px);
   width: 100%;
   max-width: 1660px;
   margin-left: auto;
   margin-right: auto;
-  padding: 0 16px;
+  padding: 0 22px;
   display: flex;
   align-items: stretch;
   justify-content: center;
   overflow: hidden;
   min-height: 0;
   box-sizing: border-box;
+  transition: margin-top 0.22s cubic-bezier(0.16, 1, 0.3, 1), height 0.22s cubic-bezier(0.16, 1, 0.3, 1), max-height 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stage-viewport.focus-mode {
+  margin-top: 56px;
+  height: calc(100vh - var(--dock-height) - 74px);
+  max-height: calc(100vh - var(--dock-height) - 74px);
 }
 
 .stage-viewport.standalone-mode {
   margin-bottom: 12px;
-  height: calc(100vh - var(--header-height) - 26px);
-  max-height: calc(100vh - var(--header-height) - 26px);
+  height: calc(100vh - var(--header-height) - 28px);
+  max-height: calc(100vh - var(--header-height) - 28px);
+}
+
+.stage-viewport.standalone-mode.focus-mode {
+  margin-top: 56px;
+  margin-bottom: 12px;
+  height: calc(100vh - 68px);
+  max-height: calc(100vh - 68px);
 }
 
 /* Standalone Full-Page Container & Scrollbar Architecture */
@@ -125,23 +161,34 @@ html, body {
   box-sizing: border-box;
 }
 
-/* Bottom Touch Dock (100% Opaque Solid Surface) */
-.touch-dock {
+/* Bottom Touch Dock (Crisp Light Surface + Upward Morphing Tray Support) */
+.touch-dock-anchor {
   position: absolute;
   bottom: 12px;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  width: min(94vw, 1020px);
-  height: var(--dock-height);
-  z-index: 50;
+  left: 0;
+  right: 0;
+  z-index: 55;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+.touch-dock {
+  pointer-events: auto;
+  width: min(96vw, 1160px);
+  min-height: var(--dock-height);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 16px;
+  gap: 12px;
+  padding: 6px 14px;
   background: #ffffff;
   border: 1.5px solid var(--border-subtle);
-  border-radius: var(--touch-radius);
-  box-shadow: var(--shadow-dock);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
   box-sizing: border-box;
 }
 
