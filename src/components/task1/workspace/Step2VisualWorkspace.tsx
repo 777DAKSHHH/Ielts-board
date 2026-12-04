@@ -57,7 +57,7 @@ export const Step2VisualWorkspace: React.FC = () => {
   }, [isEnlarged, setIsEnlarged]);
 
   const handleToggleZoom = () => {
-    setZoomLevel((prev) => (prev === 1 ? 1.55 : 1));
+    setZoomLevel((prev) => (prev === 1 ? 1.45 : 1));
   };
 
   const handleSelectViewMode = (mode: Step2ViewMode) => {
@@ -71,13 +71,14 @@ export const Step2VisualWorkspace: React.FC = () => {
   const hasFlashcards = Boolean(activeLesson.flashcards && activeLesson.flashcards.length > 0);
   const hasOriginalScan = Boolean(activeLesson.originalScanImageUrl);
 
-  // Safeguard if switching to a lesson without the currently chosen secondary view
   const effectiveViewMode: Step2ViewMode =
     (viewMode === "mindmap" && !hasMindmap) ||
     (viewMode === "flashcards" && !hasFlashcards) ||
     (viewMode === "original_scan" && !hasOriginalScan)
       ? "visual"
       : viewMode;
+
+  const isSplitLocked = stageLayout === "split" && effectiveViewMode === "visual" && !isEnlarged;
 
   const scrollerTitle =
     activeLesson.questionType === "map"
@@ -88,56 +89,57 @@ export const Step2VisualWorkspace: React.FC = () => {
 
   const visualButtonLabel =
     activeLesson.questionType === "map"
-      ? "Interactive Map Engine"
+      ? "Interactive Map"
       : `Interactive ${activeLesson.questionTypeLabel}`;
 
   const renderThreePaneWorkspace = (inModal: boolean) => (
-    <div
-      className={inModal ? undefined : "stage-split-grid"}
-      style={
-        inModal
-          ? {
-              display: "grid",
-              gridTemplateColumns: "1.32fr 216px 1.18fr",
-              gap: "14px",
-              alignItems: "stretch",
-              minHeight: "560px"
-            }
-          : undefined
-      }
-    >
-      {/* Left Pane: Specialized Visual Engine */}
+    <div className={inModal ? "modal-split-grid" : "stage-split-grid"}>
+      {/* Left Pane: Specialized Visual Engine (Full height, clean single frame) */}
       <div
         style={{
           background: "#ffffff",
           border: "1.5px solid var(--border-subtle)",
-          borderRadius: inModal ? "18px" : "20px",
-          padding: "16px",
+          borderRadius: "16px",
+          padding: inModal ? "14px 16px" : "12px 14px",
           boxShadow: "var(--shadow-sm)",
           minWidth: 0,
+          minHeight: 0,
+          height: "100%",
           display: "flex",
-          flexDirection: "column"
+          flexDirection: "column",
+          overflow: "hidden"
         }}
       >
-        <VisualEngineHost
-          config={activeLesson.visual}
-          features={activeLesson.features}
-          featureGroups={activeLesson.featureGroups}
-          selectedFeatureId={selectedFeatureId}
-          onSelectFeature={selectFeature}
-          compareFeatureId={compareFeatureId}
-          onToggleCompareFeature={toggleCompareFeature}
-          teachingMode={teachingMode}
-          zoomLevel={zoomLevel}
-          onToggleZoom={handleToggleZoom}
-          visualSubTab={visualSubTab}
-          onSetVisualSubTab={setVisualSubTab}
-          inModal={inModal}
-        />
+        <div
+          className="custom-smart-scroller"
+          style={{
+            flex: 1,
+            minHeight: 0,
+            display: "flex",
+            flexDirection: "column",
+            overflowY: activeLesson.questionType === "map" ? "hidden" : "auto"
+          }}
+        >
+          <VisualEngineHost
+            config={activeLesson.visual}
+            features={activeLesson.features}
+            featureGroups={activeLesson.featureGroups}
+            selectedFeatureId={selectedFeatureId}
+            onSelectFeature={selectFeature}
+            compareFeatureId={compareFeatureId}
+            onToggleCompareFeature={toggleCompareFeature}
+            teachingMode={teachingMode}
+            zoomLevel={zoomLevel}
+            onToggleZoom={handleToggleZoom}
+            visualSubTab={visualSubTab}
+            onSetVisualSubTab={setVisualSubTab}
+            inModal={inModal}
+          />
+        </div>
       </div>
 
       {/* Middle Pane: Universal Feature Scroller Spine */}
-      <div style={{ minWidth: 0, height: "100%" }}>
+      <div style={{ minWidth: 0, minHeight: 0, height: "100%", display: "flex", flexDirection: "column" }}>
         <FeatureScrollerSpine
           title={scrollerTitle}
           features={activeLesson.features}
@@ -150,7 +152,7 @@ export const Step2VisualWorkspace: React.FC = () => {
       </div>
 
       {/* Right Pane: Standardised 5-Section Universal Presenter Dock */}
-      <div style={{ minWidth: 0, height: "100%" }}>
+      <div style={{ minWidth: 0, minHeight: 0, height: "100%", display: "flex", flexDirection: "column" }}>
         <UniversalPresenterDock
           lesson={activeLesson}
           selectedFeatureId={selectedFeatureId}
@@ -165,76 +167,170 @@ export const Step2VisualWorkspace: React.FC = () => {
   );
 
   return (
-    <div className="stage-card-wrapper" style={{ width: "100%", minWidth: 0 }}>
-      {/* Step Header */}
-      <div style={{ marginBottom: "14px" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap", marginBottom: "8px" }}>
-          <span className="apple-badge accent">
-            Step 02 / 08 • {activeLesson.questionTypeLabel} Deconstruction &amp; Brainstorm
-          </span>
-          {activeLesson.isDemonstration && (
-            <span
-              style={{
-                fontSize: "0.72rem",
-                fontWeight: 800,
-                padding: "3px 9px",
-                borderRadius: "999px",
-                background: "#fef3c7",
-                color: "#92400e",
-                border: "1px solid #fde68a"
-              }}
-            >
-              Demonstration Lesson
-            </span>
-          )}
-          {isLessonLoading && (
-            <span
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "5px",
-                fontSize: "0.74rem",
-                fontWeight: 750,
-                color: "#2563eb"
-              }}
-            >
-              <Loader2 size={14} style={{ animation: "spin 1s linear infinite" }} />
-              Switching lesson...
-            </span>
-          )}
-        </div>
-        <h2 className="stage-title" style={{ marginBottom: 0 }}>
-          {activeLesson.title}
-        </h2>
-      </div>
-
-      {/* SMART BOARD VIEW SWITCHER & CONTROL STRIP */}
+    <div
+      className={`stage-card-wrapper ${isSplitLocked ? "workspace-locked" : ""}`}
+      style={{ width: "100%", minWidth: 0 }}
+    >
+      {/* COMPACT UNIFIED TOP HEADER & WORKSPACE CONTROL BAR */}
       <div
         style={{
           display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          flexWrap: "wrap",
+          flexDirection: "column",
           gap: "8px",
-          background: "#ffffff",
-          border: "1.5px solid var(--border-subtle)",
-          borderRadius: "16px",
-          padding: "8px 12px",
-          marginBottom: "14px",
-          boxShadow: "var(--shadow-sm)"
+          marginBottom: "10px",
+          flexShrink: 0
         }}
       >
-        {/* Left: View Mode Buttons (40px+ Touch Targets) */}
-        <div style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
+        {/* Row 1: Step Context + Lesson Title | Layout & Enlarge Controls */}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            flexWrap: "wrap",
+            gap: "10px"
+          }}
+        >
+          <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", minWidth: 0 }}>
+            <span
+              className="apple-badge accent"
+              style={{ padding: "4px 10px", fontSize: "0.74rem", fontWeight: 800 }}
+            >
+              Step 02 / 08 · {activeLesson.questionTypeLabel}
+            </span>
+            {activeLesson.isDemonstration && (
+              <span
+                style={{
+                  fontSize: "0.70rem",
+                  fontWeight: 800,
+                  padding: "3px 8px",
+                  borderRadius: "999px",
+                  background: "#fef3c7",
+                  color: "#92400e",
+                  border: "1px solid #fde68a"
+                }}
+              >
+                Demo
+              </span>
+            )}
+            <h2
+              style={{
+                fontSize: "1.18rem",
+                fontWeight: 850,
+                color: "var(--slate-900)",
+                letterSpacing: "-0.02em",
+                margin: 0,
+                lineHeight: 1.2
+              }}
+            >
+              {activeLesson.title}
+            </h2>
+            {isLessonLoading && (
+              <span
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "5px",
+                  fontSize: "0.74rem",
+                  fontWeight: 750,
+                  color: "#2563eb"
+                }}
+              >
+                <Loader2 size={14} style={{ animation: "spin 1s linear infinite" }} />
+                Switching...
+              </span>
+            )}
+          </div>
+
+          {/* Right Controls: View Mode Switcher + Split/Full + Enlarge */}
+          <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
+            <div style={{ display: "flex", background: "#f1f5f9", padding: "3px", borderRadius: "10px", border: "1px solid #e2e8f0" }}>
+              <button
+                type="button"
+                onClick={() => {
+                  setViewMode("visual");
+                  setStageLayout("split");
+                }}
+                title="3-Column Smartboard Split View"
+                style={{
+                  minHeight: "34px",
+                  padding: "0 10px",
+                  borderRadius: "7px",
+                  border: "none",
+                  background: stageLayout === "split" && effectiveViewMode === "visual" ? "#ffffff" : "transparent",
+                  color: stageLayout === "split" && effectiveViewMode === "visual" ? "#0f172a" : "#64748b",
+                  boxShadow: stageLayout === "split" && effectiveViewMode === "visual" ? "0 1px 3px rgba(0,0,0,0.08)" : "none",
+                  cursor: "pointer",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "5px",
+                  fontSize: "0.74rem",
+                  fontWeight: 800
+                }}
+              >
+                <Columns size={14} />
+                <span>3-Pane Split</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setStageLayout("full_width")}
+                title="Full Width View"
+                style={{
+                  minHeight: "34px",
+                  padding: "0 10px",
+                  borderRadius: "7px",
+                  border: "none",
+                  background: stageLayout === "full_width" || effectiveViewMode !== "visual" ? "#ffffff" : "transparent",
+                  color: stageLayout === "full_width" || effectiveViewMode !== "visual" ? "#0f172a" : "#64748b",
+                  boxShadow: stageLayout === "full_width" || effectiveViewMode !== "visual" ? "0 1px 3px rgba(0,0,0,0.08)" : "none",
+                  cursor: "pointer",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "5px",
+                  fontSize: "0.74rem",
+                  fontWeight: 800
+                }}
+              >
+                <LayoutGrid size={14} />
+                <span>Full Width</span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setIsEnlarged(true)}
+              style={{
+                minHeight: "40px",
+                padding: "0 13px",
+                borderRadius: "10px",
+                border: "1.5px solid #cbd5e1",
+                background: "#0f172a",
+                color: "#ffffff",
+                cursor: "pointer",
+                display: "flex",
+                alignItems: "center",
+                gap: "6px",
+                fontSize: "0.76rem",
+                fontWeight: 800
+              }}
+            >
+              <Maximize2 size={14} />
+              <span>Enlarge</span>
+            </button>
+          </div>
+        </div>
+
+        {/* Row 2: Crisp Horizontal Mode Tabs */}
+        <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap" }}>
           <button
             type="button"
             onClick={() => handleSelectViewMode("visual")}
             style={{
-              minHeight: "40px",
-              padding: "6px 13px",
-              borderRadius: "10px",
-              fontSize: "0.82rem",
-              fontWeight: 750,
+              minHeight: "36px",
+              padding: "0 12px",
+              borderRadius: "9px",
+              fontSize: "0.78rem",
+              fontWeight: 800,
               border: effectiveViewMode === "visual" ? "1.5px solid #0f172a" : "1px solid #e2e8f0",
               background: effectiveViewMode === "visual" ? "#0f172a" : "#f8fafc",
               color: effectiveViewMode === "visual" ? "#ffffff" : "#475569",
@@ -244,7 +340,7 @@ export const Step2VisualWorkspace: React.FC = () => {
               gap: "6px"
             }}
           >
-            <BarChart3 size={15} />
+            <BarChart3 size={14} />
             <span>{visualButtonLabel}</span>
           </button>
 
@@ -253,11 +349,11 @@ export const Step2VisualWorkspace: React.FC = () => {
               type="button"
               onClick={() => handleSelectViewMode("mindmap")}
               style={{
-                minHeight: "40px",
-                padding: "6px 13px",
-                borderRadius: "10px",
-                fontSize: "0.82rem",
-                fontWeight: 750,
+                minHeight: "36px",
+                padding: "0 12px",
+                borderRadius: "9px",
+                fontSize: "0.78rem",
+                fontWeight: 800,
                 border: effectiveViewMode === "mindmap" ? "1.5px solid #2563eb" : "1px solid #e2e8f0",
                 background: effectiveViewMode === "mindmap" ? "#eff6ff" : "#f8fafc",
                 color: effectiveViewMode === "mindmap" ? "#1e40af" : "#475569",
@@ -267,7 +363,7 @@ export const Step2VisualWorkspace: React.FC = () => {
                 gap: "6px"
               }}
             >
-              <MapIcon size={15} />
+              <MapIcon size={14} />
               <span>Strategic Mindmap</span>
             </button>
           )}
@@ -277,11 +373,11 @@ export const Step2VisualWorkspace: React.FC = () => {
               type="button"
               onClick={() => handleSelectViewMode("flashcards")}
               style={{
-                minHeight: "40px",
-                padding: "6px 13px",
-                borderRadius: "10px",
-                fontSize: "0.82rem",
-                fontWeight: 750,
+                minHeight: "36px",
+                padding: "0 12px",
+                borderRadius: "9px",
+                fontSize: "0.78rem",
+                fontWeight: 800,
                 border: effectiveViewMode === "flashcards" ? "1.5px solid #059669" : "1px solid #e2e8f0",
                 background: effectiveViewMode === "flashcards" ? "#ecfdf5" : "#f8fafc",
                 color: effectiveViewMode === "flashcards" ? "#065f46" : "#475569",
@@ -291,7 +387,7 @@ export const Step2VisualWorkspace: React.FC = () => {
                 gap: "6px"
               }}
             >
-              <HelpCircle size={15} />
+              <HelpCircle size={14} />
               <span>Flashcards</span>
             </button>
           )}
@@ -301,11 +397,11 @@ export const Step2VisualWorkspace: React.FC = () => {
               type="button"
               onClick={() => handleSelectViewMode("original_scan")}
               style={{
-                minHeight: "40px",
-                padding: "6px 13px",
-                borderRadius: "10px",
-                fontSize: "0.82rem",
-                fontWeight: 750,
+                minHeight: "36px",
+                padding: "0 12px",
+                borderRadius: "9px",
+                fontSize: "0.78rem",
+                fontWeight: 800,
                 border: effectiveViewMode === "original_scan" ? "1.5px solid #7c3aed" : "1px solid #e2e8f0",
                 background: effectiveViewMode === "original_scan" ? "#f5f3ff" : "#f8fafc",
                 color: effectiveViewMode === "original_scan" ? "#5b21b6" : "#475569",
@@ -315,96 +411,20 @@ export const Step2VisualWorkspace: React.FC = () => {
                 gap: "6px"
               }}
             >
-              <ImageIcon size={15} />
+              <ImageIcon size={14} />
               <span>Original Exam Scan</span>
             </button>
           )}
         </div>
-
-        {/* Right: Layout Switcher & Enlarge */}
-        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-          <div style={{ display: "flex", background: "#f1f5f9", padding: "3px", borderRadius: "10px" }}>
-            <button
-              type="button"
-              onClick={() => {
-                setViewMode("visual");
-                setStageLayout("split");
-              }}
-              title="3-Pane Split View (Visual Engine + Feature Scroller + Presenter Dock)"
-              style={{
-                minHeight: "34px",
-                padding: "4px 10px",
-                borderRadius: "7px",
-                border: "none",
-                background: stageLayout === "split" && effectiveViewMode === "visual" ? "#ffffff" : "transparent",
-                color: stageLayout === "split" && effectiveViewMode === "visual" ? "#0f172a" : "#64748b",
-                boxShadow: stageLayout === "split" && effectiveViewMode === "visual" ? "0 1px 3px rgba(0,0,0,0.08)" : "none",
-                cursor: "pointer",
-                display: "flex",
-                alignItems: "center",
-                gap: "5px",
-                fontSize: "0.75rem",
-                fontWeight: 750
-              }}
-            >
-              <Columns size={14} />
-              <span>Zero-Scroll Split</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => setStageLayout("full_width")}
-              title="Full Width Stage"
-              style={{
-                minHeight: "34px",
-                padding: "4px 10px",
-                borderRadius: "7px",
-                border: "none",
-                background: stageLayout === "full_width" || effectiveViewMode !== "visual" ? "#ffffff" : "transparent",
-                color: stageLayout === "full_width" || effectiveViewMode !== "visual" ? "#0f172a" : "#64748b",
-                boxShadow: stageLayout === "full_width" || effectiveViewMode !== "visual" ? "0 1px 3px rgba(0,0,0,0.08)" : "none",
-                cursor: "pointer",
-                display: "flex",
-                alignItems: "center",
-                gap: "5px",
-                fontSize: "0.75rem",
-                fontWeight: 750
-              }}
-            >
-              <LayoutGrid size={14} />
-              <span>Full Width</span>
-            </button>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setIsEnlarged(true)}
-            style={{
-              minHeight: "40px",
-              padding: "6px 13px",
-              borderRadius: "10px",
-              border: "1.5px solid #cbd5e1",
-              background: "#ffffff",
-              color: "#0f172a",
-              cursor: "pointer",
-              display: "flex",
-              alignItems: "center",
-              gap: "5px",
-              fontSize: "0.78rem",
-              fontWeight: 800
-            }}
-          >
-            <Maximize2 size={14} />
-            <span>Enlarge</span>
-          </button>
-        </div>
       </div>
 
-      {/* MAIN WORKSPACE: Mounted inline ONLY when modal is closed (single source of truth, zero duplicate refs) */}
+      {/* MAIN WORKSPACE: Fills 100% remaining vertical height in 3-Pane Split Mode */}
       {isEnlarged ? (
         <div
           style={{
-            minHeight: "360px",
-            borderRadius: "20px",
+            flex: 1,
+            minHeight: "300px",
+            borderRadius: "18px",
             border: "1.5px dashed #cbd5e1",
             background: "#f8fafc",
             display: "flex",
@@ -424,13 +444,13 @@ export const Step2VisualWorkspace: React.FC = () => {
             type="button"
             onClick={() => setIsEnlarged(false)}
             style={{
-              minHeight: "40px",
-              padding: "0 16px",
+              minHeight: "42px",
+              padding: "0 18px",
               borderRadius: "10px",
-              border: "1px solid #cbd5e1",
+              border: "1.5px solid #cbd5e1",
               background: "#ffffff",
               color: "#0f172a",
-              fontWeight: 750,
+              fontWeight: 800,
               cursor: "pointer"
             }}
           >
@@ -446,7 +466,7 @@ export const Step2VisualWorkspace: React.FC = () => {
             style={{
               background: "#ffffff",
               border: "1.5px solid var(--border-subtle)",
-              borderRadius: "20px",
+              borderRadius: "18px",
               padding: "16px",
               boxShadow: "var(--shadow-sm)",
               width: "100%",
@@ -482,7 +502,7 @@ export const Step2VisualWorkspace: React.FC = () => {
                   flexDirection: "column",
                   alignItems: "center",
                   justifyContent: "center",
-                  padding: "20px",
+                  padding: "16px",
                   background: "#f8fafc",
                   borderRadius: "14px",
                   minHeight: "440px"
@@ -492,7 +512,7 @@ export const Step2VisualWorkspace: React.FC = () => {
                   src={activeLesson.originalScanImageUrl}
                   alt={`${activeLesson.title} original exam diagram`}
                   style={{
-                    maxHeight: "560px",
+                    maxHeight: "62vh",
                     maxWidth: "100%",
                     objectFit: "contain",
                     borderRadius: "10px",
@@ -500,7 +520,7 @@ export const Step2VisualWorkspace: React.FC = () => {
                     border: "1px solid var(--border-subtle)"
                   }}
                 />
-                <div style={{ marginTop: "12px", color: "var(--slate-600)", fontSize: "0.82rem", fontWeight: 600 }}>
+                <div style={{ marginTop: "12px", color: "var(--slate-600)", fontSize: "0.84rem", fontWeight: 650 }}>
                   {activeLesson.originalScanCaption || `${activeLesson.examSource} • ${activeLesson.title}`}
                 </div>
               </div>
@@ -513,8 +533,8 @@ export const Step2VisualWorkspace: React.FC = () => {
               style={{
                 background: "var(--slate-50)",
                 border: "1.5px solid var(--border-subtle)",
-                borderRadius: "18px",
-                padding: "18px 20px"
+                borderRadius: "16px",
+                padding: "16px 18px"
               }}
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "10px", gap: "8px" }}>
@@ -551,8 +571,8 @@ export const Step2VisualWorkspace: React.FC = () => {
               style={{
                 background: "#ffffff",
                 border: "1.5px solid var(--border-subtle)",
-                borderRadius: "18px",
-                padding: "18px 20px",
+                borderRadius: "16px",
+                padding: "16px 18px",
                 boxShadow: "var(--shadow-sm)",
                 display: "flex",
                 flexDirection: "column",
@@ -565,7 +585,7 @@ export const Step2VisualWorkspace: React.FC = () => {
                   {activeLesson.title} Feature Inspector
                 </h4>
               </div>
-              <div className="custom-smart-scroller" style={{ display: "flex", flexDirection: "column", gap: "8px", maxHeight: "240px", overflowY: "auto" }}>
+              <div className="custom-smart-scroller" style={{ display: "flex", flexDirection: "column", gap: "8px", maxHeight: "260px", overflowY: "auto" }}>
                 {activeLesson.features.map((feat) => {
                   const isSelected = selectedFeatureId === feat.id;
                   const grp = activeLesson.featureGroups.find((g) => g.id === feat.groupId);
@@ -599,8 +619,8 @@ export const Step2VisualWorkspace: React.FC = () => {
                             borderRadius: "7px",
                             background: feat.color,
                             color: "#ffffff",
-                            fontSize: "0.72rem",
-                            fontWeight: 800,
+                            fontSize: "0.74rem",
+                            fontWeight: 850,
                             fontFamily: "var(--font-mono)",
                             display: "flex",
                             alignItems: "center",
@@ -611,10 +631,10 @@ export const Step2VisualWorkspace: React.FC = () => {
                           {feat.number}
                         </span>
                         <div style={{ minWidth: 0, flex: 1 }}>
-                          <strong style={{ fontSize: "0.85rem", color: "#0f172a", display: "block", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                          <strong style={{ fontSize: "0.86rem", color: "#0f172a", display: "block", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                             {feat.title}
                           </strong>
-                          <div style={{ fontSize: "0.74rem", color: "#64748b", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                          <div style={{ fontSize: "0.75rem", color: "#64748b", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                             {feat.roleTag}
                           </div>
                         </div>
@@ -644,7 +664,7 @@ export const Step2VisualWorkspace: React.FC = () => {
         </div>
       )}
 
-      {/* ENLARGED PRESENTATION MODAL — Crisp Solid Translucent Scrim (Zero backdrop-filter blur) */}
+      {/* ENLARGED PRESENTATION MODAL — Full 16:9 Fill, Crisp Solid Translucent Scrim */}
       <AnimatePresence>
         {isEnlarged && (
           <motion.div
@@ -660,39 +680,40 @@ export const Step2VisualWorkspace: React.FC = () => {
             style={{
               position: "fixed",
               inset: 0,
-              background: "rgba(15, 23, 42, 0.72)",
+              background: "rgba(15, 23, 42, 0.74)",
               zIndex: 9999,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              padding: "18px"
+              padding: "14px"
             }}
           >
             <div
               style={{
                 background: "#ffffff",
-                borderRadius: "24px",
-                width: "96vw",
-                maxWidth: "1580px",
+                borderRadius: "22px",
+                width: "97vw",
+                maxWidth: "1840px",
+                height: "94vh",
                 maxHeight: "94vh",
-                overflowY: "auto",
-                padding: "20px",
+                overflow: "hidden",
+                padding: "16px 18px",
                 display: "flex",
                 flexDirection: "column",
-                gap: "14px",
+                gap: "12px",
                 position: "relative",
-                boxShadow: "0 24px 48px rgba(15, 23, 42, 0.32)",
-                border: "1.5px solid #e2e8f0"
+                boxShadow: "0 24px 48px rgba(15, 23, 42, 0.34)",
+                border: "1.5px solid #cbd5e1"
               }}
             >
               {/* Modal Header */}
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1.5px solid #f1f5f9", paddingBottom: "12px", gap: "12px" }}>
-                <div>
-                  <span className="apple-badge accent" style={{ marginBottom: "4px" }}>
-                    Enlarged Presentation Mode • {activeLesson.questionTypeLabel}
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1.5px solid #f1f5f9", paddingBottom: "10px", gap: "12px", flexShrink: 0 }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
+                  <span className="apple-badge accent" style={{ fontSize: "0.74rem", padding: "4px 10px" }}>
+                    Enlarged Presentation · {activeLesson.questionTypeLabel}
                   </span>
-                  <h3 style={{ fontSize: "1.22rem", fontWeight: 850, color: "#0f172a", margin: 0 }}>
-                    {activeLesson.title} • {activeLesson.shortTitle}
+                  <h3 style={{ fontSize: "1.18rem", fontWeight: 850, color: "#0f172a", margin: 0 }}>
+                    {activeLesson.title}
                   </h3>
                 </div>
                 <button
@@ -700,22 +721,23 @@ export const Step2VisualWorkspace: React.FC = () => {
                   onClick={() => setIsEnlarged(false)}
                   aria-label="Close enlarged presentation modal"
                   style={{
-                    minWidth: "44px",
-                    minHeight: "44px",
-                    borderRadius: "12px",
-                    border: "1.5px solid #e2e8f0",
+                    minWidth: "42px",
+                    minHeight: "42px",
+                    borderRadius: "11px",
+                    border: "1.5px solid #cbd5e1",
                     background: "#f8fafc",
                     cursor: "pointer",
                     display: "flex",
                     alignItems: "center",
-                    justifyContent: "center"
+                    justifyContent: "center",
+                    flexShrink: 0
                   }}
                 >
                   <X size={20} color="#0f172a" />
                 </button>
               </div>
 
-              {/* Unified 3-Pane Workspace Mounted Inside Modal */}
+              {/* Full-Height 3-Pane Workspace Mounted Inside Modal */}
               {renderThreePaneWorkspace(true)}
             </div>
           </motion.div>

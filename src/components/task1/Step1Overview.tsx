@@ -74,7 +74,7 @@ export const Step1Overview: React.FC<Step1OverviewProps> = ({
         ]}
       />
 
-      <div style={{ maxWidth: "820px", margin: "12px auto 0", width: "100%" }}>
+      <div style={{ maxWidth: "1040px", margin: "14px auto 0", width: "100%" }}>
         <div
           className="chromatic-glass-card"
           style={{

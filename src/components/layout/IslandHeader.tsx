@@ -215,6 +215,51 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
 
             <span style={{ width: "1.5px", height: "20px", background: "#e2e8f0" }} />
 
+            {currentModule === "task1" && (
+              <motion.button
+                whileTap={tactilePress}
+                onClick={() => {
+                  const next =
+                    teachingMode === "presentation"
+                      ? "guided"
+                      : teachingMode === "guided"
+                      ? "practice"
+                      : "presentation";
+                  setTeachingMode(next);
+                }}
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  minHeight: "34px",
+                  padding: "0 10px",
+                  borderRadius: "999px",
+                  border: "1.5px solid #cbd5e1",
+                  background:
+                    teachingMode === "practice"
+                      ? "#fef3c7"
+                      : teachingMode === "guided"
+                      ? "#f5f3ff"
+                      : "#eff6ff",
+                  color:
+                    teachingMode === "practice"
+                      ? "#b45309"
+                      : teachingMode === "guided"
+                      ? "#6d28d9"
+                      : "#1d4ed8",
+                  fontSize: "0.75rem",
+                  fontWeight: 850,
+                  cursor: "pointer"
+                }}
+                title="Tap to cycle Teaching Mode (Present → Guided → Practice)"
+              >
+                {teachingMode === "presentation"
+                  ? "Present"
+                  : teachingMode === "guided"
+                  ? "Guided"
+                  : "Practice"}
+              </motion.button>
+            )}
+
             <motion.button
               whileTap={tactilePress}
               onClick={onTimerToggle}
@@ -325,11 +370,12 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
             )}
 
             {/* LEFT: Fluid Module Switcher + Clickable Stage Title Pill */}
-            <div style={{ display: "flex", alignItems: "center", gap: "12px", minWidth: 0 }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "10px", minWidth: 0, flex: "1 1 auto" }}>
               <div
                 className="liquid-bubble-track"
                 role="tablist"
                 aria-label="IELTS Module Selector"
+                style={{ flexShrink: 0 }}
               >
                 <button
                   onClick={() => onSelectModule("task1")}
@@ -347,7 +393,9 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                       transition={{ type: "spring", stiffness: 420, damping: 32 }}
                     />
                   )}
-                  <span style={{ position: "relative", zIndex: 1 }}>Task 1 (Academic)</span>
+                  <span style={{ position: "relative", zIndex: 1 }}>
+                    Task 1<span className="header-module-detail"> (Academic)</span>
+                  </span>
                 </button>
                 <button
                   onClick={() => onSelectModule("task2")}
@@ -365,7 +413,9 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                       transition={{ type: "spring", stiffness: 420, damping: 32 }}
                     />
                   )}
-                  <span style={{ position: "relative", zIndex: 1 }}>Task 2 (Essay)</span>
+                  <span style={{ position: "relative", zIndex: 1 }}>
+                    Task 2<span className="header-module-detail"> (Essay)</span>
+                  </span>
                 </button>
               </div>
 
@@ -426,17 +476,19 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                 style={{
                   display: "flex",
                   alignItems: "center",
-                  gap: "10px",
-                  padding: "4px 12px 4px 10px",
+                  gap: "9px",
+                  padding: "4px 11px 4px 8px",
                   borderRadius: "12px",
-                  border: `1.5px solid ${isQuickJumpOpen ? "#93c5fd" : "transparent"}`,
+                  border: `1.5px solid ${isQuickJumpOpen ? "#93c5fd" : "#e2e8f0"}`,
                   background: isQuickJumpOpen ? "#eff6ff" : "#f8fafc",
                   cursor: "pointer",
                   textAlign: "left",
                   minHeight: "40px",
-                  minWidth: 0
+                  minWidth: 0,
+                  maxWidth: "340px",
+                  flex: "0 1 auto"
                 }}
-                title="Tap to open 4-Phase Stage & Intent Switcher"
+                title="Tap to switch Task 1 Lesson Library or Jump Steps"
               >
                 <div
                   style={{
@@ -475,7 +527,17 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                       ? "English Nuance Lab"
                       : stepTitle}
                   </div>
-                  <div style={{ fontSize: "0.72rem", color: "var(--slate-500)", fontWeight: 650 }}>
+                  <div
+                    style={{
+                      fontSize: "0.72rem",
+                      color: "var(--slate-500)",
+                      fontWeight: 650,
+                      whiteSpace: "nowrap",
+                      overflow: "hidden",
+                      textOverflow: "ellipsis",
+                      maxWidth: "250px"
+                    }}
+                  >
                     {currentModule === "general1"
                       ? "5-Paragraph Letter Masterclass"
                       : currentModule === "confusedWords"

@@ -24,19 +24,15 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
   return (
     <div
       style={{
-        background: "#ffffff",
-        border: "1.5px solid var(--border-subtle, #cbd5e1)",
-        borderRadius: "20px",
-        padding: inModal ? "18px 22px" : "14px 16px",
-        boxShadow: "0 4px 16px rgba(0,0,0,0.04)",
         display: "flex",
         flexDirection: "column",
-        gap: "12px",
+        gap: "10px",
         height: "100%",
-        minHeight: inModal ? "auto" : "440px"
+        minHeight: 0,
+        width: "100%"
       }}
     >
-      {/* Header Controls: Sub-Tab Switcher & Zoom (Synced via Task1SessionContext) */}
+      {/* Compact Header Controls: Sub-Tab Switcher & Zoom */}
       <div
         style={{
           display: "flex",
@@ -45,40 +41,53 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
           flexWrap: "wrap",
           gap: "8px",
           borderBottom: "1.5px solid #f1f5f9",
-          paddingBottom: "10px"
+          paddingBottom: "8px",
+          flexShrink: 0
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
-          <FileImage size={17} color="#2563eb" />
-          <span style={{ fontSize: "0.86rem", fontWeight: 800, color: "#0f172a" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "7px", minWidth: 0, flexWrap: "wrap" }}>
+          <FileImage size={16} color="#2563eb" style={{ flexShrink: 0 }} />
+          <span
+            style={{
+              fontSize: "0.86rem",
+              fontWeight: 800,
+              color: "#0f172a",
+              whiteSpace: "nowrap",
+              overflow: "hidden",
+              textOverflow: "ellipsis",
+              maxWidth: inModal ? "420px" : "280px"
+            }}
+            title={config.title}
+          >
             {config.title}
           </span>
           <span
             style={{
-              fontSize: "0.72rem",
+              fontSize: "0.70rem",
               fontWeight: 800,
               background: "#eff6ff",
               color: "#1e40af",
               padding: "2px 8px",
               borderRadius: "6px",
-              border: "1px solid #bfdbfe"
+              border: "1px solid #bfdbfe",
+              whiteSpace: "nowrap"
             }}
           >
             {config.sourceBadge}
           </span>
         </div>
 
-        <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
-          <div style={{ display: "flex", gap: "4px", background: "#f1f5f9", padding: "3px", borderRadius: "10px" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: "3px", background: "#f1f5f9", padding: "3px", borderRadius: "9px" }}>
             <button
               type="button"
               onClick={() => onSetVisualSubTab("primary")}
               style={{
-                minHeight: "36px",
-                padding: "0 12px",
-                borderRadius: "8px",
-                fontSize: "0.76rem",
-                fontWeight: 750,
+                minHeight: "34px",
+                padding: "0 11px",
+                borderRadius: "7px",
+                fontSize: "0.75rem",
+                fontWeight: 800,
                 border: "none",
                 background: activeTab === "scanned_exam" ? "#ffffff" : "transparent",
                 color: activeTab === "scanned_exam" ? "#0f172a" : "#64748b",
@@ -86,17 +95,17 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                 cursor: "pointer"
               }}
             >
-              Interactive Maps
+              Interactive Diagram
             </button>
             <button
               type="button"
               onClick={() => onSetVisualSubTab("matrix")}
               style={{
-                minHeight: "36px",
-                padding: "0 12px",
-                borderRadius: "8px",
-                fontSize: "0.76rem",
-                fontWeight: 750,
+                minHeight: "34px",
+                padding: "0 11px",
+                borderRadius: "7px",
+                fontSize: "0.75rem",
+                fontWeight: 800,
                 border: "none",
                 background: activeTab === "matrix" ? "#ffffff" : "transparent",
                 color: activeTab === "matrix" ? "#0f172a" : "#64748b",
@@ -104,7 +113,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                 cursor: "pointer"
               }}
             >
-              Transformation Matrix
+              Grouped Matrix
             </button>
           </div>
 
@@ -113,11 +122,11 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
               type="button"
               onClick={onToggleZoom}
               style={{
-                minHeight: "38px",
-                padding: "0 12px",
+                minHeight: "36px",
+                padding: "0 11px",
                 borderRadius: "9px",
-                fontSize: "0.76rem",
-                fontWeight: 750,
+                fontSize: "0.75rem",
+                fontWeight: 800,
                 background: zoomLevel > 1 ? "#eff6ff" : "#f8fafc",
                 border: `1.5px solid ${zoomLevel > 1 ? "#93c5fd" : "#cbd5e1"}`,
                 color: zoomLevel > 1 ? "#1d4ed8" : "#334155",
@@ -128,13 +137,13 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
               }}
             >
               <Maximize2 size={14} />
-              <span>{zoomLevel === 1 ? "Zoom 130%" : "Reset 100%"}</span>
+              <span>{zoomLevel === 1 ? "Zoom 145%" : "Reset 100%"}</span>
             </button>
           )}
         </div>
       </div>
 
-      {/* TAB 1: INTERACTIVE MAPS WITH PERCENTAGE HITBOXES, PINS & BEFORE/AFTER OVERLAYS */}
+      {/* TAB 1: FULL-FIT INTERACTIVE DIAGRAM WITH PIXEL-LOCKED PERCENTAGE HOTSPOTS */}
       {activeTab === "scanned_exam" && (
         <div
           className="custom-smart-scroller"
@@ -142,24 +151,26 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
             position: "relative",
             width: "100%",
             flex: 1,
-            minHeight: inModal ? "480px" : "380px",
-            background: "#ffffff",
-            borderRadius: "14px",
+            minHeight: 0,
+            background: "#f8fafc",
+            borderRadius: "12px",
             border: "1px solid #e2e8f0",
             overflow: "auto",
             display: "flex",
-            alignItems: "center",
+            alignItems: zoomLevel > 1 ? "flex-start" : "center",
             justifyContent: "center",
-            padding: "8px"
+            padding: "10px"
           }}
         >
+          {/* Shrink-wrap inline-block frame locks percentage pins 100% to actual rendered image bounds */}
           <div
             style={{
               position: "relative",
-              maxWidth: inModal ? "680px" : "500px",
-              width: "100%",
+              display: "inline-block",
+              lineHeight: 0,
+              maxWidth: "100%",
               transform: `scale(${zoomLevel})`,
-              transformOrigin: "center center",
+              transformOrigin: zoomLevel > 1 ? "top center" : "center center",
               transition: "transform 0.2s ease"
             }}
           >
@@ -167,16 +178,21 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
               src={config.imageUrl}
               alt={config.imageAlt}
               style={{
-                width: "100%",
-                height: "auto",
                 display: "block",
-                borderRadius: "10px",
-                boxShadow: "0 4px 14px rgba(0,0,0,0.06)",
+                maxWidth: "100%",
+                maxHeight: inModal
+                  ? "max(320px, calc(94vh - 205px))"
+                  : "max(260px, calc(100vh - 385px))",
+                width: "auto",
+                height: "auto",
+                borderRadius: "8px",
+                boxShadow: "0 4px 14px rgba(15, 23, 42, 0.08)",
+                background: "#ffffff",
                 pointerEvents: "none"
               }}
             />
 
-            {/* Percentage-Mapped Hitboxes across BOTH Before & After regions */}
+            {/* Percentage-Mapped Hitboxes */}
             {features.map((feat) => {
               if (feat.visualRef.kind !== "map") return null;
               const ref: MapFeatureRef = feat.visualRef;
@@ -199,7 +215,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                   )}
                   <div
                     onClick={() => onSelectFeature(feat.id)}
-                    title={`Analyze planned change: ${feat.title}`}
+                    title={`Analyze: ${feat.title}`}
                     style={{
                       position: "absolute",
                       left: ref.highlight.x,
@@ -214,7 +230,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
               );
             })}
 
-            {/* Numbered Hotspot Pins with Enlarged 44px Smartboard Touch Hitboxes */}
+            {/* Numbered Hotspot Pins with 44px Smartboard Touch Hitboxes */}
             {features.map((feat) => {
               if (feat.visualRef.kind !== "map") return null;
               const ref: MapFeatureRef = feat.visualRef;
@@ -260,6 +276,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                       justifyContent: "center",
                       fontWeight: 850,
                       fontSize: isActive ? "0.82rem" : "0.72rem",
+                      lineHeight: 1,
                       transition: "all 0.18s cubic-bezier(0.16, 1, 0.3, 1)"
                     }}
                   >
@@ -291,6 +308,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                   gap: "4px",
                   fontWeight: 850,
                   fontSize: "0.70rem",
+                  lineHeight: 1.2,
                   zIndex: 23
                 }}
               >
@@ -322,14 +340,15 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                 <span
                   style={{
                     position: "absolute",
-                    top: "-20px",
+                    top: "-22px",
                     left: "2px",
                     background: "#0f172a",
                     color: "#ffffff",
-                    fontSize: "0.62rem",
+                    fontSize: "0.66rem",
                     fontWeight: 800,
-                    padding: "2px 6px",
-                    borderRadius: "4px",
+                    lineHeight: 1.2,
+                    padding: "3px 7px",
+                    borderRadius: "5px",
                     whiteSpace: "nowrap",
                     boxShadow: "0 2px 8px rgba(0,0,0,0.3)"
                   }}
@@ -339,7 +358,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
               </div>
             )}
 
-            {/* AFTER Dashed Bounding Box */}
+            {/* Primary Dashed Bounding Box */}
             {activeFeature && activeRef?.highlight && (
               <div
                 onClick={() => onSelectFeature(activeFeature.id)}
@@ -360,14 +379,15 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                 <span
                   style={{
                     position: "absolute",
-                    top: "-20px",
+                    top: "-22px",
                     left: "2px",
                     background: activeFeature.color,
                     color: "#ffffff",
-                    fontSize: "0.62rem",
+                    fontSize: "0.66rem",
                     fontWeight: 800,
-                    padding: "2px 6px",
-                    borderRadius: "4px",
+                    lineHeight: 1.2,
+                    padding: "3px 7px",
+                    borderRadius: "5px",
                     whiteSpace: "nowrap",
                     boxShadow: "0 2px 8px rgba(0,0,0,0.3)"
                   }}
@@ -388,6 +408,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
           className="custom-smart-scroller"
           style={{
             flex: 1,
+            minHeight: 0,
             display: "flex",
             flexDirection: "column",
             gap: "12px",
@@ -410,10 +431,10 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                   gap: "8px"
                 }}
               >
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                     <Layers size={15} color={group.color} />
-                    <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>
+                    <strong style={{ fontSize: "0.88rem", color: "#0f172a" }}>
                       {group.label}
                     </strong>
                   </div>
@@ -432,7 +453,7 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                   </span>
                 </div>
 
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "8px" }}>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))", gap: "8px" }}>
                   {groupFeatures.map((feat) => {
                     const isSelected = activeFeature?.id === feat.id;
                     return (
@@ -442,24 +463,24 @@ export const MapVisualEngine: React.FC<VisualEngineProps<MapVisualConfig>> = ({
                         onClick={() => onSelectFeature(feat.id)}
                         style={{
                           textAlign: "left",
-                          background: isSelected ? "#ffffff" : "rgba(255,255,255,0.85)",
+                          background: isSelected ? "#ffffff" : "rgba(255,255,255,0.88)",
                           border: isSelected ? `2px solid ${feat.color}` : `1px solid ${group.borderColor}`,
                           borderRadius: "10px",
                           padding: "10px 12px",
                           cursor: "pointer",
                           boxShadow: isSelected ? `0 4px 12px ${feat.color}25` : "none",
-                          minHeight: "64px"
+                          minHeight: "66px"
                         }}
                       >
                         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "3px" }}>
-                          <span style={{ fontSize: "0.70rem", fontWeight: 850, color: feat.color, fontFamily: "var(--font-mono)" }}>
+                          <span style={{ fontSize: "0.72rem", fontWeight: 850, color: feat.color, fontFamily: "var(--font-mono)" }}>
                             Feature {feat.number}
                           </span>
                         </div>
-                        <strong style={{ fontSize: "0.82rem", color: "#0f172a", display: "block" }}>
+                        <strong style={{ fontSize: "0.86rem", color: "#0f172a", display: "block" }}>
                           {feat.shortTitle}
                         </strong>
-                        <span style={{ fontSize: "0.70rem", color: "#64748b", display: "block", marginTop: "2px" }}>
+                        <span style={{ fontSize: "0.74rem", color: "#64748b", display: "block", marginTop: "2px" }}>
                           {feat.shortSubtitle}
                         </span>
                       </button>
