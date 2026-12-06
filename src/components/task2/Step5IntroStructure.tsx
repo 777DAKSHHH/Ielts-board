@@ -12,9 +12,14 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates.";
+    "Many organisations mandate that their staff wear standardised company attire throughout their working hours.";
   const sentence2 =
-    "I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.";
+    "In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks, as they strengthen professional identity and promote team equality despite limiting personal expression.";
+
+  const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
+  const s1Words = countWords(sentence1);
+  const s2Words = countWords(sentence2);
+  const totalWords = s1Words + s2Words;
 
   return (
     <div className="stage-card-wrapper">
@@ -24,7 +29,7 @@ export const Step5IntroStructureT2: React.FC = () => {
         </span>
         <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State a clear, direct Opinion</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State a clear Outweigh opinion</strong>.
         </p>
       </div>
 
@@ -45,7 +50,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <BookOpen size={22} color="var(--apple-blue)" />
               <h4 style={{ fontSize: "1.2rem", fontWeight: 750, color: "var(--slate-900)", margin: 0 }}>
-                Sample Introduction (2 Sentences • 47 Words)
+                Sample Introduction (2 Sentences • {totalWords} Words)
               </h4>
             </div>
 
@@ -88,13 +93,13 @@ export const Step5IntroStructureT2: React.FC = () => {
                 <span className="apple-badge neutral" style={{ background: "#dbeafe", color: "#1e40af", fontSize: "0.74rem", fontWeight: 800 }}>
                   Sentence 1 • Paraphrase the Question
                 </span>
-                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>21 Words</span>
+                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s1Words} Words</span>
               </div>
               <p style={{ margin: 0, fontSize: "1.02rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Restates “Some people think that success is mainly measured by how much money a person has” using formal academic phrasing (“primarily determined by the amount of wealth a person accumulates”).
+                Paraphrases “Some companies require employees to wear uniforms at all times” using crisp formal lexis (“mandate”, “standardised company attire”, “throughout their working hours”).
               </span>
             </div>
 
@@ -112,15 +117,15 @@ export const Step5IntroStructureT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Direct Opinion + Preview of Main Reasons
+                  Sentence 2 • Clear Outweigh Opinion + 3-Body Roadmap
                 </span>
-                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>26 Words</span>
+                <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
               <p style={{ margin: 0, fontSize: "1.02rem", color: "var(--slate-900)", lineHeight: 1.6, fontWeight: 650 }}>
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “Do you agree or disagree?” immediately with an unmistakable stance (“I strongly disagree”) and introduces the two body paragraph pillars: personal fulfilment (Body 1) and meaningful societal contributions (Body 2).
+                Answers “Do the advantages outweigh the disadvantages?” immediately (“advantages… clearly outweigh their drawbacks”) and previews Body 1 (professional identity), Body 2 (team equality), and Body 3 concession (limiting personal expression).
               </span>
             </div>
           </div>
@@ -150,19 +155,19 @@ export const Step5IntroStructureT2: React.FC = () => {
             {[
               {
                 rule: "1. Paraphrase Accurately Without Changing Meaning",
-                desc: "Transform 'mainly measured by how much money a person has' into 'primarily determined by the amount of wealth a person accumulates' cleanly and naturally."
+                desc: "Transform 'require employees to wear uniforms at all times' into 'mandate that their staff wear standardised company attire throughout their working hours'."
               },
               {
-                rule: "2. Declare an Unmistakable Opinion Immediately",
-                desc: "Do not sit on the fence or delay your position until the conclusion; answer 'Do you agree or disagree?' directly in Sentence 2."
+                rule: "2. State an Unmistakable Outweigh Opinion Immediately",
+                desc: "Never sit on the fence; explicitly state whether the advantages outweigh the disadvantages (or vice versa) right in Sentence 2."
               },
               {
-                rule: "3. Preview Your Two Distinct Body Paragraph Pillars",
-                desc: "Signpost both core reasons right in your thesis: personal fulfilment (Body 1) and meaningful contributions to society (Body 2)."
+                rule: "3. Preview Your 2-vs-1 Body Paragraph Blueprint",
+                desc: "Signpost both opinion pillars (professional identity + team equality) alongside a brief nod to your Body 3 concession (personal expression)."
               },
               {
-                rule: "4. Keep It Crisp and Focused (45–55 Words)",
-                desc: "Avoid bloated background sentences about history or 'since the dawn of time'; enter the debate directly so you save time for deep body development."
+                rule: "4. Keep It Crisp and Focused (40–50 Words)",
+                desc: "Skip generic filler like 'In today's modern corporate world'; enter the uniform debate directly to preserve time for deep body paragraphs."
               }
             ].map((item, idx) => (
               <div

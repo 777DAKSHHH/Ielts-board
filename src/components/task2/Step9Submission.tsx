@@ -2,6 +2,9 @@ import React, { useState } from "react";
 import { Copy, Check, ChevronDown, ChevronUp, Layers, ShieldCheck, Sparkles, ArrowRight, Scale } from "lucide-react";
 import { SectionJumpBar } from "../common/SectionJumpBar";
 import { ExamTelemetryStrip } from "../common/ExamTelemetryStrip";
+import { TASK2_DATA } from "../../data/task2Data";
+
+const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 
 interface Step9SubmissionT2Props {
   onNavigateToNuanceLab?: () => void;
@@ -13,13 +16,26 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const [copied, setCopied] = useState(false);
   const [showEssay, setShowEssay] = useState(false);
 
-  const fullModelEssay = `It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates. I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.
+  const formatBodyPara = (idx: number) => {
+    const bp = TASK2_DATA.bodyParagraphs?.[idx];
+    if (!bp) return "";
+    return [bp.mainReason, bp.supportingReasons, bp.example].filter(Boolean).join(" ");
+  };
 
-One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships. While a substantial income can provide material comfort and security, individuals who prioritise wealth accumulation above all else frequently experience chronic stress, occupational burnout, and social isolation. True achievement involves attaining emotional contentment, maintaining physical health, and nurturing supportive bonds with family and friends, elements that cannot simply be purchased. For instance, high-earning corporate executives who sacrifice their health and family life for lucrative careers often report lower life satisfaction than modest earners who enjoy a balanced, purposeful lifestyle.
+  const introText = TASK2_DATA.sampleIntro;
+  const body1Text = formatBodyPara(0);
+  const body2Text = formatBodyPara(1);
+  const body3Text = formatBodyPara(2);
+  const conclusionText = TASK2_DATA.sampleConclusion;
 
-Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance. Throughout history, some of the most respected and influential figures have earned modest salaries yet transformed countless lives through dedication, creativity, and public service. Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate. Consider dedicated schoolteachers, biomedical researchers, or community healthcare workers: although they rarely amass immense personal fortunes, their work educates future generations, cures diseases, and uplifts entire communities, representing an enduring form of success that financial metrics fail to capture.
+  const introWords = countWords(introText);
+  const body1Words = countWords(body1Text);
+  const body2Words = countWords(body2Text);
+  const body3Words = countWords(body3Text);
+  const conclusionWords = countWords(conclusionText);
+  const totalWords = introWords + body1Words + body2Words + body3Words + conclusionWords;
 
-In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.`;
+  const fullModelEssay = [introText, body1Text, body2Text, body3Text, conclusionText].join("\n\n");
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -37,7 +53,7 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Concise one-liner revision checks for your Band 9 Opinion Essay (Measuring Success by Money).
+            Concise one-liner revision checks for your Band 9 Advantages Outweigh Disadvantages Essay (Mandatory Workplace Uniforms).
           </p>
         </div>
 
@@ -105,9 +121,9 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
       {/* Sunday-Style Sticky Section Jump Bar */}
       <SectionJumpBar
         sections={[
-          { id: "t2-s9-arch", num: "01", label: "4-Para Architecture" },
+          { id: "t2-s9-arch", num: "01", label: "5-Para Architecture" },
           { id: "t2-s9-checks", num: "02", label: "Band 9 Checkpoints" },
-          { id: "t2-s9-model", num: "03", label: "300-Word Model Essay" },
+          { id: "t2-s9-model", num: "03", label: `${totalWords}-Word Model Essay` },
           ...(onNavigateToNuanceLab ? [{ id: "t2-s9-nuance", num: "04", label: "Nuance Lab" }] : [])
         ]}
       />
@@ -116,15 +132,15 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
       <div style={{ marginBottom: "14px" }}>
         <ExamTelemetryStrip
           metrics={[
-            { label: "Model Length", value: "300 Words", sublabel: "Band 9 Target Range", accent: "#2563eb" },
-            { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · B1 · B2 · Con", accent: "#7c3aed" },
-            { label: "Stance", value: "Disagree", sublabel: "Consistent throughout", accent: "#dc2626" },
+            { label: "Model Length", value: `${totalWords} Words`, sublabel: "Band 9 Target Range", accent: "#2563eb" },
+            { label: "Paragraphs", value: "5 Parts", sublabel: "Intro · B1 · B2 · B3 · Con", accent: "#7c3aed" },
+            { label: "Verdict", value: "Advantages Win", sublabel: "2 Opinion vs 1 Concession", accent: "#dc2626" },
             { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
           ]}
         />
       </div>
 
-      {/* SECTION 1: 4-PARAGRAPH OPINION ARCHITECTURE (STRICT ONE-LINERS) */}
+      {/* SECTION 1: 5-PARAGRAPH OUTWEIGH ARCHITECTURE (STRICT ONE-LINERS) */}
       <div
         id="t2-s9-arch"
         style={{
@@ -143,7 +159,7 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            4-Paragraph Opinion Architecture (One-Liner Revision)
+            5-Paragraph Outweigh Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -154,10 +170,10 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 1. INTRO
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + Opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Paraphrase the claim that success is primarily measured by wealth and state a clear direct opinion (strongly disagree).
+              Paraphrase mandatory workplace uniforms and state clearly that their advantages clearly outweigh their drawbacks.
             </p>
           </div>
 
@@ -165,25 +181,38 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
           <div style={{ background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                2. BODY 1
+                2. BODY 1 (OPINION)
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 Main reason + Supporting reasons + Example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 main reason + supporting reasons + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
-              Wealth does not guarantee happiness, health, or strong relationships → Pursuing money relentlessly triggers burnout and isolation → Example: burned-out executives vs fulfilled modest earners.
+              Reinforces brand identity &amp; instant recognisability → Projects reliability and removes ambiguity in busy venues → Example: airline crews, hotel receptionists, and hospital nurses.
             </p>
           </div>
 
           {/* Body 2 */}
+          <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "10px 14px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+                3. BODY 2 (OPINION)
+              </span>
+              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>1 main reason + supporting reasons + example</strong>
+            </div>
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
+              Promotes workplace equality &amp; saves time/money → Removes socioeconomic fashion divides and morning decision fatigue → Example: retail chains and manufacturing firms protecting personal clothes.
+            </p>
+          </div>
+
+          {/* Body 3 */}
           <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                3. BODY 2
+                4. BODY 3 (NON-OPINION)
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>1 Main reason + Supporting reasons + Example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>1 main reason + supporting reasons + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
-              True success is gauged by positive societal contribution and mastery → Monetary earnings undervalue enduring social progress → Example: teachers, biomedical researchers, and healthcare workers.
+              Restricts personal expression &amp; causes physical discomfort → Rigid synthetic fabrics and stifled individuality lower morale in non-public roles → Example: software developers or graphic designers.
             </p>
           </div>
 
@@ -191,12 +220,12 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. CON
+                5. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main reasons</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main reasons + restate opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Reaffirm disagreement and synthesise personal fulfilment, healthy relationships, and societal contribution as the authentic benchmarks of success.
+              Acknowledge self-expression/comfort limits, restate clearly that benefits outweigh drawbacks, and recap brand trust, daily routine ease, and workplace equality.
             </p>
           </div>
         </div>
@@ -227,10 +256,10 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Response", rule: "Clear, consistent stance maintained throughout all 4 paragraphs with 2 deeply developed, distinct reasons and concrete examples." },
-            { tag: "Coherence & Cohesion", rule: "4-Paragraph Architecture flows seamlessly: Intro → Body 1 (Main reason + Support + Example) → Body 2 (Main reason + Support + Example) → Conclusion." },
-            { tag: "Lexical Resource", rule: "Natural integration of high-register collocations: 'financial affluence', 'occupational burnout', 'emotional contentment', 'enduring form of success'." },
-            { tag: "Grammatical Range", rule: "Varied complex syntax: concessive clauses ('While a substantial income...'), gerund subjects ('Measuring their achievements...'), and relative clauses." }
+            { tag: "Task Response", rule: "Clear Outweigh verdict proved structurally via 2 full opinion paragraphs (Body 1 & Body 2) vs 1 fair concession paragraph (Body 3), addressing 'at all times'." },
+            { tag: "Coherence & Cohesion", rule: "5-Paragraph Architecture flows logically: Intro → Body 1 (Opinion) → Body 2 (Opinion) → Body 3 (Non-Opinion Concession) → Conclusion (Sum-up + Restate)." },
+            { tag: "Lexical Resource", rule: "Natural Band 9 collocations woven seamlessly: 'standardised company attire', 'instant recognisability', 'socioeconomic divisions', 'morning decision fatigue'." },
+            { tag: "Grammatical Range", rule: "Controlled complex syntax: concessive subordination ('although wearing uniforms...'), participial clauses ('By projecting a trustworthy brand image...'), and relative clauses." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -280,7 +309,7 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <Scale size={16} color="var(--apple-blue)" />
             <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-              Complete Band 9 Model Essay (300 Words • 4 Paragraphs)
+              Complete Band 9 Model Essay ({totalWords} Words • 5 Paragraphs)
             </h3>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
@@ -304,16 +333,19 @@ In conclusion, I firmly disagree with the notion that wealth is the primary benc
             }}
           >
             <p style={{ margin: 0 }}>
-              <strong>1. Intro (47 Words):</strong> It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates. I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.
+              <strong>1. Intro ({introWords} Words):</strong> {introText}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body 1 (103 Words):</strong> One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships. While a substantial income can provide material comfort and security, individuals who prioritise wealth accumulation above all else frequently experience chronic stress, occupational burnout, and social isolation. True achievement involves attaining emotional contentment, maintaining physical health, and nurturing supportive bonds with family and friends, elements that cannot simply be purchased. For instance, high-earning corporate executives who sacrifice their health and family life for lucrative careers often report lower life satisfaction than modest earners who enjoy a balanced, purposeful lifestyle.
+              <strong>2. Body 1 — Opinion Reason 1 ({body1Words} Words):</strong> {body1Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body 2 (106 Words):</strong> Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance. Throughout history, some of the most respected and influential figures have earned modest salaries yet transformed countless lives through dedication, creativity, and public service. Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate. Consider dedicated schoolteachers, biomedical researchers, or community healthcare workers: although they rarely amass immense personal fortunes, their work educates future generations, cures diseases, and uplifts entire communities, representing an enduring form of success that financial metrics fail to capture.
+              <strong>3. Body 2 — Opinion Reason 2 ({body2Words} Words):</strong> {body2Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Conclusion (44 Words):</strong> In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.
+              <strong>4. Body 3 — Non-Opinion Concession ({body3Words} Words):</strong> {body3Text}
+            </p>
+            <p style={{ margin: 0 }}>
+              <strong>5. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
             </p>
           </div>
         )}

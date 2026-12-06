@@ -114,7 +114,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({
                 Interactive Vocabulary Quiz
               </h3>
               <p style={{ fontSize: "0.84rem", color: "var(--slate-500)", marginTop: "2px", marginBottom: 0 }}>
-                {currentModule === "task2" ? "Task 2 Opinion Essay" : activeLesson.shortTitle} • Card {safeIdx + 1} of {vocabList.length}
+                {currentModule === "task2" ? "Task 2 • Workplace Uniforms" : activeLesson.shortTitle} • Card {safeIdx + 1} of {vocabList.length}
               </p>
             </div>
           </div>

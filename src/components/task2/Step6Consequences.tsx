@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Copy, Check, ArrowRight, DollarSign, Scale, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
+import { Copy, Check, ArrowRight, ShieldCheck, Scale, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
 import { ADVANTAGES_IDEA_BANK, FACULTY_DEEPER_PROBLEMS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
 import { SpotlightDeck } from "../common/SpotlightDeck";
 
@@ -9,12 +9,12 @@ export const Step6ConsequencesT2: React.FC = () => {
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
   const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
-  const agreeIdeas = ADVANTAGES_IDEA_BANK;
+  const advantageIdeas = ADVANTAGES_IDEA_BANK;
   const chainA = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-a") || CAUSE_AND_EFFECT_CHAINS[0];
 
   const filteredIdeas = activeFilter === "all"
-    ? agreeIdeas
-    : agreeIdeas.filter((c) => c.id === activeFilter);
+    ? advantageIdeas
+    : advantageIdeas.filter((c) => c.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -30,13 +30,13 @@ export const Step6ConsequencesT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#eff6ff", color: "#1e40af" }}
         >
-          Step 06 / 09 • Agree Side: Money as a Measure of Success
+          Step 06 / 09 • Advantages Side (Body 1 &amp; Body 2 — Model Opinion)
         </span>
         <h2 className="stage-title">
-          Agree Side Idea Bank — Why Some Measure Success by Money
+          Advantages Idea Bank — Body 1 &amp; Body 2 (On Your Opinion)
         </h2>
         <p className="stage-subtitle">
-          Explore 5 core student arguments and 6 deeper faculty perspectives for students choosing the Agree stance (or building strong concessions before refuting).
+          Select 2 distinct main advantages (1 for Body 1, 1 for Body 2), develop each with logical supporting reasons, and anchor with a specific real-world example.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank (5 Agree Points)
+          Student Idea Bank ({advantageIdeas.length} Advantages)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles (6 Analytical Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Analytical Perspectives)
         </button>
       </div>
 
@@ -162,7 +162,7 @@ export const Step6ConsequencesT2: React.FC = () => {
           >
             <div style={{ display: "flex", alignItems: "center", gap: "8px", flexWrap: "wrap" }}>
               <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#475569", display: "flex", alignItems: "center", gap: "4px" }}>
-                <DollarSign size={14} color="#2563eb" /> Quick Jump:
+                <ShieldCheck size={14} color="#2563eb" /> Quick Jump:
               </span>
               <button
                 type="button"
@@ -179,9 +179,9 @@ export const Step6ConsequencesT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All 5 Agree Points
+                All {advantageIdeas.length} Advantages
               </button>
-              {agreeIdeas.map((c, idx) => (
+              {advantageIdeas.map((c, idx) => (
                 <button
                   key={c.id}
                   type="button"
@@ -198,7 +198,7 @@ export const Step6ConsequencesT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Point {idx + 1}
+                  Advantage {idx + 1}
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             <SpotlightDeck
               items={filteredIdeas}
               accentColor="#2563eb"
-              deckLabel="Agree Side — 1-Card Smartboard Spotlight"
+              deckLabel="Advantages Side — 1-Card Smartboard Spotlight"
               renderCard={(c) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#eff6ff", color: "#1e40af", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
-                  Faculty Angle 0{idx + 1} • Agree Perspective
+                  Faculty Angle 0{idx + 1} • Advantages Perspective
                 </span>
                 <button
                   onClick={() => handleCopy(`agree-faculty-${idx}`, `${fp.name}: ${fp.development}`)}

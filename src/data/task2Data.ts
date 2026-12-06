@@ -35,1163 +35,1144 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: AGREE SIDE (MONEY IS THE MAIN MEASURE OF SUCCESS)
+   STUDENT IDEA BANK: ADVANTAGES SIDE (OPINION SIDE — MODEL STANCE)
    ========================================================================== */
 export const ADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "agree-1",
-    badge: "Agree 01 • Objective & Quantifiable Benchmark",
-    title: "Objective and Universally Measurable Metric",
+    id: "adv-1",
+    badge: "Advantage 01 • Brand Identity & Instant Recognition",
+    title: "Stronger Brand Identity and Instant Customer Recognition",
     mainIdea:
-      "Money provides a clear, concrete, and quantifiable yardstick for comparing individual achievements across different professions and societies.",
+      "Standardised company uniforms reinforce a cohesive corporate image and allow customers to identify staff members immediately.",
     supportingReason:
-      "Unlike abstract concepts such as happiness or personal satisfaction, which vary subjectively from person to person, income and net worth can be verified objectively and understood universally.",
+      "When employees present a unified, polished appearance, clients instinctively associate the organisation with professionalism, reliability, and accountability, while avoiding confusion in busy public environments.",
     example:
-      "Financial rankings, executive compensation packages, and business revenue figures offer an unambiguous indicator of commercial accomplishment.",
+      "Airline cabin crews, hotel receptionists, and hospital nurses wear distinctive uniforms that project authority and enable passengers or patients to locate qualified help within seconds.",
     collocations: [
-      "quantifiable benchmark",
-      "objective indicator",
-      "financial accumulation",
-      "measurable achievement"
+      "brand identity",
+      "instant recognisability",
+      "cohesive corporate image",
+      "public accountability"
     ]
   },
   {
-    id: "agree-2",
-    badge: "Agree 02 • Financial Security & Autonomy",
-    title: "Financial Security and Freedom of Choice",
+    id: "adv-2",
+    badge: "Advantage 02 • Workplace Equality & Team Unity",
+    title: "Workplace Equality and Stronger Team Cohesion",
     mainIdea:
-      "Substantial wealth grants individuals personal autonomy, economic stability, and access to high-quality healthcare, education, and living standards.",
+      "Wearing identical attire removes visible socioeconomic disparities and fosters a shared sense of belonging across the workforce.",
     supportingReason:
-      "Without adequate financial resources, people often remain trapped in survival mode, unable to pursue higher aspirations, safeguard their families during crises, or make independent life choices.",
+      "Without pressure to wear expensive designer outfits or keep up with fashion trends, employees are judged by their competence and teamwork rather than their personal clothing budget.",
     example:
-      "Financially secure parents can afford superior medical care, international university tuition, and comfortable housing for their children.",
+      "In retail chains and hospitality teams, shared uniforms nurture camaraderie across departments and eliminate subtle status divides between entry-level and senior floor staff.",
     collocations: [
-      "financial security",
-      "personal autonomy",
-      "material well-being",
-      "freedom of choice"
+      "workplace equality",
+      "team cohesion",
+      "socioeconomic disparities",
+      "shared sense of belonging"
     ]
   },
   {
-    id: "agree-3",
-    badge: "Agree 03 • Reflection of Skill & Market Value",
-    title: "Reward for Competence, Innovation, and Hard Work",
+    id: "adv-3",
+    badge: "Advantage 03 • Time & Financial Savings",
+    title: "Elimination of Daily Outfit Fatigue and Lower Wardrobe Costs",
     mainIdea:
-      "High earnings frequently reflect rare expertise, entrepreneurial risk-taking, and sustained dedication valued by the wider economy.",
+      "Company-provided uniforms save employees considerable money on business clothing and remove morning decision fatigue.",
     supportingReason:
-      "In competitive labour markets, employers and consumers compensate individuals in proportion to the scarcity of their skills and the tangible economic value their products or services generate.",
+      "Instead of spending a noticeable share of their salary on rotating formal outfits or worrying about dress-code violations, workers can prepare quickly and preserve their personal clothing from daily wear and tear.",
     example:
-      "Renowned surgeons, software architects, and innovative entrepreneurs earn lucrative incomes because their work solves complex, high-demand problems.",
+      "Bank tellers, technicians, and supermarket employees save hundreds of dollars each year when employers supply durable, easy-care workwear.",
     collocations: [
-      "lucrative income",
-      "professional competence",
-      "market demand",
-      "tangible economic value"
+      "decision fatigue",
+      "wardrobe expenses",
+      "company-supplied attire",
+      "wear and tear"
     ]
   },
   {
-    id: "agree-4",
-    badge: "Agree 04 • Social Status & Public Recognition",
-    title: "Social Prestige and Institutional Influence",
+    id: "adv-4",
+    badge: "Advantage 04 • Occupational Safety & Hygiene",
+    title: "Enhanced Workplace Safety and Hygiene Standards",
     mainIdea:
-      "In modern consumer-driven societies, material affluence often brings social respect, public visibility, and decision-making influence.",
+      "Purpose-designed uniforms protect workers from physical hazards and maintain strict sanitary standards in sensitive industries.",
     supportingReason:
-      "Cultural narratives, media coverage, and aspirational branding frequently equate wealth with authority and accomplishment, granting affluent individuals greater leverage in civic and business spheres.",
+      "Ordinary everyday clothing is rarely engineered to resist heat, chemicals, or contamination; regulated protective attire minimises workplace accidents and safeguards public health.",
     example:
-      "Self-made business founders are routinely invited to advise governments, speak at global forums, and shape public policy.",
+      "Commercial chefs wear breathable protective jackets and hats to prevent food contamination, while construction crews rely on high-visibility, flame-resistant gear.",
     collocations: [
-      "material affluence",
-      "social prestige",
-      "public recognition",
-      "consumer-driven society"
+      "occupational safety",
+      "hygiene compliance",
+      "protective workwear",
+      "sanitary standards"
     ]
   },
   {
-    id: "agree-5",
-    badge: "Agree 05 • Capacity for Philanthropy",
-    title: "Enabling Large-Scale Philanthropy and Social Support",
+    id: "adv-5",
+    badge: "Advantage 05 • Security & Access Control",
+    title: "Clear Visual Security and Authorised Personnel Verification",
     mainIdea:
-      "Accumulating significant capital empowers individuals to fund charitable initiatives, scholarships, and scientific breakthroughs that uplift entire communities.",
+      "Mandatory uniforms act as an immediate visual security measure, distinguishing authorised staff from visitors or trespassers.",
     supportingReason:
-      "Good intentions alone cannot build hospitals or finance vaccine research; substantial financial capacity transforms private success into measurable humanitarian impact.",
+      "In high-traffic or restricted facilities, rapid visual identification deters unauthorised entry and helps security teams respond swiftly during emergencies.",
     example:
-      "Wealthy philanthropists establish university endowments and global health foundations that eradicate diseases and expand educational access.",
+      "Airport ground staff, school personnel, and warehouse logistics workers wearing branded vests and badges can be verified at a glance across large sites.",
     collocations: [
-      "large-scale philanthropy",
-      "humanitarian impact",
-      "charitable endowments",
-      "financial capacity"
+      "authorised personnel",
+      "visual verification",
+      "security protocol",
+      "restricted facilities"
+    ]
+  },
+  {
+    id: "adv-6",
+    badge: "Advantage 06 • Professional Mindset & Boundaries",
+    title: "Psychological Separation Between Work and Personal Life",
+    mainIdea:
+      "Putting on a uniform creates a clear mental shift into professional focus and helps employees disconnect once their shift ends.",
+    supportingReason:
+      "Clothing cues influence workplace behaviour; wearing designated attire signals duty and discipline during working hours, while changing out of it restores work-life boundaries.",
+    example:
+      "Customer service advisors and paramedics often report feeling more composed and task-focused the moment they put on their official uniform.",
+    collocations: [
+      "professional mindset",
+      "work-life boundaries",
+      "psychological shift",
+      "organisational discipline"
     ]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: DISAGREE SIDE (SUCCESS GOES BEYOND MONEY — MODEL STANCE)
+   STUDENT IDEA BANK: DISADVANTAGES SIDE (NON-OPINION SIDE — BODY 3 CONCESSION)
    ========================================================================== */
 export const DISADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "disagree-1",
-    badge: "Disagree 01 • Personal Fulfilment & Well-Being",
-    title: "Emotional Contentment and Mental Well-Being",
+    id: "disadv-1",
+    badge: "Disadvantage 01 • Loss of Individuality & Self-Expression",
+    title: "Restriction of Personal Identity and Creative Self-Expression",
     mainIdea:
-      "Financial affluence does not guarantee genuine happiness, inner peace, or psychological well-being, which are essential pillars of a successful life.",
+      "Requiring employees to wear identical uniforms at all times suppresses individuality, personal taste, and cultural expression.",
     supportingReason:
-      "While income covers material necessities, pursuing wealth above all else frequently triggers chronic stress, anxiety, and occupational burnout, leaving affluent individuals emotionally unfulfilled.",
+      "For many adults, clothing is a meaningful outlet for confidence and identity; enforcing rigid uniformity can feel dehumanising and dampen originality, particularly in creative professions.",
     example:
-      "High-earning corporate executives who sacrifice their mental health and leisure for lucrative careers often report lower life satisfaction than modest earners living balanced, purposeful lives.",
+      "Graphic designers, marketing specialists, and software developers often feel stifled when forced to follow strict uniform rules that add no functional value to their work.",
     collocations: [
-      "emotional contentment",
-      "psychological well-being",
-      "occupational burnout",
-      "purposeful lifestyle"
+      "personal expression",
+      "individual identity",
+      "rigid uniformity",
+      "creative autonomy"
     ]
   },
   {
-    id: "disagree-2",
-    badge: "Disagree 02 • Societal Contribution & Impact",
-    title: "Meaningful Contribution to Society and Humanity",
+    id: "disadv-2",
+    badge: "Disadvantage 02 • Physical Discomfort & Poor Fit",
+    title: "Physical Discomfort, Ill-Fitting Cuts, and Seasonal Inflexibility",
     mainIdea:
-      "True success is far more accurately measured by the positive difference a person makes in the lives of others than by the size of their bank account.",
+      "Mass-produced uniforms frequently rely on inexpensive synthetic fabrics and standardised sizing that compromise daily physical comfort.",
     supportingReason:
-      "Many professions vital to human progress offer modest financial rewards; judging these individuals solely by monetary earnings severely undervalues their enduring social contributions.",
+      "One-size-fits-all templates rarely accommodate diverse body shapes, sensory sensitivities, or extreme seasonal temperatures, which can distract staff and reduce productivity.",
     example:
-      "Dedicated schoolteachers, biomedical researchers, and community nurses rarely amass immense personal fortunes, yet they educate future generations, cure illnesses, and strengthen communities.",
+      "Retail or office workers required to wear stiff polyester blazers during humid summers often experience fatigue and discomfort throughout long shifts.",
     collocations: [
-      "meaningful contribution",
-      "enduring social impact",
-      "public service",
-      "altruistic dedication"
+      "physical discomfort",
+      "synthetic fabrics",
+      "standardised sizing",
+      "seasonal inflexibility"
     ]
   },
   {
-    id: "disagree-3",
-    badge: "Disagree 03 • Meaningful Relationships & Family",
-    title: "Strong Personal Relationships and Social Bonds",
+    id: "disadv-3",
+    badge: "Disadvantage 03 • Reduced Morale & Perceived Control",
+    title: "Lower Employee Morale Under Overly Strict Enforcement",
     mainIdea:
-      "Nurturing loving family relationships, loyal friendships, and a supportive community represents a profound form of success that wealth cannot purchase.",
+      "Mandating uniforms 'at all times'—even in back-office or low-interaction settings—can signal micromanagement and erode staff morale.",
     supportingReason:
-      "Human beings are inherently social; longitudinal studies consistently demonstrate that deep interpersonal connections predict long-term happiness and longevity far more reliably than net worth.",
+      "Modern employees increasingly value workplace trust and flexibility; inflexible dress policies can breed resentment and make companies less attractive to skilled talent.",
     example:
-      "A devoted parent who raises compassionate, resilient children achieves a deeply meaningful milestone regardless of their household income bracket.",
+      "Technology startups that relax rigid dress codes often enjoy higher job satisfaction and retention than traditional firms enforcing constant formal uniforms.",
     collocations: [
-      "interpersonal connections",
-      "supportive community",
-      "social capital",
-      "long-term happiness"
+      "employee morale",
+      "workplace micromanagement",
+      "talent retention",
+      "inflexible policy"
     ]
   },
   {
-    id: "disagree-4",
-    badge: "Disagree 04 • Mastery, Passion & Self-Actualisation",
-    title: "Personal Growth, Artistic Mastery, and Intellectual Excellence",
+    id: "disadv-4",
+    badge: "Disadvantage 04 • Procurement & Maintenance Costs",
+    title: "Financial Burden of Purchasing, Laundering, and Replacing Uniforms",
     mainIdea:
-      "Achieving excellence in a creative, athletic, or scholarly pursuit provides intrinsic satisfaction independent of commercial profit.",
+      "Maintaining uniform policies generates ongoing procurement and upkeep expenses for either employers or employees.",
     supportingReason:
-      "True mastery reflects discipline, curiosity, and resilience—qualities that define personal achievement even when a discipline does not command high market salaries.",
+      "Companies face recurring costs whenever staff leave or uniforms wear out, while employees who must pay for specialist dry-cleaning or extra sets shoulder hidden financial burdens.",
     example:
-      "Classical musicians, independent authors, and Olympic athletes in non-commercial sports dedicate decades to perfecting their craft, earning global admiration without necessarily becoming wealthy.",
+      "High-turnover hospitality businesses spend substantial annual budgets issuing fresh uniforms, while workers given only two sets must launder them almost every evening.",
     collocations: [
-      "intrinsic satisfaction",
-      "intellectual excellence",
-      "artistic mastery",
-      "self-actualisation"
+      "procurement costs",
+      "recurring expenses",
+      "maintenance burden",
+      "high staff turnover"
     ]
   },
   {
-    id: "disagree-5",
-    badge: "Disagree 05 • Physical Health & Work-Life Balance",
-    title: "Physical Vitality and Sustainable Work-Life Balance",
+    id: "disadv-5",
+    badge: "Disadvantage 05 • Limited Value in Non-Public Roles",
+    title: "Minimal Practical Benefit in Non-Customer-Facing Workplaces",
     mainIdea:
-      "Accumulating wealth at the expense of physical health and daily well-being undermines the very quality of life that success is meant to secure.",
+      "Enforcing uniforms universally ignores the reality that many modern employees rarely interact face-to-face with the public.",
     supportingReason:
-      "Extreme working hours, sleep deprivation, and relentless financial pressure erode long-term vitality; an individual who cannot enjoy their life in good health cannot genuinely be considered successful.",
+      "While uniforms clearly assist clients in hospitals or airports, requiring constant standardised dress in administrative offices or remote hubs creates frustration without generating measurable brand gains.",
     example:
-      "Entrepreneurs who suffer stress-induced cardiovascular illness in their forties often realise too late that sustainable health is far more valuable than excess capital.",
+      "Back-office data analysts working exclusively behind screens gain no safety or customer-recognition benefit from wearing branded corporate suits.",
     collocations: [
-      "work-life balance",
-      "physical vitality",
-      "quality of life",
-      "sustainable well-being"
-    ]
-  },
-  {
-    id: "disagree-6",
-    badge: "Disagree 06 • Moral Integrity & Lasting Legacy",
-    title: "Ethical Character and Enduring Legacy",
-    mainIdea:
-      "Wealth can be inherited effortlessly or acquired unethically, whereas moral integrity and a respected legacy must be genuinely earned.",
-    supportingReason:
-      "Measuring success solely by money falsely elevates individuals who inherit fortunes or engage in exploitative practices, while overlooking people of exemplary character whose influence endures for generations.",
-    example:
-      "Humanitarian leaders and ethical reformers are remembered with reverence centuries later, whereas countless wealthy industrialists who neglected public welfare fade from historical memory.",
-    collocations: [
-      "moral integrity",
-      "enduring legacy",
-      "inherited wealth",
-      "ethical character"
+      "non-customer-facing roles",
+      "practical relevance",
+      "measurable brand value",
+      "blanket mandate"
     ]
   }
 ];
 
-// Aliases for compatibility across components
+// Compatibility aliases across components
 export const CAUSES_IDEA_BANK = ADVANTAGES_IDEA_BANK;
-export const OPINION_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
-export const NON_OPINION_IDEA_BANK = ADVANTAGES_IDEA_BANK;
+export const OPINION_IDEA_BANK = ADVANTAGES_IDEA_BANK;
+export const NON_OPINION_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 export const SOLUTIONS_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 export const POSITIVE_ASPECTS_IDEA_BANK = ADVANTAGES_IDEA_BANK;
 
 /* ==========================================================================
-   FACULTY DEEPER IDEA BANKS: AGREE VS DISAGREE ANALYTICAL ANGLES
+   FACULTY DEEPER IDEA BANKS: ADVANTAGES VS DISADVANTAGES PERSPECTIVES
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Quantifiable proxy in meritocratic markets",
+    name: "Visual trust heuristic in service economies",
     development:
-      "In market-driven economies, high remuneration often serves as a transparent proxy for specialised expertise, institutional trust, and economic value creation."
+      "In high-contact service sectors, consumers rely on rapid visual cues to gauge institutional competence; crisp uniforms act as a reliable shortcut for trustworthiness before a single word is spoken."
   },
   {
-    name: "Economic autonomy and crisis resilience",
+    name: "Eliminating socioeconomic clothing signalling",
     development:
-      "Substantial financial reserves insulate individuals from macroeconomic shocks, enabling long-term strategic freedom rather than day-to-day financial vulnerability."
+      "Casual workplace dress codes can inadvertently amplify income inequality through subtle status signalling; uniform policies neutralise wardrobe competition and promote merit-based evaluation."
   },
   {
-    name: "Material foundation for self-actualisation",
+    name: "Cognitive bandwidth preservation",
     development:
-      "Once basic physiological and safety needs are met through stable income, individuals gain the bandwidth and capital required to pursue intellectual, artistic, or civic ambitions."
+      "Removing daily outfit selection reduces low-value morning decision fatigue, allowing employees to conserve mental energy for higher-order professional tasks."
   },
   {
-    name: "Philanthropic leverage and systemic change",
+    name: "Zero-cost organic brand advertising",
     development:
-      "Concentrated wealth empowers visionary donors to underwrite medical research, conservation projects, and educational scholarships at a scale impossible through individual volunteering alone."
+      "Employees commuting or operating in public venues wearing tasteful company attire function as walking brand ambassadors, boosting regional visibility without extra marketing spend."
   },
   {
-    name: "Intergenerational upward mobility",
+    name: "Regulatory compliance and liability reduction",
     development:
-      "For individuals from disadvantaged backgrounds, building wealth breaks cycles of poverty and secures generational stability and opportunity for their descendants."
+      "In healthcare, aviation, and food processing, standardised protective uniforms enforce non-negotiable hygiene and safety standards, shielding both workers and employers from preventable incidents."
   },
   {
-    name: "Cultural dominance of consumer status markers",
+    name: "Enclothed cognition and role readiness",
     development:
-      "Contemporary media and corporate culture reinforce material assets as immediately legible symbols of competence, influencing how society instinctively assesses status."
+      "Psychological research on 'enclothed cognition' indicates that wearing formal or role-specific attire measurably increases attentiveness, responsibility, and adherence to professional standards."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "The Easterlin Paradox (diminishing returns of wealth)",
+    name: "Identity suppression and cultural friction",
     development:
-      "Economic research demonstrates that beyond a comfortable income threshold covering essential needs, additional wealth yields sharply diminishing gains in subjective happiness."
+      "Blanket uniform rules can inadvertently clash with religious garments, cultural dress norms, or personal comfort needs unless employers design inclusive, adaptable options."
   },
   {
-    name: "Inherited wealth versus earned merit",
+    name: "Creativity and autonomy trade-off",
     development:
-      "Equating bank balances with personal success ignores structural privilege and inheritance; an individual born into vast fortune has not necessarily demonstrated capability or perseverance."
+      "Knowledge-economy workplaces rely on divergent thinking and intrinsic motivation; overly rigid dress mandates can project an authoritarian culture that dampens psychological safety."
   },
   {
-    name: "Intangible social capital and belonging",
+    name: "Ergonomic mismatch across diverse workforces",
     development:
-      "Trustworthy relationships, familial harmony, and community respect represent forms of intangible wealth that buffer human beings against loneliness and psychological decline."
+      "Standardised off-the-rack uniforms rarely fit all body types, maternity needs, or climate conditions well, creating physical distraction that subtly undermines sustained productivity."
   },
   {
-    name: "Intrinsic versus extrinsic validation",
+    name: "Hidden laundry and replacement externalities",
     development:
-      "Relying on extrinsic benchmarks such as salary fosters perpetual status anxiety and social comparison, whereas intrinsic fulfilment rooted in purpose delivers stable contentment."
+      "When companies issue too few garments or choose delicate fabrics, the daily time and utility cost of washing and ironing shifts onto employees outside paid working hours."
   },
   {
-    name: "Civic and humanitarian legacy",
+    name: "Contextual mismatch of 'at all times' mandates",
     development:
-      "History honours innovators, educators, healers, and reformers for their enduring contributions to human dignity rather than the personal fortunes they accumulated."
+      "The prompt's phrase 'at all times' invites nuanced critique: uniforms excel in customer-facing and safety-critical roles, yet become counterproductive when enforced blindly in back-office environments."
   },
   {
-    name: "Psychological cost of hyper-materialism",
+    name: "Public scrutiny outside shifts",
     development:
-      "Societies that reduce human worth to net worth normalize chronic overwork, ethical shortcuts, and consumerist debt, eroding collective well-being."
+      "Employees wearing branded attire during commutes or lunch breaks remain visibly tied to their employer, exposing them to unwanted public scrutiny even while off duty."
   }
 ];
 
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Chain A — Why Money Alone Fails to Define Success",
-    subtitle: "From relentless wealth pursuit to emotional emptiness",
+    title: "Chain A — How Uniforms Build Trust & Workplace Unity",
+    subtitle: "From standardised attire to stronger service & team morale",
     steps: [
-      "Society equates personal worth primarily with financial accumulation",
-      "Individuals prioritise lucrative earnings over health and family",
-      "Chronic stress, occupational burnout, and social isolation intensify",
-      "High net worth coexists with low life satisfaction and hollow achievement"
+      "Companies provide clean, distinctive employee uniforms",
+      "Staff become instantly recognisable and socioeconomic dress divides disappear",
+      "Customers trust staff faster while colleagues bond as equals",
+      "Service quality, brand credibility, and daily convenience rise together"
     ]
   },
   {
     id: "chain-b",
-    title: "Chain B — Purposeful Impact as Authentic Success",
-    subtitle: "From intrinsic dedication to enduring social legacy",
+    title: "Chain B — Why Rigid Uniform Mandates Face Pushback",
+    subtitle: "From blanket enforcement to discomfort & lower morale",
     steps: [
-      "Individuals pursue meaningful vocations aligned with personal values",
-      "Sustained dedication builds mastery, ethical integrity, and public trust",
-      "Work uplifts students, patients, or communities in tangible ways",
-      "Deep personal fulfilment and an enduring societal legacy emerge"
+      "Employers enforce rigid, synthetic uniforms across every department",
+      "Personal expression is suppressed and physical comfort suffers",
+      "Back-office and creative employees perceive unnecessary micromanagement",
+      "Individual job satisfaction and creative motivation decline"
     ]
   }
 ];
 
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Stating a Clear Opinion (Introduction & Thesis)",
+    purpose: "Stating an Outweigh Opinion (Introduction)",
     expressions: [
-      "I firmly disagree with the view that financial wealth is the primary measure of success.",
-      "While monetary prosperity provides undeniable security, I contend that true success encompasses far broader dimensions.",
-      "From my perspective, reducing human achievement to income alone represents a narrowly materialistic outlook.",
-      "I strongly oppose the notion that an individual's net worth adequately captures their life accomplishments."
+      "In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks.",
+      "While mandatory dress codes restrict personal flair, I firmly believe their overall benefits far surpass the disadvantages.",
+      "From my perspective, the merits of standardised company attire decisively outweigh its limitations.",
+      "Although requiring uniforms has minor downsides, its positive impact on professionalism and unity is substantially greater."
     ]
   },
   {
-    purpose: "Introducing the First Main Reason (Body Paragraph 1)",
+    purpose: "Body 1 — First Opinion Reason (Brand & Recognition)",
     expressions: [
-      "One compelling reason why money is an inadequate benchmark of success is that…",
-      "Foremost among the arguments against this view is the fact that…",
-      "A primary justification for rejecting a purely financial definition of success lies in…",
-      "First and foremost, genuine accomplishment cannot be divorced from…"
+      "One major advantage of requiring employee uniforms is that they reinforce brand identity…",
+      "Foremost among the benefits of standardised workwear is its ability to…",
+      "First and foremost, mandatory uniforms project immediate professionalism by…",
+      "A compelling reason why uniforms prove highly beneficial is that…"
     ]
   },
   {
-    purpose: "Developing Supporting Reasons & Analytical Depth",
+    purpose: "Body 2 — Second Opinion Reason (Equality & Savings)",
     expressions: [
-      "This is largely because financial accumulation fails to address…",
-      "In many cases, the relentless pursuit of material affluence comes at the direct expense of…",
-      "More specifically, individuals who prioritise monetary gain above all else frequently experience…",
-      "Consequently, material abundance without psychological contentment yields only a superficial form of achievement."
+      "Furthermore, workplace uniforms foster a strong sense of equality while saving employees…",
+      "Equally significant is the way identical attire eliminates socioeconomic divisions and…",
+      "Another decisive benefit lies in the practical time and cost savings enjoyed by…",
+      "Beyond brand visibility, standardised workwear cultivates team cohesion by…"
     ]
   },
   {
-    purpose: "Introducing Concrete Examples (Formal Academic Register)",
+    purpose: "Body 3 — Non-Opinion Concession (Drawbacks)",
     expressions: [
-      "For instance, high-earning corporate executives who neglect their well-being often…",
-      "A clear illustration of this can be observed in the careers of…",
-      "Consider, for example, dedicated educators and biomedical researchers who…",
-      "This principle is vividly demonstrated by public servants whose work…"
+      "Admittedly, mandatory uniforms carry a notable drawback in that they restrict…",
+      "On the other hand, critics rightly point out that wearing identical attire at all times can…",
+      "Nevertheless, the requirement to wear company uniforms is not without disadvantages, foremost of which is…",
+      "Despite these clear advantages, one legitimate concern is that rigid dress mandates…"
     ]
   },
   {
-    purpose: "Introducing the Second Main Reason (Body Paragraph 2)",
+    purpose: "Developing Supporting Reasons",
     expressions: [
-      "Furthermore, authentic success is far more meaningfully evaluated through…",
-      "Equally significant is the enduring contribution an individual makes to…",
-      "Another decisive reason to look beyond monetary metrics is that…",
-      "In addition to personal fulfilment, true achievement is defined by…"
+      "When employees present a cohesive, polished appearance, clients immediately associate…",
+      "Because every team member wears identical attire regardless of income bracket,…",
+      "Equally practical, staff avoid daily decision fatigue and no longer need to…",
+      "In addition, mass-produced uniforms made from rigid synthetic fabrics often…"
     ]
   },
   {
-    purpose: "Conceding & Refuting the Opposing View",
+    purpose: "Introducing Concrete Examples",
     expressions: [
-      "Admittedly, a substantial income affords material comfort and financial security; nevertheless, …",
-      "While it is undeniable that wealth offers an easily quantifiable metric, it fails to account for…",
-      "Although financial prosperity can facilitate personal autonomy, it remains a means to an end rather than…",
-      "Notwithstanding the practical advantages of affluence, measuring human worth purely through earnings overlooks…"
+      "For instance, airline cabin crews, hotel receptionists, and hospital nurses wear…",
+      "In retail chains and manufacturing firms, for example, company-supplied uniforms…",
+      "Software developers or graphic designers, for instance, frequently report…",
+      "A clear illustration of this can be observed in customer-facing sectors such as…"
     ]
   },
   {
-    purpose: "Synthesising Main Reasons (Conclusion)",
+    purpose: "Conclusion — Summing Up All Reasons + Restating Opinion",
     expressions: [
-      "In conclusion, I remain convinced that financial wealth is an incomplete and flawed measure of success.",
-      "To summarise, genuine accomplishment is defined by emotional fulfilment and societal contribution rather than net worth alone.",
-      "Ultimately, while money ensures basic stability, a truly successful life is measured by well-being, integrity, and lasting impact.",
-      "Therefore, success ought to be assessed through the richness of one's character and contributions rather than the size of one's fortune."
+      "In conclusion, although wearing uniforms at all times can constrain…, I remain convinced that the benefits substantially outweigh these disadvantages.",
+      "To summarise, despite valid concerns regarding individuality and comfort, the advantages of brand credibility, workplace equality, and everyday practicality clearly prevail.",
+      "Ultimately, while rigid dress codes have limitations, their combined value to employers and staff far outweighs the drawbacks."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATASET: MEASURING SUCCESS BY MONEY (OPINION ESSAY)
+   MASTER TASK 2 DATASET: WORKPLACE UNIFORMS (ADVANTAGES OUTWEIGH DISADVANTAGES)
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "success-measured-by-money",
+  id: "company-uniforms-outweigh",
 
-  taskType: "Opinion Essay (Agree or Disagree)",
+  taskType: "Advantages Outweigh Disadvantages Essay",
 
-  title: "IELTS Writing Task 2 — Measuring Success by Money",
+  title: "IELTS Writing Task 2 — Mandatory Workplace Uniforms",
 
   questionText:
-    "Some people think that success is mainly measured by how much money a person has.\n\n- Do you agree or disagree?",
+    "Some companies require employees to wear uniforms at all times.\n\n- Do the advantages of wearing uniforms outweigh the disadvantages?",
 
   audioUrl: "materials/Redesigning_High_Streets_for_Growing_Towns.mp4",
 
   timingSeconds: 180,
 
   recommendedPosition:
-    "Strongly Disagree. While financial resources provide basic security and material comfort, measuring success primarily by wealth overlooks far deeper benchmarks of a well-lived life: personal fulfilment, mental and physical well-being, meaningful relationships, and lasting contributions to society.",
+    "Advantages clearly outweigh the disadvantages. Although constant uniform policies can restrict personal self-expression and comfort in certain settings, the stronger benefits of brand identity, instant customer recognition, workplace equality, and daily time and cost savings deliver far greater overall value.",
 
   strongestArgument:
-    "Money is a useful means to secure stability, not an ultimate measure of human worth. True success is reflected in emotional contentment, ethical integrity, and the positive impact an individual leaves on others.",
+    "Standardised attire simultaneously elevates public trust and neutralises socioeconomic clothing divides, making its collective institutional and practical benefits decisively stronger than the loss of personal wardrobe variety.",
 
   introPlanningPoints: [
-    "Sentence 1 (Paraphrase the question): It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates.",
-    "Sentence 2 (State direct opinion): I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone."
+    "Sentence 1 (Paraphrase the question): Many organisations mandate that their staff wear standardised company attire throughout their working hours.",
+    "Sentence 2 (Clear opinion): In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks, as they strengthen professional identity and promote team equality despite limiting personal expression."
   ],
 
   sampleIntro:
-    "It is widely believed by some individuals that personal success is primarily determined by the amount of wealth a person accumulates. I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and meaningful contributions to society rather than financial accumulation alone.",
+    "Many organisations mandate that their staff wear standardised company attire throughout their working hours. In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks, as they strengthen professional identity and promote team equality despite limiting personal expression.",
 
   sampleConclusion:
-    "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.",
+    "In conclusion, although wearing uniforms at all times can constrain individual self-expression and comfort, I remain convinced that the benefits substantially outweigh these disadvantages. By projecting a trustworthy brand image, simplifying daily routines, and cultivating workplace equality, standardised attire delivers far greater value to both companies and employees.",
+
+  workbookTopSix: [
+    "Brand identity",
+    "Instant recognisability",
+    "Workplace equality",
+    "Decision fatigue",
+    "Personal expression",
+    "Physical discomfort"
+  ],
+
+  modelSentences: {
+    positive:
+      "When employees present a cohesive, polished appearance, clients immediately associate the organisation with reliability, discipline, and public accountability.",
+    balanced:
+      "Admittedly, mandatory uniforms constrain individual self-expression and comfort; nevertheless, their collective value in building brand trust and workplace equality decisively prevails."
+  },
 
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "agree-1",
-        label: "Objective & quantifiable benchmark",
-        note: "Income and net worth provide a clear, universally understood metric."
+        id: "adv-1",
+        label: "Brand identity & instant recognition",
+        note: "Builds customer trust and makes staff easy to identify immediately."
       },
       {
-        id: "agree-2",
-        label: "Financial security & freedom of choice",
-        note: "Wealth ensures access to healthcare, education, and personal autonomy."
+        id: "adv-2",
+        label: "Workplace equality & team unity",
+        note: "Eliminates socioeconomic fashion divides and strengthens camaraderie."
       },
       {
-        id: "agree-3",
-        label: "Reflection of competence & effort",
-        note: "High salaries often reward scarce skills, innovation, and dedication."
+        id: "adv-3",
+        label: "Time & financial savings",
+        note: "Removes morning decision fatigue and protects personal clothing."
       },
       {
-        id: "agree-4",
-        label: "Social prestige & influence",
-        note: "Consumer-driven societies frequently confer status on affluent individuals."
+        id: "adv-4",
+        label: "Occupational safety & hygiene",
+        note: "Protective gear prevents injury and contamination in key sectors."
       },
       {
-        id: "agree-5",
-        label: "Capacity for philanthropy",
-        note: "Substantial capital enables charitable endowments and social initiatives."
+        id: "adv-5",
+        label: "Visual security & verification",
+        note: "Distinguishes authorised personnel swiftly in high-traffic venues."
       }
     ],
     solutions: [
       {
-        id: "disagree-1",
-        label: "Personal fulfilment & well-being",
-        note: "Wealth cannot buy inner peace, mental health, or freedom from burnout."
+        id: "disadv-1",
+        label: "Loss of personal expression",
+        note: "Suppresses individuality, cultural flair, and creative identity."
       },
       {
-        id: "disagree-2",
-        label: "Meaningful contribution to society",
-        note: "Teachers, scientists, and nurses transform lives despite modest incomes."
+        id: "disadv-2",
+        label: "Physical discomfort & poor fit",
+        note: "Standardised synthetic fabrics may feel rigid across seasons."
       },
       {
-        id: "disagree-3",
-        label: "Strong relationships & family bonds",
-        note: "Deep interpersonal connections define long-term happiness and longevity."
+        id: "disadv-3",
+        label: "Lower morale & perceived rigidity",
+        note: "Constant enforcement can feel controlling in non-public roles."
       },
       {
-        id: "disagree-4",
-        label: "Personal mastery & ethical legacy",
-        note: "Artistic excellence, moral integrity, and lasting impact outlive net worth."
+        id: "disadv-4",
+        label: "Procurement & laundry costs",
+        note: "Creates recurring uniform supply and maintenance burdens."
       }
     ],
     teachingRecommendation:
-      "Master the 4-paragraph Opinion Essay architecture: INTRO (Paraphrase the question + Opinion), BODY 1 (1 Main reason + Supporting reasons + Example), BODY 2 (1 Main reason + Supporting reasons + Example), CON (Sum-up all the main reasons)."
+      "Master the 5-paragraph Outweigh Essay architecture: INTRO (Paraphrase + Opinion), BODY 1 (Opinion — Main reason 1 + Support + Example), BODY 2 (Opinion — Main reason 2 + Support + Example), BODY 3 (Non-opinion — 1 Main reason + Support + Example), CON (Sum-up all main reasons + Restate opinion)."
   },
 
   causesIdeaBank: ADVANTAGES_IDEA_BANK,
   solutionsIdeaBank: DISADVANTAGES_IDEA_BANK,
 
   /* ==========================================================================
-     MANDATORY 4-PARAGRAPH ARCHITECTURE:
-     - INTRO: Paraphrase the question + Opinion
-     - BODY 1: 1 Main reason + Supporting reasons + Example
-     - BODY 2: 1 Main reason + Supporting reasons + Example
-     - CON: Sum-up all the main reasons
+     MANDATORY 5-PARAGRAPH ARCHITECTURE:
+     - INTRO: Paraphrase the question + opinion
+     - BODY 1: On your opinion — 1 main reason + supporting reasons + example
+     - BODY 2: On your opinion — 1 main reason + supporting reasons + example
+     - BODY 3: On your non-opinion — 1 main reason + supporting reasons + example
+     - CON: Sum-up all the main reasons + restate opinion
      ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
       side: "strong_opinion",
-      title: "Body Paragraph 1 — Main Reason 1: Personal Fulfilment & Well-Being",
-      theme: "Emotional Contentment, Health & Meaningful Relationships",
+      title: "Body 1 (Opinion — Reason 1): Brand Identity & Instant Customer Recognition",
+      theme: "Professionalism, Public Trust & Effortless Identification",
       mainReason:
-        "One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships.",
+        "One major advantage of requiring employee uniforms is that they reinforce brand identity and make staff instantly recognisable to customers.",
       supportingReasons:
-        "While a substantial income can provide material comfort and security, individuals who prioritise wealth accumulation above all else frequently experience chronic stress, occupational burnout, and social isolation. True achievement involves attaining emotional contentment, maintaining physical health, and nurturing supportive bonds with family and friends—elements that cannot simply be purchased.",
+        "When employees present a cohesive, polished appearance, clients immediately associate the workforce with reliability, discipline, and organisational accountability. Moreover, standardised attire removes ambiguity in busy public venues, enabling visitors to locate assistance effortlessly and elevating overall service quality.",
       example:
-        "For instance, high-earning corporate executives who sacrifice their health and family life for lucrative careers often report lower life satisfaction than modest earners who enjoy a balanced, purposeful lifestyle.",
+        "For instance, airline cabin crews, hotel receptionists, and hospital nurses wear distinctive uniforms that project immediate authority and allow passengers or patients to identify qualified personnel within seconds.",
       band9Snippet:
-        "“One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness, mental well-being, or fulfilling relationships.”",
-      alternativeReasons: [
-        {
-          id: "b1-opt1",
-          badge: "Disagree Angle 1 • Fulfilment & Relationships",
-          title: "Emotional Well-Being Outweighs Material Wealth",
-          mainReason:
-            "Financial affluence fails to guarantee inner contentment, physical vitality, or supportive family bonds.",
-          supportingReasons:
-            "Pursuing excessive wealth frequently triggers burnout and loneliness, proving that net worth alone cannot deliver genuine life satisfaction.",
-          example:
-            "Burned-out corporate executives reporting lower well-being than modest earners with strong family ties."
-        },
-        {
-          id: "b1-opt2",
-          badge: "Agree Angle 1 • Security & Autonomy",
-          title: "Financial Stability Provides Measurable Freedom",
-          mainReason:
-            "For those who agree, money serves as an objective benchmark that directly secures autonomy, healthcare, and educational opportunities.",
-          supportingReasons:
-            "Without financial resources, personal choices remain constrained, whereas accumulated wealth enables security and upward mobility.",
-          example:
-            "Financially independent families able to fund higher education and quality medical care."
-        }
-      ]
+        "“One major advantage of requiring employee uniforms is that they reinforce brand identity and make staff instantly recognisable to customers.”"
     },
     {
       paraNumber: 2,
       side: "strong_opinion",
-      title: "Body Paragraph 2 — Main Reason 2: Societal Contribution & Lasting Legacy",
-      theme: "Public Impact, Craft Mastery & Enduring Legacy",
+      title: "Body 2 (Opinion — Reason 2): Workplace Equality, Unity & Daily Savings",
+      theme: "Socioeconomic Levelling, Camaraderie & Reduced Wardrobe Costs",
       mainReason:
-        "Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance.",
+        "Furthermore, workplace uniforms foster a strong sense of equality and camaraderie while saving employees both time and money.",
       supportingReasons:
-        "Throughout history, some of the most respected and influential figures have earned modest salaries yet transformed countless lives through dedication, creativity, and public service. Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate.",
+        "Because every team member wears identical attire regardless of income bracket or background, visible socioeconomic divisions and peer pressure over designer clothing are largely eliminated. Equally practical, staff avoid daily decision fatigue when preparing for work and no longer need to spend a significant share of their salary on varied business wardrobes.",
       example:
-        "Consider dedicated schoolteachers, biomedical researchers, or community healthcare workers: although they rarely amass immense personal fortunes, their work educates future generations, cures diseases, and uplifts entire communities, representing an enduring form of success that financial metrics fail to capture.",
+        "In retail chains and manufacturing firms, for example, company-supplied uniforms nurture team solidarity and protect workers' personal clothing from daily wear and tear.",
       band9Snippet:
-        "“Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society and mastery of a worthwhile craft than by their bank balance.”",
-      alternativeReasons: [
-        {
-          id: "b2-opt1",
-          badge: "Disagree Angle 2 • Societal Contribution",
-          title: "Enduring Social Impact & Public Service",
-          mainReason:
-            "Genuine success is best reflected in how positively an individual shapes their community and advances human well-being.",
-          supportingReasons:
-            "Vital vocations such as teaching, nursing, and scientific research rarely generate extreme wealth yet leave transformative legacies.",
-          example:
-            "Biomedical researchers developing life-saving vaccines and teachers inspiring generations of learners."
-        },
-        {
-          id: "b2-opt2",
-          badge: "Disagree Angle 3 • Inherited Wealth vs Merit",
-          title: "Wealth Does Not Always Reflect Earned Merit",
-          mainReason:
-            "Money can be inherited effortlessly or gained through unethical practices, disqualifying it as a fair measure of true achievement.",
-          supportingReasons:
-            "Equating net worth with success rewards structural privilege rather than resilience, skill mastery, or moral integrity.",
-          example:
-            "Heirs to family fortunes compared with self-disciplined scholars or community leaders."
-        }
-      ]
+        "“Furthermore, workplace uniforms foster a strong sense of equality and camaraderie while saving employees both time and money.”"
+    },
+    {
+      paraNumber: 3,
+      side: "non_opinion",
+      title: "Body 3 (Non-Opinion — Concession): Loss of Individuality & Discomfort",
+      theme: "Restricted Self-Expression, Ergonomic Fit & Creative Morale",
+      mainReason:
+        "Admittedly, mandatory uniforms carry a notable drawback in that they restrict personal expression and can cause physical discomfort.",
+      supportingReasons:
+        "Clothing is a primary avenue through which adults express individuality, cultural identity, and personal taste; enforcing identical outfits at all times may feel stifling and reduce morale, particularly in creative or non-customer-facing roles. In addition, mass-produced uniforms made from rigid synthetic fabrics often fit diverse body types poorly during hot summers or cold winters.",
+      example:
+        "Software developers or graphic designers, for instance, frequently report lower motivation when subjected to strict dress codes that serve no practical safety or client-facing function.",
+      band9Snippet:
+        "“Admittedly, mandatory uniforms carry a notable drawback in that they restrict personal expression and can cause physical discomfort.”"
     }
   ],
 
-  // 18 Genuine High-Band Vocabulary Items
+  // 18 High-Band Vocabulary Items for Workplace Uniforms
   vocabList: [
     {
-      word: "Affluence",
-      definition: "The state of having a great deal of money; wealth and material abundance.",
-      phonetic: "/ˈæf.lu.əns/",
-      term: "Affluence",
-      meaning: "Abundant financial wealth and material prosperity.",
-      example: "Material affluence alone does not guarantee lasting emotional contentment.",
-      sampleSentence: "Material affluence alone does not guarantee lasting emotional contentment.",
-      collocations: ["material affluence", "financial affluence", "era of affluence"]
+      word: "Standardised Attire",
+      definition: "Uniform clothing prescribed by an organisation to ensure consistent appearance across all staff.",
+      phonetic: "/ˈstæn.də.daɪzd əˈtaɪə/",
+      term: "Standardised Attire",
+      meaning: "Official uniform clothing worn consistently by all employees.",
+      example: "Many organisations mandate standardised attire to project a unified public image.",
+      sampleSentence: "Many organisations mandate standardised attire to project a unified public image.",
+      collocations: ["standardised attire", "company attire", "professional attire"]
     },
     {
-      word: "Materialism",
-      definition: "A tendency to consider material possessions and physical comfort as more important than spiritual or personal values.",
-      phonetic: "/məˈtɪə.ri.ə.lɪ.zəm/",
-      term: "Materialism",
-      meaning: "Excessive focus on money and physical possessions as measures of worth.",
-      example: "Equating success solely with income reflects a culture of narrow materialism.",
-      sampleSentence: "Equating success solely with income reflects a culture of narrow materialism.",
-      collocations: ["narrow materialism", "culture of materialism", "consumer materialism"]
+      word: "Brand Identity",
+      definition: "The visible elements and professional reputation that distinguish a company in the public mind.",
+      phonetic: "/brænd aɪˈden.tə.ti/",
+      term: "Brand Identity",
+      meaning: "A company's recognisable visual image and reputation among customers.",
+      example: "Distinctive uniforms strengthen brand identity across national retail chains.",
+      sampleSentence: "Distinctive uniforms strengthen brand identity across national retail chains.",
+      collocations: ["reinforce brand identity", "cohesive brand identity", "corporate brand identity"]
     },
     {
-      word: "Fulfilment",
-      definition: "The achievement of something desired, promised, or predicted; deep satisfaction and happiness from developing one's abilities.",
-      phonetic: "/fʊlˈfɪl.mənt/",
-      term: "Fulfilment",
-      meaning: "Deep personal satisfaction and sense of purpose in life.",
-      example: "Many people find greater personal fulfilment in meaningful work than in high salaries.",
-      sampleSentence: "Many people find greater personal fulfilment in meaningful work than in high salaries.",
-      collocations: ["personal fulfilment", "sense of fulfilment", "emotional fulfilment"]
+      word: "Recognisability",
+      definition: "The quality of being easily and immediately identified at a glance.",
+      phonetic: "/ˌrek.əɡ.naɪ.zəˈbɪl.ə.ti/",
+      term: "Recognisability",
+      meaning: "How quickly customers or visitors can spot and identify staff members.",
+      example: "Instant recognisability is vital for airline cabin crews and hospital personnel.",
+      sampleSentence: "Instant recognisability is vital for airline cabin crews and hospital personnel.",
+      collocations: ["instant recognisability", "visual recognisability", "staff recognisability"]
     },
     {
-      word: "Benchmark",
-      definition: "A standard or point of reference against which things may be compared or assessed.",
-      phonetic: "/ˈbentʃ.mɑːk/",
-      term: "Benchmark",
-      meaning: "A standard criterion used to judge or measure achievement.",
-      example: "Financial wealth should not serve as the sole benchmark of human achievement.",
-      sampleSentence: "Financial wealth should not serve as the sole benchmark of human achievement.",
-      collocations: ["primary benchmark", "sole benchmark", "serve as a benchmark"]
+      word: "Camaraderie",
+      definition: "Mutual trust, friendship, and team spirit among people who work closely together.",
+      phonetic: "/ˌkæm.əˈrɑː.dər.i/",
+      term: "Camaraderie",
+      meaning: "Warm sense of teamwork, shared purpose, and solidarity among colleagues.",
+      example: "Wearing shared workwear fosters workplace equality and genuine camaraderie.",
+      sampleSentence: "Wearing shared workwear fosters workplace equality and genuine camaraderie.",
+      collocations: ["team camaraderie", "foster camaraderie", "sense of camaraderie"]
     },
     {
-      word: "Quantifiable",
-      definition: "Able to be expressed or measured as a precise numerical quantity.",
-      phonetic: "/ˈkwɒn.tɪ.faɪ.ə.bəl/",
-      term: "Quantifiable",
-      meaning: "Capable of being measured in exact numerical terms.",
-      example: "Income appeals to many people because it offers an easily quantifiable indicator of status.",
-      sampleSentence: "Income appeals to many people because it offers an easily quantifiable indicator of status.",
-      collocations: ["quantifiable indicator", "quantifiable metric", "easily quantifiable"]
+      word: "Socioeconomic",
+      definition: "Relating to or concerned with the interaction of social status and financial income.",
+      phonetic: "/ˌsəʊ.si.əʊ.iː.kəˈnɒm.ɪk/",
+      term: "Socioeconomic",
+      meaning: "Connected to differences in wealth, income bracket, and social class.",
+      example: "Uniforms help eliminate visible socioeconomic divisions in the workplace.",
+      sampleSentence: "Uniforms help eliminate visible socioeconomic divisions in the workplace.",
+      collocations: ["socioeconomic divisions", "socioeconomic disparities", "socioeconomic background"]
     },
     {
-      word: "Intangible",
-      definition: "Unable to be touched or measured physically, yet possessing real personal or social value.",
-      phonetic: "/ɪnˈtæn.dʒə.bəl/",
-      term: "Intangible",
-      meaning: "Not measurable in monetary terms, such as trust, love, or peace of mind.",
-      example: "True success relies heavily on intangible assets such as family harmony and self-respect.",
-      sampleSentence: "True success relies heavily on intangible assets such as family harmony and self-respect.",
-      collocations: ["intangible assets", "intangible rewards", "intangible value"]
+      word: "Decision Fatigue",
+      definition: "Deteriorating mental energy or quality of choices after making repeated everyday decisions.",
+      phonetic: "/dɪˈsɪʒ.ən fəˈtiːɡ/",
+      term: "Decision Fatigue",
+      meaning: "Mental tiredness caused by choosing daily details such as what to wear.",
+      example: "Having a fixed uniform removes morning decision fatigue before a busy shift.",
+      sampleSentence: "Having a fixed uniform removes morning decision fatigue before a busy shift.",
+      collocations: ["morning decision fatigue", "avoid decision fatigue", "reduce decision fatigue"]
     },
     {
-      word: "Lucrative",
-      definition: "Producing a great deal of profit or financial reward.",
-      phonetic: "/ˈluː.krə.tɪv/",
-      term: "Lucrative",
-      meaning: "Highly profitable or well-paid.",
-      example: "Sacrificing personal health for a lucrative corporate career frequently leads to regret.",
-      sampleSentence: "Sacrificing personal health for a lucrative corporate career frequently leads to regret.",
-      collocations: ["lucrative career", "lucrative income", "lucrative profession"]
+      word: "Accountability",
+      definition: "The fact or condition of being visibly responsible and answerable for one's service.",
+      phonetic: "/əˌkaʊn.təˈbɪl.ə.ti/",
+      term: "Accountability",
+      meaning: "Clear professional responsibility toward customers and employers.",
+      example: "Wearing branded uniforms encourages higher standards of public accountability.",
+      sampleSentence: "Wearing branded uniforms encourages higher standards of public accountability.",
+      collocations: ["organisational accountability", "public accountability", "sense of accountability"]
     },
     {
-      word: "Altruism",
-      definition: "Disinterested and selfless concern for the well-being of others.",
-      phonetic: "/ˈæl.tru.ɪ.zəm/",
-      term: "Altruism",
-      meaning: "Selfless dedication to helping other people without expecting financial gain.",
-      example: "Humanitarian workers demonstrate that altruism can define a remarkably successful life.",
-      sampleSentence: "Humanitarian workers demonstrate that altruism can define a remarkably successful life.",
-      collocations: ["genuine altruism", "spirit of altruism", "altruistic dedication"]
+      word: "Cohesive",
+      definition: "Forming a united, harmonious, and well-integrated whole.",
+      phonetic: "/kəʊˈhiː.sɪv/",
+      term: "Cohesive",
+      meaning: "Unified and consistent in appearance or teamwork.",
+      example: "A cohesive visual appearance inspires immediate confidence among hotel guests.",
+      sampleSentence: "A cohesive visual appearance inspires immediate confidence among hotel guests.",
+      collocations: ["cohesive appearance", "cohesive workforce", "cohesive corporate image"]
     },
     {
-      word: "Autonomy",
-      definition: "The right or condition of self-government; personal independence and freedom of choice.",
-      phonetic: "/ɔːˈtɒn.ə.mi/",
-      term: "Autonomy",
-      meaning: "Independence and control over one's own decisions and lifestyle.",
-      example: "Financial stability is valuable largely because it affords individuals greater personal autonomy.",
-      sampleSentence: "Financial stability is valuable largely because it affords individuals greater personal autonomy.",
-      collocations: ["personal autonomy", "financial autonomy", "greater autonomy"]
+      word: "Individuality",
+      definition: "The distinct qualities and personal style that set one individual apart from others.",
+      phonetic: "/ˌɪn.dɪ.vɪdʒ.uˈæl.ə.ti/",
+      term: "Individuality",
+      meaning: "Personal uniqueness and freedom to express one's own identity.",
+      example: "Critics argue that mandatory uniforms unnecessarily suppress employee individuality.",
+      sampleSentence: "Critics argue that mandatory uniforms unnecessarily suppress employee individuality.",
+      collocations: ["suppress individuality", "express individuality", "personal individuality"]
     },
     {
-      word: "Intrinsic",
-      definition: "Belonging naturally; essential and arising from internal satisfaction rather than external rewards.",
-      phonetic: "/ɪnˈtrɪn.zɪk/",
-      term: "Intrinsic",
-      meaning: "Inherent and internally motivated rather than driven by external prizes.",
-      example: "Intrinsic satisfaction from mastering a craft often outlasts the thrill of a pay rise.",
-      sampleSentence: "Intrinsic satisfaction from mastering a craft often outlasts the thrill of a pay rise.",
-      collocations: ["intrinsic satisfaction", "intrinsic motivation", "intrinsic worth"]
+      word: "Stifling",
+      definition: "Making one feel constrained, oppressed, or unable to act freely and creatively.",
+      phonetic: "/ˈstaɪ.flɪŋ/",
+      term: "Stifling",
+      meaning: "Restrictive and suffocating to creativity or personal freedom.",
+      example: "Strict dress mandates can feel stifling in creative agencies and tech startups.",
+      sampleSentence: "Strict dress mandates can feel stifling in creative agencies and tech startups.",
+      collocations: ["feel stifling", "stifling atmosphere", "stifling uniformity"]
     },
     {
-      word: "Extrinsic",
-      definition: "Not part of the essential nature of someone or something; coming or operating from outside.",
-      phonetic: "/ɪkˈstrɪn.zɪk/",
-      term: "Extrinsic",
-      meaning: "Driven by external rewards such as money, status, or public praise.",
-      example: "Relying solely on extrinsic validation such as wealth can breed chronic status anxiety.",
-      sampleSentence: "Relying solely on extrinsic validation such as wealth can breed chronic status anxiety.",
-      collocations: ["extrinsic validation", "extrinsic rewards", "extrinsic markers"]
+      word: "Morale",
+      definition: "The confidence, enthusiasm, and emotional discipline of an employee or team.",
+      phonetic: "/məˈrɑːl/",
+      term: "Morale",
+      meaning: "Overall motivation, positivity, and satisfaction among workers.",
+      example: "Uncomfortable synthetic uniforms can gradually erode employee morale.",
+      sampleSentence: "Uncomfortable synthetic uniforms can gradually erode employee morale.",
+      collocations: ["employee morale", "boost morale", "erode morale"]
     },
     {
-      word: "Contentment",
-      definition: "A state of peaceful happiness and satisfaction with one's life and circumstances.",
-      phonetic: "/kənˈtent.mənt/",
-      term: "Contentment",
-      meaning: "Quiet, lasting emotional satisfaction and peace of mind.",
-      example: "Emotional contentment and strong friendships are far truer indicators of a successful life.",
-      sampleSentence: "Emotional contentment and strong friendships are far truer indicators of a successful life.",
-      collocations: ["emotional contentment", "lasting contentment", "inner contentment"]
+      word: "Mandate",
+      definition: "To require or make something compulsory by official company policy or authority.",
+      phonetic: "/ˈmæn.deɪt/",
+      term: "Mandate",
+      meaning: "To officially require staff to follow a compulsory rule.",
+      example: "Several corporations mandate that workers wear branded uniforms at all times.",
+      sampleSentence: "Several corporations mandate that workers wear branded uniforms at all times.",
+      collocations: ["mandate uniforms", "blanket mandate", "dress-code mandate"]
     },
     {
-      word: "Meritocracy",
-      definition: "A society or system in which advancement and reward are based on individual ability and effort.",
-      phonetic: "/ˌmer.ɪˈtɒk.rə.si/",
-      term: "Meritocracy",
-      meaning: "A system rewarding talent and hard work rather than inherited privilege.",
-      example: "Because fortunes can be inherited, wealth does not always reflect genuine meritocracy.",
-      sampleSentence: "Because fortunes can be inherited, wealth does not always reflect genuine meritocracy.",
-      collocations: ["true meritocracy", "ideals of meritocracy", "meritocratic system"]
+      word: "Occupational Safety",
+      definition: "Protection of workers from physical harm, hazardous substances, or injury on the job.",
+      phonetic: "/ˌɒk.jʊˈpeɪ.ʃən.əl ˈseɪf.ti/",
+      term: "Occupational Safety",
+      meaning: "Physical health and hazard protection within the working environment.",
+      example: "Protective uniforms are indispensable for occupational safety in laboratories and factories.",
+      sampleSentence: "Protective uniforms are indispensable for occupational safety in laboratories and factories.",
+      collocations: ["occupational safety", "safety compliance", "protective gear"]
     },
     {
-      word: "Philanthropy",
-      definition: "The desire to promote the welfare of others, expressed especially by generous donations to charitable causes.",
-      phonetic: "/fɪˈlæn.θrə.pi/",
-      term: "Philanthropy",
-      meaning: "Using financial resources generously to improve society and support worthy causes.",
-      example: "Supporters of the financial view note that wealth enables large-scale philanthropy.",
-      sampleSentence: "Supporters of the financial view note that wealth enables large-scale philanthropy.",
-      collocations: ["large-scale philanthropy", "strategic philanthropy", "philanthropic impact"]
+      word: "Compliance",
+      definition: "The action of obeying official safety, hygiene, or organisational regulations.",
+      phonetic: "/kəmˈplaɪ.əns/",
+      term: "Compliance",
+      meaning: "Adherence to required industry rules and standards.",
+      example: "Sanitary kitchen uniforms guarantee strict hygiene compliance in restaurants.",
+      sampleSentence: "Sanitary kitchen uniforms guarantee strict hygiene compliance in restaurants.",
+      collocations: ["hygiene compliance", "safety compliance", "strict compliance"]
     },
     {
-      word: "Superficial",
-      definition: "Existing or occurring at or on the surface; lacking depth of character or genuine substance.",
-      phonetic: "/ˌsuː.pəˈfɪʃ.əl/",
-      term: "Superficial",
-      meaning: "Shallow; concerned only with outward appearances rather than deeper meaning.",
-      example: "Judging an individual purely by luxury possessions is an inherently superficial approach.",
-      sampleSentence: "Judging an individual purely by luxury possessions is an inherently superficial approach.",
-      collocations: ["superficial measure", "superficial status", "superficial outlook"]
+      word: "Ergonomic",
+      definition: "Designed for physical comfort, practical movement, and efficiency in the workplace.",
+      phonetic: "/ˌɜː.ɡəˈnɒm.ɪk/",
+      term: "Ergonomic",
+      meaning: "Comfortably designed to suit human body movement and long shifts.",
+      example: "Poorly tailored uniforms lack ergonomic comfort during physically demanding shifts.",
+      sampleSentence: "Poorly tailored uniforms lack ergonomic comfort during physically demanding shifts.",
+      collocations: ["ergonomic comfort", "ergonomic design", "ergonomic fit"]
     },
     {
-      word: "Burnout",
-      definition: "Physical or mental collapse caused by prolonged overwork, exhaustion, or relentless stress.",
-      phonetic: "/ˈbɜːn.aʊt/",
-      term: "Burnout",
-      meaning: "Severe emotional and physical exhaustion resulting from chronic work pressure.",
-      example: "The relentless pursuit of high earnings frequently culminates in occupational burnout.",
-      sampleSentence: "The relentless pursuit of high earnings frequently culminates in occupational burnout.",
-      collocations: ["occupational burnout", "chronic burnout", "risk of burnout"]
+      word: "Micromanagement",
+      definition: "Controlling every minor detail of employees' work or appearance unnecessarily.",
+      phonetic: "/ˌmaɪ.krəʊˈmæn.ɪdʒ.mənt/",
+      term: "Micromanagement",
+      meaning: "Excessive, overly strict control over small personal choices at work.",
+      example: "Enforcing uniforms in back-office roles can feel like unnecessary micromanagement.",
+      sampleSentence: "Enforcing uniforms in back-office roles can feel like unnecessary micromanagement.",
+      collocations: ["workplace micromanagement", "perceived micromanagement", "avoid micromanagement"]
     },
     {
-      word: "Legacy",
-      definition: "The long-lasting impact of particular events, actions, or contributions that took place in a person's life.",
-      phonetic: "/ˈleɡ.ə.si/",
-      term: "Legacy",
-      meaning: "What a person leaves behind in the memory and progress of society.",
-      example: "Teachers and scientists leave an enduring legacy that transcends personal bank balances.",
-      sampleSentence: "Teachers and scientists leave an enduring legacy that transcends personal bank balances.",
-      collocations: ["enduring legacy", "lasting legacy", "social legacy"]
+      word: "Solidarity",
+      definition: "Unity of purpose, mutual support, and shared pride among members of a group.",
+      phonetic: "/ˌsɒl.ɪˈdær.ə.ti/",
+      term: "Solidarity",
+      meaning: "Strong collective unity and mutual support across a team.",
+      example: "Company-supplied uniforms cultivate team solidarity across different departments.",
+      sampleSentence: "Company-supplied uniforms cultivate team solidarity across different departments.",
+      collocations: ["team solidarity", "cultivate solidarity", "workplace solidarity"]
     },
     {
-      word: "Enduring",
-      definition: "Continuing or long-lasting; remaining meaningful and resilient over a long period of time.",
-      phonetic: "/ɪnˈdjʊə.rɪŋ/",
-      term: "Enduring",
-      meaning: "Long-lasting and permanent in value or significance.",
-      example: "Contribution to human knowledge represents an enduring form of accomplishment.",
-      sampleSentence: "Contribution to human knowledge represents an enduring form of accomplishment.",
-      collocations: ["enduring impact", "enduring legacy", "enduring form of success"]
+      word: "Outweigh",
+      definition: "To be heavier, greater, or more significant in value than a competing factor.",
+      phonetic: "/ˌaʊtˈweɪ/",
+      term: "Outweigh",
+      meaning: "To surpass or matter significantly more than the opposing side.",
+      example: "The institutional benefits of workplace uniforms decisively outweigh their drawbacks.",
+      sampleSentence: "The institutional benefits of workplace uniforms decisively outweigh their drawbacks.",
+      collocations: ["clearly outweigh", "decisively outweigh", "substantially outweigh"]
     }
   ],
 
   vocabHunt: [
-    "affluence",
-    "materialism",
-    "fulfilment",
-    "benchmark",
-    "quantifiable",
-    "intangible",
-    "lucrative",
-    "altruism",
-    "autonomy",
-    "intrinsic",
-    "extrinsic",
-    "contentment",
-    "meritocracy",
-    "philanthropy",
-    "superficial",
-    "burnout",
-    "legacy",
-    "enduring"
+    "standardised attire",
+    "brand identity",
+    "recognisability",
+    "camaraderie",
+    "socioeconomic",
+    "decision fatigue",
+    "accountability",
+    "cohesive",
+    "individuality",
+    "stifling",
+    "morale",
+    "mandate",
+    "occupational safety",
+    "compliance",
+    "ergonomic",
+    "micromanagement",
+    "solidarity",
+    "outweigh"
   ],
 
   connectorsTier: {
     sTier: [
-      "I strongly disagree with this perspective, as genuine success is more accurately reflected in...",
-      "One compelling reason why money is an inadequate measure of success is that...",
-      "Furthermore, true success is far more meaningfully gauged by...",
-      "Although money ensures basic material security, authentic accomplishment is ultimately defined by..."
+      "In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks, as…",
+      "One major advantage of requiring employee uniforms is that…",
+      "Furthermore, workplace uniforms foster a strong sense of equality while…",
+      "Admittedly, mandatory uniforms carry a notable drawback in that…"
     ],
     aTier: [
-      "While a substantial income can provide material comfort and security, individuals who...",
-      "Measuring their achievements purely through monetary earnings would grossly undervalue...",
-      "Consider, for example, dedicated schoolteachers, biomedical researchers, or...",
-      "Admittedly, wealth provides an objective metric; nevertheless, it fails to capture..."
+      "When employees present a cohesive, polished appearance, clients immediately associate…",
+      "Because every team member wears identical attire regardless of income bracket,…",
+      "Equally practical, staff avoid daily decision fatigue and no longer need to…",
+      "In conclusion, although wearing uniforms at all times can constrain…, I remain convinced that…"
     ],
     bTier: [
-      "For instance, high-earning corporate executives who sacrifice their health often...",
-      "In addition to emotional well-being, an individual's societal impact...",
-      "Consequently, material abundance without personal contentment yields...",
-      "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success."
+      "For instance, airline cabin crews, hotel receptionists, and hospital nurses wear…",
+      "In retail chains and manufacturing firms, for example, company-supplied uniforms…",
+      "In addition, mass-produced uniforms made from rigid synthetic fabrics often…",
+      "By projecting a trustworthy brand image and cultivating workplace equality,…"
     ]
   },
 
   strategicLinkers: [
     {
-      zone: "Zone 1: Introduction — Paraphrase & Clear Opinion",
+      zone: "Zone 1: Introduction — Paraphrase & Outweigh Opinion",
       badge: "Opening Stance",
-      placementRule: "Use in Sentence 1 and Sentence 2 of the Introduction to reframe the prompt neutrally and declare an unambiguous thesis.",
+      placementRule: "Paraphrase the company-uniform prompt neutrally in Sentence 1 and state clearly which side outweighs the other in Sentence 2.",
       items: [
         {
-          phrase: "It is widely believed by some individuals that…",
-          functionDesc: "Formal academic paraphrase of 'Some people think that…'",
-          example: "It is widely believed by some individuals that personal success is primarily determined by accumulated wealth."
+          phrase: "Many organisations mandate that their staff wear standardised company attire…",
+          functionDesc: "Formal academic paraphrase of 'Some companies require employees to wear uniforms at all times.'",
+          example: "Many organisations mandate that their staff wear standardised company attire throughout their working hours."
         },
         {
-          phrase: "I strongly disagree with this perspective, as…",
-          functionDesc: "Direct, unmistakable opinion immediately followed by your two core pillars.",
-          example: "I strongly disagree with this perspective, as genuine success is more accurately reflected in personal fulfilment and societal contribution."
-        },
-        {
-          phrase: "Reducing human achievement to financial accumulation alone…",
-          functionDesc: "Sophisticated nominalisation to critique the prompt's premise cleanly.",
-          example: "Reducing human achievement to financial accumulation alone overlooks the most meaningful dimensions of life."
+          phrase: "In my view, the practical and institutional advantages of… clearly outweigh their drawbacks…",
+          functionDesc: "Direct, unmistakable Outweigh thesis statement answering the prompt immediately.",
+          example: "In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks, as they strengthen professional identity and promote team equality."
         }
       ]
     },
     {
-      zone: "Zone 2: Body Paragraph 1 — Main Reason 1 & Elaboration",
-      badge: "Body 1 Architecture",
-      placementRule: "Open Body Paragraph 1 with your primary reason, unpack supporting logic, and anchor with a specific example.",
+      zone: "Zone 2: Body 1 (On Opinion) — Main Reason 1 & Support",
+      badge: "Opinion Pillar 1",
+      placementRule: "Open Body 1 with your strongest advantage (brand identity & customer recognition), explain why it matters, and give a real-world example.",
       items: [
         {
-          phrase: "One compelling reason why money is an inadequate measure of success is that…",
-          functionDesc: "Crystal-clear topic sentence linking directly back to the exam prompt.",
-          example: "One compelling reason why money is an inadequate measure of success is that financial affluence does not guarantee personal happiness."
+          phrase: "One major advantage of requiring employee uniforms is that…",
+          functionDesc: "Clear topic sentence announcing Opinion Main Reason 1.",
+          example: "One major advantage of requiring employee uniforms is that they reinforce brand identity and make staff instantly recognisable to customers."
         },
         {
-          phrase: "While a substantial income can provide…, individuals who prioritise…",
-          functionDesc: "Concessive clause showing nuanced awareness before reinforcing your argument.",
-          example: "While a substantial income can provide material security, individuals who prioritise wealth above all else frequently experience burnout."
-        },
-        {
-          phrase: "For instance, high-earning professionals who… often report…",
-          functionDesc: "Formal written exemplification grounded in realistic adult contexts.",
-          example: "For instance, high-earning corporate executives who sacrifice their health and family life often report lower life satisfaction."
+          phrase: "Moreover, standardised attire removes ambiguity in busy public venues…",
+          functionDesc: "Adds a logical supporting reason demonstrating real service impact.",
+          example: "Moreover, standardised attire removes ambiguity in busy public venues, enabling visitors to locate assistance effortlessly."
         }
       ]
     },
     {
-      zone: "Zone 3: Body Paragraph 2 — Main Reason 2 & Societal Proof",
-      badge: "Body 2 Architecture",
-      placementRule: "Transition cleanly to your second distinct reason and reinforce it with concrete real-world professions or evidence.",
+      zone: "Zone 3: Body 2 (On Opinion) — Main Reason 2 & Practical Value",
+      badge: "Opinion Pillar 2",
+      placementRule: "Introduce your second distinct advantage (workplace equality + time/cost savings) so your opinion side has 2 full paragraphs outweighing Body 3.",
       items: [
         {
-          phrase: "Furthermore, true success is far more meaningfully gauged by…",
-          functionDesc: "Smooth additive transition introducing the second core pillar.",
-          example: "Furthermore, true success is far more meaningfully gauged by an individual's positive impact on society."
+          phrase: "Furthermore, workplace uniforms foster a strong sense of equality while…",
+          functionDesc: "Smooth additive transition introducing Opinion Main Reason 2.",
+          example: "Furthermore, workplace uniforms foster a strong sense of equality and camaraderie while saving employees both time and money."
         },
         {
-          phrase: "Measuring their achievements purely through monetary earnings would grossly undervalue…",
-          functionDesc: "Evaluative conditional phrasing elevating grammatical range to Band 9.",
-          example: "Measuring their achievements purely through monetary earnings would grossly undervalue the profound social progress they generate."
-        },
-        {
-          phrase: "Consider dedicated [group]: although they rarely…, their work…",
-          functionDesc: "High-impact academic illustration pattern for Body Paragraph 2.",
-          example: "Consider dedicated schoolteachers and biomedical researchers: although they rarely amass immense fortunes, their work uplifts entire communities."
+          phrase: "Equally practical, staff avoid daily decision fatigue and…",
+          functionDesc: "Links psychological ease with tangible wardrobe savings cleanly.",
+          example: "Equally practical, staff avoid daily decision fatigue and no longer need to spend a significant share of their salary on business wardrobes."
         }
       ]
     },
     {
-      zone: "Zone 4: Conclusion — Synthesising Main Reasons",
-      badge: "Closing Synthesis",
-      placementRule: "Restate your opinion decisively and summarise both main reasons without introducing brand-new arguments.",
+      zone: "Zone 4: Body 3 (On Non-Opinion) — Balanced Concession",
+      badge: "Non-Opinion Concession",
+      placementRule: "Acknowledge 1 strong counter-argument fairly (loss of individuality & comfort) with supporting logic and an example so your essay shows mature balance.",
       items: [
         {
-          phrase: "In conclusion, I firmly disagree with the notion that…",
-          functionDesc: "Clear closing signpost reaffirming the exact thesis from the introduction.",
-          example: "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success."
+          phrase: "Admittedly, mandatory uniforms carry a notable drawback in that…",
+          functionDesc: "Band 9 concessive opener introducing the non-opinion side without contradicting your thesis.",
+          example: "Admittedly, mandatory uniforms carry a notable drawback in that they restrict personal expression and can cause physical discomfort."
         },
         {
-          phrase: "Although money ensures…, authentic accomplishment is ultimately defined by…",
-          functionDesc: "Balanced final synthesis uniting Body 1 and Body 2 in one polished complex sentence.",
-          example: "Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment and meaningful contributions to society."
+          phrase: "In addition, mass-produced uniforms made from rigid synthetic fabrics…",
+          functionDesc: "Deepens the concession with a tangible physical comfort reason.",
+          example: "In addition, mass-produced uniforms made from rigid synthetic fabrics often fit diverse body types poorly during hot summers or cold winters."
+        }
+      ]
+    },
+    {
+      zone: "Zone 5: Conclusion — Sum-Up All Main Reasons + Restate Opinion",
+      badge: "Final Verdict",
+      placementRule: "Acknowledge the Body 3 concession briefly, restate your Outweigh verdict decisively, and sum up Body 1 and Body 2 in fresh wording.",
+      items: [
+        {
+          phrase: "In conclusion, although wearing uniforms at all times can constrain…, I remain convinced that…",
+          functionDesc: "Unites concession + restated Outweigh verdict in one polished complex sentence.",
+          example: "In conclusion, although wearing uniforms at all times can constrain individual self-expression and comfort, I remain convinced that the benefits substantially outweigh these disadvantages."
+        },
+        {
+          phrase: "By projecting a trustworthy brand image, simplifying daily routines, and cultivating workplace equality,…",
+          functionDesc: "Crisp tripartite summary wrapping up all opinion reasons cleanly.",
+          example: "By projecting a trustworthy brand image, simplifying daily routines, and cultivating workplace equality, standardised attire delivers far greater value."
         }
       ]
     }
   ],
 
-  // 14 Particularly Useful Collocations
+  // 14 High-Utility Academic Collocations
   powerExpressions: [
     {
-      expression: "Financial accumulation",
-      meaning: "The ongoing process of gathering money, savings, and monetary assets.",
-      example: "Genuine achievement cannot be reduced to mere financial accumulation."
+      expression: "Standardised company attire",
+      meaning: "Official uniform clothing required across an organisation's workforce.",
+      example: "Standardised company attire projects discipline and unity from the first customer interaction."
     },
     {
-      expression: "Material affluence",
-      meaning: "Having an abundance of money, luxury goods, and comfortable possessions.",
-      example: "Material affluence provides comfort, yet it cannot buy genuine emotional peace."
+      expression: "Instant recognisability",
+      meaning: "The ability for clients or the public to identify staff immediately.",
+      example: "Instant recognisability is essential in hospitals, airports, and large retail stores."
     },
     {
-      expression: "Personal fulfilment",
-      meaning: "A deep feeling of happiness and purpose derived from living meaningfully.",
-      example: "Many professionals prioritise personal fulfilment and work-life balance over executive bonuses."
+      expression: "Cohesive corporate image",
+      meaning: "A consistent, unified professional look representing an employer's brand.",
+      example: "Branded uniforms help multinational hotels maintain a cohesive corporate image."
     },
     {
-      expression: "Emotional contentment",
-      meaning: "A stable sense of inner peace and satisfaction with one's daily life.",
-      example: "Strong family ties foster emotional contentment far more reliably than luxury purchases."
+      expression: "Socioeconomic divisions",
+      meaning: "Visible differences in personal income or social status among colleagues.",
+      example: "Identical workwear minimises visible socioeconomic divisions between employees."
     },
     {
-      expression: "Occupational burnout",
-      meaning: "Severe physical and mental exhaustion caused by prolonged workplace stress.",
-      example: "Pursuing lucrative salaries at any cost frequently triggers occupational burnout."
+      expression: "Team solidarity",
+      meaning: "Shared pride, mutual respect, and unity across a group of coworkers.",
+      example: "Wearing shared workwear nurtures team solidarity and reduces workplace cliques."
     },
     {
-      expression: "Quantifiable benchmark",
-      meaning: "A concrete numerical standard used to measure performance or rank outcomes.",
-      example: "Wealth appeals to observers primarily because it serves as an easily quantifiable benchmark."
+      expression: "Morning decision fatigue",
+      meaning: "Daily mental tiredness from repeatedly selecting work outfits.",
+      example: "Employees appreciate how uniforms eliminate morning decision fatigue before early shifts."
     },
     {
-      expression: "Meaningful contribution",
-      meaning: "Work or service that creates genuine, lasting improvements for other people.",
-      example: "Teachers and nurses make a meaningful contribution to society despite modest wages."
+      expression: "Daily wear and tear",
+      meaning: "Gradual damage or ageing caused to clothes through routine workplace use.",
+      example: "Company-provided uniforms shield staff members' personal clothes from daily wear and tear."
     },
     {
-      expression: "Enduring legacy",
-      meaning: "A positive influence or achievement that continues to matter long after one's lifetime.",
-      example: "Scientific breakthroughs and humanitarian service create an enduring legacy."
+      expression: "Occupational safety",
+      meaning: "Protecting employees from physical hazards, burns, or contamination at work.",
+      example: "Flame-resistant workwear plays a vital role in occupational safety on industrial sites."
     },
     {
-      expression: "Interpersonal connections",
-      meaning: "Supportive, trusting relationships with family members, friends, and peers.",
-      example: "Deep interpersonal connections are among the strongest predictors of lifelong happiness."
+      expression: "Public accountability",
+      meaning: "Being visibly responsible for courteous, professional conduct in public roles.",
+      example: "Distinctive uniforms remind service staff of their ongoing public accountability."
     },
     {
-      expression: "Intrinsic satisfaction",
-      meaning: "Internal joy derived from doing meaningful work well, independent of external pay.",
-      example: "Artisans and scholars often derive immense intrinsic satisfaction from mastering their craft."
+      expression: "Personal self-expression",
+      meaning: "Communicating one's unique personality and cultural identity through clothing.",
+      example: "Mandatory dress rules can feel restrictive to workers who value personal self-expression."
     },
     {
-      expression: "Personal autonomy",
-      meaning: "The freedom to direct one's own life choices without economic coercion.",
-      example: "A stable income is valuable insofar as it secures basic safety and personal autonomy."
+      expression: "Non-customer-facing roles",
+      meaning: "Back-office or technical positions with little direct contact with the public.",
+      example: "Enforcing strict uniforms in non-customer-facing roles often lowers staff morale."
     },
     {
-      expression: "Narrow materialism",
-      meaning: "A restricted worldview that values money and possessions above character or happiness.",
-      example: "Treating net worth as the supreme goal encourages narrow materialism among youth."
+      expression: "Rigid synthetic fabrics",
+      meaning: "Stiff, unbreathable artificial materials that cause discomfort during long shifts.",
+      example: "Uniforms stitched from rigid synthetic fabrics are uncomfortable in warm climates."
     },
     {
-      expression: "Moral integrity",
-      meaning: "Adherence to honest, ethical principles regardless of financial temptation.",
-      example: "Public respect is ultimately earned through moral integrity rather than inherited wealth."
+      expression: "Workplace micromanagement",
+      meaning: "Excessively strict control over minor aspects of employee autonomy.",
+      example: "Requiring uniforms at all times in creative studios may feel like workplace micromanagement."
     },
     {
-      expression: "Quality of life",
-      meaning: "The overall standard of health, comfort, relationships, and happiness a person enjoys.",
-      example: "Excessive working hours can expand a bank balance while eroding overall quality of life."
+      expression: "Decisively outweigh",
+      meaning: "To be clearly and substantially stronger than the opposing drawbacks.",
+      example: "Overall, the organisational and practical benefits of uniforms decisively outweigh the downsides."
     }
   ],
 
-  // Guided Brainstorm Cards matching the Lesson Plan
+  // 4 Guided Brainstorm Cards
   brainstormCards: [
     {
       id: "card-1",
       stepNum: 1,
-      badge: "Agree Angle 01 • Quantifiable Benchmark",
-      title: "Why Do People Link Wealth to Success?",
+      badge: "Advantage 01 • Brand & Customer Trust",
+      title: "Why Do Companies Value Uniforms?",
       question:
-        "Why do many individuals instinctively use money as the primary yardstick for measuring success?",
+        "How does requiring employees to wear uniforms benefit a company's public image and customer service?",
       thinkingLens:
-        "Consider how easily income can be counted and compared compared to abstract qualities like happiness, integrity, or personal growth.",
+        "Picture walking into a busy airport, hospital, or department store—how do you instantly know whom to approach for reliable help?",
       selfCheck:
-        "Did you mention that wealth is an objective, quantifiable benchmark and often signals market demand or career competence?",
+        "Did you connect standardised attire with brand identity, instant recognisability, professionalism, and public accountability?",
       idea:
-        "Money provides an objective, universally understood metric that visibly reflects economic value, career seniority, and material stability.",
+        "Uniforms reinforce brand identity and make staff immediately recognisable, projecting professionalism and enabling customers to find assistance effortlessly.",
       promptInsight:
-        "Unlike subjective feelings of happiness, financial earnings can be measured instantly and compared across professions.",
+        "This forms an ideal Body Paragraph 1 (Opinion Reason 1) anchored with examples such as airline crews, hotel staff, or hospital nurses.",
       collocations: [
-        "quantifiable benchmark",
-        "objective indicator",
-        "material affluence"
+        "brand identity",
+        "instant recognisability",
+        "cohesive corporate image"
       ],
       example:
-        "Annual income rankings and business revenue figures serving as quick public indicators of commercial achievement."
+        "Airline cabin crews and hospital nurses projecting immediate authority and helping passengers or patients locate qualified personnel within seconds."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "Agree Angle 02 • Security & Autonomy",
-      title: "Financial Security & Freedom of Choice",
+      badge: "Advantage 02 • Equality & Practical Savings",
+      title: "How Do Uniforms Benefit Employees Directly?",
       question:
-        "How does having substantial financial resources tangibly improve an individual's opportunities and autonomy?",
+        "Beyond helping the company's image, how can wearing a uniform make daily working life easier and fairer for employees?",
       thinkingLens:
-        "Think about the practical doors wealth opens—quality healthcare, higher education, crisis protection, and large-scale philanthropy.",
+        "Think about both social atmosphere (designer clothes vs modest budgets) and practical routines (morning outfit stress and clothing expenses).",
       selfCheck:
-        "Did you connect financial stability with personal autonomy, family security, and the capacity to fund charitable causes?",
+        "Did you mention workplace equality, team camaraderie, lower wardrobe costs, and freedom from morning decision fatigue?",
       idea:
-        "Adequate wealth liberates people from daily survival stress, affording superior healthcare, education, autonomy, and philanthropic capacity.",
+        "Identical workwear removes visible socioeconomic divides, strengthens team camaraderie, eliminates daily outfit stress, and saves staff money on work clothes.",
       promptInsight:
-        "Money is undeniably useful as a foundation for security and freedom, even if it is not the sole definition of success.",
+        "This forms an ideal Body Paragraph 2 (Opinion Reason 2), proving uniforms benefit workers themselves—not just employers.",
       collocations: [
-        "financial security",
-        "personal autonomy",
-        "large-scale philanthropy"
+        "workplace equality",
+        "team solidarity",
+        "decision fatigue"
       ],
       example:
-        "Financially secure parents funding university tuition and philanthropists endowing hospitals or scholarships."
+        "Retail and manufacturing employees saving money on business wardrobes while bonding as equals without designer-clothing pressure."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "Disagree Reason 01 • Personal Fulfilment",
-      title: "Happiness, Well-Being & Relationships",
+      badge: "Disadvantage 01 • Individuality & Comfort",
+      title: "Why Do Some Workers Dislike Uniforms?",
       question:
-        "Why can a very wealthy person still fail to be genuinely successful in life?",
+        "What are the main personal and physical drawbacks of being required to wear a uniform at all times?",
       thinkingLens:
-        "Contrast bank balances with emotional contentment, physical health, work-life balance, and supportive family relationships.",
+        "Consider how adults express identity through clothing, as well as comfort across different body types, climates, and creative office jobs.",
       selfCheck:
-        "Did you highlight chronic stress, occupational burnout, and the fact that genuine happiness and loyal relationships cannot be bought?",
+        "Did you highlight restricted personal expression, ill-fitting synthetic fabrics, and lower morale in creative or non-customer-facing jobs?",
       idea:
-        "Financial affluence cannot buy emotional contentment, physical vitality, or loving relationships; pursuing wealth recklessly often produces burnout and isolation.",
+        "Mandatory uniforms restrict personal and cultural expression and can cause physical discomfort when mass-produced from rigid fabrics, dampening morale in creative roles.",
       promptInsight:
-        "A high income paired with chronic stress, poor health, and broken family ties represents a hollow form of achievement.",
+        "This forms a crisp, fair Body Paragraph 3 (Non-Opinion Concession) that directly addresses the prompt's phrase 'at all times'.",
       collocations: [
-        "personal fulfilment",
-        "occupational burnout",
-        "emotional contentment"
+        "personal self-expression",
+        "physical discomfort",
+        "non-customer-facing roles"
       ],
       example:
-        "High-earning corporate executives experiencing lower life satisfaction than modest earners who maintain healthy, balanced lives."
+        "Software developers or graphic designers feeling stifled by rigid dress codes that offer no safety or client-facing advantage."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Disagree Reason 02 • Societal Contribution",
-      title: "Social Impact, Mastery & Enduring Legacy",
+      badge: "Outweigh Verdict • Weighing Both Sides",
+      title: "Do Advantages Outweigh Disadvantages?",
       question:
-        "Which respected professions prove that true success cannot be judged solely by salary?",
+        "Why can we argue cleanly that the advantages of uniforms outweigh the disadvantages (and how do we show this structurally)?",
       thinkingLens:
-        "Reflect on teachers, scientists, healthcare workers, artists, and reformers whose contributions uplift society despite modest financial earnings.",
+        "Notice the 5-paragraph Outweigh blueprint: 2 full body paragraphs supporting your opinion side versus 1 fair concession paragraph on the non-opinion side.",
       selfCheck:
-        "Did you demonstrate how societal impact, mastery of a craft, and moral legacy outlast monetary wealth?",
+        "Did you confirm that your Introduction, Body 1, Body 2, Body 3, and Conclusion all reinforce one consistent Outweigh verdict?",
       idea:
-        "True success is more meaningfully measured by positive impact on society and mastery of a worthwhile vocation than by personal net worth.",
+        "By dedicating Body 1 and Body 2 to major institutional and practical advantages while conceding individuality/comfort in Body 3, the essay proves structurally why the benefits prevail.",
       promptInsight:
-        "Measuring teachers, nurses, or biomedical researchers solely by their salaries would severely undervalue their transformative societal legacy.",
+        "In an 'Outweigh' essay, never sit on the fence—your 2-vs-1 body paragraph weighting visually and logically proves your opinion.",
       collocations: [
-        "meaningful contribution",
-        "enduring legacy",
-        "intrinsic satisfaction"
+        "decisively outweigh",
+        "practical value",
+        "balanced concession"
       ],
       example:
-        "Dedicated schoolteachers and biomedical researchers shaping future generations and curing diseases without amassing personal fortunes."
+        "Summing up brand trust, equality, and savings while acknowledging self-expression limits in the final Conclusion."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Personal fulfilment",
+      word: "Instant recognisability",
       pos: "noun phrase",
-      meaning: "Deep emotional satisfaction achieved by living purposefully and developing one's true potential.",
-      naturalCollocation: "attain lasting personal fulfilment",
-      organicExample: "Authentic success depends far more on attaining lasting personal fulfilment than on accumulating luxury assets.",
-      mechanicalPitfall: "Avoid vague phrases like 'feeling good inside'; 'personal fulfilment' is the precise Band 9 expression.",
-      examinerInsight: "Anchor concept for Body Paragraph 1 when contrasting internal well-being against financial wealth."
+      meaning: "The quality of allowing customers or visitors to identify staff immediately at a glance.",
+      naturalCollocation: "ensure instant recognisability",
+      organicExample: "Distinctive uniforms ensure instant recognisability in crowded airports and medical centres.",
+      mechanicalPitfall: "Avoid clunky phrasing like 'people can easily see who works there'; use 'instant recognisability'.",
+      examinerInsight: "Anchor concept for Body Paragraph 1 linking uniform visibility directly to customer service quality."
     },
     {
-      word: "Quantifiable benchmark",
+      word: "Socioeconomic disparities",
       pos: "noun phrase",
-      meaning: "A numerical, objectively verifiable standard used to judge performance or status.",
-      naturalCollocation: "serve as a quantifiable benchmark",
-      organicExample: "Money often serves as a convenient, quantifiable benchmark in competitive consumer societies.",
-      mechanicalPitfall: "Do not write 'easy number to count'; use 'quantifiable benchmark' or 'objective metric'.",
-      examinerInsight: "Signals sophisticated academic precision when conceding why people equate wealth with success."
+      meaning: "Noticeable gaps in financial background or income level reflected in lifestyle or clothing.",
+      naturalCollocation: "minimise visible socioeconomic disparities",
+      organicExample: "Standardised workwear helps minimise visible socioeconomic disparities among colleagues.",
+      mechanicalPitfall: "Avoid informal wording like 'rich and poor workers looking different'; 'socioeconomic disparities' is Band 9 register.",
+      examinerInsight: "Elevates Body Paragraph 2 by turning a simple equality point into a precise sociological argument."
     },
     {
-      word: "Occupational burnout",
+      word: "Decision fatigue",
       pos: "noun phrase",
-      meaning: "Chronic physical and emotional exhaustion triggered by relentless workplace pressure.",
-      naturalCollocation: "culminate in occupational burnout",
-      organicExample: "Prioritising lucrative earnings above personal boundaries frequently culminates in severe occupational burnout.",
-      mechanicalPitfall: "Avoid informal phrases like 'getting super tired from work'; 'occupational burnout' elevates lexical register.",
-      examinerInsight: "Creates strong cause-and-effect depth in arguments about the hidden cost of chasing money."
+      meaning: "Mental exhaustion from repeatedly making minor routine choices such as picking outfits.",
+      naturalCollocation: "eliminate morning decision fatigue",
+      organicExample: "Company-supplied uniforms eliminate morning decision fatigue and simplify daily routines.",
+      mechanicalPitfall: "Avoid 'getting tired of thinking what to wear every day'; 'decision fatigue' is concise and idiomatic.",
+      examinerInsight: "Modern, authentic academic expression that resonates strongly with examiners."
     },
     {
-      word: "Enduring legacy",
+      word: "Personal self-expression",
       pos: "noun phrase",
-      meaning: "A lasting positive impact on society or future generations that outlives material possessions.",
-      naturalCollocation: "leave an enduring legacy",
-      organicExample: "Educators and medical pioneers leave an enduring legacy that financial metrics fail to capture.",
-      mechanicalPitfall: "Avoid 'being remembered for a long time'; 'leave an enduring legacy' is concise and idiomatic.",
-      examinerInsight: "Ideal high-band phrase for Body Paragraph 2 and the final concluding synthesis."
+      meaning: "Conveying one's individuality, tastes, and cultural identity through appearance or style.",
+      naturalCollocation: "constrain personal self-expression",
+      organicExample: "Admittedly, enforcing identical attire at all times can constrain personal self-expression.",
+      mechanicalPitfall: "Avoid 'stopping people from showing who they are'; use 'constrain personal self-expression'.",
+      examinerInsight: "Essential vocabulary for building a fair, high-band Body Paragraph 3 concession."
     }
   ],
 
   consequences: [
     {
       type: "positive",
-      title: "Agree Point 01: Objective & Quantifiable Metric",
+      title: "Advantage 01: Brand Identity & Customer Recognition",
       category: "standard",
-      desc: "Income and net worth provide a clear, universally understood standard for comparing achievements across professions.",
-      example: "Business revenues and executive salaries offering transparent, countable indicators of commercial success.",
-      level: "Agree Argument",
-      simpleTakeaway: "Money is easy to count and compare, unlike subjective feelings such as happiness.",
-      collocation: "quantifiable benchmark"
+      desc: "Uniforms project reliability and make staff immediately identifiable in busy public environments.",
+      example: "Airline cabin crews, hotel receptionists, and hospital nurses identifiable within seconds.",
+      level: "Opinion Pillar (Body 1)",
+      simpleTakeaway: "Customers trust well-presented, instantly recognisable staff faster.",
+      collocation: "brand identity"
     },
     {
       type: "positive",
-      title: "Agree Point 02: Financial Security & Autonomy",
+      title: "Advantage 02: Workplace Equality & Daily Savings",
       category: "standard",
-      desc: "Substantial earnings unlock access to superior healthcare, education, safe housing, and personal freedom.",
-      example: "Financially independent families safeguarding their children's future against economic shocks.",
-      level: "Agree Argument",
-      simpleTakeaway: "Wealth buys stability, opportunity, and freedom of choice.",
-      collocation: "personal autonomy"
+      desc: "Identical workwear removes socioeconomic fashion divides, builds camaraderie, and cuts wardrobe costs.",
+      example: "Retail and factory staff saving money while avoiding morning outfit stress.",
+      level: "Opinion Pillar (Body 2)",
+      simpleTakeaway: "Uniforms level social status and save workers both time and money.",
+      collocation: "workplace equality"
     },
     {
       type: "negative",
-      title: "Disagree Point 01: Personal Fulfilment & Well-Being",
+      title: "Disadvantage 01: Restricted Self-Expression & Comfort",
       category: "standard",
-      desc: "Affluence cannot purchase mental health, peace of mind, or protection from occupational burnout and isolation.",
-      example: "Overworked corporate executives reporting lower life satisfaction than balanced modest earners.",
-      level: "Disagree Argument (Model Stance)",
-      simpleTakeaway: "Money does not guarantee happiness, health, or genuine contentment.",
-      collocation: "emotional contentment"
+      desc: "Mandatory attire limits individuality and synthetic fabrics can feel uncomfortable across seasons.",
+      example: "Creative designers and back-office developers feeling stifled by rigid dress codes.",
+      level: "Non-Opinion Concession (Body 3)",
+      simpleTakeaway: "Rigid uniforms can dampen personal expression and physical comfort.",
+      collocation: "personal self-expression"
     },
     {
       type: "negative",
-      title: "Disagree Point 02: Meaningful Societal Contribution",
+      title: "Disadvantage 02: Limited Relevance in Non-Public Roles",
       category: "standard",
-      desc: "Teachers, researchers, and healthcare workers transform lives and leave lasting legacies despite modest incomes.",
-      example: "Biomedical researchers curing diseases and educators inspiring generations without amassing fortunes.",
-      level: "Disagree Argument (Model Stance)",
-      simpleTakeaway: "True success is defined by positive social impact rather than bank balances.",
-      collocation: "enduring legacy"
+      desc: "Enforcing uniforms 'at all times' adds minimal brand benefit for technical or remote staff.",
+      example: "Back-office data analysts gaining no client-facing value from compulsory branded suits.",
+      level: "Non-Opinion Concession (Body 3)",
+      simpleTakeaway: "Blanket mandates make less sense where employees never meet clients.",
+      collocation: "non-customer-facing roles"
     }
   ],
 
   evaluationArguments: [
     {
       type: "argument",
-      title: "Emotional Well-Being Outweighs Material Wealth",
-      reason: "Money covers basic necessities, yet excess wealth yields diminishing returns in life satisfaction.",
+      title: "Brand Trust & Instant Identification",
+      reason: "Customers rely on clear visual professionalism in service-oriented spaces.",
       development:
-        "Individuals who sacrifice mental health, physical vitality, and family relationships in pursuit of high salaries frequently suffer chronic stress and burnout.",
-      example:
-        "High-earning executives experiencing isolation compared with modest earners enjoying strong community ties.",
-      level: "Body 1 Model Pillar",
-      simpleTakeaway: "A prosperous bank balance cannot compensate for an unfulfilled or unhealthy life.",
-      collocation: "occupational burnout"
+        "Standardised uniforms project accountability and eliminate ambiguity in crowded venues, raising both customer confidence and service efficiency.",
+      example: "Airline crews, hospital nurses, and hospitality staff recognised immediately.",
+      level: "Body 1 (Opinion Pillar 1)",
+      simpleTakeaway: "Strong brand recognition directly elevates public trust and service speed.",
+      collocation: "instant recognisability"
     },
     {
       type: "argument",
-      title: "Societal Impact Defines Lasting Achievement",
-      reason: "Human progress relies heavily on vocations whose social value far exceeds their financial remuneration.",
+      title: "Team Equality & Practical Everyday Value",
+      reason: "Identical attire benefits employees socially and financially every day.",
       development:
-        "Judging educators, nurses, scientists, and artists strictly by salary fails to recognise the enduring cultural, intellectual, and humanitarian progress they generate.",
-      example:
-        "Public schoolteachers and biomedical scientists uplifting communities while earning modest salaries.",
-      level: "Body 2 Model Pillar",
-      simpleTakeaway: "Contribution to others represents a deeper, longer-lasting form of success than wealth.",
-      collocation: "meaningful contribution"
+        "Removing pressure over expensive clothing fosters genuine workplace equality, while company-supplied uniforms reduce wardrobe spending and morning decision fatigue.",
+      example: "Retail and manufacturing teams building solidarity while protecting personal clothes.",
+      level: "Body 2 (Opinion Pillar 2)",
+      simpleTakeaway: "Uniforms simplify daily life and build a fairer, more united workforce.",
+      collocation: "team solidarity"
     },
     {
       type: "counterpoint",
-      title: "Financial Stability Remains an Important Foundation",
-      reason: "Money provides material security, healthcare access, and personal autonomy.",
+      title: "Loss of Individuality & Ergonomic Discomfort",
+      reason: "Wearing identical outfits at all times limits personal style and can feel rigid.",
       development:
-        "Although financial stability is valuable for meeting essential needs and enabling philanthropy, it functions as a supportive tool rather than the ultimate measure of human worth.",
-      example:
-        "Modest financial security allowing a person to pursue purposeful community work without poverty stress.",
-      level: "Balanced Nuance",
-      simpleTakeaway: "Wealth is a useful means to security, not the final definition of success.",
-      collocation: "financial security"
+        "Although strict uniforms can suppress creative expression and cause discomfort in synthetic fabrics, employers can mitigate these issues through breathable, well-tailored designs.",
+      example: "Graphic designers or software developers experiencing lower morale under rigid dress codes.",
+      level: "Body 3 (Non-Opinion Concession)",
+      simpleTakeaway: "Individuality and comfort are real drawbacks, yet manageable compared with the wider benefits.",
+      collocation: "physical discomfort"
     }
   ],
 
   facultyAngles: [
     {
-      type: "negative",
-      title: "Means vs End Distinction",
+      type: "positive",
+      title: "Enclothed Cognition & Service Consistency",
       development:
-        "Money is an instrumental resource—a means to secure shelter, education, and autonomy—rather than an intrinsic end in itself. Confusing the tool with the ultimate goal distorts how people measure a well-lived life."
+        "Standardised attire not only signals reliability to external clients but also primes employees psychologically for focused, consistent professional conduct."
     },
     {
       type: "negative",
-      title: "Inherited Privilege vs Genuine Merit",
+      title: "Nuance Around 'At All Times' Blanket Rules",
       development:
-        "Equating financial holdings with success ignores inherited fortunes and systemic advantages, unfairly rewarding wealth acquired without personal effort while overlooking disciplined, ethical service."
+        "A top-band essay subtly engages with the prompt's qualifier 'at all times' in Body 3—showing why uniforms shine in public/safety roles yet feel restrictive in non-client-facing creative settings."
     }
   ],
 
@@ -1201,42 +1182,43 @@ export const TASK2_DATA: Task2Data = {
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
 
   smartboardBrainstormMap: {
-    title: "Measuring Success by Money: Agree Side vs Disagree Side",
+    title: "Mandatory Workplace Uniforms: Advantages vs Disadvantages",
     problems: [
-      "Objective & quantifiable metric",
-      "Financial security & autonomy",
-      "Reward for scarce skills",
-      "Social prestige & influence",
-      "Capacity for philanthropy"
+      "Brand identity & instant customer recognition",
+      "Workplace equality & team camaraderie",
+      "Time & financial wardrobe savings",
+      "Occupational safety & hygiene compliance",
+      "Visual security & authorised staff verification",
+      "Professional mindset & work-life boundaries"
     ],
     solutions: [
-      "Personal fulfilment & well-being",
-      "Meaningful societal contribution",
-      "Strong family & social bonds",
-      "Artistic & intellectual mastery",
-      "Moral integrity & enduring legacy"
+      "Suppression of individuality & self-expression",
+      "Physical discomfort & ill-fitting synthetic fabrics",
+      "Lower morale & perceived micromanagement",
+      "Procurement & frequent laundering costs",
+      "Minimal benefit in non-customer-facing roles"
     ],
     centralMessage:
-      "Money is a valuable means to basic security, but true success is measured by personal fulfilment, healthy relationships, and meaningful contributions to society."
+      "Although mandatory uniforms can restrict personal expression and comfort, the combined advantages of brand trust, workplace equality, and everyday practicality clearly outweigh the disadvantages."
   },
 
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Can a person who earns a modest salary as a teacher or nurse still be considered highly successful? Why?",
-      "Why do many societies treat wealth as the quickest way to judge someone's accomplishments?",
-      "If someone inherits a vast fortune without working for it, does their money make them successful?",
-      "What non-financial milestones matter most to you when defining a successful life?"
+      "In which workplaces (hospitals, airlines, tech offices) are uniforms most useful—and least useful?",
+      "Do uniforms genuinely reduce social judgment between richer and lower-income employees? Why?",
+      "How would wearing a uniform every day affect your morning routine and clothing budget?",
+      "If you had to wear a company uniform at all times, what single drawback would bother you most?"
     ],
     discussionQuestion:
-      "If money provides comfort, security, and freedom of choice, why is it still an incomplete measure of true success?",
+      "Even though uniforms limit personal style and can feel uncomfortable, why do their overall advantages still outweigh the disadvantages for most companies and workers?",
     discussionContext:
-      "This question helps students distinguish between money as a practical means for security versus deeper measures of success such as emotional fulfilment, integrity, and positive societal impact."
+      "Guides students to weigh institutional and collective benefits (Body 1 & Body 2) fairly against individual drawbacks (Body 3) for a cohesive 5-paragraph Outweigh verdict."
   },
 
   teachingRecommendation: {
-    bestProblems: "Quantifiable benchmark + Financial security & autonomy",
-    bestSolutions: "Personal fulfilment & well-being (Body 1) + Meaningful societal contribution & legacy (Body 2)",
+    bestProblems: "Body 1: Brand identity & recognition + Body 2: Workplace equality, unity & cost/time savings",
+    bestSolutions: "Body 3 (Non-Opinion Concession): Restricted personal self-expression & physical discomfort",
     recyclingVsReducingDistinction:
-      "Distinguish money as a means versus an end: financial stability supports a good life, yet true success is defined by emotional contentment, ethical character, and lasting impact on others."
+      "Use a strict 2-vs-1 body weighting (2 paragraphs on your opinion side + 1 fair concession paragraph on the non-opinion side) so your essay structure visually and logically proves why one side outweighs the other."
   }
 };

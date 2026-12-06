@@ -486,10 +486,10 @@ export const BarChartVisualEngine: React.FC<VisualEngineProps<BarChartVisualConf
                   <strong style={{ color: compareBars[1].color }}>{compareBars[1].label}</strong>: {formatVal(compareBars[1].value)}
                 </span>
                 <span style={{ background: "#ffffff", border: "1px solid #93c5fd", padding: "2px 8px", borderRadius: "6px", fontFamily: "var(--font-mono)", color: "#1d4ed8", fontWeight: 850 }}>
-                  Δ {formatVal(Math.abs(compareBars[0].value - compareBars[1].value))} ·{" "}
+                  Δ {formatVal(Number(Math.abs(compareBars[0].value - compareBars[1].value).toFixed(1)))} ·{" "}
                   {(
                     Math.max(compareBars[0].value, compareBars[1].value) /
-                    Math.max(Math.min(compareBars[0].value, compareBars[1].value), 1)
+                    Math.max(Math.min(compareBars[0].value, compareBars[1].value), 0.1)
                   ).toFixed(2)}
                   ×
                 </span>

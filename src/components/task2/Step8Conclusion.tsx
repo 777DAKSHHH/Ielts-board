@@ -1,30 +1,34 @@
 import React, { useState } from "react";
 import { CheckCircle2, Award, Copy, Check } from "lucide-react";
 
+import { TASK2_DATA } from "../../data/task2Data";
+
+const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
+
 const CONCLUSION_VARIATIONS = [
   {
     id: "standard",
-    title: "Style 1: Official Curriculum Model (2 Sentences • 44 Words)",
+    title: "Style 1: Official Curriculum Model",
     badge: "Band 9 • Exact Curriculum Model",
-    summary: "Reaffirms strong disagreement with measuring success mainly by money and sums up both main reasons (personal fulfilment & societal contribution).",
-    text: "In conclusion, I firmly disagree with the notion that wealth is the primary benchmark of success. Although money ensures basic material security, authentic accomplishment is ultimately defined by personal fulfilment, healthy relationships, and meaningful contributions to the wider community rather than mere financial accumulation.",
-    breakdown: "Sentence 1 — Reaffirm Direct Opinion | Sentence 2 — Sum-up Main Reasons (Personal Fulfilment, Healthy Relationships & Societal Contribution)."
+    summary: "Acknowledges the Body 3 concession (self-expression & comfort), restates the Outweigh verdict decisively, and sums up Body 1 (brand trust) and Body 2 (equality & routine savings).",
+    text: TASK2_DATA.sampleConclusion,
+    breakdown: "Sentence 1 — Concede Body 3 + Restate Outweigh Opinion | Sentence 2 — Sum-up Body 1 & Body 2 Main Reasons (Brand Image, Daily Routines & Workplace Equality)."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Philosophical Synthesis",
+    title: "Style 2: Academic Analytical Synthesis",
     badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated academic register distinguishing money as a practical means from emotional contentment and enduring civic legacy as true ends.",
-    text: "To conclude, reducing human achievement to financial accumulation represents a narrow and flawed perspective. While monetary affluence provides practical autonomy, genuine success is far more accurately captured by emotional contentment, physical vitality, and an enduring positive legacy that enriches the lives of others.",
-    breakdown: "Sentence 1 — Critique of narrow materialism | Sentence 2 — Balanced synthesis uniting emotional contentment and enduring social legacy."
+    summary: "Elevated academic register balancing personal style limits against institutional brand confidence, socioeconomic equality, and wardrobe savings.",
+    text: "To conclude, while mandatory dress codes inevitably limit personal style and occasionally reduce physical comfort in non-public roles, the collective advantages clearly prevail. Strengthening customer confidence, eliminating visible socioeconomic divisions, and reducing everyday wardrobe costs make standardised uniforms a sound policy for modern organisations.",
+    breakdown: "Sentence 1 — Balanced concession + Outweigh verdict | Sentence 2 — Academic synthesis uniting all three main body reasons."
   },
   {
     id: "rapid-exam",
-    title: "Style 3: Rapid 2-Sentence Exam Model (Under 40 Words)",
+    title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "Concise, high-scoring conclusion ideal when only 3 minutes remain in the official exam.",
-    text: "In conclusion, I strongly disagree that money is the main indicator of success. True accomplishment depends far more on personal happiness, strong relationships, and meaningful contributions to society than on the size of a person's bank balance.",
-    breakdown: "Sentence 1 — Crisp restatement of disagreement | Sentence 2 — Direct recap of Body 1 and Body 2 main reasons."
+    summary: "Crisp, high-scoring conclusion ideal when only 3 minutes remain in the official exam.",
+    text: "In conclusion, even though uniforms restrict individual expression and can feel uncomfortable, I firmly believe their advantages outweigh their disadvantages. Enhanced brand recognition, workplace equality, and practical daily savings provide far greater overall value for both companies and employees.",
+    breakdown: "Sentence 1 — Concession + Direct restatement of opinion | Sentence 2 — Concise recap of Body 1 and Body 2 main reasons."
   }
 ];
 
@@ -45,9 +49,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up All the Main Reasons</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up All Main Reasons + Restate Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Sum-up all the main reasons</strong> while reaffirming your clear opinion without introducing new arguments.
+          Mandatory Conclusion Format: <strong>Sum-up all the main reasons + restate opinion</strong> decisively without introducing brand-new arguments.
         </p>
       </div>
 
@@ -99,7 +103,7 @@ export const Step8ConclusionT2: React.FC = () => {
                   {currentStyle.badge}
                 </span>
                 <h4 style={{ fontSize: "1.12rem", fontWeight: 750, color: "var(--slate-900)", margin: "6px 0 0" }}>
-                  {currentStyle.title}
+                  {currentStyle.title} (2 Sentences • {countWords(currentStyle.text)} Words)
                 </h4>
               </div>
 
@@ -184,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Reaffirm Your Opinion Clearly",
-                  desc: "Ensure your closing stance matches your Introduction 100%—never contradict or soften a strong disagreement at the end."
+                  title: "1. Restate Your Outweigh Opinion Clearly",
+                  desc: "Ensure your final verdict matches your Introduction 100%—clearly affirm that the advantages substantially outweigh the disadvantages."
                 },
                 {
-                  title: "2. Sum-Up Both Body Paragraph Reasons",
-                  desc: "Synthesise your Body 1 reason (personal fulfilment and healthy relationships) and Body 2 reason (meaningful societal contributions) in fresh wording."
+                  title: "2. Sum-Up All Three Body Paragraph Main Reasons",
+                  desc: "Briefly nod to Body 3 (constrained self-expression and comfort) while recapping Body 1 (trustworthy brand image) and Body 2 (workplace equality and routine savings)."
                 },
                 {
                   title: "3. Never Introduce Brand New Arguments",
-                  desc: "Do not introduce new topics (such as government taxation or inflation); summarise strictly what you argued in Body 1 and Body 2."
+                  desc: "Do not add new topics (such as environmental textile waste or labour laws) in the final paragraph; synthesise strictly what you already proved."
                 },
                 {
                   title: "4. Paraphrase Rather Than Copy-Paste",
-                  desc: "Use varied academic phrasing ('authentic accomplishment', 'financial accumulation', 'primary benchmark') to demonstrate strong Lexical Resource."
+                  desc: "Use fresh academic phrasing ('standardised attire', 'trustworthy brand image', 'cultivating workplace equality') to boost Lexical Resource."
                 }
               ].map((item, idx) => (
                 <div

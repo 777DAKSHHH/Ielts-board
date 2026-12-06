@@ -8,12 +8,16 @@ import {
   Copy,
   Check,
   Rocket,
-  ShieldAlert,
+  ShieldCheck,
   GitBranch,
-  Scale,
-  DollarSign
+  Scale
 } from "lucide-react";
-import { TASK2_DATA, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import {
+  TASK2_DATA,
+  CAUSE_AND_EFFECT_CHAINS,
+  ADVANTAGES_IDEA_BANK,
+  DISADVANTAGES_IDEA_BANK
+} from "../../data/task2Data";
 import { TouchTimer } from "../common/TouchTimer";
 import { SectionJumpBar } from "../common/SectionJumpBar";
 import { tactilePress } from "../../motion";
@@ -32,164 +36,67 @@ const ESSAY_FORMAT_STEPS = [
     label: "INTRO",
     badgeBg: "rgba(147, 51, 234, 0.12)",
     badgeColor: "#7e22ce",
-    formatRule: "Paraphrase the question + Opinion"
+    formatRule: "Paraphrase the question + opinion"
   },
   {
     stepNum: "2",
-    label: "BODY 1",
+    label: "BODY 1 (Opinion)",
     badgeBg: "rgba(37, 99, 235, 0.12)",
     badgeColor: "#2563eb",
-    formatRule: "1 Main reason + Supporting reasons + Example"
+    formatRule: "On your opinion: 1 main reason + supporting reasons + example"
   },
   {
     stepNum: "3",
-    label: "BODY 2",
-    badgeBg: "rgba(220, 38, 38, 0.12)",
-    badgeColor: "#dc2626",
-    formatRule: "1 Main reason + Supporting reasons + Example"
+    label: "BODY 2 (Opinion)",
+    badgeBg: "rgba(22, 163, 74, 0.12)",
+    badgeColor: "#15803d",
+    formatRule: "On your opinion: 1 main reason + supporting reasons + example"
   },
   {
     stepNum: "4",
+    label: "BODY 3 (Non-Opinion)",
+    badgeBg: "rgba(220, 38, 38, 0.12)",
+    badgeColor: "#dc2626",
+    formatRule: "On your non-opinion: 1 main reason + supporting reasons + example"
+  },
+  {
+    stepNum: "5",
     label: "CON",
     badgeBg: "rgba(15, 23, 42, 0.12)",
     badgeColor: "#0f172a",
-    formatRule: "Sum-up all the main reasons"
+    formatRule: "Sum-up all the main reasons + restate opinion"
   }
 ];
 
 interface IdeaItem {
   id: string;
-  type: "agree" | "disagree";
+  type: "advantages" | "disadvantages";
   tag: string;
   oneLiner: string;
   example: string;
 }
 
 const STUDENT_IDEAS: IdeaItem[] = [
-  // 5 Agree Points (Money Measures Success)
-  {
-    id: "agree-1",
-    type: "agree",
-    tag: "Objective and quantifiable benchmark",
-    oneLiner:
-      "Money offers a concrete, measurable yardstick for evaluating accomplishment across professions, unlike subjective qualities such as happiness.",
-    example:
-      "Annual income figures, corporate revenue, and net worth provide immediately verifiable indicators of commercial achievement."
-  },
-  {
-    id: "agree-2",
-    type: "agree",
-    tag: "Financial security and freedom of choice",
-    oneLiner:
-      "Substantial wealth ensures economic stability, superior healthcare, quality education, and the autonomy to direct one's own lifestyle.",
-    example:
-      "Financially secure families can fund international university tuition and withstand unexpected medical or economic emergencies."
-  },
-  {
-    id: "agree-3",
-    type: "agree",
-    tag: "Reflection of skill, effort, and market value",
-    oneLiner:
-      "High earnings frequently reward scarce expertise, sustained dedication, and innovative solutions that society values economically.",
-    example:
-      "Skilled surgeons, software architects, and entrepreneurs earn lucrative salaries because their abilities solve complex, high-demand problems."
-  },
-  {
-    id: "agree-4",
-    type: "agree",
-    tag: "Social prestige and institutional influence",
-    oneLiner:
-      "In consumer-driven societies, financial affluence often confers public respect, status, and meaningful influence over decision-making.",
-    example:
-      "Self-made business leaders are regularly invited to advise governments, lead boards, and shape public policy."
-  },
-  {
-    id: "agree-5",
-    type: "agree",
-    tag: "Capacity for large-scale philanthropy",
-    oneLiner:
-      "Accumulating substantial wealth enables individuals to finance charities, scholarships, and medical research that uplift entire communities.",
-    example:
-      "Wealthy philanthropists endow hospitals and global health foundations capable of eradicating diseases at scale."
-  },
-
-  // 6 Disagree Points (Success Goes Beyond Money — Model Stance)
-  {
-    id: "disagree-1",
-    type: "disagree",
-    tag: "Personal fulfilment and emotional well-being",
-    oneLiner:
-      "Financial affluence does not guarantee genuine happiness, inner peace, or protection against chronic stress and occupational burnout.",
-    example:
-      "High-earning corporate executives who neglect their mental health often report lower life satisfaction than modest earners living balanced lives."
-  },
-  {
-    id: "disagree-2",
-    type: "disagree",
-    tag: "Meaningful contribution to society",
-    oneLiner:
-      "True success is far more accurately measured by the positive impact an individual leaves on others than by their bank balance.",
-    example:
-      "Dedicated schoolteachers, biomedical researchers, and community nurses rarely amass fortunes yet educate generations and save lives."
-  },
-  {
-    id: "disagree-3",
-    type: "disagree",
-    tag: "Strong personal relationships and family bonds",
-    oneLiner:
-      "Nurturing loyal friendships, loving family ties, and a supportive community represents a profound achievement that money cannot buy.",
-    example:
-      "Parents who raise compassionate, resilient children achieve a deeply meaningful milestone regardless of their income bracket."
-  },
-  {
-    id: "disagree-4",
-    type: "disagree",
-    tag: "Personal mastery and intellectual excellence",
-    oneLiner:
-      "Perfecting a creative, athletic, or scholarly discipline brings deep intrinsic satisfaction independent of commercial profitability.",
-    example:
-      "Classical musicians, independent authors, and dedicated scientists earn lasting admiration for their mastery without necessarily becoming rich."
-  },
-  {
-    id: "disagree-5",
-    type: "disagree",
-    tag: "Physical health and sustainable work-life balance",
-    oneLiner:
-      "Accumulating wealth at the expense of physical vitality and daily rest undermines the very quality of life that success is meant to secure.",
-    example:
-      "Overworked entrepreneurs who develop stress-related health conditions often realise that health is far more valuable than excess capital."
-  },
-  {
-    id: "disagree-6",
-    type: "disagree",
-    tag: "Moral integrity and enduring legacy",
-    oneLiner:
-      "Money can be inherited effortlessly or obtained unethically, whereas ethical character and a respected legacy must be genuinely earned.",
-    example:
-      "Humanitarian reformers are revered for generations, whereas wealthy figures who neglected public welfare quickly fade from memory."
-  }
+  ...ADVANTAGES_IDEA_BANK.map((item) => ({
+    id: item.id,
+    type: "advantages" as const,
+    tag: item.title,
+    oneLiner: item.mainIdea,
+    example: item.example
+  })),
+  ...DISADVANTAGES_IDEA_BANK.map((item) => ({
+    id: item.id,
+    type: "disadvantages" as const,
+    tag: item.title,
+    oneLiner: item.mainIdea,
+    example: item.example
+  }))
 ];
 
-const TARGET_LEXIS = [
-  { word: "Affluence", note: "abundant financial wealth and material prosperity" },
-  { word: "Materialism", note: "excessive focus on money and physical possessions" },
-  { word: "Fulfilment", note: "deep personal satisfaction and sense of purpose" },
-  { word: "Benchmark", note: "standard criterion used to evaluate achievement" },
-  { word: "Quantifiable", note: "capable of being measured in exact numerical terms" },
-  { word: "Intangible", note: "valuable yet unmeasurable in money (trust, happiness)" },
-  { word: "Lucrative", note: "highly profitable or financially rewarding" },
-  { word: "Altruism", note: "selfless dedication to the welfare of others" },
-  { word: "Autonomy", note: "personal independence and freedom of choice" },
-  { word: "Intrinsic", note: "internally motivated rather than driven by external pay" },
-  { word: "Extrinsic", note: "driven by external validation like salary or status" },
-  { word: "Contentment", note: "lasting peace of mind and emotional satisfaction" },
-  { word: "Meritocracy", note: "advancement based on earned ability rather than inheritance" },
-  { word: "Philanthropy", note: "using wealth generously to support humanitarian causes" },
-  { word: "Superficial", note: "shallow; focused only on outward appearances" },
-  { word: "Burnout", note: "severe exhaustion caused by prolonged work stress" },
-  { word: "Legacy", note: "lasting positive impact left behind in society" },
-  { word: "Enduring", note: "long-lasting and resilient in value over time" }
-];
+const TARGET_LEXIS = TASK2_DATA.vocabList.map((v) => ({
+  word: v.word,
+  note: v.meaning
+}));
 
 export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
   formattedTime,
@@ -198,7 +105,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
   onTimerToggle,
   onTimerReset
 }) => {
-  const [activeTab, setActiveTab] = useState<"all" | "agree" | "disagree" | "chains" | "map">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "advantages" | "disadvantages" | "chains" | "map">("all");
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [isFormatRevealed, setIsFormatRevealed] = useState(false);
 
@@ -222,9 +129,9 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         <span className="apple-badge accent" style={{ marginBottom: "6px" }}>
           Step 02 / 09 • Task Question, Essay Format &amp; Student Idea Bank
         </span>
-        <h2 className="stage-title">Deconstruct Task 2: Measuring Success by Money</h2>
+        <h2 className="stage-title">Deconstruct Task 2: Mandatory Workplace Uniforms</h2>
         <p className="stage-subtitle">
-          Examine the prompt, review the 4-paragraph Opinion essay format, and explore the Student Idea Bank (5 Agree Points &amp; 6 Disagree Points with concrete real-world examples).
+          Examine the prompt, review the 5-paragraph Outweigh essay format, and explore the Student Idea Bank (6 Advantages &amp; 5 Disadvantages with concrete real-world examples).
         </p>
       </div>
 
@@ -245,7 +152,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
           isFinished={isFinished}
           onToggle={onTimerToggle}
           onReset={onTimerReset}
-          instruction="Focus Timer: 3 minutes to decide your stance (Agree or Disagree), select 2 distinct main reasons with concrete examples, and plan your 4-paragraph essay."
+          instruction="Focus Timer: 3 minutes to decide your stance (Advantages vs Disadvantages), pick 2 strong opinion reasons (Body 1 & Body 2) plus 1 fair non-opinion concession (Body 3), and plan your 5-paragraph essay."
         />
       </div>
 
@@ -315,12 +222,12 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 lineHeight: 1.5
               }}
             >
-              <strong>Examiner Strategy:</strong> Take a clear, consistent position from the very first paragraph. Dedicate each body paragraph to <strong>1 distinct main reason</strong>, develop it with logical supporting reasons, and anchor it with a specific real-world example.
+              <strong>Examiner Strategy:</strong> Take a clear Outweigh verdict from Paragraph 1. Dedicate <strong>Body 1 &amp; Body 2</strong> to 2 distinct main reasons supporting your opinion, concede <strong>1 strong non-opinion reason in Body 3</strong>, and sum up all main reasons + restate your opinion in the Conclusion.
             </div>
           </div>
         </div>
 
-        {/* Right Column: Standard 4-Paragraph Essay Format Card (Blurred until Revealed) */}
+        {/* Right Column: Standard 5-Paragraph Essay Format Card (Blurred until Revealed) */}
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
             style={{
@@ -397,7 +304,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                   color: "#1d4ed8"
                 }}
               >
-                ⚡ Essay Format: <strong>4-Paragraph Opinion Architecture</strong>
+                ⚡ Essay Format: <strong>5-Paragraph Outweigh Architecture</strong>
               </div>
 
               <div
@@ -504,7 +411,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                       Format Hidden
                     </h4>
                     <p style={{ fontSize: "0.86rem", color: "var(--slate-500)", margin: "4px 0 0", lineHeight: 1.45 }}>
-                      Ask students to recall the 4-paragraph Opinion essay format, then click to reveal.
+                      Ask students to recall the 5-paragraph Outweigh essay format, then click to reveal.
                     </p>
                   </div>
 
@@ -603,38 +510,38 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
               All Ideas ({STUDENT_IDEAS.length})
             </button>
             <button
-              onClick={() => setActiveTab("agree")}
+              onClick={() => setActiveTab("advantages")}
               style={{
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "agree" ? "#2563eb" : "transparent",
-                color: activeTab === "agree" ? "#ffffff" : "#1e40af",
-                fontWeight: activeTab === "agree" ? 800 : 600,
+                background: activeTab === "advantages" ? "#2563eb" : "transparent",
+                color: activeTab === "advantages" ? "#ffffff" : "#1e40af",
+                fontWeight: activeTab === "advantages" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "agree" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
+                boxShadow: activeTab === "advantages" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔵 Agree: Money = Success (5)
+              🔵 Advantages ({ADVANTAGES_IDEA_BANK.length})
             </button>
             <button
-              onClick={() => setActiveTab("disagree")}
+              onClick={() => setActiveTab("disadvantages")}
               style={{
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "disagree" ? "#dc2626" : "transparent",
-                color: activeTab === "disagree" ? "#ffffff" : "#991b1b",
-                fontWeight: activeTab === "disagree" ? 800 : 600,
+                background: activeTab === "disadvantages" ? "#dc2626" : "transparent",
+                color: activeTab === "disadvantages" ? "#ffffff" : "#991b1b",
+                fontWeight: activeTab === "disadvantages" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "disagree" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
+                boxShadow: activeTab === "disadvantages" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔴 Disagree: Beyond Money (6)
+              🔴 Disadvantages ({DISADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("chains")}
@@ -715,7 +622,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         </div>
 
         {/* VIEW 1 & 2: IDEA CARDS GRID */}
-        {(activeTab === "all" || activeTab === "agree" || activeTab === "disagree") && (
+        {(activeTab === "all" || activeTab === "advantages" || activeTab === "disadvantages") && (
           <div
             style={{
               display: "grid",
@@ -724,16 +631,16 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             }}
           >
             {filteredIdeas.map((idea) => {
-              const isAgree = idea.type === "agree";
+              const isAdvantage = idea.type === "advantages";
               const isCopied = copiedId === idea.id;
 
-              const cardBg = isAgree ? "#f8faff" : "#fffbfb";
-              const cardBorder = isAgree ? "1.5px solid #bfdbfe" : "1.5px solid #fecaca";
-              const badgeBg = isAgree ? "rgba(37, 99, 235, 0.12)" : "rgba(220, 38, 38, 0.12)";
-              const badgeColor = isAgree ? "#2563eb" : "#dc2626";
-              const badgeLabel = isAgree
-                ? "Agree Side (Money Measures Success)"
-                : "Disagree Side (Beyond Financial Wealth)";
+              const cardBg = isAdvantage ? "#f8faff" : "#fffbfb";
+              const cardBorder = isAdvantage ? "1.5px solid #bfdbfe" : "1.5px solid #fecaca";
+              const badgeBg = isAdvantage ? "rgba(37, 99, 235, 0.12)" : "rgba(220, 38, 38, 0.12)";
+              const badgeColor = isAdvantage ? "#2563eb" : "#dc2626";
+              const badgeLabel = isAdvantage
+                ? "Advantage (Opinion • Body 1 & Body 2)"
+                : "Disadvantage (Non-Opinion • Body 3)";
 
               return (
                 <div
@@ -913,11 +820,11 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {/* Agree Column */}
+              {/* Advantages Column */}
               <div style={{ background: "rgba(37, 99, 235, 0.12)", border: "1.5px solid rgba(37, 99, 235, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(37, 99, 235, 0.3)", paddingBottom: "8px" }}>
-                  <DollarSign size={18} color="#60a5fa" />
-                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>Agree Side: Why Money Signals Success</strong>
+                  <ShieldCheck size={18} color="#60a5fa" />
+                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>Advantages Side (Body 1 &amp; Body 2)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.problems.map((p) => (
                   <div key={p} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
@@ -926,11 +833,11 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 ))}
               </div>
 
-              {/* Disagree Column */}
+              {/* Disadvantages Column */}
               <div style={{ background: "rgba(239, 68, 68, 0.12)", border: "1.5px solid rgba(239, 68, 68, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(239, 68, 68, 0.3)", paddingBottom: "8px" }}>
                   <Scale size={18} color="#f87171" />
-                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Disagree Side: Deeper Measures of Success</strong>
+                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Disadvantages Side (Body 3 Concession)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.solutions.map((s) => (
                   <div key={s} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>

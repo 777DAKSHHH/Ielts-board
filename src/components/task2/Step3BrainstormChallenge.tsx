@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Opinion &amp; Concession: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Advantages Outweigh Disadvantages: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
           </p>
         </div>
 
@@ -616,7 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isProblem = index < 2;
+              const isConcession = index === 2;
+              const pillLabel =
+                index === 0
+                  ? "ADVANTAGE 01"
+                  : index === 1
+                    ? "ADVANTAGE 02"
+                    : index === 2
+                      ? "CONCESSION"
+                      : "OUTWEIGH VERDICT";
 
               return (
                 <button
@@ -628,15 +636,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                     borderRadius: "14px",
                     border:
                       index === active
-                        ? isProblem
+                        ? isConcession
                           ? "2px solid #dc2626"
-                          : "2px solid #16a34a"
+                          : "2px solid #2563eb"
                         : "1px solid var(--border-subtle)",
                     background:
                       index === active
-                        ? isProblem
+                        ? isConcession
                           ? "#fef2f2"
-                          : "#f0fdf4"
+                          : "#eff6ff"
                         : "#fff",
                     color: "var(--slate-800)",
                     fontWeight: index === active ? 700 : 550,
@@ -678,11 +686,11 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                           fontWeight: 800,
                           padding: "2px 6px",
                           borderRadius: "4px",
-                          background: isProblem ? "#fee2e2" : "#dcfce7",
-                          color: isProblem ? "#991b1b" : "#15803d"
+                          background: isConcession ? "#fee2e2" : "#dbeafe",
+                          color: isConcession ? "#991b1b" : "#1e40af"
                         }}
                       >
-                        {isProblem ? `PROBLEM 0${index + 1}` : `SOLUTION 0${index - 1}`}
+                        {pillLabel}
                       </span>
                     </div>
 
@@ -716,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Can a person who earns a modest salary as a teacher or nurse still be considered highly successful? Why?",
-                "Why do many societies treat wealth as the quickest way to judge someone's accomplishments?",
-                "If someone inherits a vast fortune without working for it, does their money make them successful?",
-                "What non-financial milestones matter most to you when defining a successful life?"
+                "In which workplaces (hospitals, airlines, tech offices) are uniforms most useful—and least useful?",
+                "Do uniforms genuinely reduce social judgment between richer and lower-income employees? Why?",
+                "How would wearing a uniform every day affect your morning routine and clothing budget?",
+                "If you had to wear a company uniform at all times, what single drawback would bother you most?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -745,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“If money provides comfort, security, and freedom of choice, why is it still an incomplete measure of true success?”"}
+                "“Even though uniforms limit personal style and can feel uncomfortable, why do their overall advantages still outweigh the disadvantages?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Wealth vs Well-Being</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Societal Impact</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Inherited Fortune vs Merit</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Means vs End</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Brand &amp; Customer Trust</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Equality &amp; Daily Savings</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Individuality &amp; Comfort</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• 2-vs-1 Outweigh Logic</span>
               </div>
             </div>
           </div>

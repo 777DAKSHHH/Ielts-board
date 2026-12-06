@@ -412,7 +412,11 @@ export const Step2VisualWorkspace: React.FC = () => {
               }}
             >
               <ImageIcon size={14} />
-              <span>Original Exam Scan</span>
+              <span>
+                {activeLesson.originalScanImageUrl?.endsWith(".svg")
+                  ? "Smartboard Vector (16:9)"
+                  : "Original Exam Scan"}
+              </span>
             </button>
           )}
         </div>

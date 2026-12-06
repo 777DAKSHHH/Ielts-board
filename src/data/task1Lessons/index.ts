@@ -1,10 +1,23 @@
 import type { Task1Lesson, Task1LessonMeta } from "../../types/task1Universal";
+import { UK_TRAVEL_MIXED_LESSON } from "./ukTravelMixedLesson";
 import { EIFFEL_TOWER_MAPS_LESSON } from "./eiffelTowerMapsLesson";
 import { ISLIP_MAPS_LESSON } from "./islipMapsLesson";
 
-export const DEFAULT_TASK1_LESSON_ID = EIFFEL_TOWER_MAPS_LESSON.id;
+export const DEFAULT_TASK1_LESSON_ID = UK_TRAVEL_MIXED_LESSON.id;
 
 export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
+  {
+    id: UK_TRAVEL_MIXED_LESSON.id,
+    title: UK_TRAVEL_MIXED_LESSON.title,
+    shortTitle: UK_TRAVEL_MIXED_LESSON.shortTitle,
+    questionType: UK_TRAVEL_MIXED_LESSON.questionType,
+    questionTypeLabel: UK_TRAVEL_MIXED_LESSON.questionTypeLabel,
+    examSource: UK_TRAVEL_MIXED_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#1d4ed8",
+    featureCount: UK_TRAVEL_MIXED_LESSON.features.length,
+    wordCount: UK_TRAVEL_MIXED_LESSON.modelAnswer.wordCount
+  },
   {
     id: EIFFEL_TOWER_MAPS_LESSON.id,
     title: EIFFEL_TOWER_MAPS_LESSON.title,
@@ -104,6 +117,7 @@ export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
 ];
 
 const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
+  [UK_TRAVEL_MIXED_LESSON.id]: async () => UK_TRAVEL_MIXED_LESSON,
   [EIFFEL_TOWER_MAPS_LESSON.id]: async () => EIFFEL_TOWER_MAPS_LESSON,
   [ISLIP_MAPS_LESSON.id]: async () => ISLIP_MAPS_LESSON,
   "line-graph-commuter-demo": () =>
@@ -121,13 +135,13 @@ const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
 };
 
 export function getDefaultTask1Lesson(): Task1Lesson {
-  return EIFFEL_TOWER_MAPS_LESSON;
+  return UK_TRAVEL_MIXED_LESSON;
 }
 
 export async function loadTask1LessonById(lessonId: string): Promise<Task1Lesson> {
   const loader = LESSON_LOADERS[lessonId];
   if (!loader) {
-    return EIFFEL_TOWER_MAPS_LESSON;
+    return UK_TRAVEL_MIXED_LESSON;
   }
   return loader();
 }
