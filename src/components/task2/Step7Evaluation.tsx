@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Copy, Check, ArrowRight, ShieldAlert, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
-import { DISADVANTAGES_IDEA_BANK, FACULTY_DEEPER_SOLUTIONS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import { EFFECTS_IDEA_BANK, FACULTY_DEEPER_SOLUTIONS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
 import { SpotlightDeck } from "../common/SpotlightDeck";
 
 export const Step7EvaluationT2: React.FC = () => {
@@ -9,12 +9,12 @@ export const Step7EvaluationT2: React.FC = () => {
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
   const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
-  const disadvantagePoints = DISADVANTAGES_IDEA_BANK;
+  const effectPoints = EFFECTS_IDEA_BANK;
   const chainB = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-b") || CAUSE_AND_EFFECT_CHAINS[1] || CAUSE_AND_EFFECT_CHAINS[0];
 
   const filteredPoints = activeFilter === "all"
-    ? disadvantagePoints
-    : disadvantagePoints.filter((s) => s.id === activeFilter);
+    ? effectPoints
+    : effectPoints.filter((s) => s.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -30,13 +30,13 @@ export const Step7EvaluationT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#fef2f2", color: "#991b1b" }}
         >
-          Step 07 / 09 • Disadvantages Side (Body 3 — Non-Opinion Concession)
+          Step 07 / 09 • Societal Effects Side: Negative &amp; Positive Impacts
         </span>
         <h2 className="stage-title">
-          Disadvantages Idea Bank — Body 3 (On Your Non-Opinion)
+          Societal Effects Idea Bank — Pair Inside Body 1 &amp; Body 2
         </h2>
         <p className="stage-subtitle">
-          Choose 1 compelling disadvantage for Body 3, develop it fairly with supporting reasons and a concrete example to demonstrate mature balance before outweighing it.
+          Pair 1 negative societal effect with Cause 1 (Body 1) and 1 positive societal effect with Cause 2 (Body 2), each backed by a concrete real-world example.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({disadvantagePoints.length} Disadvantages)
+          Student Idea Bank ({effectPoints.length} Societal Effects)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Concession Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Sociological Perspectives)
         </button>
       </div>
 
@@ -179,9 +179,9 @@ export const Step7EvaluationT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {disadvantagePoints.length} Disadvantages
+                All {effectPoints.length} Effects
               </button>
-              {disadvantagePoints.map((s, idx) => (
+              {effectPoints.map((s, idx) => (
                 <button
                   key={s.id}
                   type="button"
@@ -198,7 +198,7 @@ export const Step7EvaluationT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Disadvantage {idx + 1}
+                  Effect {idx + 1}
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export const Step7EvaluationT2: React.FC = () => {
             <SpotlightDeck
               items={filteredPoints}
               accentColor="#dc2626"
-              deckLabel="Disadvantages Side — 1-Card Smartboard Spotlight"
+              deckLabel="Societal Effects — 1-Card Smartboard Spotlight"
               renderCard={(s) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step7EvaluationT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
-                  Faculty Angle 0{idx + 1} • Disadvantages Concession
+                  Faculty Angle 0{idx + 1} • Societal Impact
                 </span>
                 <button
                   onClick={() => handleCopy(`faculty-${idx}`, `${fs.name}: ${fs.development}`)}

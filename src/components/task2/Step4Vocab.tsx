@@ -612,7 +612,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Strategic Linker Placement Principle
               </h4>
               <p style={{ fontSize: "0.88rem", color: "var(--slate-700)", lineHeight: 1.5, margin: 0 }}>
-                Position discourse markers purposefully across the 5-paragraph Outweigh structure to declare your opinion, build two opinion body paragraphs, introduce a balanced Body 3 concession, and conclude decisively.
+                Position discourse markers purposefully across the 4-paragraph paired Cause &amp; Effect structure to frame your thesis, link each cause seamlessly to its matching societal effect, anchor with real examples, and sum up cleanly.
               </p>
             </div>
           </div>
@@ -630,7 +630,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
             <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
               <Sparkles size={18} color="#c2410c" />
               <h4 style={{ fontSize: "1rem", fontWeight: 800, color: "#9a3412", margin: 0 }}>
-                Essential Linkers by Functional Purpose (Outweigh Essay Bank)
+                Essential Linkers by Functional Purpose (Cause &amp; Effect Essay Bank)
               </h4>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "12px" }}>
@@ -835,7 +835,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Fluid Lexical Precision ("Sugar Dissolved in Water")
               </h4>
               <p style={{ fontSize: "0.92rem", color: "var(--slate-700)", lineHeight: 1.55, margin: 0 }}>
-                High-level vocabulary must never feel like heavy boulders dropped awkwardly into a sentence. Like <strong>sugar completely dissolved in a glass of water</strong>, expressions such as <em>instant recognisability</em>, <em>socioeconomic disparities</em>, <em>decision fatigue</em>, and <em>personal self-expression</em> should enrich the meaning and elevate the analytical register effortlessly—without sounding mechanical, pretentiously archaic, or robotic.
+                High-level vocabulary must never feel like heavy boulders dropped awkwardly into a sentence. Like <strong>sugar completely dissolved in a glass of water</strong>, expressions such as <em>vicarious thrill</em>, <em>distorted perception</em>, <em>desensitisation</em>, and <em>civic vigilance</em> should enrich the meaning and elevate the analytical register effortlessly—without sounding mechanical, pretentiously archaic, or robotic.
               </p>
             </div>
           </div>

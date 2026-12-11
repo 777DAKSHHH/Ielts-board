@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" width="1000" height="840" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">University Sports Centre — Present Layout vs Future Redevelopment Plans</title>
+  <desc id="mapDesc">Clean architectural vector floor plans showing the University Sports Centre in the present (top) with two outdoor courts flanking a central building, and future plans (bottom) enclosing the complex with a leisure pool, expanded gym, sports hall, two dance studios, sports shop, café, and two additional changing rooms.</desc>
+
+  <defs>
+    <linearGradient id="poolWater" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+    <linearGradient id="leisureWater" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#99f6e4" />
+      <stop offset="100%" stop-color="#5eead4" />
+    </linearGradient>
+    <pattern id="courtGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#bbf7d0" stroke-width="0.9" />
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .wall { fill: none; stroke: #0f172a; stroke-width: 2.8; stroke-linejoin: miter; }
+      .inner-wall { fill: none; stroke: #334155; stroke-width: 1.8; }
+      .room-label { fill: #0f172a; font-size: 15px; font-weight: 800; text-anchor: middle; }
+      .room-sub { fill: #475569; font-size: 12px; font-weight: 700; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Crisp Light Architectural Background -->
+  <rect x="0" y="0" width="1000" height="840" rx="16" fill="#ffffff" />
+
+  <!-- ========================================================================
+       TOP HALF: UNIVERSITY SPORTS CENTRE (PRESENT)  [y = 14 .. 396]
+       ======================================================================== -->
+  <rect x="260" y="14" width="400" height="30" rx="9" fill="#0f172a" />
+  <text x="460" y="34" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="800" letter-spacing="0.04em" class="mono">UNIVERSITY SPORTS CENTRE (PRESENT)</text>
+
+  <!-- Present: West Outdoor Courts (x=90..280, y=104..316) -->
+  <g>
+    <rect x="90" y="104" width="190" height="212" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2" />
+    <rect x="90" y="104" width="190" height="212" rx="6" fill="url(#courtGrid)" opacity="0.7" />
+    <!-- Subtle tennis/court markings -->
+    <rect x="114" y="128" width="142" height="164" fill="none" stroke="#86efac" stroke-width="1.4" />
+    <line x1="114" y1="210" x2="256" y2="210" stroke="#86efac" stroke-width="1.4" stroke-dasharray="5 4" />
+    <text x="185" y="202" class="sans room-label" fill="#14532d">Outdoor</text>
+    <text x="185" y="222" class="sans room-label" fill="#14532d">courts</text>
+  </g>
+
+  <!-- Present: East Outdoor Courts (x=630..820, y=104..316) -->
+  <g>
+    <rect x="630" y="104" width="190" height="212" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="2.2" />
+    <rect x="630" y="104" width="190" height="212" rx="6" fill="url(#courtGrid)" opacity="0.7" />
+    <rect x="654" y="128" width="142" height="164" fill="none" stroke="#86efac" stroke-width="1.4" />
+    <line x1="654" y1="210" x2="796" y2="210" stroke="#86efac" stroke-width="1.4" stroke-dasharray="5 4" />
+    <text x="725" y="202" class="sans room-label" fill="#14532d">Outdoor</text>
+    <text x="725" y="222" class="sans room-label" fill="#14532d">courts</text>
+  </g>
+
+  <!-- Present: Central Building (x=310..600, y=56..356) -->
+  <g>
+    <rect x="310" y="56" width="290" height="300" fill="#f8fafc" />
+    <!-- Gym (North: x=365..600, y=56..112) -->
+    <rect x="365" y="56" width="235" height="56" fill="#eff6ff" stroke="#334155" stroke-width="1.6" />
+    <text x="482" y="90" class="sans room-label" fill="#1e3a8a">Gym</text>
+
+    <!-- Changing Room (West of pool: x=310..365, y=56..292) -->
+    <rect x="310" y="56" width="55" height="236" fill="#f1f5f9" stroke="#334155" stroke-width="1.6" />
+    <text x="338" y="176" class="sans room-label" font-size="14" transform="rotate(-90 338 176)">Changing room</text>
+
+    <!-- 25m Pool (Centre: x=395..515, y=126..278) -->
+    <rect x="395" y="126" width="120" height="152" rx="4" fill="url(#poolWater)" stroke="#0284c7" stroke-width="2" />
+    <line x1="425" y1="126" x2="425" y2="278" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <line x1="455" y1="126" x2="455" y2="278" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <line x1="485" y1="126" x2="485" y2="278" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <text x="455" y="198" class="sans room-label" fill="#0c4a6e">25m</text>
+    <text x="455" y="218" class="sans room-label" fill="#0c4a6e">Pool</text>
+
+    <!-- Seating (East of pool: x=545..600, y=112..292) -->
+    <rect x="545" y="112" width="55" height="180" fill="#fefce8" stroke="#334155" stroke-width="1.6" />
+    <text x="572" y="202" class="sans room-label" font-size="14" transform="rotate(90 572 202)" fill="#713f12">Seating</text>
+
+    <!-- Reception Partition & Curved Counter (South-Centre: y=292..356) -->
+    <line x1="310" y1="292" x2="340" y2="292" class="inner-wall" />
+    <line x1="360" y1="292" x2="600" y2="292" class="inner-wall" />
+    <path d="M 385 292 A 72 44 0 0 0 525 292 Z" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+    <text x="455" y="314" class="sans room-label" font-size="14" fill="#312e81">Reception</text>
+
+    <!-- Outer Wall of Present Central Building -->
+    <rect x="310" y="56" width="290" height="300" class="wall" />
+
+    <!-- Entrance Arrow (South) -->
+    <line x1="455" y1="388" x2="455" y2="352" stroke="#0f172a" stroke-width="3" stroke-linecap="round" />
+    <polygon points="455,342 447,358 463,358" fill="#0f172a" />
+  </g>
+
+  <!-- Present Compass Rose (cx=925, cy=205) -->
+  <g transform="translate(925, 205)" class="sans" font-size="13.5" font-weight="800" fill="#0f172a">
+    <circle cx="0" cy="0" r="38" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+    <line x1="0" y1="-22" x2="0" y2="22" stroke="#0f172a" stroke-width="2.2" />
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#0f172a" stroke-width="2.2" />
+    <polygon points="0,-27 -5,-17 5,-17" fill="#1d4ed8" />
+    <polygon points="0,27 -4,19 4,19" fill="#64748b" />
+    <polygon points="-27,0 -19,-4 -19,4" fill="#64748b" />
+    <polygon points="27,0 19,-4 19,4" fill="#64748b" />
+    <text x="0" y="-44" text-anchor="middle" fill="#1d4ed8">N</text>
+    <text x="0" y="54" text-anchor="middle">S</text>
+    <text x="-48" y="5" text-anchor="middle">W</text>
+    <text x="48" y="5" text-anchor="middle">E</text>
+  </g>
+
+  <!-- Subtle Horizontal Section Divider -->
+  <line x1="60" y1="414" x2="940" y2="414" stroke="#cbd5e1" stroke-width="1.8" stroke-dasharray="8 6" />
+  <rect x="355" y="401" width="210" height="26" rx="13" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.4" />
+  <text x="460" y="418.5" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="800" class="mono">REDEVELOPMENT PLANS ↓</text>
+
+  <!-- ========================================================================
+       BOTTOM HALF: UNIVERSITY SPORTS CENTRE (FUTURE PLANS)  [y = 438 .. 826]
+       Outer Box: x=80..840 (w=760), y=472..784 (h=312)
+       ======================================================================== -->
+  <rect x="240" y="436" width="440" height="28" rx="9" fill="#1d4ed8" />
+  <text x="460" y="455" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="800" letter-spacing="0.04em" class="mono">UNIVERSITY SPORTS CENTRE (FUTURE PLANS)</text>
+
+  <g>
+    <!-- Unified Indoor Footprint Base -->
+    <rect x="80" y="472" width="760" height="312" fill="#ffffff" />
+
+    <!-- WEST WING: Leisure Pool Hall (x=80..310, y=472..710) -->
+    <rect x="80" y="472" width="230" height="238" fill="#f0fdfa" stroke="#334155" stroke-width="1.6" />
+    <!-- Freeform organic Leisure Pool with island matching official scan -->
+    <path
+      d="M 118 504 C 136 484, 178 480, 206 494 C 232 507, 268 490, 286 516 C 302 542, 276 584, 286 626 C 296 664, 278 696, 244 696 C 212 696, 198 666, 168 674 C 136 682, 100 680, 96 642 C 92 612, 118 596, 108 564 C 98 534, 100 524, 118 504 Z"
+      fill="url(#leisureWater)"
+      stroke="#0d9488"
+      stroke-width="2.2"
+    />
+    <!-- Internal pool island cutout -->
+    <path
+      d="M 244 522 C 258 520, 266 534, 262 552 C 258 574, 268 608, 254 620 C 242 630, 232 612, 236 588 C 240 564, 224 526, 244 522 Z"
+      fill="#f0fdfa"
+      stroke="#0d9488"
+      stroke-width="2"
+    />
+    <text x="174" y="586" class="sans room-label" fill="#115e59">Leisure</text>
+    <text x="174" y="606" class="sans room-label" fill="#115e59">pool</text>
+
+    <!-- CENTRAL CORE (Unchanged!) -->
+    <!-- Original Changing Room (x=310..365, y=472..710) -->
+    <rect x="310" y="472" width="55" height="238" fill="#f1f5f9" stroke="#334155" stroke-width="1.6" />
+    <text x="338" y="591" class="sans room-label" font-size="14" transform="rotate(-90 338 591)">Changing room</text>
+
+    <!-- EXPANDED GYM (North: x=365..770, y=472..526) -->
+    <rect x="365" y="472" width="405" height="54" fill="#dbeafe" stroke="#2563eb" stroke-width="2" />
+    <!-- Subtle expansion marker line at old east edge x=600 -->
+    <line x1="600" y1="474" x2="600" y2="524" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4 4" />
+    <text x="568" y="505" class="sans room-label" fill="#1e3a8a">Gym (expanded eastward)</text>
+
+    <!-- Unchanged 25m Pool (x=395..515, y=540..692) -->
+    <rect x="395" y="540" width="120" height="152" rx="4" fill="url(#poolWater)" stroke="#0284c7" stroke-width="2" />
+    <line x1="425" y1="540" x2="425" y2="692" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <line x1="455" y1="540" x2="455" y2="692" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <line x1="485" y1="540" x2="485" y2="692" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+    <text x="455" y="612" class="sans room-label" fill="#0c4a6e">25m</text>
+    <text x="455" y="632" class="sans room-label" fill="#0c4a6e">Pool</text>
+
+    <!-- Unchanged Seating (x=545..600, y=526..710) -->
+    <rect x="545" y="526" width="55" height="184" fill="#fefce8" stroke="#334155" stroke-width="1.6" />
+    <text x="572" y="618" class="sans room-label" font-size="14" transform="rotate(90 572 618)" fill="#713f12">Seating</text>
+
+    <!-- EAST WING: Sports Hall (x=600..770, y=526..710) -->
+    <rect x="600" y="526" width="170" height="184" fill="#ecfdf5" stroke="#059669" stroke-width="1.8" />
+    <text x="685" y="612" class="sans room-label" fill="#065f46">Sports</text>
+    <text x="685" y="632" class="sans room-label" fill="#065f46">hall</text>
+
+    <!-- FAR EAST WALL: Two Stacked Dance Studios (x=770..840, y=472..594 & 594..710) -->
+    <rect x="770" y="472" width="70" height="122" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" />
+    <text x="805" y="533" class="sans room-label" font-size="13.5" transform="rotate(90 805 533)" fill="#5b21b6">Dance studio</text>
+
+    <rect x="770" y="594" width="70" height="116" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.8" />
+    <text x="805" y="652" class="sans room-label" font-size="13.5" transform="rotate(90 805 652)" fill="#5b21b6">Dance studio</text>
+
+    <!-- SOUTHERN FRONTAGE (y=710..784) -->
+    <!-- SW New Changing Room (x=80..215, y=710..784) -->
+    <rect x="80" y="710" width="135" height="74" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" />
+    <text x="147.5" y="743" class="sans room-label" font-size="14" fill="#9a3412">Changing</text>
+    <text x="147.5" y="761" class="sans room-label" font-size="14" fill="#9a3412">room</text>
+
+    <!-- SW New Sports Shop (x=215..330, y=710..784) -->
+    <path d="M 215 710 L 296 710 Q 326 716 330 784 L 215 784 Z" fill="#fef3c7" stroke="#d97706" stroke-width="1.8" />
+    <text x="266" y="743" class="sans room-label" font-size="14" fill="#92400e">Sports</text>
+    <text x="266" y="761" class="sans room-label" font-size="14" fill="#92400e">shop</text>
+
+    <!-- Unchanged Reception (x=385..525, y=710..750) -->
+    <line x1="310" y1="710" x2="600" y2="710" class="inner-wall" />
+    <path d="M 385 710 A 72 44 0 0 0 525 710 Z" fill="#e0e7ff" stroke="#4338ca" stroke-width="2" />
+    <text x="455" y="732" class="sans room-label" font-size="14" fill="#312e81">Reception</text>
+
+    <!-- SE New Café (x=580..695, y=710..784) -->
+    <path d="M 614 710 L 695 710 L 695 784 L 580 784 Q 584 716 614 710 Z" fill="#fdf2f8" stroke="#db2777" stroke-width="1.8" />
+    <text x="642" y="753" class="sans room-label" font-size="15" fill="#9d174d">Café</text>
+
+    <!-- SE New Changing Room (x=695..840, y=710..784) -->
+    <rect x="695" y="710" width="145" height="74" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" />
+    <text x="767.5" y="743" class="sans room-label" font-size="14" fill="#9a3412">Changing</text>
+    <text x="767.5" y="761" class="sans room-label" font-size="14" fill="#9a3412">room</text>
+
+    <!-- Master Outer Wall of Future Complex -->
+    <rect x="80" y="472" width="760" height="312" class="wall" />
+
+    <!-- Entrance Arrow (South) -->
+    <line x1="455" y1="818" x2="455" y2="782" stroke="#0f172a" stroke-width="3" stroke-linecap="round" />
+    <polygon points="455,772 447,788 463,788" fill="#0f172a" />
+  </g>
+
+  <!-- Future Compass Rose (cx=925, cy=625) -->
+  <g transform="translate(925, 625)" class="sans" font-size="13.5" font-weight="800" fill="#0f172a">
+    <circle cx="0" cy="0" r="38" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4" />
+    <line x1="0" y1="-22" x2="0" y2="22" stroke="#0f172a" stroke-width="2.2" />
+    <line x1="-22" y1="0" x2="22" y2="0" stroke="#0f172a" stroke-width="2.2" />
+    <polygon points="0,-27 -5,-17 5,-17" fill="#1d4ed8" />
+    <polygon points="0,27 -4,19 4,19" fill="#64748b" />
+    <polygon points="-27,0 -19,-4 -19,4" fill="#64748b" />
+    <polygon points="27,0 19,-4 19,4" fill="#64748b" />
+    <text x="0" y="-44" text-anchor="middle" fill="#1d4ed8">N</text>
+    <text x="0" y="54" text-anchor="middle">S</text>
+    <text x="-48" y="5" text-anchor="middle">W</text>
+    <text x="48" y="5" text-anchor="middle">E</text>
+  </g>
+</svg>

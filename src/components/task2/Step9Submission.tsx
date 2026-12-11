@@ -25,17 +25,15 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const introText = TASK2_DATA.sampleIntro;
   const body1Text = formatBodyPara(0);
   const body2Text = formatBodyPara(1);
-  const body3Text = formatBodyPara(2);
   const conclusionText = TASK2_DATA.sampleConclusion;
 
   const introWords = countWords(introText);
   const body1Words = countWords(body1Text);
   const body2Words = countWords(body2Text);
-  const body3Words = countWords(body3Text);
   const conclusionWords = countWords(conclusionText);
-  const totalWords = introWords + body1Words + body2Words + body3Words + conclusionWords;
+  const totalWords = introWords + body1Words + body2Words + conclusionWords;
 
-  const fullModelEssay = [introText, body1Text, body2Text, body3Text, conclusionText].join("\n\n");
+  const fullModelEssay = [introText, body1Text, body2Text, conclusionText].join("\n\n");
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -53,7 +51,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Concise one-liner revision checks for your Band 9 Advantages Outweigh Disadvantages Essay (Mandatory Workplace Uniforms).
+            Concise one-liner revision checks for your Band 9 Cause &amp; Effect Essay (Popularity of Crime TV Shows &amp; Movies).
           </p>
         </div>
 
@@ -121,7 +119,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
       {/* Sunday-Style Sticky Section Jump Bar */}
       <SectionJumpBar
         sections={[
-          { id: "t2-s9-arch", num: "01", label: "5-Para Architecture" },
+          { id: "t2-s9-arch", num: "01", label: "4-Para Architecture" },
           { id: "t2-s9-checks", num: "02", label: "Band 9 Checkpoints" },
           { id: "t2-s9-model", num: "03", label: `${totalWords}-Word Model Essay` },
           ...(onNavigateToNuanceLab ? [{ id: "t2-s9-nuance", num: "04", label: "Nuance Lab" }] : [])
@@ -133,14 +131,14 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <ExamTelemetryStrip
           metrics={[
             { label: "Model Length", value: `${totalWords} Words`, sublabel: "Band 9 Target Range", accent: "#2563eb" },
-            { label: "Paragraphs", value: "5 Parts", sublabel: "Intro · B1 · B2 · B3 · Con", accent: "#7c3aed" },
-            { label: "Verdict", value: "Advantages Win", sublabel: "2 Opinion vs 1 Concession", accent: "#dc2626" },
+            { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · B1 · B2 · Con", accent: "#7c3aed" },
+            { label: "Essay Type", value: "Cause & Effect", sublabel: "Paired B1 & B2 Flow", accent: "#dc2626" },
             { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
           ]}
         />
       </div>
 
-      {/* SECTION 1: 5-PARAGRAPH OUTWEIGH ARCHITECTURE (STRICT ONE-LINERS) */}
+      {/* SECTION 1: 4-PARAGRAPH PAIRED CAUSE & EFFECT ARCHITECTURE */}
       <div
         id="t2-s9-arch"
         style={{
@@ -159,7 +157,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            5-Paragraph Outweigh Architecture (One-Liner Revision)
+            4-Paragraph Paired Cause &amp; Effect Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -170,10 +168,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 1. INTRO
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + thesis</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Paraphrase mandatory workplace uniforms and state clearly that their advantages clearly outweigh their drawbacks.
+              Paraphrase the rising popularity of crime TV shows &amp; films and preview both driving causes and mixed societal effects.
             </p>
           </div>
 
@@ -181,12 +179,12 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ background: "#eff6ff", border: "1px solid #bfdbfe", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                2. BODY 1 (OPINION)
+                2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 main reason + supporting reasons + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 cause + effect + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
-              Reinforces brand identity &amp; instant recognisability → Projects reliability and removes ambiguity in busy venues → Example: airline crews, hotel receptionists, and hospital nurses.
+              Cause: Safe psychological suspense &amp; streaming platforms → Effect: Distorted perceptions of crime &amp; eroded social trust (&ldquo;mean world syndrome&rdquo;) → Example: suburban true-crime viewers avoiding public spaces despite falling crime rates.
             </p>
           </div>
 
@@ -194,25 +192,12 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                3. BODY 2 (OPINION)
+                3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>1 main reason + supporting reasons + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>1 cause + effect + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
-              Promotes workplace equality &amp; saves time/money → Removes socioeconomic fashion divides and morning decision fatigue → Example: retail chains and manufacturing firms protecting personal clothes.
-            </p>
-          </div>
-
-          {/* Body 3 */}
-          <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. BODY 3 (NON-OPINION)
-              </span>
-              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>1 main reason + supporting reasons + example</strong>
-            </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
-              Restricts personal expression &amp; causes physical discomfort → Rigid synthetic fabrics and stifled individuality lower morale in non-public roles → Example: software developers or graphic designers.
+              Cause: Fascination with criminal psychology &amp; forensic investigation → Effect: Stronger safety awareness &amp; civic legal scrutiny → Example: investigative docuseries teaching scam prevention and renewing reviews of wrongful convictions.
             </p>
           </div>
 
@@ -220,18 +205,18 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                5. CON
+                4. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main reasons + restate opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Acknowledge self-expression/comfort limits, restate clearly that benefits outweigh drawbacks, and recap brand trust, daily routine ease, and workplace equality.
+              Sum up both causes (safe suspense + forensic curiosity) and both mixed societal effects (exaggerated fear vs public safety awareness &amp; civic scrutiny).
             </p>
           </div>
         </div>
       </div>
 
-      {/* SECTION 2: BAND 9 EXAMINER REVISION CHECKPOINTS (STRICT ONE-LINERS) */}
+      {/* SECTION 2: BAND 9 EXAMINER REVISION CHECKPOINTS */}
       <div
         id="t2-s9-checks"
         style={{
@@ -256,10 +241,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Response", rule: "Clear Outweigh verdict proved structurally via 2 full opinion paragraphs (Body 1 & Body 2) vs 1 fair concession paragraph (Body 3), addressing 'at all times'." },
-            { tag: "Coherence & Cohesion", rule: "5-Paragraph Architecture flows logically: Intro → Body 1 (Opinion) → Body 2 (Opinion) → Body 3 (Non-Opinion Concession) → Conclusion (Sum-up + Restate)." },
-            { tag: "Lexical Resource", rule: "Natural Band 9 collocations woven seamlessly: 'standardised company attire', 'instant recognisability', 'socioeconomic divisions', 'morning decision fatigue'." },
-            { tag: "Grammatical Range", rule: "Controlled complex syntax: concessive subordination ('although wearing uniforms...'), participial clauses ('By projecting a trustworthy brand image...'), and relative clauses." }
+            { tag: "Task Response", rule: "Answers BOTH 'Why?' and 'What effect on society?' thoroughly, showing mature balance across negative (fear/distrust) and positive (vigilance/justice) impacts." },
+            { tag: "Coherence & Cohesion", rule: "4-Paragraph Paired Architecture flows seamlessly: Intro → Body 1 (Cause + Effect + Example) → Body 2 (Cause + Effect + Example) → Conclusion (Sum-up)." },
+            { tag: "Lexical Resource", rule: "Natural Band 9 collocations integrated smoothly: 'taboo behaviour', 'dramatised violence', 'mean world syndrome', 'forensic investigation', 'miscarriages of justice'." },
+            { tag: "Grammatical Range", rule: "Varied complex syntax: participle clauses ('a trend amplified by...'), correlative structures ('not only... but have also...'), and concessive wrap-ups ('While excessive consumption...')." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -309,7 +294,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <Scale size={16} color="var(--apple-blue)" />
             <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-              Complete Band 9 Model Essay ({totalWords} Words • 5 Paragraphs)
+              Complete Band 9 Model Essay ({totalWords} Words • 4 Paragraphs)
             </h3>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
@@ -336,16 +321,13 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <strong>1. Intro ({introWords} Words):</strong> {introText}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body 1 — Opinion Reason 1 ({body1Words} Words):</strong> {body1Text}
+              <strong>2. Body 1 — Cause 1 + Negative Effect + Example ({body1Words} Words):</strong> {body1Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body 2 — Opinion Reason 2 ({body2Words} Words):</strong> {body2Text}
+              <strong>3. Body 2 — Cause 2 + Positive Effect + Example ({body2Words} Words):</strong> {body2Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Body 3 — Non-Opinion Concession ({body3Words} Words):</strong> {body3Text}
-            </p>
-            <p style={{ margin: 0 }}>
-              <strong>5. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
+              <strong>4. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
             </p>
           </div>
         )}

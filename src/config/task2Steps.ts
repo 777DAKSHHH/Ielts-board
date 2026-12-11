@@ -6,63 +6,63 @@ export const TASK2_STEPS: StepDefinition[] = [
     stepNumber: 1,
     title: "Question Briefing & Topic Overview",
     badge: "Step 01 / 09 • Topic Briefing",
-    description: "Mandatory Workplace Uniforms (Advantages Outweigh Disadvantages Essay)"
+    description: "Popularity of Crime TV Shows & Movies (Two-Part Cause & Effect Essay)"
   },
   {
     id: "task2-step2",
     stepNumber: 2,
-    title: "Task Question & 5-Paragraph Format Panel",
+    title: "Task Question & 4-Paragraph Format Panel",
     badge: "Step 02 / 09 • Task Reveal & Essay Format",
-    description: "Deconstruct the Prompt & Master the 5-Paragraph Outweigh Essay Architecture (Intro · B1 · B2 · B3 · Con)"
+    description: "Deconstruct the Prompt & Master the 4-Paragraph Paired Cause-and-Effect Architecture (Intro · B1 · B2 · Con)"
   },
   {
     id: "task2-step3",
     stepNumber: 3,
     title: "Guided Brainstorm Challenge",
     badge: "Step 03 / 09 • Guided Brainstorm Challenge",
-    description: "Think First. Reveal Later. (4 Core Cards: Brand Identity, Workplace Equality, Individuality & Comfort, Outweigh Verdict)"
+    description: "Think First. Reveal Later. (4 Core Cards: Suspense & Streaming, Distorted Fear, Forensic Curiosity, Vigilance & Justice)"
   },
   {
     id: "task2-step4",
     stepNumber: 4,
     title: "Academic Power Vocabulary",
     badge: "Step 04 / 09 • Lexical Resource",
-    description: "Workplace Uniforms & Professionalism: 18 Band 9 Items, Strategic Linkers & Fluid Lexicon"
+    description: "Crime Media & Social Impact: 18 Band 9 Items, Cause-Effect Linkers & Fluid Lexicon"
   },
   {
     id: "task2-step5",
     stepNumber: 5,
-    title: "Sample Introduction & Outline",
-    badge: "Step 05 / 09 • Sample Introduction & Outline",
-    description: "Format: Paraphrase the question + Opinion"
+    title: "Sample Introduction & Thesis",
+    badge: "Step 05 / 09 • Sample Introduction & Thesis",
+    description: "Format: Paraphrase the question + Thesis"
   },
   {
     id: "task2-step6",
     stepNumber: 6,
-    title: "Idea Bank: Advantages Side (Body 1 & Body 2)",
-    badge: "Step 06 / 09 • Opinion Side: Advantages",
-    description: "Explore 6 Core Advantages & 6 Advanced Faculty Perspectives for Body 1 and Body 2"
+    title: "Idea Bank: Causes (Why So Popular?)",
+    badge: "Step 06 / 09 • Part 1: Causes",
+    description: "Explore 6 Core Causes & 6 Advanced Faculty Perspectives Explaining the Crime Media Boom"
   },
   {
     id: "task2-step7",
     stepNumber: 7,
-    title: "Idea Bank: Disadvantages Side (Body 3 Concession)",
-    badge: "Step 07 / 09 • Non-Opinion Side: Disadvantages",
-    description: "Explore 5 Core Disadvantages & 6 Advanced Faculty Perspectives for Body 3"
+    title: "Idea Bank: Societal Effects (Positive & Negative)",
+    badge: "Step 07 / 09 • Part 2: Societal Effects",
+    description: "Explore 6 Core Societal Effects & 6 Advanced Faculty Perspectives to Pair Inside Body 1 & Body 2"
   },
   {
     id: "task2-step8",
     stepNumber: 8,
-    title: "Sample Conclusion & Synthesis",
-    badge: "Step 08 / 09 • Sample Conclusion & Synthesis",
-    description: "Format: Sum-up all the main reasons + Restate opinion"
+    title: "Sample Conclusion & Sum-Up",
+    badge: "Step 08 / 09 • Sample Conclusion & Sum-Up",
+    description: "Format: Sum-up both causes and societal effects cleanly"
   },
   {
     id: "task2-step9",
     stepNumber: 9,
-    title: "Final 5-Paragraph Structure & Model Essay",
+    title: "Final 4-Paragraph Structure & Model Essay",
     badge: "Step 09 / 09 • Final Structure & Revision",
-    description: "Review the 5-Paragraph Band 9 Model Essay, Revision Checkpoints, and English Nuance Lab Extension"
+    description: "Review the 4-Paragraph Band 9 Model Essay, Revision Checkpoints, and English Nuance Lab Extension"
   }
 ];
 

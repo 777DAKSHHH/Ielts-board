@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Advantages Outweigh Disadvantages: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Cause &amp; Effect: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
           </p>
         </div>
 
@@ -616,15 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isConcession = index === 2;
+              const isEffect = index === 1 || index === 3;
               const pillLabel =
                 index === 0
-                  ? "ADVANTAGE 01"
+                  ? "CAUSE 01"
                   : index === 1
-                    ? "ADVANTAGE 02"
+                    ? "EFFECT 01 (-)"
                     : index === 2
-                      ? "CONCESSION"
-                      : "OUTWEIGH VERDICT";
+                      ? "CAUSE 02"
+                      : "EFFECT 02 (+)";
 
               return (
                 <button
@@ -636,13 +636,13 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                     borderRadius: "14px",
                     border:
                       index === active
-                        ? isConcession
+                        ? isEffect
                           ? "2px solid #dc2626"
                           : "2px solid #2563eb"
                         : "1px solid var(--border-subtle)",
                     background:
                       index === active
-                        ? isConcession
+                        ? isEffect
                           ? "#fef2f2"
                           : "#eff6ff"
                         : "#fff",
@@ -686,8 +686,8 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                           fontWeight: 800,
                           padding: "2px 6px",
                           borderRadius: "4px",
-                          background: isConcession ? "#fee2e2" : "#dbeafe",
-                          color: isConcession ? "#991b1b" : "#1e40af"
+                          background: isEffect ? "#fee2e2" : "#dbeafe",
+                          color: isEffect ? "#991b1b" : "#1e40af"
                         }}
                       >
                         {pillLabel}
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "In which workplaces (hospitals, airlines, tech offices) are uniforms most useful—and least useful?",
-                "Do uniforms genuinely reduce social judgment between richer and lower-income employees? Why?",
-                "How would wearing a uniform every day affect your morning routine and clothing budget?",
-                "If you had to wear a company uniform at all times, what single drawback would bother you most?"
+                "Why do people enjoy watching tense crime shows after a tiring day instead of light comedies?",
+                "Has a true-crime documentary or drama ever made you more cautious—or more anxious—in daily life?",
+                "Do crime shows make the world seem more dangerous than official statistics suggest? Why?",
+                "Can investigative crime series actually help society by exposing scams or wrongful convictions?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“Even though uniforms limit personal style and can feel uncomfortable, why do their overall advantages still outweigh the disadvantages?”"}
+                "“How does pairing ONE cause directly with ONE societal effect inside each body paragraph make a Two-Part IELTS essay clearer and stronger?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Brand &amp; Customer Trust</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Equality &amp; Daily Savings</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Individuality &amp; Comfort</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• 2-vs-1 Outweigh Logic</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Safe Suspense &amp; Streaming</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Mean World Syndrome</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Forensic Curiosity</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Vigilance &amp; Justice</span>
               </div>
             </div>
           </div>

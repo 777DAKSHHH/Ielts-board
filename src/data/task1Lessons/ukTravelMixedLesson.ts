@@ -139,11 +139,11 @@ export const UK_TRAVEL_MIXED_LESSON: Task1Lesson = {
       color: "#1d4ed8",
       roleTag: "1979 · Narrowest Gap",
       description:
-        "In 1979, both lines started remarkably close together: UK residents made roughly 13 million trips abroad compared with around 10 million visits to the UK by overseas residents—a modest gap of just 3 million.",
+        "1979 started close: ~13M UK outbound vs ~10M overseas inbound (~3M gap).",
       modelSentence:
-        "“Turning first to longitudinal trends, outbound and inbound travel started close together in 1979 at roughly 13 million and 10 million visits respectively.”",
-      grammaticalFocus: "Paired baseline reporting using 'respectively' + natural approximation ('roughly', 'around').",
-      examinerFocus: "Always anchor a line graph with its opening values and note how narrow the initial gap was before contrasting it with 1999.",
+        "“Outbound and inbound travel began close in 1979 at roughly 13M and 10M visits respectively.”",
+      grammaticalFocus: "Paired baseline with 'respectively' + approximation ('roughly').",
+      examinerFocus: "Anchor opening values and highlight the narrow ~3M initial gap.",
       metrics: [
         { label: "UK Abroad (1979)", value: "~13 million" },
         { label: "Overseas to UK", value: "~10 million (Δ ~3M)" }
@@ -174,11 +174,11 @@ export const UK_TRAVEL_MIXED_LESSON: Task1Lesson = {
       color: "#2563eb",
       roleTag: "+40M · More Than 4×",
       description:
-        "After a mild climb to roughly 19 million in 1984, outbound UK travel accelerated sharply—jumping to around 33 million by 1989 and peaking at approximately 53 million in 1999, more than quadrupling over two decades.",
+        "UK trips abroad rose mildly to ~19M (1984), then surged to ~53M by 1999 (>4×).",
       modelSentence:
-        "“Following modest growth until 1984 (around 19 million), trips abroad by UK residents surged sharply to approximately 33 million in 1989 and 53 million by 1999—more than quadrupling overall.”",
-      grammaticalFocus: "Two-phase time narration ('Following modest growth until 1984... surged sharply...') + multiplier summary ('more than quadrupling').",
-      examinerFocus: "Catching the mid-1980s inflection point (slower growth 1979–84 vs steep jump 1984–99) demonstrates Band 9 visual precision.",
+        "“After mild growth to 1984 (~19M), UK trips abroad surged to ~53M by 1999—more than quadrupling.”",
+      grammaticalFocus: "Two-phase slope ('After mild growth... surged') + 'quadrupling'.",
+      examinerFocus: "Spot the 1984 inflection point instead of listing every year mechanically.",
       metrics: [
         { label: "1979 → 1999", value: "~13M → ~53M (+40M)" },
         { label: "Growth Multiple", value: "> 4× (Quadrupled)" }
@@ -209,11 +209,11 @@ export const UK_TRAVEL_MIXED_LESSON: Task1Lesson = {
       color: "#0f766e",
       roleTag: "+17M · Nearly Tripled",
       description:
-        "Overseas visits to the UK climbed smoothly without sharp spikes, rising from about 10 million in 1979 to ~13 million in 1984, ~19 million in 1989, ~23 million in 1994, and roughly 27 million by 1999—nearly tripling.",
+        "Overseas visits to the UK rose smoothly from ~10M (1979) to ~27M (1999) — nearly tripling.",
       modelSentence:
-        "“Meanwhile, overseas visits to the UK increased more steadily, nearly tripling from approximately 10 million in 1979 to roughly 27 million by 1999.”",
-      grammaticalFocus: "Comparative adverb ('increased more steadily') + participial ratio ('nearly tripling').",
-      examinerFocus: "Contrast the smoother slope of inbound visits against the steeper climb of outbound UK travel rather than listing every intermediate year mechanically.",
+        "“Meanwhile, overseas visits to the UK increased more steadily, nearly tripling to ~27M.”",
+      grammaticalFocus: "Comparative adverb ('more steadily') + ratio ('nearly tripling').",
+      examinerFocus: "Contrast the smoother inbound climb against the steeper outbound surge.",
       metrics: [
         { label: "1979 → 1999", value: "~10M → ~27M (+17M)" },
         { label: "Growth Multiple", value: "~2.7× (Nearly Tripled)" }
@@ -244,11 +244,11 @@ export const UK_TRAVEL_MIXED_LESSON: Task1Lesson = {
       color: "#dc2626",
       roleTag: "1999 · ~26M Spread",
       description:
-        "Because UK outbound travel expanded far faster than overseas arrivals, the gap between the two lines expanded nearly ninefold—from ~3 million in 1979 to ~26 million in 1999, when UK trips abroad stood at nearly double the level of inbound visits.",
+        "Gap expanded ~9× from ~3M (1979) to ~26M (1999), when outbound nearly doubled inbound.",
       modelSentence:
-        "“As a result, the disparity between outbound and inbound travel widened from about 3 million in 1979 to approximately 26 million by 1999, when British visits abroad stood at nearly double the figure for overseas arrivals.”",
-      grammaticalFocus: "Cause-and-effect transition ('As a result,') + quantitative range ('widened from about 3 million... to approximately 26 million').",
-      examinerFocus: "Reporting the widening gap synthesises both lines into one high-value comparative statement.",
+        "“As a result, the gap widened from ~3M in 1979 to ~26M by 1999 (nearly double inbound).”",
+      grammaticalFocus: "Result linker ('As a result,') + range ('widened from X to Y').",
+      examinerFocus: "Synthesise both diverging lines into one sharp gap comparison.",
       metrics: [
         { label: "1979 Gap", value: "~3 million" },
         { label: "1999 Gap", value: "~26 million (≈ 2× ratio)" }
@@ -287,11 +287,11 @@ export const UK_TRAVEL_MIXED_LESSON: Task1Lesson = {
       color: "#047857",
       roleTag: "#1 & #2 · Top Two Tier",
       description:
-        "France led all destinations in 1999 with just over 11 million UK visitors (~11.2M), closely trailed by Spain at roughly 9.6 million. Together, these two European neighbours accounted for ~20.8 million visits—nearly two-fifths (39%) of all ~53 million UK outbound trips!",
+        "France (~11.2M) & Spain (~9.6M) dominated — combined ~20.8M (≈39% of all ~53M UK trips).",
       modelSentence:
-        "“Regarding the five leading destinations in 1999, France ranked first with just over 11 million UK visitors, closely followed by Spain at approximately 9.6 million; combined, these two European neighbours accounted for nearly two-fifths of all 53 million outbound trips.”",
-      grammaticalFocus: "Participial ranking ('closely followed by...') + explicit cross-chart synthesis ('accounted for nearly two-fifths of all 53 million outbound trips').",
-      examinerFocus: "Connecting France + Spain (~20.8M) back to the 1999 total on Chart A (~53M) is the hallmark of a Band 9 Mixed Chart essay!",
+        "“France (~11.2M) and Spain (~9.6M) led, together accounting for nearly two-fifths of all 53M UK trips.”",
+      grammaticalFocus: "Ranking + cross-chart fraction ('nearly two-fifths of all 53M').",
+      examinerFocus: "Link France + Spain (~20.8M) back to Chart A's 53M total for Band 9.",
       metrics: [
         { label: "France / Spain", value: "~11.2M (#1) · ~9.6M (#2)" },
         { label: "Combined Share", value: "~20.8M (≈ 39% of 53M)" }
@@ -330,11 +330,11 @@ export const UK_TRAVEL_MIXED_LESSON: Task1Lesson = {
       color: "#64748b",
       roleTag: "#3, #4 & #5 · Steep Drop",
       description:
-        "A steep drop separated Spain (~9.6M) from third-placed USA (~3.5M—less than a third of France's total). Greece followed at ~2.7 million, while Turkey recorded the fewest UK visitors of the five at just under 2 million (~1.9M, almost six times lower than France).",
+        "Steep drop below 4M: USA (~3.5M, distant 3rd), Greece (~2.7M) & Turkey lowest (~1.9M).",
       modelSentence:
-        "“By contrast, the remaining three countries attracted far fewer British travellers: the USA placed a distant third at roughly 3.5 million, ahead of Greece (around 2.7 million) and Turkey, the lowest at nearly 2 million.”",
-      grammaticalFocus: "Colon-led descending cluster ('attracted far fewer...: the USA placed a distant third..., ahead of... and Turkey, the lowest at...').",
-      examinerFocus: "Grouping USA, Greece, and Turkey into one crisp descending sentence avoids repetitive bar-by-bar listing.",
+        "“USA placed a distant third (~3.5M), ahead of Greece (~2.7M) and Turkey, the lowest (~1.9M).”",
+      grammaticalFocus: "Descending 3-item cluster ('distant third..., ahead of... and lowest').",
+      examinerFocus: "Group all 3 lower countries in one sentence to avoid repetitive listing.",
       metrics: [
         { label: "USA / Greece", value: "~3.5M (#3) · ~2.7M (#4)" },
         { label: "Turkey (#5 Low)", value: "~1.9M (~1/6 of France)" }

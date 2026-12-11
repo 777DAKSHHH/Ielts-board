@@ -1,10 +1,9 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { PlayCircle, Sparkles, EyeOff, FileText } from "lucide-react";
+import { PlayCircle, Sparkles, EyeOff } from "lucide-react";
 import { tactilePress } from "../../motion";
 import { LiquidGlassOrb } from "../common/LiquidGlassOrb";
 import { ExamTelemetryStrip } from "../common/ExamTelemetryStrip";
-import { TeachingRevealBox } from "../common/TeachingRevealBox";
 import { useTask1Session } from "../../context/useTask1Session";
 
 interface Step1OverviewProps {
@@ -24,7 +23,7 @@ export const Step1Overview: React.FC<Step1OverviewProps> = ({
   onContinue,
   onOpenCurtain
 }) => {
-  const { activeLesson, teachingMode } = useTask1Session();
+  const { activeLesson } = useTask1Session();
   const [isAudioPlaying, setIsAudioPlaying] = useState(false);
 
   const orbState = isSpeaking || isAudioPlaying ? "speaking" : "idle";
@@ -166,25 +165,6 @@ export const Step1Overview: React.FC<Step1OverviewProps> = ({
                 </motion.button>
               ))}
             </div>
-          </div>
-
-          {/* Progressive Transcript / Clue Reveal governed by Global Teaching Mode */}
-          <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: "14px", padding: "14px 16px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "6px", marginBottom: "8px", fontSize: "0.74rem", fontWeight: 800, color: "#475569", textTransform: "uppercase", letterSpacing: "0.04em" }}>
-              <FileText size={14} color="#2563eb" /> Briefing Transcript &amp; Clue Script
-            </div>
-            <TeachingRevealBox
-              mode={teachingMode}
-              hideInGuided={true}
-              hideInPractice={true}
-              label="Audio Briefing Script"
-              accentColor="#2563eb"
-              resetKey={`${activeLesson.id}-step1-script`}
-            >
-              <p style={{ margin: 0, fontSize: "0.92rem", color: "#1e293b", lineHeight: 1.6, fontWeight: 550 }}>
-                {activeLesson.audio.clueScript}
-              </p>
-            </TeachingRevealBox>
           </div>
 
           <motion.button

@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "Many organisations mandate that their staff wear standardised company attire throughout their working hours.";
+    "In recent years, television dramas, documentaries, and films centred on crime have attracted a rapidly growing global audience.";
   const sentence2 =
-    "In my view, the practical and institutional advantages of workplace uniforms clearly outweigh their drawbacks, as they strengthen professional identity and promote team equality despite limiting personal expression.";
+    "This essay will examine the key psychological and technological factors driving this surge in popularity before analysing its mixed social effects—namely, heightened public anxiety alongside greater civic awareness of safety and justice.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -25,11 +25,11 @@ export const Step5IntroStructureT2: React.FC = () => {
     <div className="stage-card-wrapper">
       <div>
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
-          Step 05 / 09 • Sample Introduction &amp; Outline
+          Step 05 / 09 • Sample Introduction &amp; Thesis
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Opinion</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Thesis</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State a clear Outweigh opinion</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State a clear Thesis</strong> previewing both causes and societal effects.
         </p>
       </div>
 
@@ -99,11 +99,11 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Paraphrases “Some companies require employees to wear uniforms at all times” using crisp formal lexis (“mandate”, “standardised company attire”, “throughout their working hours”).
+                Paraphrases “Watching TV shows and movies about crime is becoming more and more popular these days” using natural academic lexis (“television dramas, documentaries, and films centred on crime”, “rapidly growing global audience”).
               </span>
             </div>
 
-            {/* Element 2: Opinion */}
+            {/* Element 2: Thesis */}
             <div
               style={{
                 background: "#ffffff",
@@ -117,7 +117,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Clear Outweigh Opinion + 3-Body Roadmap
+                  Sentence 2 • Clear Cause &amp; Effect Thesis
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “Do the advantages outweigh the disadvantages?” immediately (“advantages… clearly outweigh their drawbacks”) and previews Body 1 (professional identity), Body 2 (team equality), and Body 3 concession (limiting personal expression).
+                Directly previews BOTH parts of the prompt: the causes (“psychological and technological factors”) and the mixed societal effects (“heightened public anxiety alongside greater civic awareness of safety and justice”).
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Paraphrase Accurately Without Changing Meaning",
-                desc: "Transform 'require employees to wear uniforms at all times' into 'mandate that their staff wear standardised company attire throughout their working hours'."
+                rule: "1. Paraphrase Accurately Without Informal Repetition",
+                desc: "Replace 'more and more popular these days' with 'attracted a rapidly growing global audience' and specify 'television dramas, documentaries, and films centred on crime'."
               },
               {
-                rule: "2. State an Unmistakable Outweigh Opinion Immediately",
-                desc: "Never sit on the fence; explicitly state whether the advantages outweigh the disadvantages (or vice versa) right in Sentence 2."
+                rule: "2. Address BOTH Prompt Questions in Your Thesis",
+                desc: "Never leave out 'Why?' or 'What effect?'; signal both the driving causes and the social impact explicitly in Sentence 2."
               },
               {
-                rule: "3. Preview Your 2-vs-1 Body Paragraph Blueprint",
-                desc: "Signpost both opinion pillars (professional identity + team equality) alongside a brief nod to your Body 3 concession (personal expression)."
+                rule: "3. Preview Your Two Paired Body Paragraphs Cleanly",
+                desc: "Point toward your balanced Body 1 (negative effect: heightened anxiety) and Body 2 (positive effect: civic awareness of safety and justice)."
               },
               {
-                rule: "4. Keep It Crisp and Focused (40–50 Words)",
-                desc: "Skip generic filler like 'In today's modern corporate world'; enter the uniform debate directly to preserve time for deep body paragraphs."
+                rule: "4. Keep It Crisp and Purposeful (45–55 Words)",
+                desc: "Avoid vague fillers like 'Crime has existed since ancient times'; enter the contemporary crime-media trend immediately."
               }
             ].map((item, idx) => (
               <div

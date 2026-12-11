@@ -67,7 +67,7 @@ export const Step2VisualWorkspace: React.FC = () => {
     }
   };
 
-  const hasMindmap = Boolean(activeLesson.mindmap);
+  const hasMindmap = true;
   const hasFlashcards = Boolean(activeLesson.flashcards && activeLesson.flashcards.length > 0);
   const hasOriginalScan = Boolean(activeLesson.originalScanImageUrl);
 

@@ -15,8 +15,8 @@ import {
 import {
   TASK2_DATA,
   CAUSE_AND_EFFECT_CHAINS,
-  ADVANTAGES_IDEA_BANK,
-  DISADVANTAGES_IDEA_BANK
+  CAUSES_IDEA_BANK,
+  EFFECTS_IDEA_BANK
 } from "../../data/task2Data";
 import { TouchTimer } from "../common/TouchTimer";
 import { SectionJumpBar } from "../common/SectionJumpBar";
@@ -36,57 +36,50 @@ const ESSAY_FORMAT_STEPS = [
     label: "INTRO",
     badgeBg: "rgba(147, 51, 234, 0.12)",
     badgeColor: "#7e22ce",
-    formatRule: "Paraphrase the question + opinion"
+    formatRule: "Paraphrase the question + thesis"
   },
   {
     stepNum: "2",
-    label: "BODY 1 (Opinion)",
+    label: "BODY 1",
     badgeBg: "rgba(37, 99, 235, 0.12)",
     badgeColor: "#2563eb",
-    formatRule: "On your opinion: 1 main reason + supporting reasons + example"
+    formatRule: "1 cause + effect + example"
   },
   {
     stepNum: "3",
-    label: "BODY 2 (Opinion)",
+    label: "BODY 2",
     badgeBg: "rgba(22, 163, 74, 0.12)",
     badgeColor: "#15803d",
-    formatRule: "On your opinion: 1 main reason + supporting reasons + example"
+    formatRule: "1 cause + effect + example"
   },
   {
     stepNum: "4",
-    label: "BODY 3 (Non-Opinion)",
-    badgeBg: "rgba(220, 38, 38, 0.12)",
-    badgeColor: "#dc2626",
-    formatRule: "On your non-opinion: 1 main reason + supporting reasons + example"
-  },
-  {
-    stepNum: "5",
     label: "CON",
     badgeBg: "rgba(15, 23, 42, 0.12)",
     badgeColor: "#0f172a",
-    formatRule: "Sum-up all the main reasons + restate opinion"
+    formatRule: "Sum-up"
   }
 ];
 
 interface IdeaItem {
   id: string;
-  type: "advantages" | "disadvantages";
+  type: "causes" | "effects";
   tag: string;
   oneLiner: string;
   example: string;
 }
 
 const STUDENT_IDEAS: IdeaItem[] = [
-  ...ADVANTAGES_IDEA_BANK.map((item) => ({
+  ...CAUSES_IDEA_BANK.map((item) => ({
     id: item.id,
-    type: "advantages" as const,
+    type: "causes" as const,
     tag: item.title,
     oneLiner: item.mainIdea,
     example: item.example
   })),
-  ...DISADVANTAGES_IDEA_BANK.map((item) => ({
+  ...EFFECTS_IDEA_BANK.map((item) => ({
     id: item.id,
-    type: "disadvantages" as const,
+    type: "effects" as const,
     tag: item.title,
     oneLiner: item.mainIdea,
     example: item.example
@@ -105,7 +98,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
   onTimerToggle,
   onTimerReset
 }) => {
-  const [activeTab, setActiveTab] = useState<"all" | "advantages" | "disadvantages" | "chains" | "map">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "causes" | "effects" | "chains" | "map">("all");
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [isFormatRevealed, setIsFormatRevealed] = useState(false);
 
@@ -129,9 +122,9 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         <span className="apple-badge accent" style={{ marginBottom: "6px" }}>
           Step 02 / 09 • Task Question, Essay Format &amp; Student Idea Bank
         </span>
-        <h2 className="stage-title">Deconstruct Task 2: Mandatory Workplace Uniforms</h2>
+        <h2 className="stage-title">Deconstruct Task 2: Popularity of Crime TV Shows &amp; Movies</h2>
         <p className="stage-subtitle">
-          Examine the prompt, review the 5-paragraph Outweigh essay format, and explore the Student Idea Bank (6 Advantages &amp; 5 Disadvantages with concrete real-world examples).
+          Examine the two-part prompt, review the 4-paragraph paired Cause &amp; Effect format, and explore the Student Idea Bank (6 Causes &amp; 6 Societal Effects with concrete real-world examples).
         </p>
       </div>
 
@@ -152,7 +145,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
           isFinished={isFinished}
           onToggle={onTimerToggle}
           onReset={onTimerReset}
-          instruction="Focus Timer: 3 minutes to decide your stance (Advantages vs Disadvantages), pick 2 strong opinion reasons (Body 1 & Body 2) plus 1 fair non-opinion concession (Body 3), and plan your 5-paragraph essay."
+          instruction="Focus Timer: 3 minutes to pair 2 distinct causes (Why popular?) directly with 2 matching societal effects (1 negative, 1 positive) plus concrete examples for Body 1 and Body 2."
         />
       </div>
 
@@ -222,12 +215,12 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 lineHeight: 1.5
               }}
             >
-              <strong>Examiner Strategy:</strong> Take a clear Outweigh verdict from Paragraph 1. Dedicate <strong>Body 1 &amp; Body 2</strong> to 2 distinct main reasons supporting your opinion, concede <strong>1 strong non-opinion reason in Body 3</strong>, and sum up all main reasons + restate your opinion in the Conclusion.
+              <strong>Examiner Strategy:</strong> Answer BOTH questions clearly. Open with a Paraphrase + Thesis, then pair <strong>1 distinct cause + its matching societal effect + 1 specific example</strong> inside Body 1 and Body 2, and close with a crisp Sum-up.
             </div>
           </div>
         </div>
 
-        {/* Right Column: Standard 5-Paragraph Essay Format Card (Blurred until Revealed) */}
+        {/* Right Column: Standard 4-Paragraph Paired Cause & Effect Format Card */}
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
             style={{
@@ -304,7 +297,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                   color: "#1d4ed8"
                 }}
               >
-                ⚡ Essay Format: <strong>5-Paragraph Outweigh Architecture</strong>
+                ⚡ Essay Format: <strong>4-Paragraph Paired Cause &amp; Effect</strong>
               </div>
 
               <div
@@ -411,7 +404,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                       Format Hidden
                     </h4>
                     <p style={{ fontSize: "0.86rem", color: "var(--slate-500)", margin: "4px 0 0", lineHeight: 1.45 }}>
-                      Ask students to recall the 5-paragraph Outweigh essay format, then click to reveal.
+                      Ask students to recall the 4-paragraph Cause &amp; Effect essay format, then click to reveal.
                     </p>
                   </div>
 
@@ -510,38 +503,38 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
               All Ideas ({STUDENT_IDEAS.length})
             </button>
             <button
-              onClick={() => setActiveTab("advantages")}
+              onClick={() => setActiveTab("causes")}
               style={{
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "advantages" ? "#2563eb" : "transparent",
-                color: activeTab === "advantages" ? "#ffffff" : "#1e40af",
-                fontWeight: activeTab === "advantages" ? 800 : 600,
+                background: activeTab === "causes" ? "#2563eb" : "transparent",
+                color: activeTab === "causes" ? "#ffffff" : "#1e40af",
+                fontWeight: activeTab === "causes" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "advantages" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
+                boxShadow: activeTab === "causes" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔵 Advantages ({ADVANTAGES_IDEA_BANK.length})
+              🔵 Causes: Why Popular? ({CAUSES_IDEA_BANK.length})
             </button>
             <button
-              onClick={() => setActiveTab("disadvantages")}
+              onClick={() => setActiveTab("effects")}
               style={{
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "disadvantages" ? "#dc2626" : "transparent",
-                color: activeTab === "disadvantages" ? "#ffffff" : "#991b1b",
-                fontWeight: activeTab === "disadvantages" ? 800 : 600,
+                background: activeTab === "effects" ? "#dc2626" : "transparent",
+                color: activeTab === "effects" ? "#ffffff" : "#991b1b",
+                fontWeight: activeTab === "effects" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "disadvantages" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
+                boxShadow: activeTab === "effects" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔴 Disadvantages ({DISADVANTAGES_IDEA_BANK.length})
+              🔴 Societal Effects ({EFFECTS_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("chains")}
@@ -622,7 +615,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         </div>
 
         {/* VIEW 1 & 2: IDEA CARDS GRID */}
-        {(activeTab === "all" || activeTab === "advantages" || activeTab === "disadvantages") && (
+        {(activeTab === "all" || activeTab === "causes" || activeTab === "effects") && (
           <div
             style={{
               display: "grid",
@@ -631,16 +624,16 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             }}
           >
             {filteredIdeas.map((idea) => {
-              const isAdvantage = idea.type === "advantages";
+              const isCause = idea.type === "causes";
               const isCopied = copiedId === idea.id;
 
-              const cardBg = isAdvantage ? "#f8faff" : "#fffbfb";
-              const cardBorder = isAdvantage ? "1.5px solid #bfdbfe" : "1.5px solid #fecaca";
-              const badgeBg = isAdvantage ? "rgba(37, 99, 235, 0.12)" : "rgba(220, 38, 38, 0.12)";
-              const badgeColor = isAdvantage ? "#2563eb" : "#dc2626";
-              const badgeLabel = isAdvantage
-                ? "Advantage (Opinion • Body 1 & Body 2)"
-                : "Disadvantage (Non-Opinion • Body 3)";
+              const cardBg = isCause ? "#f8faff" : "#fffbfb";
+              const cardBorder = isCause ? "1.5px solid #bfdbfe" : "1.5px solid #fecaca";
+              const badgeBg = isCause ? "rgba(37, 99, 235, 0.12)" : "rgba(220, 38, 38, 0.12)";
+              const badgeColor = isCause ? "#2563eb" : "#dc2626";
+              const badgeLabel = isCause
+                ? "Cause (Why Crime Media Is Popular)"
+                : "Societal Effect (Impact on Society)";
 
               return (
                 <div
@@ -820,11 +813,11 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {/* Advantages Column */}
+              {/* Causes Column */}
               <div style={{ background: "rgba(37, 99, 235, 0.12)", border: "1.5px solid rgba(37, 99, 235, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(37, 99, 235, 0.3)", paddingBottom: "8px" }}>
                   <ShieldCheck size={18} color="#60a5fa" />
-                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>Advantages Side (Body 1 &amp; Body 2)</strong>
+                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>Causes: Why Crime Shows &amp; Movies Boom</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.problems.map((p) => (
                   <div key={p} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
@@ -833,11 +826,11 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 ))}
               </div>
 
-              {/* Disadvantages Column */}
+              {/* Societal Effects Column */}
               <div style={{ background: "rgba(239, 68, 68, 0.12)", border: "1.5px solid rgba(239, 68, 68, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(239, 68, 68, 0.3)", paddingBottom: "8px" }}>
                   <Scale size={18} color="#f87171" />
-                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Disadvantages Side (Body 3 Concession)</strong>
+                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Societal Effects (Negative &amp; Positive)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.solutions.map((s) => (
                   <div key={s} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>

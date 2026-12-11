@@ -1,12 +1,9 @@
 import React, { useState } from "react";
 import {
-  Mail,
   FileText,
   Sparkles,
-  BookOpen,
   Volume2,
   CheckCircle2,
-  AlertTriangle,
   ArrowRight,
   ShieldCheck,
   Award,
@@ -26,7 +23,7 @@ interface GeneralTask1PageProps {
 
 export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
   onSpeak,
-  accent = "en-GB",
+  accent: _accent = "en-GB",
   onNavigateModule
 }) => {
   const [activeTab, setActiveTab] = useState<"model" | "rules" | "lexical" | "prompt">("model");
@@ -255,7 +252,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
           {[
             { id: "model", label: "Model Letter & 5-Paragraph Architecture", icon: <FileText size={16} /> },
             { id: "rules", label: "Official PPT Rules & Linker Matrix", icon: <ShieldCheck size={16} /> },
-            { id: "lexical", label: `${data.letterType} Lexical Vault (12 Collocations)`, icon: <Sparkles size={16} /> },
+            { id: "lexical", label: `${data.letterType} Lexical Vault (${data.vocabList.length} Collocations)`, icon: <Sparkles size={16} /> },
             { id: "prompt", label: "Task Prompt & Situational Brief", icon: <HelpCircle size={16} /> }
           ].map((tab) => {
             const isSelected = activeTab === tab.id;
@@ -300,7 +297,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
               border: "1px solid #bfdbfe"
             }}
           >
-            Word Count: {data.wordCount} words (Target: 150–180)
+            Word Count: {data.wordCount} words (Min: 150+)
           </span>
         </div>
       </div>
@@ -569,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (thanking the manager, detailing learning objectives, and proactively requesting onboarding preparation) with impeccable formal corporate decorum.
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (introducing identity &amp; defects, contrasting promised studio standards, and requesting urgent relocation or refund) with firm formal tone.
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Seamless logical progression with distinct paragraphing, formal transitional linkers, and zero informal conversational filler.
+                  <strong>Coherence &amp; Cohesion:</strong> Clear 5-paragraph progression from formal complaint opening → physical defects → contractual expectations → actionable resolution → formal closing.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Advanced professional collocations ('extend my sincere gratitude', 'invaluable opportunity', 'hands-on exposure', 'rigorous theoretical foundation', 'seasoned industry professionals', 'streamline operational workflows').
+                  <strong>Lexical Resource:</strong> Authentic Band 9 formal complaint collocations (&lsquo;dismayed to discover&rsquo;, &lsquo;poorly ventilated&rsquo;, &lsquo;explicitly guaranteed&rsquo;, &lsquo;resolve this discrepancy&rsquo;, &lsquo;as a matter of urgency&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> Complex sentence architecture, modal politeness ('I would be grateful if you could advise me'), and strict elimination of contractions ('I am writing', 'I would like').
+                  <strong>Grammatical Range &amp; Accuracy:</strong> Inverted formal conditional (&lsquo;Should an equivalent room not be immediately available...&rsquo;), zero contractions, and exact salutation/sign-off pairing (&lsquo;Dear Sir or Madam,&rsquo; ↔ &lsquo;Yours faithfully,&rsquo;).
                 </div>
               </div>
             </div>
@@ -708,7 +705,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   {data.letterType} Lexical Vault &amp; Collocations
                 </h3>
                 <p style={{ fontSize: "0.84rem", color: "#64748b", margin: 0 }}>
-                  12 high-scoring band 9 collocations and cultural expressions for authentic {data.letterType.toLowerCase()} letter writing.
+                  {data.vocabList.length} high-scoring Band 9 collocations and formal complaint expressions for authentic {data.letterType.toLowerCase()} letter writing.
                 </p>
               </div>
             </div>
@@ -821,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Organisation Manager (Mr. Pritam). Strict formal register: respectful courtesy, precise business objectives, and formal sign-off.
+                  Study-Abroad Course Provider (unnamed office). Strict Formal Register: &lsquo;Dear Sir or Madam,&rsquo; paired with &lsquo;Yours faithfully,&rsquo; and full name.
                 </p>
               </div>
 
@@ -830,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Upcoming three-month student internship: confirming acceptance, expressing gratitude, specifying learning goals, and requesting onboarding materials.
+                  Major accommodation mismatch during a study-abroad course: reporting room defects, citing promised studio standards, and requesting urgent relocation or refund.
                 </p>
               </div>
 
@@ -839,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Direct formal purpose statement, strict 5-paragraph letter architecture addressing all 3 bullets, advanced professional collocations, and zero contractions.
+                  Firm, polite, objective formal complaint — zero contractions, clear contractual evidence, actionable resolution deadline, and 5-paragraph architecture.
                 </p>
               </div>
             </div>
