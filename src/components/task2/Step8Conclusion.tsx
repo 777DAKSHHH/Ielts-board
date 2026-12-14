@@ -10,25 +10,25 @@ const CONCLUSION_VARIATIONS = [
     id: "standard",
     title: "Style 1: Official Curriculum Model",
     badge: "Band 9 • Exact Curriculum Model",
-    summary: "Crisply sums up both causes (safe psychological suspense & forensic justice curiosity) alongside both societal effects (exaggerated fear/distrust vs safety awareness & civic scrutiny).",
+    summary: "Restates firm disagreement clearly, briefly acknowledges print's niche audience, and sums up Body 1 (speed & convenience) and Body 2 (multimedia richness & generational reach).",
     text: TASK2_DATA.sampleConclusion,
-    breakdown: "Sentence 1 — Sum-up Body 1 & Body 2 Causes | Sentence 2 — Sum-up Negative & Positive Societal Effects."
+    breakdown: "Sentence 1 — Restate Firm Disagreement | Sentence 2 — Niche Concession + Sum-up of Body 1 & Body 2 Main Reasons."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Sociological Synthesis",
+    title: "Style 2: Academic Media Synthesis",
     badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated academic register highlighting streaming-fuelled suspense, distorted safety perceptions, and constructive public vigilance.",
-    text: "To conclude, the surge in crime-themed television and cinema is driven largely by audiences' appetite for controlled suspense, streaming accessibility, and curiosity about forensic investigation. Although heavy exposure can skew perceptions of everyday danger and erode social trust, responsible crime programming also deepens public awareness of fraud and legal accountability.",
-    breakdown: "Sentence 1 — Synthesises psychological & technological causes | Sentence 2 — Balances negative fear distortion against positive civic awareness."
+    summary: "Elevated academic register highlighting real-time accessibility, interactive formats, and irreversible digital migration.",
+    text: "To conclude, although traditional broadsheets may continue to serve a dedicated niche of older and regional readers, I strongly disagree that they will remain the dominant news medium for most people. Instantaneous real-time updates, interactive multimedia formats, and ongoing digital migration have permanently established online platforms as the primary source of information.",
+    breakdown: "Sentence 1 — Balanced niche concession + clear disagreement | Sentence 2 — Academic recap uniting both core pillars."
   },
   {
     id: "rapid-exam",
     title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "Concise, high-scoring sum-up ideal when only 3 minutes remain in the official exam.",
-    text: "In conclusion, crime shows and movies have grown increasingly popular because they offer safe suspense and satisfy curiosity about how crimes are solved. While watching too much crime media can heighten public fear, it also helps educate citizens about safety and justice.",
-    breakdown: "Sentence 1 — Concise cause recap | Sentence 2 — Clear summary of mixed societal effects."
+    summary: "Concise, high-scoring conclusion ideal when only 3 minutes remain in the official exam.",
+    text: "In conclusion, I strongly disagree that newspapers will stay the main source of news for the majority of people. Because online platforms are faster, more accessible, and far better suited to younger generations, the internet will remain the leading news source.",
+    breakdown: "Sentence 1 — Crisp restatement of disagreement | Sentence 2 — Direct recap of Body 1 & Body 2 main reasons."
   }
 ];
 
@@ -49,9 +49,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Crisp Sum-Up</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up All Main Reasons + Restate Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Sum-up</strong> both main causes and their mixed societal effects cleanly without introducing brand-new ideas.
+          Mandatory Conclusion Format: <strong>Sum-up all main reasons + restate your extent of disagreement</strong> cleanly without introducing brand-new arguments.
         </p>
       </div>
 
@@ -188,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Sum-Up Both Main Causes Cleanly",
-                  desc: "Recap Body 1's driver (safe psychological suspense) and Body 2's driver (curiosity about forensic justice) in one crisp opening sentence."
+                  title: "1. Restate Your Opinion Clearly",
+                  desc: "Ensure your closing verdict matches your Introduction 100%—reaffirm firmly that newspapers will not remain the principal news source for most people."
                 },
                 {
-                  title: "2. Sum-Up Both Societal Effects with Balance",
-                  desc: "Use a concessive 'While...' clause to unite Body 1's negative effect (exaggerated fear and distrust) with Body 2's positive effect (safety awareness and civic scrutiny)."
+                  title: "2. Sum-Up Both Body Paragraph Reasons",
+                  desc: "Recap Body 1 (speed & convenience) and Body 2 (multimedia richness & generational reach) cleanly in fresh wording."
                 },
                 {
                   title: "3. Never Introduce Brand New Arguments",
-                  desc: "Do not suddenly add government censorship laws or streaming subscriptions pricing at the end; sum up strictly what you proved."
+                  desc: "Do not add unrelated topics (such as government press subsidies or AI journalism regulations) at the very end."
                 },
                 {
                   title: "4. Paraphrase Rather Than Copy-Paste",
-                  desc: "Swap repeated words for fresh high-band synonyms ('growing appeal', 'excessive consumption', 'civic scrutiny') to elevate Lexical Resource."
+                  desc: "Use varied academic synonyms ('principal news source', 'loyal niche audience', 'multimedia richness', 'stay informed') to showcase Lexical Resource."
                 }
               ].map((item, idx) => (
                 <div

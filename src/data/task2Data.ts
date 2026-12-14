@@ -35,784 +35,786 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: CAUSES (WHY ARE CRIME SHOWS & MOVIES SO POPULAR?)
+   STUDENT IDEA BANK: AGREE SIDE (WHY NEWSPAPERS COULD REMAIN IMPORTANT)
    ========================================================================== */
-export const CAUSES_IDEA_BANK: IdeaBankItem[] = [
+export const AGREE_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "cause-1",
-    badge: "Cause 01 • Safe Suspense & Taboo Curiosity",
-    title: "Psychological Suspense and Safe Exploration of Dark Behaviour",
+    id: "agree-1",
+    badge: "Agree 01 • Editorial Credibility & Fact-Checking",
+    title: "Higher Editorial Credibility and Rigorous Fact-Checking",
     mainIdea:
-      "Crime programmes satisfy natural human curiosity about danger, moral boundaries, and taboo behaviour within the complete safety of home.",
+      "Established newspapers follow strict editorial standards and professional fact-checking, making them far more trustworthy than unverified social-media posts.",
     supportingReason:
-      "Audiences experience an adrenaline rush and vicarious thrill without facing real-world harm, making crime mysteries uniquely gripping compared with ordinary drama.",
+      "In an era flooded with clickbait, deepfakes, and viral misinformation online, readers still turn to reputable broadsheets for verified investigative reporting.",
     example:
-      "Viewers eagerly follow tense detective series and true-crime docuseries late at night to experience suspense while remaining physically secure on their sofa.",
-    collocations: ["vicarious thrill", "taboo behaviour", "psychological suspense"]
+      "Respected national dailies employ dedicated fact-checkers and legal editors before printing stories, whereas rumours spread unchecked across online feeds.",
+    collocations: ["editorial credibility", "rigorous fact-checking", "viral misinformation"]
   },
   {
-    id: "cause-2",
-    badge: "Cause 02 • Forensics & Justice Fascination",
-    title: "Intellectual Curiosity About Criminal Psychology and Forensics",
+    id: "agree-2",
+    badge: "Agree 02 • Older Generations & Habitual Readers",
+    title: "Deeply Rooted Reading Habits Among Older Demographics",
     mainIdea:
-      "Many viewers are fascinated by how investigators analyse clues, profile offenders, and use modern forensic science to solve complex cases.",
+      "Millions of middle-aged and elderly readers prefer the tactile comfort of reading a physical newspaper over navigating small smartphone screens.",
     supportingReason:
-      "Following an investigation turns passive watching into an interactive mental puzzle where audiences test their own deductions alongside detectives.",
+      "Print reading avoids eye strain, pop-up advertisements, and technical barriers, sustaining steady loyalty in ageing populations worldwide.",
     example:
-      "Procedural dramas and courtroom documentaries attract millions who enjoy piecing together DNA evidence, alibis, and motives before the final reveal.",
-    collocations: ["forensic investigation", "criminal psychology", "mental puzzle"]
+      "Retirees and senior citizens routinely buy morning papers with their tea or coffee and rely on familiar print layouts rather than digital apps.",
+    collocations: ["tactile comfort", "habitual readership", "digital literacy gap"]
   },
   {
-    id: "cause-3",
-    badge: "Cause 03 • Streaming Platforms & Binge Culture",
-    title: "On-Demand Streaming Algorithms and High-Budget Production",
+    id: "agree-3",
+    badge: "Agree 03 • Limited Internet Access in Developing Regions",
+    title: "Vital Reach in Rural and Low-Connectivity Regions",
     mainIdea:
-      "Global streaming services invest heavily in glossy crime series and use cliffhanger pacing and recommendation algorithms to drive binge-watching.",
+      "In many developing countries and rural areas, affordable newspapers remain more reliable than patchy, expensive mobile data or broadband.",
     supportingReason:
-      "Instant access to entire seasons removes weekly waiting periods and continually surfaces similar true-crime titles right after viewers finish a show.",
+      "Print papers require neither electricity nor smart devices, ensuring local communities stay informed about elections, weather, and regional policies.",
     example:
-      "Major platforms routinely top global viewing charts with limited true-crime documentaries promoted directly on subscribers' home screens.",
-    collocations: ["on-demand streaming", "binge-watching", "cliffhanger pacing"]
+      "Regional-language dailies across South Asia and rural Africa continue to reach millions of households with limited or unstable internet connectivity.",
+    collocations: ["digital divide", "regional dailies", "unstable connectivity"]
   },
   {
-    id: "cause-4",
-    badge: "Cause 04 • Emotional Catharsis & Moral Closure",
-    title: "Desire for Moral Order and Justice Prevailing",
+    id: "agree-4",
+    badge: "Agree 04 • In-Depth Analysis & Fewer Distractions",
+    title: "Distraction-Free Reading and Long-Form Investigative Depth",
     mainIdea:
-      "Crime fiction provides comforting emotional closure because chaos is usually resolved and wrongdoers are held accountable by the end of the story.",
+      "Printed newspapers encourage focused, linear reading of long-form commentary without notifications, hyperlinks, or algorithmic distractions.",
     supportingReason:
-      "In an unpredictable world where real injustices often go unresolved, watching offenders get caught restores a reassuring sense of fairness.",
+      "While online browsing promotes skimming headlines, print editions expose readers to diverse national, economic, and cultural articles side by side.",
     example:
-      "Classic police procedurals remain perennial favourites largely because each episode reliably moves from disorder to arrest and justice.",
-    collocations: ["emotional closure", "held accountable", "sense of justice"]
+      "Weekend broadsheet editions feature comprehensive investigative essays and balanced op-eds that readers absorb thoroughly over breakfast.",
+    collocations: ["distraction-free reading", "long-form journalism", "algorithmic echo chamber"]
   },
   {
-    id: "cause-5",
-    badge: "Cause 05 • Social Media & Collective Sleuthing",
-    title: "Online Communities, Podcasts, and Armchair Detecting",
+    id: "agree-5",
+    badge: "Agree 05 • Local Community Journalism",
+    title: "Irreplaceable Coverage of Local Civic Affairs",
     mainIdea:
-      "Social media forums and companion podcasts turn crime viewing into a shared social event where fans debate theories and evidence together.",
+      "Local newspapers report neighbourhood council decisions, school updates, and regional events that global internet platforms rarely prioritise.",
     supportingReason:
-      "Discussing suspects and plot twists online boosts word-of-mouth buzz, drawing even casual viewers into trending crime releases.",
+      "Community print papers hold municipal authorities accountable and publish public notices vital to local residents and small businesses.",
     example:
-      "Viral true-crime series spark massive online discussion threads where viewers dissect timelines and share hypotheses within hours of release.",
-    collocations: ["armchair detecting", "word-of-mouth buzz", "shared viewing"]
+      "Town gazettes continue to document city planning meetings, local sports leagues, and regional job openings ignored by national websites.",
+    collocations: ["local civic affairs", "municipal accountability", "community journalism"]
   },
   {
-    id: "cause-6",
-    badge: "Cause 06 • Survival Instinct & Risk Learning",
-    title: "Evolutionary Survival Instinct to Learn About Threats",
+    id: "agree-6",
+    badge: "Agree 06 • Public Archives & Permanent Record",
+    title: "Tangible Historical Record and Shared Public Access",
     mainIdea:
-      "Psychologists note that humans instinctively pay close attention to stories of danger so they can recognise red flags and protect themselves.",
+      "Physical newspapers serve as an unalterable historical record and are easily shared across families, cafés, libraries, and commuter spaces.",
     supportingReason:
-      "Observing how scams, abductions, or deceptions unfold gives audiences a perceived mental rehearsal for avoiding similar real-life hazards.",
+      "Unlike online articles that can be quietly edited or paywalled overnight, a single printed copy can be read by multiple people at no extra cost.",
     example:
-      "Documentaries about identity theft and romance scams attract wide audiences eager to learn how fraudsters manipulate unsuspecting victims.",
-    collocations: ["survival instinct", "recognise warning signs", "personal vigilance"]
+      "Public libraries, barbershops, and neighbourhood cafés keep daily papers on hand for dozens of patrons to browse throughout the day.",
+    collocations: ["tangible record", "shared readership", "public archives"]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: SOCIETAL EFFECTS (NEGATIVE & POSITIVE IMPACTS)
+   STUDENT IDEA BANK: DISAGREE SIDE (WHY ONLINE NEWS WILL DOMINATE — MODEL STANCE)
    ========================================================================== */
-export const EFFECTS_IDEA_BANK: IdeaBankItem[] = [
+export const DISAGREE_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "effect-1",
-    badge: "Effect 01 (Negative) • Distorted Fear & Distrust",
-    title: "Exaggerated Anxiety and Eroded Social Trust ('Mean World Syndrome')",
+    id: "disagree-1",
+    badge: "Disagree 01 • Real-Time Speed & Breaking Alerts",
+    title: "Instantaneous Real-Time Updates vs Outdated Print Editions",
     mainIdea:
-      "Constant exposure to dramatised violence and rare extreme offences distorts public perception of actual crime rates, fuelling unnecessary fear.",
+      "Online news platforms deliver breaking developments within seconds, whereas printed newspapers are already outdated by the morning they reach doorsteps.",
     supportingReason:
-      "Heavy viewers frequently assume society is far more dangerous than statistics confirm, leading to suspicion of strangers and weakened community cohesion.",
+      "Because print editions must be typeset and distributed overnight, they cannot compete with live digital coverage during rapidly unfolding events.",
     example:
-      "Suburban residents who binge true-crime series often avoid walking alone at dusk or demand harsher policing even in cities where violent crime has fallen.",
-    collocations: ["distorted perception", "erode social trust", "exaggerated anxiety"]
+      "During international elections, extreme weather alerts, or stock-market shifts, millions rely on live online feeds rather than waiting twenty-four hours for print.",
+    collocations: ["real-time updates", "breaking developments", "instantaneous coverage"]
   },
   {
-    id: "effect-2",
-    badge: "Effect 02 (Positive) • Safety & Scam Awareness",
-    title: "Greater Personal Vigilance and Public Safety Education",
+    id: "disagree-2",
+    badge: "Disagree 02 • Smartphone Accessibility & Low Cost",
+    title: "Effortless Anytime Accessibility and Free/Low-Cost Access",
     mainIdea:
-      "Crime documentaries and dramas educate everyday citizens about common fraud tactics, digital scams, and practical personal safety precautions.",
+      "Smartphones allow people to read news anywhere at any time—often free of charge—eliminating the need to buy or carry bulky paper editions.",
     supportingReason:
-      "Seeing realistic portrayals of deception helps audiences spot red flags early and adopt safer habits online and in public spaces.",
+      "Commuters, students, and busy professionals can scan headlines from multiple global outlets in minutes without paying for separate daily print subscriptions.",
     example:
-      "High-profile docuseries on cyber-fraud and phishing schemes have prompted viewers to tighten banking security and warn elderly relatives.",
-    collocations: ["personal safety precautions", "civic vigilance", "spot warning signs"]
+      "Train and metro passengers overwhelmingly scroll through mobile news apps during their morning commute instead of unfolding broadsheet papers.",
+    collocations: ["effortless accessibility", "mobile news apps", "global outlets"]
   },
   {
-    id: "effect-3",
-    badge: "Effect 03 (Positive) • Justice Scrutiny & Reform",
-    title: "Increased Civic Scrutiny of Wrongful Convictions and Police Conduct",
+    id: "disagree-3",
+    badge: "Disagree 03 • Generational Shift & Digital Natives",
+    title: "Permanent Generational Shift Toward Digital Media Habits",
     mainIdea:
-      "Investigative crime programmes illuminate flaws in legal procedures, encouraging citizens to demand transparency and fair trials.",
+      "Younger generations who grew up with smartphones overwhelmingly consume current affairs online, steadily shrinking print newspapers' future majority.",
     supportingReason:
-      "Public attention on poorly handled evidence or coerced confessions puts constructive pressure on authorities to review questionable verdicts.",
+      "As digital-native millennials and Generation Z become the dominant demographic worldwide, habitual print-newspaper readership naturally declines each decade.",
     example:
-      "Acclaimed investigative docuseries have renewed public interest in cold cases and directly contributed to formal appeals and legal reforms.",
-    collocations: ["miscarriages of justice", "civic scrutiny", "legal accountability"]
+      "University students and young professionals get daily updates from curated news apps, newsletters, and podcasts rather than subscribing to home print delivery.",
+    collocations: ["generational shift", "digital natives", "curated news apps"]
   },
   {
-    id: "effect-4",
-    badge: "Effect 04 (Negative) • Desensitisation & Glamorisation",
-    title: "Emotional Desensitisation to Violence and Romanticising Offenders",
+    id: "disagree-4",
+    badge: "Disagree 04 • Multimedia & Interactive Depth",
+    title: "Rich Multimedia Formats and Interactive Journalism",
     mainIdea:
-      "Repeated consumption of graphic crime entertainment can blunt viewers' empathy for victims while inadvertently glamorising charismatic criminals.",
+      "Digital platforms combine text with live video footage, podcasts, hyperlinks to primary sources, and interactive data graphics that static print cannot match.",
     supportingReason:
-      "When real tragedies are packaged with slick soundtracks and anti-hero framing, vulnerable audiences may view criminal lifestyles as exciting rather than destructive.",
+      "Readers can verify original speeches, explore interactive maps, and compare multiple perspectives instantly within one digital story.",
     example:
-      "Stylish gangster films and dramatised serial-killer biopics often attract online fan followings that overshadow the suffering of real victims' families.",
-    collocations: ["emotional desensitisation", "glamorise offenders", "blunt empathy"]
+      "Modern online investigative reports embed eyewitness video clips and interactive charts that clarify complex economic or climate stories far better than newsprint.",
+    collocations: ["multimedia richness", "interactive data graphics", "primary sources"]
   },
   {
-    id: "effect-5",
-    badge: "Effect 05 (Negative) • Copycat Risks & Forensic Misconceptions",
-    title: "Unrealistic Expectations of Policing ('CSI Effect') and Copycat Behaviour",
+    id: "disagree-5",
+    badge: "Disagree 05 • Collapsing Print Circulation & Digital-Only Shifts",
+    title: "Shrinking Print Viability and Publishers Migrating Online",
     mainIdea:
-      "Sensationalised shows can either give impressionable individuals harmful criminal ideas or create unrealistic public expectations of forensic proof.",
+      "Plummeting print circulation, falling print ad revenue, and rising paper and delivery costs have forced major newspapers to downsize or go digital-only.",
     supportingReason:
-      "Jurors conditioned by fast-paced dramas sometimes expect instant DNA results in every case, while rare vulnerable viewers may imitate depicted methods.",
+      "Even prestigious legacy titles now earn most of their readership and subscription growth online, proving that the industry itself sees digital as primary.",
     example:
-      "Legal experts note that real-life jurors occasionally question solid witness testimony simply because a case lacks flashy laboratory evidence seen on television.",
-    collocations: ["unrealistic expectations", "copycat behaviour", "forensic misconceptions"]
+      "Well-known titles such as The Independent in the UK ceased daily print publication altogether to concentrate exclusively on digital audiences.",
+    collocations: ["plummeting print circulation", "digital migration", "legacy publications"]
   },
   {
-    id: "effect-6",
-    badge: "Effect 06 (Positive) • Career Inspiration in Law & Forensics",
-    title: "Growing Interest in Criminology, Law, and Forensic Science Careers",
+    id: "disagree-6",
+    badge: "Disagree 06 • Environmental Sustainability",
+    title: "Lower Environmental Footprint Compared with Daily Newsprint",
     mainIdea:
-      "Engaging portrayals of investigators, prosecutors, and forensic analysts inspire young people to pursue careers in criminal justice and law enforcement.",
+      "Digital news avoids the massive daily consumption of pulp, ink, and fuel required to print and transport millions of disposable newspapers.",
     supportingReason:
-      "Seeing science and analytical reasoning used to protect communities motivates students to enrol in criminology, law, and forensic chemistry programmes.",
+      "Growing environmental consciousness among modern readers further discourages purchasing single-use paper editions discarded within hours.",
     example:
-      "Universities across Europe and North America have reported sustained rises in criminology and forensic science applications following hit investigative shows.",
-    collocations: ["forensic science", "criminal justice careers", "analytical reasoning"]
+      "Eco-conscious households increasingly cancel daily paper deliveries in favour of digital e-editions on tablets or smartphones.",
+    collocations: ["environmental sustainability", "single-use newsprint", "digital e-editions"]
   }
 ];
 
 /* Backward-compatible aliases */
-export const ADVANTAGES_IDEA_BANK = CAUSES_IDEA_BANK;
-export const DISADVANTAGES_IDEA_BANK = EFFECTS_IDEA_BANK;
+export const CAUSES_IDEA_BANK = AGREE_IDEA_BANK;
+export const EFFECTS_IDEA_BANK = DISAGREE_IDEA_BANK;
+export const ADVANTAGES_IDEA_BANK = AGREE_IDEA_BANK;
+export const DISADVANTAGES_IDEA_BANK = DISAGREE_IDEA_BANK;
 
 /* ==========================================================================
    FACULTY DEEPER PERSPECTIVES
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Benign Masochism & Safe Adrenaline",
+    name: "Editorial Gatekeeping vs Algorithmic Feeds",
     development:
-      "Psychologists call the enjoyment of controlled fear 'benign masochism': viewers enjoy the physiological thrill of suspense precisely because their brain knows the screen guarantees safety."
+      "Print broadsheets curate a balanced daily hierarchy of civic issues, whereas social algorithms often prioritise sensational outrage over public-interest journalism."
   },
   {
-    name: "Algorithmic Reinforcement & True-Crime Boom",
+    name: "Trust Premium in an Era of AI & Disinformation",
     development:
-      "Modern streaming platforms lower production costs with documentary formats while using autoplay cliffhangers and recommendation engines to keep crime audiences locked in."
+      "As synthetic media and clickbait proliferate online, verifiable print mastheads retain symbolic authority—especially among older voters and institutional readers."
   },
   {
-    name: "Puzzle-Solving & Cognitive Engagement",
+    name: "Cognitive Depth of Tactile Reading",
     development:
-      "Unlike passive melodrama, crime mysteries engage working memory—inviting audiences to evaluate clues, detect contradictions, and predict motives like amateur investigators."
+      "Educational psychology studies suggest physical print supports deeper comprehension and retention than fragmented screen skimming interrupted by push alerts."
   },
   {
-    name: "Moral Contrast & Symbolic Order",
+    name: "Global Unevenness in Broadband Access",
     development:
-      "Crime narratives draw sharp lines between right and wrong, offering audiences psychological reassurance that social norms can be defended when offenders face justice."
+      "In regions with low smartphone penetration or costly mobile data, vernacular print newspapers remain a critical democratic lifeline."
   },
   {
-    name: "Vicarious Threat Rehearsal",
+    name: "Shared Civic Agenda (Serendipitous Discovery)",
     development:
-      "Evolutionary psychology suggests audiences—especially people concerned about personal vulnerability—consume crime stories to mentally rehearse spotting danger and deception."
+      "Flipping physical pages exposes readers to international diplomacy or arts coverage they would never click on inside personalised online filter bubbles."
   },
   {
-    name: "Participatory Digital Culture",
+    name: "Niche Longevity vs Majority Dominance",
     development:
-      "True-crime podcasts, Reddit threads, and short-form video breakdowns extend a 50-minute episode into a week-long communal debate, supercharging popularity."
+      "A sharp Band 9 distinction: newspapers may survive as a respected niche medium, yet survival does not mean remaining the primary source for 'the majority of people'."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "Cultivation Theory & 'Mean World Syndrome'",
+    name: "Structural Economics of Digital Migration",
     development:
-      "Media scholars observe that heavy crime-media consumers internalise a distorted worldview, overestimating violent crime even when official national statistics show long-term declines."
+      "Print advertising migrated permanently to search and social platforms, compelling legacy newspapers to pivot toward digital subscriptions, podcasts, and apps."
   },
   {
-    name: "Civic Accountability & Innocence Reviews",
+    name: "Reputable Journalism Has Moved Online (False Dichotomy)",
     development:
-      "On the constructive side, investigative docuseries shine public light on flawed interrogations and cold cases, occasionally mobilising legal teams and justice reforms."
+      "Band 9 insight: reading online no longer means sacrificing credibility—top broadsheets (BBC, Reuters, FT, The Guardian) publish their verified journalism digitally first."
   },
   {
-    name: "Victim Commodification & Empathy Fatigue",
+    name: "Zero-Latency News Cycle",
     development:
-      "Turning real-life tragedies into slick entertainment risks re-traumatising surviving families and numbing audiences to human suffering through repeated graphic depictions."
+      "Modern economic, political, and public-safety events unfold minute by minute; a 24-hour print cycle is structurally incompatible with real-time information needs."
   },
   {
-    name: "The 'CSI Effect' on Courts & Policing",
+    name: "Demographic Replacement Curve",
     development:
-      "Dramatised forensic breakthroughs can inflate jurors' expectations of scientific certainty, complicating prosecutions where solid circumstantial evidence lacks flashy lab visuals."
+      "Every successive cohort enters adulthood consuming news primarily on mobile devices, making a return to majority print readership demographically implausible."
   },
   {
-    name: "Practical Scam Literacy & Self-Protection",
+    name: "Multimodal Information Literacy",
     development:
-      "Well-researched crime documentaries equip ordinary citizens with concrete awareness of financial fraud, online grooming, and coercive control."
+      "Interactive charts, live transcripts, embedded clips, and instant cross-checking across multiple international outlets give digital readers superior context."
   },
   {
-    name: "Balanced Media Literacy as the Key Variable",
+    name: "Environmental & Logistical Efficiency",
     development:
-      "Ultimately, whether crime media harms or helps society depends on critical viewing: treating fictionalised drama as entertainment while using factual journalism to build informed vigilance."
+      "Eliminating daily newsprint production, trucking, and paper waste aligns digital delivery with modern sustainability expectations and publisher cost realities."
   }
 ];
 
 /* ==========================================================================
-   CAUSAL CHAINS (PAIRED CAUSE → SOCIETAL EFFECT ARCHITECTURE)
+   CAUSAL CHAINS (LOGICAL ARGUMENT DEVELOPMENT PATHS)
    ========================================================================== */
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Body 1 Chain: Safe Suspense & Streaming → Distorted Fear",
-    subtitle: "Cause 1 → Negative Societal Effect → Example",
+    title: "Body 1 Chain: Real-Time Speed & Mobile Access → Digital Dominance",
+    subtitle: "Disagree Reason 1 • Speed & Convenience",
     steps: [
-      "Human curiosity about suspense & taboo behaviour + streaming algorithms",
-      "Heavy binge-watching of dramatised violence and extreme true-crime cases",
-      "Distorted perception of real crime rates ('mean world syndrome')",
-      "Eroded community trust & unwarranted fear even in safe neighbourhoods"
+      "Printed newspapers are compiled overnight and delivered once every 24 hours",
+      "Headlines are already outdated during rapidly unfolding events",
+      "Online portals & mobile alerts deliver live updates free or cheaply anywhere",
+      "Majority of readers rely on instant digital feeds rather than print editions"
     ]
   },
   {
     id: "chain-b",
-    title: "Body 2 Chain: Forensic Curiosity → Vigilance & Accountability",
-    subtitle: "Cause 2 → Positive Societal Effect → Example",
+    title: "Body 2 Chain: Generational Shift & Multimedia → Shrinking Print Viability",
+    subtitle: "Disagree Reason 2 • Demographics & Industry Migration",
     steps: [
-      "Public fascination with criminal psychology, forensics & courtroom justice",
-      "Wider viewing of investigative documentaries & legal dramas",
-      "Greater citizen awareness of scams, red flags & legal procedures",
-      "Stronger personal safety habits & public scrutiny of wrongful convictions"
+      "Younger digital-native audiences consume news via apps, videos & podcasts",
+      "Static newsprint cannot match interactive multimedia or hyperlinked depth",
+      "Print circulation plummets while paper & distribution costs climb",
+      "Legacy publishers pivot online (e.g., The Independent), sealing digital dominance"
     ]
   }
 ];
 
 /* ==========================================================================
-   FUNCTIONAL DISCOURSE LINKERS (CAUSE & EFFECT ESSAY BANK)
+   FUNCTIONAL DISCOURSE LINKERS (OPINION ESSAY BANK)
    ========================================================================== */
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Introducing the Main Cause (Why?)",
+    purpose: "Stating Your Extent of Agreement/Disagreement",
     expressions: [
-      "One major reason crime-themed programmes have become so popular is that…",
-      "Another compelling driver behind the rise of crime media is…",
-      "This growing appeal stems primarily from…"
+      "I strongly disagree with this view, as…",
+      "While print journalism may retain a loyal niche audience, I firmly believe that…",
+      "In my opinion, the internet has decisively overtaken newspapers because…"
     ]
   },
   {
-    purpose: "Linking Directly From Cause to Societal Effect",
+    purpose: "Introducing Main Reason 1 & Main Reason 2",
     expressions: [
-      "However, this constant exposure to dramatised violence can negatively affect society by…",
-      "Encouragingly, this curiosity can produce positive societal effects by…",
-      "As a direct consequence, heavy viewers often…"
+      "One compelling reason newspapers will not remain the leading news source is that…",
+      "Furthermore, generational media habits and interactive multimedia formats have…",
+      "Equally decisive is the rapid decline in print circulation…"
     ]
   },
   {
-    purpose: "Explaining Psychological & Social Mechanisms",
+    purpose: "Contrasting Print Newspapers with Online News",
     expressions: [
-      "When viewers repeatedly watch graphic criminal narratives,…",
-      "Because streaming platforms promote cliffhanger binge-watching,…",
-      "Informed audiences are better equipped to…"
+      "By contrast, online news portals and reputable broadcasters deliver…",
+      "Unlike static newsprint, digital platforms combine text with…",
+      "Rather than waiting twenty-four hours for a printed edition, millions now…"
     ]
   },
   {
-    purpose: "Giving Concrete Real-World Examples",
+    purpose: "Developing Logical Cause & Consequence",
     expressions: [
-      "For example, binge-watching true-crime docuseries frequently leads…",
-      "For instance, high-profile investigative documentaries and courtroom series have…",
-      "A clear illustration of this is…"
+      "Because printed editions are compiled the night before publication,…",
+      "Simultaneously, plummeting print circulation and rising paper costs have forced…",
+      "Consequently, physical newspapers have become both scarcer and…"
     ]
   },
   {
-    purpose: "Contrasting Negative vs Positive Societal Effects",
+    purpose: "Anchoring with Real-World Examples",
     expressions: [
-      "While excessive consumption can fuel exaggerated fear,…",
-      "On the constructive side, crime journalism strengthens…",
-      "Despite these social drawbacks, such programming also…"
+      "During fast-moving global events such as…, for instance, millions rely on…",
+      "Legacy publications such as The Independent in the UK, for example, ceased…",
+      "This clearly illustrates how decisively mainstream readership has migrated…"
     ]
   },
   {
-    purpose: "Academic Cause-and-Effect Verbs",
+    purpose: "Nuanced Concession (Band 9 Precision)",
     expressions: [
-      "fuel exaggerated anxiety / erode social trust",
-      "distort public perceptions / foster civic vigilance",
-      "prompt authorities to review wrongful convictions"
+      "Although printed newspapers have historically served as the cornerstone of…",
+      "While print journalism may retain a loyal niche audience,…",
+      "Even though older demographics still value tangible editions,…"
     ]
   },
   {
-    purpose: "Summing Up in the Conclusion",
+    purpose: "Concluding & Restating Opinion",
     expressions: [
-      "In conclusion, the growing appeal of crime shows and films stems primarily from…",
-      "To sum up, although heavy viewing can distort perceptions of safety,…",
-      "Overall, crime entertainment reflects both… and produces mixed effects on society."
+      "In conclusion, I firmly disagree that newspapers will remain the principal news source…",
+      "To sum up, the superior speed, convenience, and multimedia richness of online platforms ensure…",
+      "Ultimately, the internet will continue to dominate how the majority stay informed."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATA OBJECT — CRIME TV SHOWS & MOVIES (CAUSE & EFFECT)
+   MASTER TASK 2 DATA OBJECT — NEWSPAPERS VS INTERNET NEWS (OPINION ESSAY)
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "crime-shows-movies-cause-effect",
-  taskType: "Two-Part Essay (Cause & Effect)",
-  title: "Popularity of Crime TV Shows & Movies: Causes and Societal Effects",
+  id: "newspapers-vs-internet-news-opinion",
+  taskType: "Opinion Essay (To What Extent Do You Agree or Disagree?)",
+  title: "Newspapers vs Online News: Which Will Remain the Primary Source?",
   questionText:
-    "Watching TV shows and movies about crime is becoming more and more popular these days.\n\nWhy? What effect does it have on society?",
+    "Newspaper is the most important news source. Although more and more people read news on the internet, the newspaper will remain the most important source of news for the majority of the people.\n\nTo what extent do you agree or disagree?",
   audioUrl: "",
   timingSeconds: 180,
 
   sampleIntro:
-    "In recent years, television dramas, documentaries, and films centred on crime have attracted a rapidly growing global audience. This essay will examine the key psychological and technological factors driving this surge in popularity before analysing its mixed social effects—namely, heightened public anxiety alongside greater civic awareness of safety and justice.",
+    "Although printed newspapers have historically served as the cornerstone of public journalism, some argue that they will continue to be the primary source of news for most people despite rising online readership. I strongly disagree with this view, as the unmatched speed, accessibility, and multimedia depth of digital news—combined with declining print circulation and younger generations' media habits—make the internet the dominant news medium for the majority.",
 
   sampleConclusion:
-    "In conclusion, the growing appeal of crime shows and films stems primarily from viewers' desire for safe psychological suspense and genuine curiosity about forensic justice. While excessive consumption can fuel exaggerated fear and distrust, such programming also strengthens public safety awareness and civic scrutiny across society.",
+    "In conclusion, I firmly disagree that newspapers will remain the principal news source for most people. While print journalism may retain a loyal niche audience, the superior speed, convenience, multimedia richness, and generational reach of online platforms ensure that the internet will continue to dominate how the majority stay informed.",
 
   recommendedPosition:
-    "Balanced Two-Part Thesis: Pair 1 major cause directly with its societal effect and a concrete example in Body 1 (negative effect: fear/distrust) and Body 2 (positive effect: vigilance/justice scrutiny).",
+    "Strongly Disagree (with a brief Band 9 nod to print's niche readership): online news platforms have already overtaken print and will dominate for the majority due to real-time speed, smartphone convenience, multimedia depth, and generational shift.",
 
   strongestArgument:
-    "Body 1 pairs safe psychological suspense & streaming culture with distorted fear ('mean world syndrome'); Body 2 pairs fascination with forensics & justice with practical safety awareness and scrutiny of wrongful convictions.",
+    "Body 1 proves why online speed, real-time alerts, and smartphone convenience make 24-hour print cycles obsolete; Body 2 proves how digital-native demographics, multimedia formats, and publishers migrating online seal digital dominance.",
 
   introPlanningPoints: [
-    "Sentence 1: Paraphrase 'Watching TV shows and movies about crime is becoming more and more popular these days' using formal phrasing ('television dramas, documentaries, and films centred on crime have attracted a rapidly growing global audience').",
-    "Sentence 2: Write a clear Thesis previewing BOTH the causes (psychological & technological drivers) and the mixed societal effects (heightened anxiety vs greater civic awareness)."
+    "Sentence 1: Paraphrase the prompt neutrally ('Although printed newspapers have historically served as the cornerstone of public journalism, some argue they will continue to be the primary source of news for most people despite rising online readership.').",
+    "Sentence 2: Declare your exact extent of disagreement immediately ('I strongly disagree with this view...') and preview both body paragraph pillars (speed/accessibility + generational/multimedia shift)."
   ],
 
   conclusionPlanningPoints: [
-    "Sentence 1: Sum-up both main causes (safe psychological suspense + curiosity about forensic justice).",
-    "Sentence 2: Sum-up both societal effects cleanly (exaggerated fear/distrust alongside stronger safety awareness and civic scrutiny) with zero new arguments."
+    "Sentence 1: Restate your firm disagreement clearly ('In conclusion, I firmly disagree that newspapers will remain the principal news source for most people.').",
+    "Sentence 2: Sum up all main reasons cleanly (speed, convenience, multimedia richness, generational reach) while briefly acknowledging print's loyal niche audience."
   ],
 
   classroomDiscussion: {
     question:
-      "If crime shows can make people feel more anxious about everyday safety, why do millions still binge-watch them—and can they actually benefit society?",
+      "Notice the prompt says 'for the majority of people': can newspapers still be trusted by some readers while losing their place as the main source for the majority?",
     followUps: [
-      "What makes watching a crime mystery different from experiencing real danger?",
-      "Have you or someone you know become more cautious—or more fearful—after watching a true-crime series?",
-      "Can investigative documentaries genuinely improve police accountability and public awareness of scams?"
+      "Where did you read or hear your very last breaking news story—in a printed newspaper or on a phone?",
+      "If major newspapers like BBC, Reuters, or The Guardian publish verified articles online, does the internet still lack credibility?",
+      "What happens to daily print circulation as younger smartphone-native generations become the majority?"
     ],
     pedagogicalInsight:
-      "Helps students connect each Cause directly to its matching Societal Effect so Body 1 and Body 2 flow as tight, Band 9 paired arguments."
+      "Sharpening students' focus on the key qualifier 'for the majority of people' unlocks Band 9 Task Response!"
   },
 
   workbookTopSix: [
-    "Psychological Suspense & Safe Exploration of Taboo Behaviour",
-    "Fascination with Criminal Psychology & Forensic Investigation",
-    "On-Demand Streaming Algorithms & Binge-Watch Culture",
-    "Distorted Fear & Eroded Social Trust ('Mean World Syndrome')",
-    "Greater Personal Safety Vigilance & Scam Awareness",
-    "Civic Scrutiny of Wrongful Convictions & Legal Accountability"
+    "Instantaneous Real-Time Updates vs 24-Hour Print Lag",
+    "Anytime Smartphone Accessibility & Free/Low-Cost Reach",
+    "Generational Shift Toward Digital-Native News Habits",
+    "Interactive Multimedia Formats (Video, Podcasts, Data Graphics)",
+    "Plummeting Print Circulation & Legacy Digital Migration",
+    "Nuanced Concession: Print's Editorial Credibility & Niche Loyalty"
   ],
 
   modelSentences: {
     positive:
-      "Encouragingly, public fascination with forensic investigation and legal dramas strengthens civic vigilance by educating citizens about scams and encouraging scrutiny of wrongful convictions.",
+      "One compelling reason newspapers will not remain the leading news source is that digital platforms offer instantaneous updates and effortless global accessibility that print media simply cannot match.",
     balanced:
-      "While heavy consumption of dramatised crime can distort perceptions of everyday safety and erode social trust, well-researched crime documentaries also promote personal vigilance and legal accountability."
+      "While print journalism may retain a loyal niche audience, the superior speed, convenience, multimedia richness, and generational reach of online platforms ensure that the internet will continue to dominate how the majority stay informed."
   },
 
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "cause-1",
-        label: "Safe suspense & taboo curiosity",
-        note: "Thrill of danger from home, amplified by streaming platforms."
+        id: "agree-1",
+        label: "Editorial credibility & fact-checking",
+        note: "Trusted broadsheets counter online misinformation and clickbait."
       },
       {
-        id: "cause-2",
-        label: "Forensics & justice fascination",
-        note: "Interactive puzzle-solving and interest in how truth is uncovered."
+        id: "agree-2",
+        label: "Older demographics & tactile comfort",
+        note: "Habitual print readers prefer paper without eye strain."
       },
       {
-        id: "cause-3",
-        label: "Streaming algorithms & binge pacing",
-        note: "Cliffhangers and instant access turn crime series into global hits."
+        id: "agree-3",
+        label: "Developing & rural connectivity gaps",
+        note: "Affordable print still reaches low-internet regions reliably."
       },
       {
-        id: "cause-4",
-        label: "Moral closure & online sleuthing",
-        note: "Comfort of seeing justice served + social-media theory debates."
+        id: "agree-4",
+        label: "Distraction-free long-form depth",
+        note: "Focused reading without notifications or filter bubbles."
       }
     ],
     solutions: [
       {
-        id: "effect-1",
-        label: "Exaggerated fear & social distrust",
-        note: "Viewers overestimate real crime rates ('mean world syndrome')."
+        id: "disagree-1",
+        label: "Real-time speed & breaking alerts",
+        note: "Print is outdated by morning; online updates within seconds."
       },
       {
-        id: "effect-2",
-        label: "Safety & scam awareness",
-        note: "Citizens learn red flags and adopt practical personal precautions."
+        id: "disagree-2",
+        label: "Smartphone convenience & low cost",
+        note: "Instant global access anywhere, often free of charge."
       },
       {
-        id: "effect-3",
-        label: "Scrutiny of wrongful convictions",
-        note: "Documentaries renew public pressure to review flawed legal cases."
+        id: "disagree-3",
+        label: "Generational shift & multimedia",
+        note: "Digital natives prefer news apps, videos, podcasts & graphics."
       },
       {
-        id: "effect-4",
-        label: "Desensitisation & glamorisation",
-        note: "Graphic repetition can blunt empathy or romanticise offenders."
+        id: "disagree-4",
+        label: "Declining circulation & digital-only",
+        note: "Legacy titles like The Independent dropped print altogether."
       }
     ],
     teachingRecommendation:
-      "Master the exact 4-paragraph Paired Cause-and-Effect Architecture: INTRO (Paraphrase + Thesis), BODY 1 (1 Cause + Negative Effect + Example), BODY 2 (1 Cause + Positive Effect + Example), CON (Sum-up)."
+      "Master the crisp 4-Paragraph Opinion Essay Architecture: INTRO (Paraphrase + Clear Opinion), BODY 1 (1 Main reason + Supporting reasons + Example), BODY 2 (1 Main reason + Supporting reasons + Example), CON (Sum-up all main reasons + Restate opinion)."
   },
 
-  causesIdeaBank: CAUSES_IDEA_BANK,
-  solutionsIdeaBank: EFFECTS_IDEA_BANK,
+  causesIdeaBank: AGREE_IDEA_BANK,
+  solutionsIdeaBank: DISAGREE_IDEA_BANK,
 
   /* ==========================================================================
-     MANDATORY 4-PARAGRAPH ARCHITECTURE:
-     - INTRO: Paraphrase the question + thesis
-     - BODY 1: 1 cause + effect + example
-     - BODY 2: 1 cause + effect + example
-     - CON: Sum-up
+     MANDATORY 4-PARAGRAPH OPINION ARCHITECTURE:
+     - INTRO: Paraphrase the question + opinion
+     - BODY 1: 1 main reason + supporting reasons + example
+     - BODY 2: 1 main reason + supporting reasons + example
+     - CON: Sum-up all main reasons + restate opinion
      ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
-      side: "advantages",
-      title: "Body 1 (Cause 1 + Effect 1 + Example): Safe Suspense & Streaming → Distorted Fear",
-      theme: "Psychological Thrill & On-Demand Streaming → Exaggerated Anxiety & Eroded Trust",
+      side: "strong_opinion",
+      title: "Body 1 (Main Reason 1): Real-Time Speed & Effortless Global Accessibility",
+      theme: "Instant Updates, Smartphone Convenience & Free/Affordable Access",
       mainReason:
-        "One major reason crime-themed programmes have become so popular is that they satisfy human curiosity about suspense, mystery, and taboo behaviour within the complete safety of home, a trend amplified by on-demand streaming platforms.",
+        "One compelling reason newspapers will not remain the leading news source is that digital platforms offer instantaneous updates and effortless global accessibility that print media simply cannot match.",
       supportingReasons:
-        "However, this constant exposure to dramatised violence and high-profile offences can negatively affect society by distorting public perceptions of real-world crime rates and eroding social trust. When viewers repeatedly watch graphic criminal narratives, they often overestimate everyday danger and become unnecessarily suspicious of strangers—a phenomenon psychologists describe as \"mean world syndrome\".",
+        "Because printed editions are compiled the night before publication, their headlines are often outdated by the time readers pick them up the next morning. By contrast, online news portals, mobile alerts, and reputable broadcasters deliver breaking developments within seconds—often free of charge or through affordable digital subscriptions accessible anywhere via smartphone.",
       example:
-        "For example, binge-watching true-crime docuseries frequently leads suburban residents to demand harsher policing or avoid public spaces even in neighbourhoods where official crime statistics have steadily declined.",
+        "During fast-moving global events such as international elections, extreme weather warnings, or financial market shifts, for instance, millions rely on live digital feeds rather than waiting twenty-four hours for a printed edition.",
       band9Snippet:
-        "“One major reason crime-themed programmes have become so popular is that they satisfy human curiosity about suspense, mystery, and taboo behaviour within the complete safety of home...”"
+        "“One compelling reason newspapers will not remain the leading news source is that digital platforms offer instantaneous updates and effortless global accessibility that print media simply cannot match.”"
     },
     {
       paraNumber: 2,
-      side: "disadvantages",
-      title: "Body 2 (Cause 2 + Effect 2 + Example): Forensic Curiosity → Vigilance & Justice Scrutiny",
-      theme: "Interest in Criminal Psychology & Forensics → Safety Awareness & Legal Accountability",
+      side: "strong_opinion",
+      title: "Body 2 (Main Reason 2): Generational Shift, Multimedia Depth & Print Decline",
+      theme: "Digital-Native Habits, Interactive Formats & Publishers Migrating Online",
       mainReason:
-        "Another compelling driver behind the rise of crime media is widespread fascination with criminal psychology, forensic investigation, and how legal institutions uncover the truth.",
+        "Furthermore, generational media habits and interactive multimedia formats have permanently shifted the majority of readers away from physical newspapers.",
       supportingReasons:
-        "Encouragingly, this curiosity can produce positive societal effects by educating ordinary citizens about common fraud tactics, personal safety precautions, and the inner workings of the justice system. Informed audiences are better equipped to recognise warning signs in everyday life and are more likely to scrutinise miscarriages of justice or institutional bias.",
+        "Younger demographics who grew up with smartphones overwhelmingly consume current affairs through curated news apps, podcasts, short explainer videos, and interactive data graphics—rich formats that static newsprint cannot replicate. Simultaneously, plummeting print circulation and rising paper and distribution costs have forced major publishers to downsize print runs or move exclusively online, making newspapers both scarcer and less environmentally sustainable.",
       example:
-        "For instance, high-profile investigative documentaries and courtroom series have not only taught viewers how to spot financial scams and digital manipulation, but have also renewed public pressure on authorities to reopen unsolved cold cases and review wrongful convictions.",
+        "Legacy publications such as The Independent in the UK, for example, ceased daily print production altogether to focus on digital audiences, illustrating how decisively mainstream readership has migrated to the internet.",
       band9Snippet:
-        "“Encouragingly, this curiosity can produce positive societal effects by educating ordinary citizens about common fraud tactics, personal safety precautions, and the inner workings of the justice system.”"
+        "“Simultaneously, plummeting print circulation and rising paper and distribution costs have forced major publishers to downsize print runs or move exclusively online...”"
     }
   ],
 
-  // 18 High-Band Vocabulary Items for Crime Shows & Movies
+  // 18 High-Band Vocabulary Items for Newspapers vs Internet News
   vocabList: [
     {
-      word: "Vicarious Thrill",
-      definition: "Excitement experienced secondhand by watching someone else's danger from safety.",
-      phonetic: "/vɪˈkeə.ri.əs θrɪl/",
-      term: "Vicarious Thrill",
-      meaning: "Feeling suspense or excitement safely through a screen rather than in real life.",
-      example: "Crime dramas offer audiences a vicarious thrill without exposing them to physical danger.",
-      sampleSentence: "Crime dramas offer audiences a vicarious thrill without exposing them to physical danger.",
-      collocations: ["experience a vicarious thrill", "safe vicarious thrill", "vicarious excitement"]
+      word: "Real-Time Updates",
+      definition: "Immediate, live reporting of breaking news as events unfold minute by minute.",
+      phonetic: "/ˌrɪəl ˈtaɪm ˈʌp.deɪts/",
+      term: "Real-Time Updates",
+      meaning: "Instant news updates delivered within seconds of an event happening.",
+      example: "Online portals deliver real-time updates that overnight print editions cannot match.",
+      sampleSentence: "Online portals deliver real-time updates that overnight print editions cannot match.",
+      collocations: ["deliver real-time updates", "live real-time feeds", "instantaneous updates"]
     },
     {
-      word: "Taboo Behaviour",
-      definition: "Actions forbidden or strongly disapproved of by social norms and the law.",
-      phonetic: "/təˈbuː bɪˈheɪ.vjər/",
-      term: "Taboo Behaviour",
-      meaning: "Forbidden or socially unacceptable acts that nonetheless spark human curiosity.",
-      example: "Viewers are often intrigued by taboo behaviour explored from the comfort of home.",
-      sampleSentence: "Viewers are often intrigued by taboo behaviour explored from the comfort of home.",
-      collocations: ["explore taboo behaviour", "curiosity about taboo behaviour", "socially taboo"]
+      word: "Print Circulation",
+      definition: "The total number of physical newspaper copies distributed and sold regularly.",
+      phonetic: "/prɪnt ˌsɜː.kjəˈleɪ.ʃən/",
+      term: "Print Circulation",
+      meaning: "How many physical copies of a newspaper are printed and bought.",
+      example: "Plummeting print circulation has forced many historic dailies to pivot online.",
+      sampleSentence: "Plummeting print circulation has forced many historic dailies to pivot online.",
+      collocations: ["plummeting print circulation", "declining circulation", "daily print runs"]
     },
     {
-      word: "Dramatised Violence",
-      definition: "Violent acts exaggerated or stylised for entertainment on television or film.",
-      phonetic: "/ˈdræm.ə.taɪzd ˈvaɪə.ləns/",
-      term: "Dramatised Violence",
-      meaning: "Fictionalised or heightened portrayals of violence designed to hold viewer attention.",
-      example: "Repeated exposure to dramatised violence can distort perceptions of everyday safety.",
-      sampleSentence: "Repeated exposure to dramatised violence can distort perceptions of everyday safety.",
-      collocations: ["exposure to dramatised violence", "graphic dramatised violence", "depict dramatised violence"]
+      word: "Editorial Credibility",
+      definition: "Trustworthiness earned through verified journalism, rigorous fact-checking, and accountability.",
+      phonetic: "/ˌed.ɪˈtɔː.ri.əl ˌkred.əˈbɪl.ə.ti/",
+      term: "Editorial Credibility",
+      meaning: "Public trust in a news outlet's accuracy and professional reporting standards.",
+      example: "Reputable newspapers retain editorial credibility, yet now publish their verified work online too.",
+      sampleSentence: "Reputable newspapers retain editorial credibility, yet now publish their verified work online too.",
+      collocations: ["editorial credibility", "rigorous fact-checking", "verified journalism"]
     },
     {
-      word: "Distorted Perception",
-      definition: "An inaccurate or exaggerated understanding of reality shaped by selective media.",
-      phonetic: "/dɪˈstɔː.tɪd pəˈsep.ʃən/",
-      term: "Distorted Perception",
-      meaning: "A warped sense of how common real-world crime actually is.",
-      example: "True-crime marathons can create a distorted perception of neighbourhood crime rates.",
-      sampleSentence: "True-crime marathons can create a distorted perception of neighbourhood crime rates.",
-      collocations: ["distorted perception of crime", "foster a distorted perception", "media-distorted perception"]
+      word: "Digital Migration",
+      definition: "The large-scale shift of readers, advertisers, and publishers from print to online platforms.",
+      phonetic: "/ˈdɪdʒ.ɪ.təl maɪˈɡreɪ.ʃən/",
+      term: "Digital Migration",
+      meaning: "The move of audiences and news businesses from physical paper to the internet.",
+      example: "The rapid digital migration of mainstream readers has reshaped global journalism.",
+      sampleSentence: "The rapid digital migration of mainstream readers has reshaped global journalism.",
+      collocations: ["rapid digital migration", "migrate online", "digital-first strategy"]
     },
     {
-      word: "Erode Social Trust",
-      definition: "To gradually weaken mutual confidence and goodwill among members of a community.",
-      phonetic: "/ɪˈrəʊd ˈsəʊ.ʃəl trʌst/",
-      term: "Erode Social Trust",
-      meaning: "To slowly make neighbours and strangers more suspicious of one another.",
-      example: "Constant fear-inducing crime coverage can erode social trust across local communities.",
-      sampleSentence: "Constant fear-inducing crime coverage can erode social trust across local communities.",
-      collocations: ["erode social trust", "erode community cohesion", "undermine public trust"]
+      word: "Legacy Publications",
+      definition: "Long-established traditional newspapers and magazines founded before the internet era.",
+      phonetic: "/ˈleɡ.ə.si ˌpʌb.lɪˈkeɪ.ʃənz/",
+      term: "Legacy Publications",
+      meaning: "Historic print newspapers that have existed for decades.",
+      example: "Legacy publications such as The Independent ceased daily print editions to focus online.",
+      sampleSentence: "Legacy publications such as The Independent ceased daily print editions to focus online.",
+      collocations: ["legacy publications", "traditional broadsheets", "established dailies"]
     },
     {
-      word: "Desensitisation",
-      definition: "Gradual loss of emotional sensitivity or empathy after repeated exposure to shocking images.",
-      phonetic: "/diːˌsen.sɪ.taɪˈzeɪ.ʃən/",
-      term: "Desensitisation",
-      meaning: "Becoming emotionally numb to violence or victim suffering through constant viewing.",
-      example: "Critics warn that graphic crime entertainment promotes emotional desensitisation.",
-      sampleSentence: "Critics warn that graphic crime entertainment promotes emotional desensitisation.",
-      collocations: ["emotional desensitisation", "desensitisation to violence", "gradual desensitisation"]
+      word: "Multimedia Richness",
+      definition: "Combining written reporting with video clips, audio podcasts, and interactive graphics.",
+      phonetic: "/ˌmʌl.tiˈmiː.di.ə ˈrɪtʃ.nəs/",
+      term: "Multimedia Richness",
+      meaning: "Using video, audio, and visuals together to explain news stories clearly.",
+      example: "The multimedia richness of online news engages younger readers far more than static text.",
+      sampleSentence: "The multimedia richness of online news engages younger readers far more than static text.",
+      collocations: ["multimedia richness", "interactive data graphics", "explainer videos"]
     },
     {
-      word: "Glamorise",
-      definition: "To make something harmful or illegal appear attractive, stylish, or admirable.",
-      phonetic: "/ˈɡlæm.ə.raɪz/",
-      term: "Glamorise",
-      meaning: "To portray criminals or illegal lifestyles in a flattering, exciting light.",
-      example: "Stylish gangster movies are often accused of glamorising ruthless offenders.",
-      sampleSentence: "Stylish gangster movies are often accused of glamorising ruthless offenders.",
-      collocations: ["glamorise criminals", "glamorise illegal lifestyles", "inadvertently glamorise"]
+      word: "Digital Natives",
+      definition: "Generations born and raised in the age of smartphones, broadband, and social platforms.",
+      phonetic: "/ˈdɪdʒ.ɪ.təl ˈneɪ.tɪvz/",
+      term: "Digital Natives",
+      meaning: "Younger people who naturally rely on digital devices for daily information.",
+      example: "Digital natives overwhelmingly follow current affairs through mobile apps rather than newsprint.",
+      sampleSentence: "Digital natives overwhelmingly follow current affairs through mobile apps rather than newsprint.",
+      collocations: ["digital natives", "younger demographics", "generational shift"]
     },
     {
-      word: "Forensic Investigation",
-      definition: "The scientific analysis of physical and digital evidence to solve criminal offences.",
-      phonetic: "/fəˈren.zɪk ɪnˌves.tɪˈɡeɪ.ʃən/",
-      term: "Forensic Investigation",
-      meaning: "Using laboratory science and clues to uncover how a crime was committed.",
-      example: "Public fascination with forensic investigation drives the popularity of detective series.",
-      sampleSentence: "Public fascination with forensic investigation drives the popularity of detective series.",
-      collocations: ["forensic investigation", "forensic evidence", "forensic breakthroughs"]
+      word: "Breaking Developments",
+      definition: "Urgent, newly emerging news events that require immediate public reporting.",
+      phonetic: "/ˈbreɪ.kɪŋ dɪˈvel.əp.mənts/",
+      term: "Breaking Developments",
+      meaning: "Fresh, fast-moving news stories happening right now.",
+      example: "Mobile alerts notify citizens about breaking developments within seconds.",
+      sampleSentence: "Mobile alerts notify citizens about breaking developments within seconds.",
+      collocations: ["breaking developments", "fast-moving global events", "live news feeds"]
     },
     {
-      word: "Criminal Psychology",
-      definition: "The study of the motives, thoughts, and behavioural patterns of offenders.",
-      phonetic: "/ˈkrɪm.ɪ.nəl saɪˈkɒl.ə.dʒi/",
-      term: "Criminal Psychology",
-      meaning: "Understanding why people commit crimes and how their minds operate.",
-      example: "Audiences are drawn to documentaries that unpack criminal psychology in depth.",
-      sampleSentence: "Audiences are drawn to documentaries that unpack criminal psychology in depth.",
-      collocations: ["criminal psychology", "psychological profiling", "criminal motives"]
+      word: "Static Newsprint",
+      definition: "Unchanging printed newspaper pages that cannot incorporate live updates or video.",
+      phonetic: "/ˈstæt.ɪk ˈnjuːz.prɪnt/",
+      term: "Static Newsprint",
+      meaning: "Fixed physical paper pages that cannot update once printed.",
+      example: "Interactive online charts convey complex economic trends far better than static newsprint.",
+      sampleSentence: "Interactive online charts convey complex economic trends far better than static newsprint.",
+      collocations: ["static newsprint", "printed editions", "physical broadsheets"]
     },
     {
-      word: "Civic Vigilance",
-      definition: "Active public alertness and careful attention to community safety and fairness.",
-      phonetic: "/ˈsɪv.ɪk ˈvɪdʒ.ɪ.ləns/",
-      term: "Civic Vigilance",
-      meaning: "Informed awareness that helps citizens protect themselves and hold institutions accountable.",
-      example: "Well-researched crime documentaries encourage civic vigilance against financial fraud.",
-      sampleSentence: "Well-researched crime documentaries encourage civic vigilance against financial fraud.",
-      collocations: ["strengthen civic vigilance", "public vigilance", "informed vigilance"]
+      word: "Curated News Apps",
+      definition: "Mobile applications that organise personalised, up-to-date headlines from trusted outlets.",
+      phonetic: "/kjʊəˈreɪ.tɪd njuːz æps/",
+      term: "Curated News Apps",
+      meaning: "Smartphone apps that collect and organise daily news cleanly in one place.",
+      example: "Busy commuters prefer scanning curated news apps on their phones each morning.",
+      sampleSentence: "Busy commuters prefer scanning curated news apps on their phones each morning.",
+      collocations: ["curated news apps", "digital subscriptions", "mobile alerts"]
     },
     {
-      word: "Miscarriage of Justice",
-      definition: "A failure of the legal system resulting in an unfair verdict or wrongful conviction.",
-      phonetic: "/ˌmɪs.kær.ɪdʒ əv ˈdʒʌs.tɪs/",
-      term: "Miscarriage of Justice",
-      meaning: "When an innocent person is wrongly convicted or a legal case is mishandled.",
-      example: "Investigative series have helped expose serious miscarriages of justice.",
-      sampleSentence: "Investigative series have helped expose serious miscarriages of justice.",
-      collocations: ["miscarriage of justice", "wrongful conviction", "overturn a conviction"]
+      word: "Viral Misinformation",
+      definition: "False or misleading claims that spread rapidly across social networks without verification.",
+      phonetic: "/ˈvaɪə.rəl ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+      term: "Viral Misinformation",
+      meaning: "Fake or unverified news spreading quickly online.",
+      example: "Supporters of print argue that verified dailies help counter viral misinformation.",
+      sampleSentence: "Supporters of print argue that verified dailies help counter viral misinformation.",
+      collocations: ["viral misinformation", "unverified rumours", "clickbait headlines"]
     },
     {
-      word: "Institutional Bias",
-      definition: "Unfair patterns embedded within official organisations such as police or courts.",
-      phonetic: "/ˌɪn.stɪˈtjuː.ʃən.əl ˈbaɪ.əs/",
-      term: "Institutional Bias",
-      meaning: "Systemic unfairness in how authorities investigate or prosecute different groups.",
-      example: "Courtroom documentaries prompt viewers to scrutinise institutional bias in policing.",
-      sampleSentence: "Courtroom documentaries prompt viewers to scrutinise institutional bias in policing.",
-      collocations: ["scrutinise institutional bias", "systemic bias", "legal accountability"]
+      word: "Cornerstone",
+      definition: "A foundational, indispensable pillar upon which a system has historically rested.",
+      phonetic: "/ˈkɔː.nə.stəʊn/",
+      term: "Cornerstone",
+      meaning: "A central historic foundation of something important.",
+      example: "Printed newspapers historically served as the cornerstone of public journalism.",
+      sampleSentence: "Printed newspapers historically served as the cornerstone of public journalism.",
+      collocations: ["cornerstone of journalism", "historical cornerstone", "civic cornerstone"]
     },
     {
-      word: "On-Demand Streaming",
-      definition: "Digital video platforms allowing subscribers to watch entire series whenever they choose.",
-      phonetic: "/ɒn dɪˈmɑːnd ˈstriː.mɪŋ/",
-      term: "On-Demand Streaming",
-      meaning: "Instant subscription access to movies and TV episodes at any time.",
-      example: "On-demand streaming platforms have accelerated the global true-crime boom.",
-      sampleSentence: "On-demand streaming platforms have accelerated the global true-crime boom.",
-      collocations: ["on-demand streaming platforms", "streaming algorithms", "binge-watch culture"]
+      word: "Outdated",
+      definition: "No longer current or accurate because newer developments have already occurred.",
+      phonetic: "/ˌaʊtˈdeɪ.tɪd/",
+      term: "Outdated",
+      meaning: "Behind the latest events and no longer up to date.",
+      example: "Morning print headlines are frequently outdated before readers finish breakfast.",
+      sampleSentence: "Morning print headlines are frequently outdated before readers finish breakfast.",
+      collocations: ["already outdated", "quickly outdated", "rapidly obsolete"]
     },
     {
-      word: "Mean World Syndrome",
-      definition: "A cognitive bias where heavy media viewers believe the world is far more dangerous than it really is.",
-      phonetic: "/miːn wɜːld ˈsɪn.drəʊm/",
-      term: "Mean World Syndrome",
-      meaning: "Psychological tendency to overestimate real crime after watching violent shows.",
-      example: "Repeated exposure to crime dramas can trigger what psychologists call mean world syndrome.",
-      sampleSentence: "Repeated exposure to crime dramas can trigger what psychologists call mean world syndrome.",
-      collocations: ["mean world syndrome", "heightened paranoia", "perceived danger"]
+      word: "Niche Audience",
+      definition: "A smaller, specialised segment of readers rather than the general majority.",
+      phonetic: "/niːʃ ˈɔː.di.əns/",
+      term: "Niche Audience",
+      meaning: "A loyal but relatively small group of dedicated readers.",
+      example: "While print newspapers will keep a loyal niche audience, digital news serves the majority.",
+      sampleSentence: "While print newspapers will keep a loyal niche audience, digital news serves the majority.",
+      collocations: ["loyal niche audience", "niche readership", "mainstream majority"]
     },
     {
-      word: "Copycat Behaviour",
-      definition: "Imitating criminal methods or unlawful acts previously witnessed in media.",
-      phonetic: "/ˈkɒp.i.kæt bɪˈheɪ.vjər/",
-      term: "Copycat Behaviour",
-      meaning: "Replicating illegal acts shown in television shows or films.",
-      example: "Some sociologists worry that overly detailed crime plots could inspire copycat behaviour.",
-      sampleSentence: "Some sociologists worry that overly detailed crime plots could inspire copycat behaviour.",
-      collocations: ["copycat behaviour", "copycat offences", "vulnerable viewers"]
+      word: "Environmentally Sustainable",
+      definition: "Causing minimal ecological harm or resource depletion over the long term.",
+      phonetic: "/ɪnˌvaɪ.rənˈmen.təl.i səˈsteɪ.nə.bəl/",
+      term: "Environmentally Sustainable",
+      meaning: "Eco-friendly and avoiding needless paper and transport waste.",
+      example: "Digital e-editions are significantly more environmentally sustainable than daily paper runs.",
+      sampleSentence: "Digital e-editions are significantly more environmentally sustainable than daily paper runs.",
+      collocations: ["environmentally sustainable", "paper and distribution costs", "ecological footprint"]
     },
     {
-      word: "Personal Precautions",
-      definition: "Practical preventive steps taken by individuals to stay safe from crime or fraud.",
-      phonetic: "/ˈpɜː.sən.əl prɪˈkɔː.ʃənz/",
-      term: "Personal Precautions",
-      meaning: "Everyday safety habits that reduce vulnerability to scams or danger.",
-      example: "Fraud documentaries encourage viewers to take stronger personal precautions online.",
-      sampleSentence: "Fraud documentaries encourage viewers to take stronger personal precautions online.",
-      collocations: ["adopt personal precautions", "safety precautions", "preventive habits"]
+      word: "Tactile Comfort",
+      definition: "The physical pleasure of holding and turning real paper pages while reading.",
+      phonetic: "/ˈtæk.taɪl ˈkʌm.fət/",
+      term: "Tactile Comfort",
+      meaning: "The familiar physical feel of reading an actual paper newspaper.",
+      example: "Many older readers still value the tactile comfort of turning physical newspaper pages.",
+      sampleSentence: "Many older readers still value the tactile comfort of turning physical newspaper pages.",
+      collocations: ["tactile comfort", "habitual reading", "distraction-free reading"]
     },
     {
-      word: "Cold Case",
-      definition: "An unsolved criminal investigation that has remained inactive for years until new leads emerge.",
-      phonetic: "/kəʊld keɪs/",
-      term: "Cold Case",
-      meaning: "An old, unresolved crime file reopened due to fresh evidence or public attention.",
-      example: "Popular true-crime documentaries have prompted police to reopen several cold cases.",
-      sampleSentence: "Popular true-crime documentaries have prompted police to reopen several cold cases.",
-      collocations: ["reopen cold cases", "unsolved cold case", "fresh leads"]
+      word: "Digital Divide",
+      definition: "The gap between regions or groups with reliable internet access and those without.",
+      phonetic: "/ˈdɪdʒ.ɪ.təl dɪˈvaɪd/",
+      term: "Digital Divide",
+      meaning: "Unequal access to smartphones and broadband across different areas or ages.",
+      example: "In rural areas affected by the digital divide, local newspapers remain vital.",
+      sampleSentence: "In rural areas affected by the digital divide, local newspapers remain vital.",
+      collocations: ["digital divide", "low-connectivity regions", "internet penetration"]
     },
     {
-      word: "Scrutinise",
-      definition: "To examine an official decision, process, or piece of evidence closely and critically.",
-      phonetic: "/ˈskruː.tɪ.naɪz/",
-      term: "Scrutinise",
-      meaning: "To inspect carefully in order to ensure fairness and accuracy.",
-      example: "Informed viewers are more likely to scrutinise how authorities handle criminal evidence.",
-      sampleSentence: "Informed viewers are more likely to scrutinise how authorities handle criminal evidence.",
-      collocations: ["scrutinise verdicts", "public scrutiny", "civic scrutiny"]
+      word: "Principal News Source",
+      definition: "The single most relied-upon channel through which citizens follow current events.",
+      phonetic: "/ˈprɪn.sə.pəl njuːz sɔːs/",
+      term: "Principal News Source",
+      meaning: "The main or most important place where people get their daily news.",
+      example: "I firmly disagree that newspapers will remain the principal news source for most people.",
+      sampleSentence: "I firmly disagree that newspapers will remain the principal news source for most people.",
+      collocations: ["principal news source", "dominant news medium", "primary source of news"]
     }
   ],
 
   vocabHunt: [
-    "vicarious thrill",
-    "taboo behaviour",
-    "dramatised violence",
-    "distorted perception",
-    "erode social trust",
-    "desensitisation",
-    "glamorise",
-    "forensic investigation",
-    "criminal psychology",
-    "civic vigilance",
-    "miscarriage of justice",
-    "institutional bias",
-    "on-demand streaming",
-    "mean world syndrome",
-    "copycat behaviour",
-    "personal precautions",
-    "cold case",
-    "scrutinise"
+    "real-time updates",
+    "print circulation",
+    "editorial credibility",
+    "digital migration",
+    "legacy publications",
+    "multimedia richness",
+    "digital natives",
+    "breaking developments",
+    "static newsprint",
+    "curated news apps",
+    "viral misinformation",
+    "cornerstone",
+    "outdated",
+    "niche audience",
+    "environmentally sustainable",
+    "tactile comfort",
+    "digital divide",
+    "principal news source"
   ],
 
   connectorsTier: {
     sTier: [
-      "This essay will examine the key psychological and technological factors driving… before analysing its mixed social effects…",
-      "One major reason crime-themed programmes have become so popular is that…",
-      "However, this constant exposure to dramatised violence can negatively affect society by…",
-      "Encouragingly, this curiosity can produce positive societal effects by…"
+      "I strongly disagree with this view, as the unmatched speed, accessibility, and multimedia depth of digital news…",
+      "One compelling reason newspapers will not remain the leading news source is that…",
+      "Furthermore, generational media habits and interactive multimedia formats have permanently shifted…",
+      "While print journalism may retain a loyal niche audience, the superior speed…"
     ],
     aTier: [
-      "When viewers repeatedly watch graphic criminal narratives, they often overestimate…",
-      "Another compelling driver behind the rise of crime media is…",
-      "Informed audiences are better equipped to recognise warning signs and are more likely to…",
-      "While excessive consumption can fuel exaggerated fear and distrust, such programming also…"
+      "Because printed editions are compiled the night before publication, their headlines are often outdated…",
+      "By contrast, online news portals, mobile alerts, and reputable broadcasters deliver…",
+      "Simultaneously, plummeting print circulation and rising paper and distribution costs have forced…",
+      "In conclusion, I firmly disagree that newspapers will remain the principal news source for most people."
     ],
     bTier: [
-      "For example, binge-watching true-crime docuseries frequently leads suburban residents to…",
-      "For instance, high-profile investigative documentaries and courtroom series have not only…",
-      "In conclusion, the growing appeal of crime shows and films stems primarily from…"
+      "During fast-moving global events such as international elections, for instance, millions rely on…",
+      "Legacy publications such as The Independent in the UK, for example, ceased daily print production…",
+      "…illustrating how decisively mainstream readership has migrated to the internet."
     ]
   },
 
   strategicLinkers: [
     {
-      zone: "Zone 1: Introduction — Paraphrase & Cause-Effect Thesis",
-      badge: "Opening Frame",
-      placementRule: "Paraphrase the growing popularity of crime TV shows and movies in Sentence 1, then preview both causes and societal effects in Sentence 2.",
+      zone: "Zone 1: Introduction — Paraphrase & Clear Extent of Disagreement",
+      badge: "Opening Stance",
+      placementRule: "Paraphrase the newspaper-vs-internet debate neutrally in Sentence 1 and state your exact extent of disagreement in Sentence 2.",
       items: [
         {
-          phrase: "In recent years, television dramas, documentaries, and films centred on crime have attracted…",
-          functionDesc: "Formal paraphrase of 'Watching TV shows and movies about crime is becoming more and more popular these days.'",
-          example: "In recent years, television dramas, documentaries, and films centred on crime have attracted a rapidly growing global audience."
+          phrase: "Although printed newspapers have historically served as the cornerstone of public journalism,…",
+          functionDesc: "Concessive academic paraphrase acknowledging newspapers' historical importance before introducing the debate.",
+          example: "Although printed newspapers have historically served as the cornerstone of public journalism, some argue that they will continue to be the primary source of news for most people despite rising online readership."
         },
         {
-          phrase: "This essay will examine the key… factors driving this surge before analysing its mixed social effects…",
-          functionDesc: "Direct two-part thesis addressing both 'Why?' and 'What effect does it have on society?'.",
-          example: "This essay will examine the key psychological and technological factors driving this surge in popularity before analysing its mixed social effects—namely, heightened public anxiety alongside greater civic awareness of safety and justice."
+          phrase: "I strongly disagree with this view, as the unmatched speed, accessibility, and multimedia depth…",
+          functionDesc: "Direct, unmistakable extent-of-opinion thesis previewing both body paragraph reasons.",
+          example: "I strongly disagree with this view, as the unmatched speed, accessibility, and multimedia depth of digital news—combined with declining print circulation and younger generations' media habits—make the internet the dominant news medium for the majority."
         }
       ]
     },
     {
-      zone: "Zone 2: Body 1 — Cause 1 (Suspense & Streaming) → Negative Societal Effect",
-      badge: "Paired Cause + Effect 1",
-      placementRule: "Introduce Cause 1 clearly, pivot directly to its negative societal effect ('However, this constant exposure...'), and anchor with a specific example.",
+      zone: "Zone 2: Body 1 — Main Reason 1 (Speed & Accessibility) + Contrast",
+      badge: "Opinion Pillar 1",
+      placementRule: "Open Body 1 with your strongest reason (real-time speed & smartphone access), contrast overnight print lag against instant online alerts, and anchor with a live-news example.",
       items: [
         {
-          phrase: "One major reason crime-themed programmes have become so popular is that…",
-          functionDesc: "Crisp topic sentence announcing Cause 1 (safe suspense + streaming amplification).",
-          example: "One major reason crime-themed programmes have become so popular is that they satisfy human curiosity about suspense, mystery, and taboo behaviour within the complete safety of home."
+          phrase: "One compelling reason newspapers will not remain the leading news source is that…",
+          functionDesc: "Sharp topic sentence introducing Main Reason 1 directly aligned with the prompt.",
+          example: "One compelling reason newspapers will not remain the leading news source is that digital platforms offer instantaneous updates and effortless global accessibility that print media simply cannot match."
         },
         {
-          phrase: "However, this constant exposure to… can negatively affect society by…",
-          functionDesc: "Seamless mid-paragraph pivot from Cause 1 directly into Societal Effect 1.",
-          example: "However, this constant exposure to dramatised violence and high-profile offences can negatively affect society by distorting public perceptions of real-world crime rates and eroding social trust."
+          phrase: "By contrast, online news portals, mobile alerts, and reputable broadcasters deliver…",
+          functionDesc: "Highlights the sharp speed and cost contrast between print lag and digital immediacy.",
+          example: "By contrast, online news portals, mobile alerts, and reputable broadcasters deliver breaking developments within seconds—often free of charge."
         }
       ]
     },
     {
-      zone: "Zone 3: Body 2 — Cause 2 (Forensics & Justice) → Positive Societal Effect",
-      badge: "Paired Cause + Effect 2",
-      placementRule: "Introduce Cause 2 (forensic & legal curiosity), pivot smoothly to its positive social effect ('Encouragingly, this curiosity...'), and prove it with a real-world example.",
+      zone: "Zone 3: Body 2 — Main Reason 2 (Demographics, Multimedia & Print Decline)",
+      badge: "Opinion Pillar 2",
+      placementRule: "Introduce your second distinct reason (generational shift + multimedia formats + shrinking print viability) and prove it with a real legacy publisher example.",
       items: [
         {
-          phrase: "Another compelling driver behind the rise of crime media is…",
-          functionDesc: "High-band transition introducing Cause 2 without repeating 'Another reason is'.",
-          example: "Another compelling driver behind the rise of crime media is widespread fascination with criminal psychology, forensic investigation, and how legal institutions uncover the truth."
+          phrase: "Furthermore, generational media habits and interactive multimedia formats have…",
+          functionDesc: "Smooth additive transition introducing Main Reason 2.",
+          example: "Furthermore, generational media habits and interactive multimedia formats have permanently shifted the majority of readers away from physical newspapers."
         },
         {
-          phrase: "Encouragingly, this curiosity can produce positive societal effects by…",
-          functionDesc: "Evaluative adverb ('Encouragingly,') pivoting from Cause 2 straight into Constructive Effect 2.",
-          example: "Encouragingly, this curiosity can produce positive societal effects by educating ordinary citizens about common fraud tactics, personal safety precautions, and the inner workings of the justice system."
+          phrase: "Simultaneously, plummeting print circulation and rising paper and distribution costs have forced…",
+          functionDesc: "Adds economic and environmental reinforcement showing why print cannot stay dominant.",
+          example: "Simultaneously, plummeting print circulation and rising paper and distribution costs have forced major publishers to downsize print runs or move exclusively online."
         }
       ]
     },
     {
-      zone: "Zone 4: Concrete Exemplification (Inside Body 1 & Body 2)",
+      zone: "Zone 4: Specific Real-World Exemplification",
       badge: "Evidence Anchor",
-      placementRule: "Close each paired Cause + Effect paragraph with a realistic, specific example illustrating the societal impact in action.",
+      placementRule: "Anchor both Body 1 and Body 2 with concrete, real-world illustrations rather than vague hypotheticals.",
       items: [
         {
-          phrase: "For example, binge-watching true-crime docuseries frequently leads…",
-          functionDesc: "Grounds Body 1's negative effect (mean world syndrome) in a recognisable everyday scenario.",
-          example: "For example, binge-watching true-crime docuseries frequently leads suburban residents to demand harsher policing or avoid public spaces even in neighbourhoods where official crime statistics have steadily declined."
+          phrase: "During fast-moving global events such as…, for instance, millions rely on…",
+          functionDesc: "Grounds Body 1's speed argument in realistic global breaking-news moments.",
+          example: "During fast-moving global events such as international elections, extreme weather warnings, or financial market shifts, for instance, millions rely on live digital feeds rather than waiting twenty-four hours for a printed edition."
         },
         {
-          phrase: "For instance, high-profile investigative documentaries and courtroom series have not only… but have also…",
-          functionDesc: "Band 9 correlative structure ('not only... but also...') elevating Body 2's positive example.",
-          example: "For instance, high-profile investigative documentaries and courtroom series have not only taught viewers how to spot financial scams, but have also renewed public pressure on authorities to review wrongful convictions."
+          phrase: "Legacy publications such as The Independent in the UK, for example, ceased…",
+          functionDesc: "Authentic industry proof demonstrating mainstream digital migration.",
+          example: "Legacy publications such as The Independent in the UK, for example, ceased daily print production altogether to focus on digital audiences, illustrating how decisively mainstream readership has migrated to the internet."
         }
       ]
     },
     {
-      zone: "Zone 5: Conclusion — Crisp Sum-Up of Causes & Effects",
-      badge: "Final Sum-Up",
-      placementRule: "Sum up both causes in Sentence 1 and both mixed societal effects in Sentence 2 using fresh wording and zero new arguments.",
+      zone: "Zone 5: Conclusion — Sum-Up All Main Reasons + Restate Opinion",
+      badge: "Final Verdict",
+      placementRule: "Restate your strong disagreement in Sentence 1 and sum up all core reasons cleanly in Sentence 2 (briefly nodding to print's niche audience).",
       items: [
         {
-          phrase: "In conclusion, the growing appeal of crime shows and films stems primarily from…",
-          functionDesc: "Concise cause summary uniting Body 1 and Body 2 drivers.",
-          example: "In conclusion, the growing appeal of crime shows and films stems primarily from viewers' desire for safe psychological suspense and genuine curiosity about forensic justice."
+          phrase: "In conclusion, I firmly disagree that newspapers will remain the principal news source…",
+          functionDesc: "Crisp restatement of extent of disagreement matching the Introduction 100%.",
+          example: "In conclusion, I firmly disagree that newspapers will remain the principal news source for most people."
         },
         {
-          phrase: "While excessive consumption can fuel…, such programming also strengthens…",
-          functionDesc: "Balanced concessive wrap-up capturing both negative and positive societal effects.",
-          example: "While excessive consumption can fuel exaggerated fear and distrust, such programming also strengthens public safety awareness and civic scrutiny across society."
+          phrase: "While print journalism may retain a loyal niche audience, the superior speed…",
+          functionDesc: "Balanced Band 9 synthesis wrapping up every main reason in fresh wording.",
+          example: "While print journalism may retain a loyal niche audience, the superior speed, convenience, multimedia richness, and generational reach of online platforms ensure that the internet will continue to dominate how the majority stay informed."
         }
       ]
     }
@@ -821,74 +823,74 @@ export const TASK2_DATA: Task2Data = {
   // 14 High-Utility Academic Collocations
   powerExpressions: [
     {
-      expression: "Safe psychological suspense",
-      meaning: "Experiencing tension and mystery without any real physical threat.",
-      example: "Crime series attract viewers seeking safe psychological suspense after a stressful day."
+      expression: "Cornerstone of public journalism",
+      meaning: "Historic foundational pillar of civic news reporting.",
+      example: "Printed broadsheets long served as the cornerstone of public journalism."
     },
     {
-      expression: "On-demand streaming platforms",
-      meaning: "Subscription digital services offering instant access to entire seasons.",
-      example: "On-demand streaming platforms have propelled true-crime documentaries into mainstream culture."
+      expression: "Instantaneous updates",
+      meaning: "Live news reports published within seconds of an event.",
+      example: "Online platforms provide instantaneous updates during breaking global crises."
     },
     {
-      expression: "Dramatised violence",
-      meaning: "Heightened, cinematic depictions of crime designed for entertainment.",
-      example: "Heavy consumption of dramatised violence can skew how safe citizens feel."
+      expression: "Effortless global accessibility",
+      meaning: "Ability to read news from anywhere in the world via smartphone.",
+      example: "Digital apps offer effortless global accessibility that local print stands cannot equal."
     },
     {
-      expression: "Distort public perceptions",
-      meaning: "To make citizens hold an inaccurate view of real crime statistics.",
-      example: "Sensationalised true-crime shows can distort public perceptions of everyday neighbourhood safety."
+      expression: "Compiled the night before",
+      meaning: "Assembled and finalised hours prior to morning print distribution.",
+      example: "Because newspapers are compiled the night before, morning stories often lag behind events."
     },
     {
-      expression: "Erode social trust",
-      meaning: "To gradually weaken trust between neighbours and strangers.",
-      example: "Heightened fear of rare violent offences can quietly erode social trust."
+      expression: "Breaking developments",
+      meaning: "Urgent, newly occurring news events unfolding in real time.",
+      example: "Readers turn to mobile news alerts for breaking developments throughout the day."
     },
     {
-      expression: "Mean world syndrome",
-      meaning: "The belief that society is far more dangerous than official data shows.",
-      example: "Psychologists link excessive violent-media consumption to mean world syndrome."
+      expression: "Curated news apps",
+      meaning: "Mobile platforms organising verified headlines cleanly for subscribers.",
+      example: "Younger professionals rely on curated news apps and morning podcasts."
     },
     {
-      expression: "Emotional desensitisation",
-      meaning: "Reduced empathy or shock when encountering violence repeatedly.",
-      example: "Graphic crime depictions risk triggering emotional desensitisation among young viewers."
+      expression: "Interactive data graphics",
+      meaning: "Clickable charts and maps that clarify complex stories visually.",
+      example: "Online newsrooms enrich investigative pieces with interactive data graphics."
     },
     {
-      expression: "Forensic investigation",
-      meaning: "Scientific analysis of physical and digital clues to solve crimes.",
-      example: "Viewers enjoy following the methodical logic of forensic investigation."
+      expression: "Static newsprint",
+      meaning: "Fixed physical newspaper pages unable to update or host video.",
+      example: "Rich multimedia formats offer context that static newsprint cannot replicate."
     },
     {
-      expression: "Criminal psychology",
-      meaning: "The mental motives and behavioural patterns behind unlawful acts.",
-      example: "Modern series captivate audiences by examining criminal psychology rather than simple action."
+      expression: "Plummeting print circulation",
+      meaning: "Steep, sustained decline in physical newspaper copies sold.",
+      example: "Plummeting print circulation has reshaped the business model of daily journalism."
     },
     {
-      expression: "Personal safety precautions",
-      meaning: "Practical everyday steps citizens take to avoid scams or harm.",
-      example: "Fraud documentaries encourage ordinary families to adopt stronger personal safety precautions."
+      expression: "Legacy publications",
+      meaning: "Historic, long-standing newspaper brands founded in the print era.",
+      example: "Many legacy publications now earn most of their readership through digital subscriptions."
     },
     {
-      expression: "Miscarriages of justice",
-      meaning: "Wrongful convictions or serious procedural failures in court.",
-      example: "Investigative crime journalism can expose hidden miscarriages of justice."
+      expression: "Digital migration",
+      meaning: "The structural movement of audiences and publishers to online platforms.",
+      example: "The shift to digital-only editions highlights the scale of global digital migration."
     },
     {
-      expression: "Institutional bias",
-      meaning: "Systemic unfairness inside law enforcement or judicial processes.",
-      example: "Courtroom documentaries raise public awareness of institutional bias."
+      expression: "Loyal niche audience",
+      meaning: "A dedicated smaller segment of readers, distinct from the general majority.",
+      example: "Printed weekend editions may survive for a loyal niche audience."
     },
     {
-      expression: "Unsolved cold cases",
-      meaning: "Old criminal cases that remain unresolved until new interest emerges.",
-      example: "Public attention sparked by docuseries has helped reopen several unsolved cold cases."
+      expression: "Editorial credibility",
+      meaning: "High public trust earned through professional verification and fact-checking.",
+      example: "Top news brands bring their editorial credibility directly onto their websites and apps."
     },
     {
-      expression: "Civic scrutiny",
-      meaning: "Informed public examination of how authorities uphold the law.",
-      example: "Accurate crime reporting strengthens civic scrutiny and police accountability."
+      expression: "Dominant news medium",
+      meaning: "The primary channel used by most citizens to stay informed.",
+      example: "The internet has decisively become the dominant news medium for the majority."
     }
   ],
 
@@ -897,227 +899,227 @@ export const TASK2_DATA: Task2Data = {
     {
       id: "card-1",
       stepNum: 1,
-      badge: "Cause 01 • Psychology & Streaming",
-      title: "Why Are Audiences Drawn to Crime Shows?",
+      badge: "Disagree 01 • Speed & Convenience",
+      title: "Why Does Online News Outperform Print Daily?",
       question:
-        "Why do millions of peaceful people love watching tense TV shows and movies about dangerous crimes?",
+        "Why do millions of people check their smartphones for news instead of waiting for the morning newspaper?",
       thinkingLens:
-        "Think about the thrill of mystery and taboo behaviour experienced from a safe sofa—and how streaming algorithms amplify binge-watching.",
+        "Compare a 24-hour overnight print cycle against live breaking alerts, free access, and anytime smartphone portability.",
       selfCheck:
-        "Did you mention safe psychological suspense, curiosity about taboo behaviour, and on-demand streaming platforms?",
+        "Did you connect instantaneous updates, outdated morning headlines, and effortless mobile accessibility?",
       idea:
-        "Crime shows offer safe psychological suspense and let viewers explore taboo human behaviour from home, amplified by on-demand streaming platforms.",
+        "Digital platforms deliver instantaneous real-time updates anywhere via smartphone—often free—whereas printed editions compiled overnight are already outdated by morning.",
       promptInsight:
-        "This forms the Cause opening of Body Paragraph 1—setting up a seamless link into its negative societal effect!",
+        "This forms a rock-solid Body Paragraph 1 (Main Reason 1) anchored with breaking-news examples like elections or severe weather.",
       collocations: [
-        "vicarious thrill",
-        "taboo behaviour",
-        "on-demand streaming"
+        "instantaneous updates",
+        "breaking developments",
+        "effortless accessibility"
       ],
       example:
-        "Viewers binge-watching cliffhanger detective dramas and true-crime docuseries late at night from the safety of home."
+        "Millions checking live digital feeds during elections, severe weather alerts, or financial market shifts instead of waiting 24 hours."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "Effect 01 • Negative Societal Impact",
-      title: "How Can Heavy Viewing Harm Society?",
+      badge: "Disagree 02 • Generations & Multimedia",
+      title: "Why Won't Newspapers Remain #1 for the Majority?",
       question:
-        "What negative effect can constant exposure to dramatised violence and true-crime stories have on society?",
+        "How are younger generations' habits and modern multimedia formats reshaping the future of newspapers?",
       thinkingLens:
-        "Consider how repeatedly seeing rare, extreme crimes shapes people's perception of everyday neighbourhood safety and trust in strangers.",
+        "Think about how under-40 audiences consume news (apps, videos, podcasts, interactive charts) AND why major publishers are cutting print runs.",
       selfCheck:
-        "Did you link heavy crime viewing to distorted perceptions of real crime rates, exaggerated anxiety ('mean world syndrome'), and eroded social trust?",
+        "Did you link digital-native habits, multimedia richness, plummeting print circulation, and publishers going digital-only?",
       idea:
-        "Constant exposure to dramatised crime distorts perceptions of real crime rates, fuelling exaggerated fear, social distrust, and occasional desensitisation.",
+        "Younger digital-native generations prefer interactive multimedia formats on apps, while falling circulation and rising print costs are pushing legacy publishers online.",
       promptInsight:
-        "Pair this directly with Cause 01 inside Body Paragraph 1 (1 Cause + Effect + Example) for maximum Band 9 cohesion.",
+        "This forms a crisp Body Paragraph 2 (Main Reason 2), backed by real industry proof such as The Independent going digital-only.",
       collocations: [
-        "distorted perception",
-        "erode social trust",
-        "mean world syndrome"
+        "generational shift",
+        "multimedia richness",
+        "plummeting print circulation"
       ],
       example:
-        "Suburban viewers avoiding public spaces or fearing strangers even in neighbourhoods where official crime rates have steadily fallen."
+        "Legacy titles like The Independent ceasing daily print runs to focus exclusively on digital audiences."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "Cause 02 • Forensics & Justice Curiosity",
-      title: "What Intellectual Appeal Drives Crime Media?",
+      badge: "Agree Perspective • Print's Remaining Value",
+      title: "Why Do Some Readers Still Defend Newspapers?",
       question:
-        "Beyond suspense and entertainment, what intellectual or real-world curiosity draws viewers to investigative and courtroom shows?",
+        "What genuine strengths do physical newspapers still hold over random internet content?",
       thinkingLens:
-        "Think about puzzles, forensic science, criminal psychology, and the human desire to understand how investigators uncover the truth.",
+        "Consider editorial fact-checking vs social-media rumours, older readers' tactile habits, and low-internet rural areas.",
       selfCheck:
-        "Did you highlight fascination with criminal psychology, forensic investigation, and how legal institutions deliver justice?",
+        "Did you mention editorial credibility, older habitual readers, distraction-free depth, or rural connectivity gaps?",
       idea:
-        "Many viewers are drawn to the intellectual puzzle of criminal psychology, forensic science, and watching legal institutions uncover the truth.",
+        "Established newspapers retain strong editorial credibility, tactile comfort for older readers, and reach in low-connectivity areas—though this represents a niche rather than the majority.",
       promptInsight:
-        "This forms the Cause opening of Body Paragraph 2—setting up a natural bridge into positive societal effects!",
+        "Understanding this side lets you write a mature Band 9 nuance ('While print may retain a loyal niche audience...') without weakening your disagreement!",
       collocations: [
-        "forensic investigation",
-        "criminal psychology",
-        "legal institutions"
+        "editorial credibility",
+        "tactile comfort",
+        "loyal niche audience"
       ],
       example:
-        "Audiences following DNA analysis, courtroom cross-examinations, and investigative documentaries to piece together clues."
+        "Older habitual readers enjoying distraction-free weekend broadsheets or rural households with patchy broadband."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Effect 02 • Positive Societal Impact",
-      title: "How Can Crime Shows Benefit Society?",
+      badge: "Exam Strategy • 'Majority of People'",
+      title: "How Do We Answer 'To What Extent' Decisively?",
       question:
-        "In what constructive ways can crime documentaries and legal dramas positively influence ordinary citizens and the justice system?",
+        "Why is focusing on the phrase 'for the majority of people' the secret to a Band 9 stance on this prompt?",
       thinkingLens:
-        "Think about personal safety awareness (spotting scams and red flags) AND civic accountability (scrutinising wrongful convictions or cold cases).",
+        "Ask yourself: does disagreeing mean newspapers will go 100% extinct—or simply that they will NOT remain the #1 source for MOST people?",
       selfCheck:
-        "Did you connect forensic curiosity to stronger personal precautions, scam awareness, and public scrutiny of miscarriages of justice?",
+        "Did you confirm that acknowledging print's niche survival while firmly disagreeing about majority dominance keeps your stance 100% logical?",
       idea:
-        "Crime media can educate citizens about common scams and safety precautions while inspiring public scrutiny of wrongful convictions and cold cases.",
+        "Newspapers may survive for a loyal niche, yet because reputable broadsheets publish digitally and most people rely on fast mobile news, the internet decisively holds the majority.",
       promptInsight:
-        "Pair this directly with Cause 02 inside Body Paragraph 2 (1 Cause + Effect + Example) to show mature, balanced analysis!",
+        "Never contradict yourself—state 'I strongly disagree' in Intro, prove it across Body 1 & Body 2, and reaffirm it cleanly in Conclusion.",
       collocations: [
-        "personal precautions",
-        "civic scrutiny",
-        "miscarriages of justice"
+        "principal news source",
+        "dominant news medium",
+        "niche readership"
       ],
       example:
-        "Investigative documentaries teaching viewers to recognise financial scams while prompting authorities to review wrongful convictions."
+        "Trusted outlets like BBC, Reuters, and The Guardian delivering verified journalism digitally to global audiences."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Vicarious thrill",
+      word: "Real-time updates",
       pos: "noun phrase",
-      meaning: "A safe rush of excitement felt indirectly by watching dramatic danger on screen.",
-      naturalCollocation: "offer a vicarious thrill",
-      organicExample: "Crime thrillers offer audiences a vicarious thrill within the complete safety of home.",
-      mechanicalPitfall: "Avoid clunky phrasing like 'feeling excited by other people's danger on TV'; use 'vicarious thrill'.",
-      examinerInsight: "Crisp psychological collocation that elevates Body 1's explanation of why crime media hooks viewers."
+      meaning: "Live news reports published instantaneously as events happen.",
+      naturalCollocation: "deliver real-time updates",
+      organicExample: "Online news portals deliver real-time updates within seconds during breaking global events.",
+      mechanicalPitfall: "Avoid clunky phrasing like 'giving very fast news at the same time'; use 'real-time updates'.",
+      examinerInsight: "Core Body 1 expression contrasting digital speed cleanly against overnight print lag."
     },
     {
-      word: "Distorted perception",
+      word: "Print circulation",
       pos: "noun phrase",
-      meaning: "An exaggerated or inaccurate belief about real-world conditions shaped by selective media.",
-      naturalCollocation: "distort public perceptions",
-      organicExample: "Constant exposure to dramatised violence can distort public perceptions of real-world crime rates.",
-      mechanicalPitfall: "Avoid vague expressions like 'make people think wrongly about crime'; 'distort public perceptions' is Band 9.",
-      examinerInsight: "Directly connects heavy crime viewing to its measurable sociological impact in Body 1."
+      meaning: "The volume of physical newspaper copies printed, distributed, and sold.",
+      naturalCollocation: "plummeting print circulation",
+      organicExample: "Plummeting print circulation and rising paper costs have forced legacy publishers to downsize print runs.",
+      mechanicalPitfall: "Avoid informal wording like 'fewer paper newspapers being sold'; 'plummeting print circulation' is Band 9.",
+      examinerInsight: "Precise journalism-industry collocation that elevates Body 2 immediately."
     },
     {
-      word: "Desensitisation",
-      pos: "noun",
-      meaning: "Gradual weakening of emotional shock or empathy caused by repeated exposure to graphic violence.",
-      naturalCollocation: "emotional desensitisation",
-      organicExample: "Overconsumption of graphic crime drama can trigger emotional desensitisation toward real-life victims.",
-      mechanicalPitfall: "Avoid informal wording like 'stopping people from feeling shocked anymore'; use 'emotional desensitisation'.",
-      examinerInsight: "High-precision psychological term ideal for nuanced analysis of violent media."
+      word: "Editorial credibility",
+      pos: "noun phrase",
+      meaning: "Public trust earned through fact-checked, accountable professional reporting.",
+      naturalCollocation: "retain editorial credibility",
+      organicExample: "Although broadsheets retain editorial credibility, readers increasingly access their verified reporting online.",
+      mechanicalPitfall: "Avoid vague phrasing like 'newspapers are more believable'; use 'editorial credibility'.",
+      examinerInsight: "Ideal for nuanced Band 9 concessions without oversimplifying online news as all fake."
     },
     {
-      word: "Civic vigilance",
+      word: "Digital migration",
       pos: "noun phrase",
-      meaning: "Informed public alertness regarding personal safety, fraud prevention, and fair legal processes.",
-      naturalCollocation: "strengthen civic vigilance",
-      organicExample: "Investigative documentaries can strengthen civic vigilance by alerting citizens to common scams and legal flaws.",
-      mechanicalPitfall: "Avoid flat phrasing like 'making citizens more careful and watchful'; 'civic vigilance' is concise and academic.",
-      examinerInsight: "Anchor expression for Body 2 demonstrating the constructive social impact of crime journalism."
+      meaning: "The sustained shift of readers and media organisations from print to online channels.",
+      naturalCollocation: "decisive digital migration",
+      organicExample: "Major publishers discontinuing print editions reflect how decisive mainstream digital migration has become.",
+      mechanicalPitfall: "Avoid wordy phrasing like 'everyone moving from paper to computers'; 'digital migration' is crisp and academic.",
+      examinerInsight: "Powerful summarising noun phrase for Body 2 and Conclusion."
     }
   ],
 
   consequences: [
     {
       type: "positive",
-      title: "Cause 01: Safe Psychological Suspense & Streaming Boom",
+      title: "Disagree Pillar 1: Real-Time Speed & Smartphone Convenience",
       category: "standard",
-      desc: "Viewers enjoy exploring suspense and taboo behaviour safely from home, amplified by on-demand streaming.",
-      example: "Binge-watching cliffhanger true-crime docuseries recommended on streaming platforms.",
-      level: "Body 1 Cause",
-      simpleTakeaway: "Crime shows deliver safe adrenaline and easy binge-watch appeal.",
-      collocation: "vicarious thrill"
+      desc: "Digital news delivers live breaking updates anywhere at low or zero cost, making overnight print lag obsolete.",
+      example: "Millions tracking live election results or severe weather alerts on mobile apps.",
+      level: "Body 1 (Model Stance)",
+      simpleTakeaway: "Speed and anytime phone access decisively beat a 24-hour print cycle.",
+      collocation: "real-time updates"
     },
     {
       type: "positive",
-      title: "Cause 02: Fascination with Criminal Psychology & Forensics",
+      title: "Disagree Pillar 2: Digital Natives, Multimedia & Print Decline",
       category: "standard",
-      desc: "Audiences love mental puzzle-solving, forensic science, and watching legal institutions uncover truth.",
-      example: "Viewers following detective procedures, DNA evidence, and courtroom cases.",
-      level: "Body 2 Cause",
-      simpleTakeaway: "Crime stories engage curiosity about motives, clues, and justice.",
-      collocation: "forensic investigation"
+      desc: "Younger readers prefer interactive videos, podcasts, and news apps while falling circulation pushes legacy publishers online.",
+      example: "The Independent ending daily print runs to serve exclusively digital audiences.",
+      level: "Body 2 (Model Stance)",
+      simpleTakeaway: "Demographics, rich formats, and publishing economics seal online dominance.",
+      collocation: "plummeting print circulation"
     },
     {
       type: "negative",
-      title: "Effect 01 (Negative): Distorted Fear & Eroded Social Trust",
+      title: "Agree Angle 1: Editorial Credibility vs Online Misinformation",
       category: "standard",
-      desc: "Heavy exposure to dramatised violence exaggerates perceived danger ('mean world syndrome') and weakens community trust.",
-      example: "Suburban residents fearing strangers even as official neighbourhood crime rates fall.",
-      level: "Body 1 Societal Effect",
-      simpleTakeaway: "Constant crime drama can make safe communities feel dangerously hostile.",
-      collocation: "distorted perception"
+      desc: "Traditional newspapers apply strict fact-checking that contrasts with unverified social-media rumours.",
+      example: "Older readers trusting verified national broadsheets over viral clickbait.",
+      level: "Agree Side / Niche Nuance",
+      simpleTakeaway: "Credibility matters—yet trusted newspapers now publish verified reporting online too.",
+      collocation: "editorial credibility"
     },
     {
-      type: "positive",
-      title: "Effect 02 (Positive): Safety Awareness & Civic Legal Scrutiny",
+      type: "negative",
+      title: "Agree Angle 2: Older Habitual Readers & Rural Connectivity Gaps",
       category: "standard",
-      desc: "Investigative shows teach citizens to recognise scams while encouraging public scrutiny of wrongful convictions.",
-      example: "Documentaries exposing fraud tactics and renewing official reviews of cold cases.",
-      level: "Body 2 Societal Effect",
-      simpleTakeaway: "Factual crime media can make citizens safer and justice systems more accountable.",
-      collocation: "civic vigilance"
+      desc: "Retirees value tactile print comfort, and low-internet regions still rely on affordable local dailies.",
+      example: "Regional-language newspapers serving rural areas with patchy broadband.",
+      level: "Agree Side / Niche Nuance",
+      simpleTakeaway: "Print survives in specific niches, yet no longer leads for the majority.",
+      collocation: "loyal niche audience"
     }
   ],
 
   evaluationArguments: [
     {
       type: "argument",
-      title: "Paired Pillar 1: Safe Suspense & Streaming → Distorted Fear",
-      reason: "Humans are drawn to suspenseful taboo stories made instantly accessible by streaming.",
+      title: "Instantaneous Updates & Anytime Accessibility",
+      reason: "Printed papers compiled overnight are outdated during fast-moving events.",
       development:
-        "Repeated exposure to dramatised violence leads audiences to overestimate real crime rates ('mean world syndrome') and view neighbours with unwarranted suspicion.",
-      example: "True-crime binge-watchers avoiding public places despite falling local crime statistics.",
-      level: "Body 1 (Cause 1 + Effect 1 + Example)",
-      simpleTakeaway: "Safe thrills on screen can quietly breed exaggerated fear off screen.",
-      collocation: "mean world syndrome"
+        "Online portals and reputable broadcasters deliver verified breaking developments within seconds—often free or via affordable subscriptions on smartphones.",
+      example: "Live digital feeds during elections, extreme weather warnings, or market shifts.",
+      level: "Body 1 (Main Reason 1)",
+      simpleTakeaway: "Real-time speed and convenience make online news unbeatable for daily use.",
+      collocation: "real-time updates"
     },
     {
       type: "argument",
-      title: "Paired Pillar 2: Forensic Curiosity → Vigilance & Justice Scrutiny",
-      reason: "Audiences enjoy analysing criminal psychology, forensic clues, and courtroom truth.",
+      title: "Generational Shift, Multimedia Depth & Shrinking Print Runs",
+      reason: "Digital natives consume news through apps, videos, podcasts, and interactive graphics.",
       development:
-        "This intellectual curiosity educates citizens about fraud tactics and safety precautions while prompting public scrutiny of wrongful convictions and cold cases.",
-      example: "Investigative docuseries exposing scams and triggering legal reviews of flawed verdicts.",
-      level: "Body 2 (Cause 2 + Effect 2 + Example)",
-      simpleTakeaway: "Curiosity about investigation can strengthen everyday safety and justice reform.",
-      collocation: "miscarriages of justice"
+        "Falling print circulation and rising paper/distribution costs have compelled legacy publishers to downsize print or move exclusively online.",
+      example: "The Independent in the UK ceasing daily print production to focus on digital audiences.",
+      level: "Body 2 (Main Reason 2)",
+      simpleTakeaway: "Demographics and industry economics ensure the majority stay online.",
+      collocation: "digital migration"
     },
     {
       type: "counterpoint",
-      title: "Secondary Risk: Emotional Desensitisation & Glamorisation",
-      reason: "Slick cinematic styling can occasionally romanticise offenders or numb empathy.",
+      title: "Print's Remaining Credibility & Niche Readership",
+      reason: "Established broadsheets still enjoy trust and loyal older or rural readers.",
       development:
-        "While crime entertainment has clear civic benefits when grounded in responsible journalism, glamorising real criminals risks trivialising victims' trauma.",
-      example: "Charismatic gangster films or serial-killer dramas spawning insensitive online fandoms.",
-      level: "Nuance Extension",
-      simpleTakeaway: "Responsible framing determines whether crime media informs or desensitises.",
-      collocation: "emotional desensitisation"
+        "While print journalism will retain a loyal niche audience, the fact that respected newspapers themselves publish online removes print's old monopoly on credibility.",
+      example: "Weekend broadsheet subscribers alongside millions reading the same brand's digital app.",
+      level: "Nuanced Conclusion Concession",
+      simpleTakeaway: "Niche survival does not equal remaining #1 for the majority.",
+      collocation: "loyal niche audience"
     }
   ],
 
   facultyAngles: [
     {
-      type: "negative",
-      title: "Cultivation Theory & Perceived vs Actual Risk",
+      type: "positive",
+      title: "Breaking the False Dichotomy: 'Online' Includes Trusted Broadsheets",
       development:
-        "A top-band essay distinguishes clearly between perceived crime (inflated by sensational shows) and statistical crime (often stable or declining), showcasing sharp analytical precision."
+        "Weak essays assume 'online news = fake social media'. A Band 9 essay notes that reputable broadcasters and broadsheets publish their fact-checked journalism digitally first."
     },
     {
-      type: "positive",
-      title: "Balancing Negative & Positive Societal Effects Across Body 1 & Body 2",
+      type: "negative",
+      title: "Precision Around the Prompt's Qualifier: 'For the Majority of People'",
       development:
-        "Pairing Cause 1 with a negative societal effect in Body 1 and Cause 2 with a positive societal effect in Body 2 delivers a natural, balanced Band 9 response without needing a cluttered 5th paragraph."
+        "Conceding that print newspapers will survive for a loyal niche while proving they will NOT remain the primary source for the majority shows crisp Band 9 Task Response."
     }
   ],
 
@@ -1127,44 +1129,44 @@ export const TASK2_DATA: Task2Data = {
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
 
   smartboardBrainstormMap: {
-    title: "Popularity of Crime TV Shows & Movies: Why? & Societal Effects",
+    title: "Will Newspapers Remain the Most Important News Source for the Majority?",
     problems: [
-      "Safe psychological suspense & taboo curiosity from home",
-      "Fascination with criminal psychology & forensic puzzles",
-      "On-demand streaming algorithms & cliffhanger bingeing",
-      "Desire for moral closure & justice prevailing",
-      "Online sleuthing communities & viral podcasts",
-      "Evolutionary survival instinct to learn threat cues"
+      "Strict editorial fact-checking vs viral online rumours",
+      "Tactile reading comfort for older habitual readers",
+      "Vital reach in rural & low-connectivity regions",
+      "Distraction-free long-form investigative depth",
+      "Local municipal & community coverage",
+      "Shared public copies in libraries & cafés"
     ],
     solutions: [
-      "Negative: Distorted fear & eroded trust ('mean world syndrome')",
-      "Positive: Stronger personal safety & scam awareness",
-      "Positive: Civic scrutiny of wrongful convictions & cold cases",
-      "Negative: Emotional desensitisation & glamorising offenders",
-      "Negative: Copycat risks & unrealistic 'CSI effect' expectations",
-      "Positive: Inspiring careers in criminology, law & forensics"
+      "Instant real-time updates vs 24-hour print lag",
+      "Anytime smartphone accessibility & free/low cost",
+      "Permanent generational shift of digital natives",
+      "Rich multimedia (video, podcasts, interactive charts)",
+      "Plummeting print circulation & digital-only pivots",
+      "Greater environmental sustainability than paper"
     ],
     centralMessage:
-      "Crime media is booming due to safe psychological suspense, streaming access, and forensic curiosity—producing mixed effects on society: exaggerated fear and distrust alongside greater safety vigilance and civic accountability."
+      "I strongly disagree: while newspapers retain a loyal niche audience, the real-time speed, smartphone convenience, multimedia richness, and generational reach of online platforms ensure the internet will dominate for the majority."
   },
 
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Why do you think people enjoy watching tense crime shows after a tiring day instead of light comedies?",
-      "Has a true-crime documentary or drama ever made you more cautious—or more anxious—in daily life?",
-      "Do crime shows make the world seem more dangerous than official statistics suggest? Why?",
-      "Can investigative crime series actually help society by exposing scams or wrongful convictions?"
+      "Where did you read your last three breaking news stories—in a printed newspaper or on your phone?",
+      "If reputable newspapers publish the exact same fact-checked articles on their apps, why would most people pay for paper?",
+      "Which groups of people still prefer physical newspapers today, and are they the majority or a niche?",
+      "Can you name a real newspaper that shrank its print edition or moved entirely online?"
     ],
     discussionQuestion:
-      "How does pairing ONE cause directly with ONE societal effect inside each body paragraph make a Two-Part IELTS essay clearer and stronger?",
+      "Even if printed newspapers remain respected for editorial quality, why is it unrealistic to expect them to stay the primary news source for the majority of people?",
     discussionContext:
-      "Trains students to execute the exact 4-paragraph blueprint: INTRO (Paraphrase + Thesis) → BODY 1 (Cause 1 + Effect 1 + Example) → BODY 2 (Cause 2 + Effect 2 + Example) → CON (Sum-up)."
+      "Trains students to commit clearly to a strong Opinion stance ('Strongly Disagree') backed by 2 distinct, concrete body paragraphs and a brief Band 9 niche concession."
   },
 
   teachingRecommendation: {
-    bestProblems: "Body 1: Safe suspense & streaming (Cause 1) → Distorted fear & social distrust (Effect 1) + True-crime suburban example",
-    bestSolutions: "Body 2: Forensic & justice fascination (Cause 2) → Safety awareness & scrutiny of wrongful convictions (Effect 2) + Investigative documentary example",
+    bestProblems: "Body 1: Instantaneous real-time updates & smartphone convenience vs overnight print lag",
+    bestSolutions: "Body 2: Generational shift, multimedia richness & plummeting print circulation (e.g., The Independent)",
     recyclingVsReducingDistinction:
-      "Follow the exact paired paragraph formula—each body paragraph seamlessly links 1 clear cause to its matching societal effect and concrete real-world example."
+      "Focus directly on 'for the majority of people': concede print's loyal niche briefly in the Conclusion without softening your strong disagreement."
   }
 };

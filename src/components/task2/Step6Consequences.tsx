@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Copy, Check, ArrowRight, ShieldCheck, Scale, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
-import { CAUSES_IDEA_BANK, FACULTY_DEEPER_PROBLEMS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import { AGREE_IDEA_BANK, FACULTY_DEEPER_PROBLEMS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
 import { SpotlightDeck } from "../common/SpotlightDeck";
 
 export const Step6ConsequencesT2: React.FC = () => {
@@ -9,12 +9,12 @@ export const Step6ConsequencesT2: React.FC = () => {
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
   const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
-  const causeIdeas = CAUSES_IDEA_BANK;
+  const agreeIdeas = AGREE_IDEA_BANK;
   const chainA = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-a") || CAUSE_AND_EFFECT_CHAINS[0];
 
   const filteredIdeas = activeFilter === "all"
-    ? causeIdeas
-    : causeIdeas.filter((c) => c.id === activeFilter);
+    ? agreeIdeas
+    : agreeIdeas.filter((c) => c.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -30,13 +30,13 @@ export const Step6ConsequencesT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#eff6ff", color: "#1e40af" }}
         >
-          Step 06 / 09 • Causes Side: Why Crime Shows &amp; Movies Are Booming
+          Step 06 / 09 • Agree Side: Why Newspapers Still Matter
         </span>
         <h2 className="stage-title">
-          Causes Idea Bank — Why Crime Media Is Popular (Body 1 &amp; Body 2 Openers)
+          Agree Side Idea Bank — Arguments Supporting Print Newspapers
         </h2>
         <p className="stage-subtitle">
-          Pick 2 distinct causes (1 to open Body 1, 1 to open Body 2), then connect each directly to its matching societal effect and a specific example.
+          Explore 6 student arguments and 6 deeper faculty perspectives for students choosing the Agree side—or for building crisp niche concessions.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({causeIdeas.length} Causes)
+          Student Idea Bank ({agreeIdeas.length} Agree Points)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Psychological &amp; Media Drivers)
+          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Print-Media Perspectives)
         </button>
       </div>
 
@@ -179,9 +179,9 @@ export const Step6ConsequencesT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {causeIdeas.length} Causes
+                All {agreeIdeas.length} Agree Points
               </button>
-              {causeIdeas.map((c, idx) => (
+              {agreeIdeas.map((c, idx) => (
                 <button
                   key={c.id}
                   type="button"
@@ -198,7 +198,7 @@ export const Step6ConsequencesT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Cause {idx + 1}
+                  Point {idx + 1}
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             <SpotlightDeck
               items={filteredIdeas}
               accentColor="#2563eb"
-              deckLabel="Causes Side — 1-Card Smartboard Spotlight"
+              deckLabel="Agree Side — 1-Card Smartboard Spotlight"
               renderCard={(c) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#eff6ff", color: "#1e40af", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
-                  Faculty Angle 0{idx + 1} • Cause Perspective
+                  Faculty Angle 0{idx + 1} • Agree Perspective
                 </span>
                 <button
                   onClick={() => handleCopy(`agree-faculty-${idx}`, `${fp.name}: ${fp.development}`)}

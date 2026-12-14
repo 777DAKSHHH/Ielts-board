@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "In recent years, television dramas, documentaries, and films centred on crime have attracted a rapidly growing global audience.";
+    "Although printed newspapers have historically served as the cornerstone of public journalism, some argue that they will continue to be the primary source of news for most people despite rising online readership.";
   const sentence2 =
-    "This essay will examine the key psychological and technological factors driving this surge in popularity before analysing its mixed social effects—namely, heightened public anxiety alongside greater civic awareness of safety and justice.";
+    "I strongly disagree with this view, as the unmatched speed, accessibility, and multimedia depth of digital news—combined with declining print circulation and younger generations' media habits—make the internet the dominant news medium for the majority.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -25,11 +25,11 @@ export const Step5IntroStructureT2: React.FC = () => {
     <div className="stage-card-wrapper">
       <div>
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
-          Step 05 / 09 • Sample Introduction &amp; Thesis
+          Step 05 / 09 • Sample Introduction &amp; Opinion
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Thesis</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State a clear Thesis</strong> previewing both causes and societal effects.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State your exact extent of agreement/disagreement</strong>.
         </p>
       </div>
 
@@ -99,11 +99,11 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Paraphrases “Watching TV shows and movies about crime is becoming more and more popular these days” using natural academic lexis (“television dramas, documentaries, and films centred on crime”, “rapidly growing global audience”).
+                Paraphrases the newspaper vs internet prompt cleanly (“cornerstone of public journalism”, “primary source of news for most people”, “despite rising online readership”).
               </span>
             </div>
 
-            {/* Element 2: Thesis */}
+            {/* Element 2: Opinion */}
             <div
               style={{
                 background: "#ffffff",
@@ -117,7 +117,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Clear Cause &amp; Effect Thesis
+                  Sentence 2 • Direct Opinion + 2-Pillar Roadmap
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Directly previews BOTH parts of the prompt: the causes (“psychological and technological factors”) and the mixed societal effects (“heightened public anxiety alongside greater civic awareness of safety and justice”).
+                Answers “To what extent do you agree or disagree?” directly (“I strongly disagree”) and previews Body 1 (speed &amp; accessibility) and Body 2 (multimedia depth, declining print circulation &amp; generational habits).
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Paraphrase Accurately Without Informal Repetition",
-                desc: "Replace 'more and more popular these days' with 'attracted a rapidly growing global audience' and specify 'television dramas, documentaries, and films centred on crime'."
+                rule: "1. Paraphrase Without Copying 'More and More People'",
+                desc: "Upgrade 'more and more people read news on the internet' to 'despite rising online readership' and 'most important source' to 'primary source of news'."
               },
               {
-                rule: "2. Address BOTH Prompt Questions in Your Thesis",
-                desc: "Never leave out 'Why?' or 'What effect?'; signal both the driving causes and the social impact explicitly in Sentence 2."
+                rule: "2. State Your Exact Extent Immediately",
+                desc: "For 'To what extent do you agree or disagree?', commit unmistakably ('I strongly disagree with this view') right in Sentence 2."
               },
               {
-                rule: "3. Preview Your Two Paired Body Paragraphs Cleanly",
-                desc: "Point toward your balanced Body 1 (negative effect: heightened anxiety) and Body 2 (positive effect: civic awareness of safety and justice)."
+                rule: "3. Preview Both Body Paragraph Pillars",
+                desc: "Signpost Body 1 (unmatched speed & accessibility) and Body 2 (multimedia depth, declining print circulation & younger generations' media habits)."
               },
               {
-                rule: "4. Keep It Crisp and Purposeful (45–55 Words)",
-                desc: "Avoid vague fillers like 'Crime has existed since ancient times'; enter the contemporary crime-media trend immediately."
+                rule: "4. Focus on 'For the Majority of People'",
+                desc: "Keep your thesis locked onto majority dominance rather than claiming printed newspapers will vanish overnight."
               }
             ].map((item, idx) => (
               <div

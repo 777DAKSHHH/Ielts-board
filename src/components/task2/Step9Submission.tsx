@@ -51,7 +51,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Concise one-liner revision checks for your Band 9 Cause &amp; Effect Essay (Popularity of Crime TV Shows &amp; Movies).
+            Concise one-liner revision checks for your Band 9 Opinion Essay (Newspapers vs Online News).
           </p>
         </div>
 
@@ -132,7 +132,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           metrics={[
             { label: "Model Length", value: `${totalWords} Words`, sublabel: "Band 9 Target Range", accent: "#2563eb" },
             { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · B1 · B2 · Con", accent: "#7c3aed" },
-            { label: "Essay Type", value: "Cause & Effect", sublabel: "Paired B1 & B2 Flow", accent: "#dc2626" },
+            { label: "Essay Type", value: "Opinion (Disagree)", sublabel: "Consistent throughout", accent: "#dc2626" },
             { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
           ]}
         />
@@ -157,7 +157,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            4-Paragraph Paired Cause &amp; Effect Architecture (One-Liner Revision)
+            4-Paragraph Opinion Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -168,10 +168,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 1. INTRO
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + thesis</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Paraphrase the rising popularity of crime TV shows &amp; films and preview both driving causes and mixed societal effects.
+              Paraphrase the newspaper vs internet news claim and state clearly that you strongly disagree for the majority of people.
             </p>
           </div>
 
@@ -181,10 +181,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 cause + effect + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1 main reason + supporting reasons + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
-              Cause: Safe psychological suspense &amp; streaming platforms → Effect: Distorted perceptions of crime &amp; eroded social trust (&ldquo;mean world syndrome&rdquo;) → Example: suburban true-crime viewers avoiding public spaces despite falling crime rates.
+              Real-time speed &amp; smartphone convenience → Overnight print is outdated by morning while online portals update live free/cheaply → Example: elections, severe weather alerts, or financial shifts.
             </p>
           </div>
 
@@ -194,10 +194,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>1 cause + effect + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>1 main reason + supporting reasons + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
-              Cause: Fascination with criminal psychology &amp; forensic investigation → Effect: Stronger safety awareness &amp; civic legal scrutiny → Example: investigative docuseries teaching scam prevention and renewing reviews of wrongful convictions.
+              Generational shift, multimedia depth &amp; print decline → Digital natives prefer apps, podcasts &amp; graphics while falling circulation pushes publishers online → Example: The Independent going digital-only.
             </p>
           </div>
 
@@ -207,10 +207,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 4. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all main reasons + restate opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Sum up both causes (safe suspense + forensic curiosity) and both mixed societal effects (exaggerated fear vs public safety awareness &amp; civic scrutiny).
+              Reaffirm strong disagreement, nod briefly to print&rsquo;s loyal niche, and recap speed, convenience, multimedia richness, and generational reach.
             </p>
           </div>
         </div>
@@ -241,10 +241,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Response", rule: "Answers BOTH 'Why?' and 'What effect on society?' thoroughly, showing mature balance across negative (fear/distrust) and positive (vigilance/justice) impacts." },
-            { tag: "Coherence & Cohesion", rule: "4-Paragraph Paired Architecture flows seamlessly: Intro → Body 1 (Cause + Effect + Example) → Body 2 (Cause + Effect + Example) → Conclusion (Sum-up)." },
-            { tag: "Lexical Resource", rule: "Natural Band 9 collocations integrated smoothly: 'taboo behaviour', 'dramatised violence', 'mean world syndrome', 'forensic investigation', 'miscarriages of justice'." },
-            { tag: "Grammatical Range", rule: "Varied complex syntax: participle clauses ('a trend amplified by...'), correlative structures ('not only... but have also...'), and concessive wrap-ups ('While excessive consumption...')." }
+            { tag: "Task Response", rule: "Clear, consistent 'Strongly Disagree' position targeting the key qualifier 'for the majority of people', with a mature nod to print's loyal niche." },
+            { tag: "Coherence & Cohesion", rule: "4-Paragraph Opinion Architecture flows seamlessly: Intro → Body 1 (Speed & Access) → Body 2 (Demographics, Multimedia & Print Decline) → Conclusion." },
+            { tag: "Lexical Resource", rule: "Authentic Band 9 journalism collocations: 'cornerstone of public journalism', 'breaking developments', 'static newsprint', 'plummeting print circulation', 'legacy publications'." },
+            { tag: "Grammatical Range", rule: "Controlled complex structures: concessive openers ('Although printed newspapers...'), em-dash appositives, participial closures ('illustrating how decisively...'), and exact verb tenses." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -321,10 +321,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <strong>1. Intro ({introWords} Words):</strong> {introText}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body 1 — Cause 1 + Negative Effect + Example ({body1Words} Words):</strong> {body1Text}
+              <strong>2. Body 1 — Main Reason 1 ({body1Words} Words):</strong> {body1Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body 2 — Cause 2 + Positive Effect + Example ({body2Words} Words):</strong> {body2Text}
+              <strong>3. Body 2 — Main Reason 2 ({body2Words} Words):</strong> {body2Text}
             </p>
             <p style={{ margin: 0 }}>
               <strong>4. Conclusion ({conclusionWords} Words):</strong> {conclusionText}

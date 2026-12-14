@@ -16,9 +16,9 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 01 / 09 • Question Briefing &amp; Topic Overview
         </span>
-        <h2 className="stage-title">IELTS Writing Task 2 — Popularity of Crime TV Shows &amp; Movies</h2>
+        <h2 className="stage-title">IELTS Writing Task 2 — Newspapers vs Online News</h2>
         <p className="stage-subtitle">
-          Examine the two-part prompt, identify the Cause &amp; Effect task, and master the 4-paragraph paired analytical architecture.
+          Examine the prompt, identify the Opinion (To What Extent Agree or Disagree) essay task, and master the 4-paragraph analytical architecture.
         </p>
       </div>
 
@@ -57,7 +57,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                   Task 2 Essay Type
                 </span>
                 <h4 style={{ fontSize: "1.15rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  Two-Part Essay (Cause &amp; Effect)
+                  Opinion Essay (To What Extent Agree or Disagree)
                 </h4>
               </div>
             </div>
@@ -76,7 +76,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 gap: "5px"
               }}
             >
-              <ShieldCheck size={14} /> 4-Paragraph Paired Cause &amp; Effect
+              <ShieldCheck size={14} /> 4-Paragraph Opinion Architecture
             </span>
           </div>
 
@@ -105,22 +105,18 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
             <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "#64748b", textTransform: "uppercase" }}>
               Official Exam Prompt
             </span>
-            <p style={{ margin: 0, fontSize: "1.18rem", fontWeight: 750, color: "#0f172a", lineHeight: 1.5 }}>
-              “Watching TV shows and movies about crime is becoming more and more popular these days.”
+            <p style={{ margin: 0, fontSize: "1.12rem", fontWeight: 750, color: "#0f172a", lineHeight: 1.5 }}>
+              “Newspaper is the most important news source. Although more and more people read news on the internet, the newspaper will remain the most important source of news for the majority of the people.”
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "4px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#2563eb", fontWeight: 700, fontSize: "0.95rem" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2563eb" }} />
-                <span>Why?</span>
-              </div>
-              <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#dc2626", fontWeight: 700, fontSize: "0.95rem" }}>
-                <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#dc2626" }} />
-                <span>What effect does it have on society?</span>
+                <span>To what extent do you agree or disagree?</span>
               </div>
             </div>
           </div>
 
-          {/* Core Essay Architecture Breakdown (4-Paragraph Paired Cause-Effect Format) */}
+          {/* Core Essay Architecture Breakdown (4-Paragraph Opinion Format) */}
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "10px" }}>
             <div
               style={{
@@ -137,7 +133,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 INTRO
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#581c87", fontWeight: 700, lineHeight: 1.4 }}>
-                Paraphrase the question + thesis
+                Paraphrase the question + opinion
               </p>
             </div>
 
@@ -156,7 +152,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 BODY 1
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e3a8a", fontWeight: 700, lineHeight: 1.4 }}>
-                1 cause + effect + example
+                1 main reason + supporting reasons + example
               </p>
             </div>
 
@@ -175,7 +171,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 BODY 2
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#14532d", fontWeight: 700, lineHeight: 1.4 }}>
-                1 cause + effect + example
+                1 main reason + supporting reasons + example
               </p>
             </div>
 
@@ -194,7 +190,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 CON
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e293b", fontWeight: 700, lineHeight: 1.4 }}>
-                Sum-up
+                Sum-up all main reasons + restate opinion
               </p>
             </div>
           </div>

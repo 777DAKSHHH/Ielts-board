@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Cause &amp; Effect: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Agree or Disagree: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
           </p>
         </div>
 
@@ -616,15 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isEffect = index === 1 || index === 3;
+              const isAgreeCard = index === 2;
               const pillLabel =
                 index === 0
-                  ? "CAUSE 01"
+                  ? "DISAGREE 01"
                   : index === 1
-                    ? "EFFECT 01 (-)"
+                    ? "DISAGREE 02"
                     : index === 2
-                      ? "CAUSE 02"
-                      : "EFFECT 02 (+)";
+                      ? "AGREE ANGLE"
+                      : "EXTENT LOGIC";
 
               return (
                 <button
@@ -636,15 +636,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                     borderRadius: "14px",
                     border:
                       index === active
-                        ? isEffect
-                          ? "2px solid #dc2626"
-                          : "2px solid #2563eb"
+                        ? isAgreeCard
+                          ? "2px solid #2563eb"
+                          : "2px solid #dc2626"
                         : "1px solid var(--border-subtle)",
                     background:
                       index === active
-                        ? isEffect
-                          ? "#fef2f2"
-                          : "#eff6ff"
+                        ? isAgreeCard
+                          ? "#eff6ff"
+                          : "#fef2f2"
                         : "#fff",
                     color: "var(--slate-800)",
                     fontWeight: index === active ? 700 : 550,
@@ -686,8 +686,8 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                           fontWeight: 800,
                           padding: "2px 6px",
                           borderRadius: "4px",
-                          background: isEffect ? "#fee2e2" : "#dbeafe",
-                          color: isEffect ? "#991b1b" : "#1e40af"
+                          background: isAgreeCard ? "#dbeafe" : "#fee2e2",
+                          color: isAgreeCard ? "#1e40af" : "#991b1b"
                         }}
                       >
                         {pillLabel}
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Why do people enjoy watching tense crime shows after a tiring day instead of light comedies?",
-                "Has a true-crime documentary or drama ever made you more cautious—or more anxious—in daily life?",
-                "Do crime shows make the world seem more dangerous than official statistics suggest? Why?",
-                "Can investigative crime series actually help society by exposing scams or wrongful convictions?"
+                "Where did you read your last three breaking news stories—in a printed newspaper or on your phone?",
+                "If reputable newspapers publish verified articles on their apps, why would most people pay for paper?",
+                "Which groups still prefer physical newspapers today—the majority or a niche?",
+                "Can you name a real newspaper that shrank its print edition or moved entirely online?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“How does pairing ONE cause directly with ONE societal effect inside each body paragraph make a Two-Part IELTS essay clearer and stronger?”"}
+                "“Even if printed newspapers remain respected for editorial quality, why is it unrealistic to expect them to stay the primary news source for the majority?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Safe Suspense &amp; Streaming</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Mean World Syndrome</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Forensic Curiosity</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Vigilance &amp; Justice</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Real-Time Speed</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Digital Natives</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Print Circulation</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Niche vs Majority</span>
               </div>
             </div>
           </div>

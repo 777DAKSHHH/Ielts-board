@@ -1,12 +1,25 @@
 import type { Task1Lesson, Task1LessonMeta } from "../../types/task1Universal";
+import { DANCE_CLASSES_MIXED_LESSON } from "./danceClassesMixedLesson";
 import { UNIVERSITY_SPORTS_CENTRE_LESSON } from "./universitySportsCentreLesson";
 import { UK_TRAVEL_MIXED_LESSON } from "./ukTravelMixedLesson";
 import { EIFFEL_TOWER_MAPS_LESSON } from "./eiffelTowerMapsLesson";
 import { ISLIP_MAPS_LESSON } from "./islipMapsLesson";
 
-export const DEFAULT_TASK1_LESSON_ID = UNIVERSITY_SPORTS_CENTRE_LESSON.id;
+export const DEFAULT_TASK1_LESSON_ID = DANCE_CLASSES_MIXED_LESSON.id;
 
 export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
+  {
+    id: DANCE_CLASSES_MIXED_LESSON.id,
+    title: DANCE_CLASSES_MIXED_LESSON.title,
+    shortTitle: DANCE_CLASSES_MIXED_LESSON.shortTitle,
+    questionType: DANCE_CLASSES_MIXED_LESSON.questionType,
+    questionTypeLabel: DANCE_CLASSES_MIXED_LESSON.questionTypeLabel,
+    examSource: DANCE_CLASSES_MIXED_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#2563eb",
+    featureCount: DANCE_CLASSES_MIXED_LESSON.features.length,
+    wordCount: DANCE_CLASSES_MIXED_LESSON.modelAnswer.wordCount
+  },
   {
     id: UNIVERSITY_SPORTS_CENTRE_LESSON.id,
     title: UNIVERSITY_SPORTS_CENTRE_LESSON.title,
@@ -130,6 +143,7 @@ export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
 ];
 
 const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
+  [DANCE_CLASSES_MIXED_LESSON.id]: async () => DANCE_CLASSES_MIXED_LESSON,
   [UNIVERSITY_SPORTS_CENTRE_LESSON.id]: async () => UNIVERSITY_SPORTS_CENTRE_LESSON,
   [UK_TRAVEL_MIXED_LESSON.id]: async () => UK_TRAVEL_MIXED_LESSON,
   [EIFFEL_TOWER_MAPS_LESSON.id]: async () => EIFFEL_TOWER_MAPS_LESSON,
@@ -149,13 +163,13 @@ const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
 };
 
 export function getDefaultTask1Lesson(): Task1Lesson {
-  return UNIVERSITY_SPORTS_CENTRE_LESSON;
+  return DANCE_CLASSES_MIXED_LESSON;
 }
 
 export async function loadTask1LessonById(lessonId: string): Promise<Task1Lesson> {
   const loader = LESSON_LOADERS[lessonId];
   if (!loader) {
-    return UNIVERSITY_SPORTS_CENTRE_LESSON;
+    return DANCE_CLASSES_MIXED_LESSON;
   }
   return loader();
 }
