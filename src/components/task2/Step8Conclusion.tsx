@@ -10,25 +10,25 @@ const CONCLUSION_VARIATIONS = [
     id: "standard",
     title: "Style 1: Official Curriculum Model",
     badge: "Band 9 • Exact Curriculum Model",
-    summary: "Restates firm disagreement clearly, briefly acknowledges print's niche audience, and sums up Body 1 (speed & convenience) and Body 2 (multimedia richness & generational reach).",
+    summary: "Summarises Body 1's benefits (job creation, economic revenue, cultural exchange) and Body 2's drawbacks (carbon emissions, ecological degradation, local displacement) cleanly and neutrally.",
     text: TASK2_DATA.sampleConclusion,
-    breakdown: "Sentence 1 — Restate Firm Disagreement | Sentence 2 — Niche Concession + Sum-up of Body 1 & Body 2 Main Reasons."
+    breakdown: "Sentence 1 — Recap Main Benefits (Body 1) | Sentence 2 — Balanced Contrast + Recap Main Drawbacks (Body 2)."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Media Synthesis",
+    title: "Style 2: Academic Sustainability Synthesis",
     badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated academic register highlighting real-time accessibility, interactive formats, and irreversible digital migration.",
-    text: "To conclude, although traditional broadsheets may continue to serve a dedicated niche of older and regional readers, I strongly disagree that they will remain the dominant news medium for most people. Instantaneous real-time updates, interactive multimedia formats, and ongoing digital migration have permanently established online platforms as the primary source of information.",
-    breakdown: "Sentence 1 — Balanced niche concession + clear disagreement | Sentence 2 — Academic recap uniting both core pillars."
+    summary: "Elevated academic register uniting regional prosperity and cross-cultural understanding against climate intensity and urban overtourism.",
+    text: "To conclude, the rapid rise of domestic and international travel serves as a vital catalyst for regional prosperity, employment, and cross-cultural appreciation. At the same time, unchecked mass tourism exacts a steep toll through rising aviation emissions, fragile habitat damage, and escalating housing costs for local inhabitants.",
+    breakdown: "Sentence 1 — Elevated recap of economic & cultural benefits | Sentence 2 — Crisp parallel recap of environmental & social drawbacks."
   },
   {
     id: "rapid-exam",
     title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "Concise, high-scoring conclusion ideal when only 3 minutes remain in the official exam.",
-    text: "In conclusion, I strongly disagree that newspapers will stay the main source of news for the majority of people. Because online platforms are faster, more accessible, and far better suited to younger generations, the internet will remain the leading news source.",
-    breakdown: "Sentence 1 — Crisp restatement of disagreement | Sentence 2 — Direct recap of Body 1 & Body 2 main reasons."
+    summary: "Concise, balanced conclusion ideal when only 3 minutes remain in the official exam.",
+    text: "In summary, growing domestic and international tourism delivers major economic benefits through jobs, visitor spending, and cultural exchange. However, it also creates significant drawbacks, including higher carbon emissions, environmental damage, and overcrowding for local communities.",
+    breakdown: "Sentence 1 — Direct benefits summary | Sentence 2 — Direct drawbacks summary (zero new ideas)."
   }
 ];
 
@@ -49,9 +49,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up All Main Reasons + Restate Opinion</h2>
+        <h2 className="stage-title">Sample Conclusion: Balanced Sum-Up of Benefits &amp; Drawbacks</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Sum-up all main reasons + restate your extent of disagreement</strong> cleanly without introducing brand-new arguments.
+          Mandatory Conclusion Format: <strong>Summarise the main benefits (Body 1) and main drawbacks (Body 2) neutrally</strong> without inserting brand-new arguments or an unasked “outweigh” opinion.
         </p>
       </div>
 
@@ -188,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Restate Your Opinion Clearly",
-                  desc: "Ensure your closing verdict matches your Introduction 100%—reaffirm firmly that newspapers will not remain the principal news source for most people."
+                  title: "1. Keep the Conclusion Balanced & Neutral",
+                  desc: "Match the prompt ('What are the benefits and drawbacks?')—give fair weight to both sides instead of suddenly arguing one side outweighs the other."
                 },
                 {
-                  title: "2. Sum-Up Both Body Paragraph Reasons",
-                  desc: "Recap Body 1 (speed & convenience) and Body 2 (multimedia richness & generational reach) cleanly in fresh wording."
+                  title: "2. Sum-Up Both Body Paragraph Pillars",
+                  desc: "Recap Body 1 (job creation, economic revenue & cultural exchange) and Body 2 (carbon emissions, ecological degradation & local displacement)."
                 },
                 {
-                  title: "3. Never Introduce Brand New Arguments",
-                  desc: "Do not add unrelated topics (such as government press subsidies or AI journalism regulations) at the very end."
+                  title: "3. Never Introduce Brand-New Ideas or Solutions",
+                  desc: "Do not add unrelated policy proposals (such as tourist visas or airline taxes) at the very end when the prompt did not ask for solutions."
                 },
                 {
                   title: "4. Paraphrase Rather Than Copy-Paste",
-                  desc: "Use varied academic synonyms ('principal news source', 'loyal niche audience', 'multimedia richness', 'stay informed') to showcase Lexical Resource."
+                  desc: "Use crisp academic synonyms ('undeniable advantages', 'economic revenue', 'ecological degradation', 'local displacement') to elevate Lexical Resource."
                 }
               ].map((item, idx) => (
                 <div

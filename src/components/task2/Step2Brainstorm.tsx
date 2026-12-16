@@ -15,8 +15,8 @@ import {
 import {
   TASK2_DATA,
   CAUSE_AND_EFFECT_CHAINS,
-  AGREE_IDEA_BANK,
-  DISAGREE_IDEA_BANK
+  ADVANTAGES_IDEA_BANK,
+  DISADVANTAGES_IDEA_BANK
 } from "../../data/task2Data";
 import { TouchTimer } from "../common/TouchTimer";
 import { SectionJumpBar } from "../common/SectionJumpBar";
@@ -36,50 +36,50 @@ const ESSAY_FORMAT_STEPS = [
     label: "INTRO",
     badgeBg: "rgba(147, 51, 234, 0.12)",
     badgeColor: "#7e22ce",
-    formatRule: "Paraphrase the question + opinion"
+    formatRule: "Paraphrase the question + balanced thesis (preview both benefits & drawbacks)"
   },
   {
     stepNum: "2",
     label: "BODY 1",
     badgeBg: "rgba(37, 99, 235, 0.12)",
     badgeColor: "#2563eb",
-    formatRule: "1 main reason + supporting reasons + example"
+    formatRule: "Key benefits (economic & cultural) + supporting explanation + concrete example"
   },
   {
     stepNum: "3",
     label: "BODY 2",
-    badgeBg: "rgba(22, 163, 74, 0.12)",
-    badgeColor: "#15803d",
-    formatRule: "1 main reason + supporting reasons + example"
+    badgeBg: "rgba(220, 38, 38, 0.12)",
+    badgeColor: "#dc2626",
+    formatRule: "Key drawbacks (environmental & social) + supporting explanation + concrete example"
   },
   {
     stepNum: "4",
     label: "CON",
     badgeBg: "rgba(15, 23, 42, 0.12)",
     badgeColor: "#0f172a",
-    formatRule: "Sum-up all main reasons + restate opinion"
+    formatRule: "Balanced sum-up of main benefits & drawbacks cleanly (no forced opinion)"
   }
 ];
 
 interface IdeaItem {
   id: string;
-  type: "agree" | "disagree";
+  type: "benefits" | "drawbacks";
   tag: string;
   oneLiner: string;
   example: string;
 }
 
 const STUDENT_IDEAS: IdeaItem[] = [
-  ...AGREE_IDEA_BANK.map((item) => ({
+  ...ADVANTAGES_IDEA_BANK.map((item) => ({
     id: item.id,
-    type: "agree" as const,
+    type: "benefits" as const,
     tag: item.title,
     oneLiner: item.mainIdea,
     example: item.example
   })),
-  ...DISAGREE_IDEA_BANK.map((item) => ({
+  ...DISADVANTAGES_IDEA_BANK.map((item) => ({
     id: item.id,
-    type: "disagree" as const,
+    type: "drawbacks" as const,
     tag: item.title,
     oneLiner: item.mainIdea,
     example: item.example
@@ -98,7 +98,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
   onTimerToggle,
   onTimerReset
 }) => {
-  const [activeTab, setActiveTab] = useState<"all" | "agree" | "disagree" | "chains" | "map">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "benefits" | "drawbacks" | "chains" | "map">("all");
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [isFormatRevealed, setIsFormatRevealed] = useState(false);
 
@@ -122,9 +122,9 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         <span className="apple-badge accent" style={{ marginBottom: "6px" }}>
           Step 02 / 09 • Task Question, Essay Format &amp; Student Idea Bank
         </span>
-        <h2 className="stage-title">Deconstruct Task 2: Newspapers vs Online News</h2>
+        <h2 className="stage-title">Deconstruct Task 2: Growing Domestic &amp; International Tourism</h2>
         <p className="stage-subtitle">
-          Examine the prompt, review the 4-paragraph Opinion essay format, and explore the Student Idea Bank (6 Agree Points &amp; 6 Disagree Points with concrete real-world examples).
+          Examine the prompt, review the 4-paragraph Benefits &amp; Drawbacks essay format, and explore the Student Idea Bank (6 Benefits &amp; 6 Drawbacks with concrete real-world examples).
         </p>
       </div>
 
@@ -145,7 +145,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
           isFinished={isFinished}
           onToggle={onTimerToggle}
           onReset={onTimerReset}
-          instruction="Focus Timer: 3 minutes to decide your exact extent of agreement/disagreement, pick 2 distinct main reasons (Body 1 & Body 2) with real-world examples, and plan your 4-paragraph essay."
+          instruction="Focus Timer: 3 minutes to select 2 clear Benefits (Body 1) and 2 clear Drawbacks (Body 2) covering BOTH domestic and international tourism with real-world examples."
         />
       </div>
 
@@ -215,7 +215,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 lineHeight: 1.5
               }}
             >
-              <strong>Examiner Strategy:</strong> Address the key qualifier <strong>“for the majority of people”</strong>. State a clear, consistent opinion in Paragraph 1, build <strong>1 distinct main reason + support + example</strong> in Body 1 and Body 2, and sum up cleanly in the Conclusion.
+              <strong>Examiner Strategy:</strong> This prompt asks neutrally for <strong>“benefits and drawbacks”</strong> (NOT “outweigh”). Cover <strong>both domestic and international tourism</strong>, dedicate Body 1 cleanly to Benefits and Body 2 to Drawbacks, and finish with a balanced Conclusion.
             </div>
           </div>
         </div>
@@ -297,7 +297,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                   color: "#1d4ed8"
                 }}
               >
-                ⚡ Essay Format: <strong>4-Paragraph Opinion Architecture</strong>
+                ⚡ Essay Format: <strong>4-Paragraph Benefits &amp; Drawbacks Architecture</strong>
               </div>
 
               <div
@@ -404,7 +404,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                       Format Hidden
                     </h4>
                     <p style={{ fontSize: "0.86rem", color: "var(--slate-500)", margin: "4px 0 0", lineHeight: 1.45 }}>
-                      Ask students to recall the 4-paragraph Opinion essay format, then click to reveal.
+                      Ask students to recall the 4-paragraph Benefits &amp; Drawbacks format, then click to reveal.
                     </p>
                   </div>
 
@@ -503,38 +503,38 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
               All Ideas ({STUDENT_IDEAS.length})
             </button>
             <button
-              onClick={() => setActiveTab("agree")}
+              onClick={() => setActiveTab("benefits")}
               style={{
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "agree" ? "#2563eb" : "transparent",
-                color: activeTab === "agree" ? "#ffffff" : "#1e40af",
-                fontWeight: activeTab === "agree" ? 800 : 600,
+                background: activeTab === "benefits" ? "#16a34a" : "transparent",
+                color: activeTab === "benefits" ? "#ffffff" : "#15803d",
+                fontWeight: activeTab === "benefits" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "agree" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
+                boxShadow: activeTab === "benefits" ? "0 2px 6px rgba(22,163,74,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔵 Agree: Print Remains Key ({AGREE_IDEA_BANK.length})
+              🟢 Benefits ({ADVANTAGES_IDEA_BANK.length})
             </button>
             <button
-              onClick={() => setActiveTab("disagree")}
+              onClick={() => setActiveTab("drawbacks")}
               style={{
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "disagree" ? "#dc2626" : "transparent",
-                color: activeTab === "disagree" ? "#ffffff" : "#991b1b",
-                fontWeight: activeTab === "disagree" ? 800 : 600,
+                background: activeTab === "drawbacks" ? "#dc2626" : "transparent",
+                color: activeTab === "drawbacks" ? "#ffffff" : "#991b1b",
+                fontWeight: activeTab === "drawbacks" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "disagree" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
+                boxShadow: activeTab === "drawbacks" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔴 Disagree: Online Dominates ({DISAGREE_IDEA_BANK.length})
+              🔴 Drawbacks ({DISADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("chains")}
@@ -615,7 +615,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         </div>
 
         {/* VIEW 1 & 2: IDEA CARDS GRID */}
-        {(activeTab === "all" || activeTab === "agree" || activeTab === "disagree") && (
+        {(activeTab === "all" || activeTab === "benefits" || activeTab === "drawbacks") && (
           <div
             style={{
               display: "grid",
@@ -624,16 +624,16 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             }}
           >
             {filteredIdeas.map((idea) => {
-              const isAgree = idea.type === "agree";
+              const isBenefit = idea.type === "benefits";
               const isCopied = copiedId === idea.id;
 
-              const cardBg = isAgree ? "#f8faff" : "#fffbfb";
-              const cardBorder = isAgree ? "1.5px solid #bfdbfe" : "1.5px solid #fecaca";
-              const badgeBg = isAgree ? "rgba(37, 99, 235, 0.12)" : "rgba(220, 38, 38, 0.12)";
-              const badgeColor = isAgree ? "#2563eb" : "#dc2626";
-              const badgeLabel = isAgree
-                ? "Agree Side (Print Newspapers Remain Key)"
-                : "Disagree Side (Online News Dominates • Model)";
+              const cardBg = isBenefit ? "#f7fef9" : "#fffbfb";
+              const cardBorder = isBenefit ? "1.5px solid #bbf7d0" : "1.5px solid #fecaca";
+              const badgeBg = isBenefit ? "rgba(22, 163, 74, 0.12)" : "rgba(220, 38, 38, 0.12)";
+              const badgeColor = isBenefit ? "#15803d" : "#dc2626";
+              const badgeLabel = isBenefit
+                ? "Benefit • Body Paragraph 1"
+                : "Drawback • Body Paragraph 2";
 
               return (
                 <div
@@ -813,24 +813,24 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {/* Agree Column */}
-              <div style={{ background: "rgba(37, 99, 235, 0.12)", border: "1.5px solid rgba(37, 99, 235, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(37, 99, 235, 0.3)", paddingBottom: "8px" }}>
-                  <ShieldCheck size={18} color="#60a5fa" />
-                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>Agree Side: Why Newspapers Still Matter</strong>
+              {/* Benefits Column */}
+              <div style={{ background: "rgba(22, 163, 74, 0.14)", border: "1.5px solid rgba(34, 197, 94, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(34, 197, 94, 0.3)", paddingBottom: "8px" }}>
+                  <ShieldCheck size={18} color="#4ade80" />
+                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>Benefits of Growing Tourism (Body 1)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.problems.map((p) => (
                   <div key={p} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ color: "#60a5fa", fontWeight: 800 }}>•</span> {p}
+                    <span style={{ color: "#4ade80", fontWeight: 800 }}>•</span> {p}
                   </div>
                 ))}
               </div>
 
-              {/* Disagree Column */}
+              {/* Drawbacks Column */}
               <div style={{ background: "rgba(239, 68, 68, 0.12)", border: "1.5px solid rgba(239, 68, 68, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(239, 68, 68, 0.3)", paddingBottom: "8px" }}>
                   <Scale size={18} color="#f87171" />
-                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Disagree Side: Why Online News Dominates</strong>
+                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Drawbacks of Growing Tourism (Body 2)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.solutions.map((s) => (
                   <div key={s} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>

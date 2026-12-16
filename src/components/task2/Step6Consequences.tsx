@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Copy, Check, ArrowRight, ShieldCheck, Scale, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
-import { AGREE_IDEA_BANK, FACULTY_DEEPER_PROBLEMS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import { ADVANTAGES_IDEA_BANK, FACULTY_DEEPER_PROBLEMS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
 import { SpotlightDeck } from "../common/SpotlightDeck";
 
 export const Step6ConsequencesT2: React.FC = () => {
@@ -9,12 +9,12 @@ export const Step6ConsequencesT2: React.FC = () => {
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
   const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
-  const agreeIdeas = AGREE_IDEA_BANK;
+  const benefitIdeas = ADVANTAGES_IDEA_BANK;
   const chainA = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-a") || CAUSE_AND_EFFECT_CHAINS[0];
 
   const filteredIdeas = activeFilter === "all"
-    ? agreeIdeas
-    : agreeIdeas.filter((c) => c.id === activeFilter);
+    ? benefitIdeas
+    : benefitIdeas.filter((c) => c.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -30,13 +30,13 @@ export const Step6ConsequencesT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#eff6ff", color: "#1e40af" }}
         >
-          Step 06 / 09 • Agree Side: Why Newspapers Still Matter
+          Step 06 / 09 • Benefits Idea Bank (Body Paragraph 1)
         </span>
         <h2 className="stage-title">
-          Agree Side Idea Bank — Arguments Supporting Print Newspapers
+          Benefits of Growing Tourism — Economic, Cultural &amp; Conservation Gains
         </h2>
         <p className="stage-subtitle">
-          Explore 6 student arguments and 6 deeper faculty perspectives for students choosing the Agree side—or for building crisp niche concessions.
+          Explore 6 core student benefits and 6 deeper faculty perspectives to craft a rich, concrete Body Paragraph 1 covering both domestic and international travel.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({agreeIdeas.length} Agree Points)
+          Student Idea Bank ({benefitIdeas.length} Core Benefits)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Print-Media Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Tourism-Benefit Perspectives)
         </button>
       </div>
 
@@ -179,9 +179,9 @@ export const Step6ConsequencesT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {agreeIdeas.length} Agree Points
+                All {benefitIdeas.length} Benefits
               </button>
-              {agreeIdeas.map((c, idx) => (
+              {benefitIdeas.map((c, idx) => (
                 <button
                   key={c.id}
                   type="button"
@@ -198,7 +198,7 @@ export const Step6ConsequencesT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Point {idx + 1}
+                  Benefit {idx + 1}
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             <SpotlightDeck
               items={filteredIdeas}
               accentColor="#2563eb"
-              deckLabel="Agree Side — 1-Card Smartboard Spotlight"
+              deckLabel="Benefits of Growing Tourism — 1-Card Smartboard Spotlight"
               renderCard={(c) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#eff6ff", color: "#1e40af", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
-                  Faculty Angle 0{idx + 1} • Agree Perspective
+                  Faculty Angle 0{idx + 1} • Tourism Benefits
                 </span>
                 <button
                   onClick={() => handleCopy(`agree-faculty-${idx}`, `${fp.name}: ${fp.development}`)}

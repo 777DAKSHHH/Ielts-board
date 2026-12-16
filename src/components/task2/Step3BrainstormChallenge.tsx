@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Agree or Disagree: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Benefits &amp; Drawbacks: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
           </p>
         </div>
 
@@ -616,15 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isAgreeCard = index === 2;
+              const isBenefitCard = index < 2;
               const pillLabel =
                 index === 0
-                  ? "DISAGREE 01"
+                  ? "BENEFIT 01"
                   : index === 1
-                    ? "DISAGREE 02"
+                    ? "BENEFIT 02"
                     : index === 2
-                      ? "AGREE ANGLE"
-                      : "EXTENT LOGIC";
+                      ? "DRAWBACK 01"
+                      : "DRAWBACK 02";
 
               return (
                 <button
@@ -636,14 +636,14 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                     borderRadius: "14px",
                     border:
                       index === active
-                        ? isAgreeCard
-                          ? "2px solid #2563eb"
+                        ? isBenefitCard
+                          ? "2px solid #16a34a"
                           : "2px solid #dc2626"
                         : "1px solid var(--border-subtle)",
                     background:
                       index === active
-                        ? isAgreeCard
-                          ? "#eff6ff"
+                        ? isBenefitCard
+                          ? "#f0fdf4"
                           : "#fef2f2"
                         : "#fff",
                     color: "var(--slate-800)",
@@ -686,8 +686,8 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                           fontWeight: 800,
                           padding: "2px 6px",
                           borderRadius: "4px",
-                          background: isAgreeCard ? "#dbeafe" : "#fee2e2",
-                          color: isAgreeCard ? "#1e40af" : "#991b1b"
+                          background: isBenefitCard ? "#dcfce7" : "#fee2e2",
+                          color: isBenefitCard ? "#166534" : "#991b1b"
                         }}
                       >
                         {pillLabel}
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Where did you read your last three breaking news stories—in a printed newspaper or on your phone?",
-                "If reputable newspapers publish verified articles on their apps, why would most people pay for paper?",
-                "Which groups still prefer physical newspapers today—the majority or a niche?",
-                "Can you name a real newspaper that shrank its print edition or moved entirely online?"
+                "Does this prompt ask for an opinion ('outweigh'), or an objective summary of BOTH benefits and drawbacks?",
+                "What are two distinct benefits of tourism—one economic and one cultural or conservation-based?",
+                "How do short-term holiday rentals and overtourism affect ordinary residents in famous cities?",
+                "Can you name one destination that thrives on tourism and one city protesting against overtourism?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“Even if printed newspapers remain respected for editorial quality, why is it unrealistic to expect them to stay the primary news source for the majority?”"}
+                "“How can growing domestic and international tourism lift millions out of poverty in one region while sparking resident protests and ecological damage in another?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Real-Time Speed</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Digital Natives</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Print Circulation</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Niche vs Majority</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Economic Stimulus</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Cultural Exchange</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Carbon Footprint</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Overtourism &amp; Rents</span>
               </div>
             </div>
           </div>

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Copy, Check, ArrowRight, ShieldAlert, LayoutGrid, GalleryHorizontalEnd } from "lucide-react";
-import { DISAGREE_IDEA_BANK, FACULTY_DEEPER_SOLUTIONS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
+import { DISADVANTAGES_IDEA_BANK, FACULTY_DEEPER_SOLUTIONS, CAUSE_AND_EFFECT_CHAINS } from "../../data/task2Data";
 import { SpotlightDeck } from "../common/SpotlightDeck";
 
 export const Step7EvaluationT2: React.FC = () => {
@@ -9,12 +9,12 @@ export const Step7EvaluationT2: React.FC = () => {
   const [activeTab, setActiveTab] = useState<"student" | "faculty">("student");
   const [viewMode, setViewMode] = useState<"grid" | "spotlight">("grid");
 
-  const disagreePoints = DISAGREE_IDEA_BANK;
+  const drawbackPoints = DISADVANTAGES_IDEA_BANK;
   const chainB = CAUSE_AND_EFFECT_CHAINS.find((c) => c.id === "chain-b") || CAUSE_AND_EFFECT_CHAINS[1] || CAUSE_AND_EFFECT_CHAINS[0];
 
   const filteredPoints = activeFilter === "all"
-    ? disagreePoints
-    : disagreePoints.filter((s) => s.id === activeFilter);
+    ? drawbackPoints
+    : drawbackPoints.filter((s) => s.id === activeFilter);
 
   const handleCopy = (id: string, text: string) => {
     navigator.clipboard.writeText(text);
@@ -30,13 +30,13 @@ export const Step7EvaluationT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#fef2f2", color: "#991b1b" }}
         >
-          Step 07 / 09 • Disagree Side: Online News Dominates (Model Stance)
+          Step 07 / 09 • Drawbacks Idea Bank (Body Paragraph 2)
         </span>
         <h2 className="stage-title">
-          Disagree Side Idea Bank — Body 1 &amp; Body 2 Main Reasons
+          Drawbacks of Growing Tourism — Environmental, Housing &amp; Cultural Costs
         </h2>
         <p className="stage-subtitle">
-          Pick 2 strong, distinct reasons (1 for Body 1, 1 for Body 2), develop each with logical supporting reasons, and anchor with a specific real-world example.
+          Pair environmental impacts (carbon emissions &amp; habitat damage) with social costs (overtourism, rising rents &amp; cultural erosion) and anchor Body 2 with real-world cities like Venice or Barcelona.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({disagreePoints.length} Disagree Reasons)
+          Student Idea Bank ({drawbackPoints.length} Core Drawbacks)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Digital-Media Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Overtourism &amp; Climate Perspectives)
         </button>
       </div>
 
@@ -179,9 +179,9 @@ export const Step7EvaluationT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {disagreePoints.length} Disagree Reasons
+                All {drawbackPoints.length} Drawbacks
               </button>
-              {disagreePoints.map((s, idx) => (
+              {drawbackPoints.map((s, idx) => (
                 <button
                   key={s.id}
                   type="button"
@@ -198,7 +198,7 @@ export const Step7EvaluationT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Reason {idx + 1}
+                  Drawback {idx + 1}
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export const Step7EvaluationT2: React.FC = () => {
             <SpotlightDeck
               items={filteredPoints}
               accentColor="#dc2626"
-              deckLabel="Disagree Side — 1-Card Smartboard Spotlight"
+              deckLabel="Drawbacks of Growing Tourism — 1-Card Smartboard Spotlight"
               renderCard={(s) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step7EvaluationT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
-                  Faculty Angle 0{idx + 1} • Disagree Perspective
+                  Faculty Angle 0{idx + 1} • Tourism Drawbacks
                 </span>
                 <button
                   onClick={() => handleCopy(`faculty-${idx}`, `${fs.name}: ${fs.development}`)}

@@ -6,56 +6,56 @@ export const TASK2_STEPS: StepDefinition[] = [
     stepNumber: 1,
     title: "Question Briefing & Topic Overview",
     badge: "Step 01 / 09 • Topic Briefing",
-    description: "Newspapers vs Online News (Opinion Essay — Agree or Disagree)"
+    description: "Growing Tourism (Advantages & Disadvantages — Benefits & Drawbacks)"
   },
   {
     id: "task2-step2",
     stepNumber: 2,
     title: "Task Question & 4-Paragraph Format Panel",
     badge: "Step 02 / 09 • Task Reveal & Essay Format",
-    description: "Deconstruct the Prompt & Master the 4-Paragraph Opinion Essay Architecture (Intro · B1 · B2 · Con)"
+    description: "Deconstruct the Prompt & Master the 4-Paragraph Benefits & Drawbacks Architecture (Intro · B1 · B2 · Con)"
   },
   {
     id: "task2-step3",
     stepNumber: 3,
     title: "Guided Brainstorm Challenge",
     badge: "Step 03 / 09 • Guided Brainstorm Challenge",
-    description: "Think First. Reveal Later. (4 Core Cards: Real-Time Speed, Generations & Multimedia, Print's Credibility, 'Majority' Strategy)"
+    description: "Think First. Reveal Later. (4 Core Cards: Economic Engine, Culture & Conservation, Climate & Ecology, Overtourism & Society)"
   },
   {
     id: "task2-step4",
     stepNumber: 4,
     title: "Academic Power Vocabulary",
     badge: "Step 04 / 09 • Lexical Resource",
-    description: "Journalism & Digital Media: 18 Band 9 Items, Opinion Linkers & Fluid Lexicon"
+    description: "Tourism & Sustainability: 18 Band 9 Items, Balanced Linkers & Fluid Lexicon"
   },
   {
     id: "task2-step5",
     stepNumber: 5,
-    title: "Sample Introduction & Opinion",
-    badge: "Step 05 / 09 • Sample Introduction & Opinion",
-    description: "Format: Paraphrase the question + Clear Opinion"
+    title: "Sample Introduction & Balanced Thesis",
+    badge: "Step 05 / 09 • Sample Introduction & Thesis",
+    description: "Format: Paraphrase the question + Balanced Thesis (Preview Benefits & Drawbacks)"
   },
   {
     id: "task2-step6",
     stepNumber: 6,
-    title: "Idea Bank: Agree Side (Why Newspapers Still Matter)",
-    badge: "Step 06 / 09 • Agree Side: Print Strengths",
-    description: "Explore 6 Core Agree Points & 6 Advanced Faculty Perspectives Defending Print Newspapers"
+    title: "Idea Bank: Benefits of Growing Tourism (Body 1)",
+    badge: "Step 06 / 09 • Benefits: Economic & Cultural",
+    description: "Explore 6 Core Benefits & 6 Advanced Faculty Perspectives for Body Paragraph 1"
   },
   {
     id: "task2-step7",
     stepNumber: 7,
-    title: "Idea Bank: Disagree Side (Why Online News Dominates)",
-    badge: "Step 07 / 09 • Disagree Side: Model Stance",
-    description: "Explore 6 Core Disagree Reasons & 6 Advanced Faculty Perspectives for Body 1 and Body 2"
+    title: "Idea Bank: Drawbacks of Growing Tourism (Body 2)",
+    badge: "Step 07 / 09 • Drawbacks: Environmental & Social",
+    description: "Explore 6 Core Drawbacks & 6 Advanced Faculty Perspectives for Body Paragraph 2"
   },
   {
     id: "task2-step8",
     stepNumber: 8,
     title: "Sample Conclusion & Synthesis",
     badge: "Step 08 / 09 • Sample Conclusion & Synthesis",
-    description: "Format: Sum-up all main reasons + Restate opinion cleanly"
+    description: "Format: Balanced sum-up of main benefits & drawbacks cleanly (no new ideas)"
   },
   {
     id: "task2-step9",

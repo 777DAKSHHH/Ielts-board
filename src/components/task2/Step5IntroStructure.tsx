@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "Although printed newspapers have historically served as the cornerstone of public journalism, some argue that they will continue to be the primary source of news for most people despite rising online readership.";
+    "Both domestic and international travel have expanded into one of the world's largest economic sectors in recent decades.";
   const sentence2 =
-    "I strongly disagree with this view, as the unmatched speed, accessibility, and multimedia depth of digital news—combined with declining print circulation and younger generations' media habits—make the internet the dominant news medium for the majority.";
+    "While the rapid growth of tourism brings substantial economic prosperity and cultural exchange, it also generates serious environmental damage and social strain for host destinations.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -25,11 +25,11 @@ export const Step5IntroStructureT2: React.FC = () => {
     <div className="stage-card-wrapper">
       <div>
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
-          Step 05 / 09 • Sample Introduction &amp; Opinion
+          Step 05 / 09 • Sample Introduction &amp; Balanced Thesis
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Opinion</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Balanced Thesis</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: State your exact extent of agreement/disagreement</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: Preview both benefits and drawbacks neutrally</strong> (no forced “outweigh” opinion).
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Paraphrases the newspaper vs internet prompt cleanly (“cornerstone of public journalism”, “primary source of news for most people”, “despite rising online readership”).
+                Paraphrases “Domestic and international tourism has become a big industry today” cleanly (“expanded into one of the world&rsquo;s largest economic sectors in recent decades”).
               </span>
             </div>
 
@@ -116,8 +116,8 @@ export const Step5IntroStructureT2: React.FC = () => {
               }}
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Direct Opinion + 2-Pillar Roadmap
+                <span className="apple-badge neutral" style={{ background: "#dcfce7", color: "#166534", fontSize: "0.74rem", fontWeight: 800 }}>
+                  Sentence 2 • Balanced Thesis (Preview Both Sides)
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “To what extent do you agree or disagree?” directly (“I strongly disagree”) and previews Body 1 (speed &amp; accessibility) and Body 2 (multimedia depth, declining print circulation &amp; generational habits).
+                Answers “What are the benefits and drawbacks?” neutrally—previewing Body 1 (economic prosperity &amp; cultural exchange) and Body 2 (environmental damage &amp; social strain) without forcing an unasked “outweigh” verdict.
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Paraphrase Without Copying 'More and More People'",
-                desc: "Upgrade 'more and more people read news on the internet' to 'despite rising online readership' and 'most important source' to 'primary source of news'."
+                rule: "1. Paraphrase 'Big Industry Today' Naturally",
+                desc: "Upgrade 'has become a big industry today' to 'have expanded into one of the world's largest economic sectors in recent decades'."
               },
               {
-                rule: "2. State Your Exact Extent Immediately",
-                desc: "For 'To what extent do you agree or disagree?', commit unmistakably ('I strongly disagree with this view') right in Sentence 2."
+                rule: "2. Keep Both 'Domestic' & 'International' Scope",
+                desc: "Retain both domestic and international travel right in Sentence 1 so your scope matches the exam prompt 100%."
               },
               {
-                rule: "3. Preview Both Body Paragraph Pillars",
-                desc: "Signpost Body 1 (unmatched speed & accessibility) and Body 2 (multimedia depth, declining print circulation & younger generations' media habits)."
+                rule: "3. Preview Both Benefits & Drawbacks in Sentence 2",
+                desc: "Use a crisp 'While..., it also...' complex sentence to signpost Body 1 (economic prosperity & cultural exchange) and Body 2 (environmental damage & social strain)."
               },
               {
-                rule: "4. Focus on 'For the Majority of People'",
-                desc: "Keep your thesis locked onto majority dominance rather than claiming printed newspapers will vanish overnight."
+                rule: "4. Avoid Adding an Unasked 'Outweigh' Opinion",
+                desc: "This prompt asks objectively for 'benefits and drawbacks'—save evaluative 'outweigh' verdicts for prompts that explicitly ask 'Do the advantages outweigh the disadvantages?'."
               }
             ].map((item, idx) => (
               <div

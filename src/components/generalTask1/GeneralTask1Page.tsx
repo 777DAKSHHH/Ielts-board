@@ -497,7 +497,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   marginBottom: "4px"
                 }}
               >
-                ✦ Complementary Closure &amp; Full Name ({data.letterType === "Informal" ? "Warm Informal Sign-off" : "Strict Formal Sign-off"})
+                ✦ Complementary Closure &amp; Full Name ({data.letterType === "Informal" ? "Warm Informal Sign-off" : data.letterType === "Semi-Formal" ? "Courteous Semi-Formal Sign-off" : "Strict Formal Sign-off"})
               </div>
               <div style={{ fontFamily: "Georgia, serif", fontSize: "1.05rem", color: "#1e293b", lineHeight: 1.6 }}>
                 <div>{data.signoff}</div>
@@ -566,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (introducing identity &amp; defects, contrasting promised studio standards, and requesting urgent relocation or refund) with firm formal tone.
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (detailing multiple negative experiences, explaining why the library needs alteration for the community, and proposing three practical upgrades) with courteous semi-formal tone.
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Clear 5-paragraph progression from formal complaint opening → physical defects → contractual expectations → actionable resolution → formal closing.
+                  <strong>Coherence &amp; Cohesion:</strong> Clear 5-paragraph progression from appreciative member opening → concrete shortcomings → community stakes → sequenced improvements (First / Second / Finally) → polite closing.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Authentic Band 9 formal complaint collocations (&lsquo;dismayed to discover&rsquo;, &lsquo;poorly ventilated&rsquo;, &lsquo;explicitly guaranteed&rsquo;, &lsquo;resolve this discrepancy&rsquo;, &lsquo;as a matter of urgency&rsquo;).
+                  <strong>Lexical Resource:</strong> Authentic Band 9 semi-formal feedback collocations (&lsquo;encountered several shortcomings&rsquo;, &lsquo;going unchallenged&rsquo;, &lsquo;vital learning hub&rsquo;, &lsquo;loyal patrons&rsquo;, &lsquo;digital self-checkout kiosk&rsquo;, &lsquo;clearer genre signage&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> Inverted formal conditional (&lsquo;Should an equivalent room not be immediately available...&rsquo;), zero contractions, and exact salutation/sign-off pairing (&lsquo;Dear Sir or Madam,&rsquo; ↔ &lsquo;Yours faithfully,&rsquo;).
+                  <strong>Grammatical Range &amp; Accuracy:</strong> First-conditional warning (&lsquo;If noise levels, outdated technology, and poor lighting persist...&rsquo;), polite modal recommendations (&lsquo;would satisfy&rsquo;, &lsquo;would greatly improve&rsquo;), and exact salutation/sign-off pairing (&lsquo;Dear Mr. Bennett,&rsquo; ↔ &lsquo;Yours sincerely,&rsquo;).
                 </div>
               </div>
             </div>
@@ -705,7 +705,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   {data.letterType} Lexical Vault &amp; Collocations
                 </h3>
                 <p style={{ fontSize: "0.84rem", color: "#64748b", margin: 0 }}>
-                  {data.vocabList.length} high-scoring Band 9 collocations and formal complaint expressions for authentic {data.letterType.toLowerCase()} letter writing.
+                  {data.vocabList.length} high-scoring Band 9 collocations and constructive feedback expressions for authentic {data.letterType.toLowerCase()} letter writing.
                 </p>
               </div>
             </div>
@@ -818,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Study-Abroad Course Provider (unnamed office). Strict Formal Register: &lsquo;Dear Sir or Madam,&rsquo; paired with &lsquo;Yours faithfully,&rsquo; and full name.
+                  Public Library Manager (named community authority figure). Semi-Formal Register: &lsquo;Dear Mr. Bennett,&rsquo; paired strictly with &lsquo;Yours sincerely,&rsquo; and full name.
                 </p>
               </div>
 
@@ -827,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Major accommodation mismatch during a study-abroad course: reporting room defects, citing promised studio standards, and requesting urgent relocation or refund.
+                  Recent disappointing visit to a public library: reporting noise, disorganised aisles, slow PCs &amp; broken lamps, explaining community need for alteration, and proposing realistic upgrades.
                 </p>
               </div>
 
@@ -836,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Firm, polite, objective formal complaint — zero contractions, clear contractual evidence, actionable resolution deadline, and 5-paragraph architecture.
+                  Courteous, civic-minded, constructive semi-formal tone — appreciative opening, specific shortcomings, polite modal proposals, and 5-paragraph architecture.
                 </p>
               </div>
             </div>

@@ -69,95 +69,106 @@ export interface GeneralTask1Data {
 }
 
 export const GENERAL_TASK1_DATA: GeneralTask1Data = {
-  id: "general-task1-study-abroad-accommodation-complaint",
+  id: "general-task1-public-library-improvement-semiformal",
   taskType: "IELTS General Training • Writing Task 1",
-  letterType: "Formal",
-  title: "Formal Letter: Complaint About Study-Abroad Accommodation",
+  letterType: "Semi-Formal",
+  title: "Semi-Formal Letter: Feedback & Improvement Ideas for Public Library",
   questionText:
-    "FRIDAY (Formal)\n\nYou are enrolled in a study abroad course in another country. Your accommodation was arranged by the course provider, and there is a major problem with that accommodation.\n\nWrite a letter to the course provider. In your letter,\n• Introduce yourself and describe the problem\n• Describe the accommodation you thought you were getting\n• Ask the provider to solve the problem",
-  salutation: "Dear Sir or Madam,",
-  signoff: "Yours faithfully,",
+    "WEDNESDAY (Semi Formal)\n\nYou have recently returned from a public library, and noticed various negative aspects that could be improved upon. Write a letter to the manager of the public library. In your letter,\n• Describe the poor experience you had\n• Explain why you feel the library needs alteration\n• Include ideas for the change",
+  salutation: "Dear Mr. Bennett,",
+  signoff: "Yours sincerely,",
   senderName: "Arpit Patel",
-  wordCount: 268,
+  wordCount: 261,
 
   architectureRevision: [
     {
       step: "1. Salutation & Opening",
-      stage: "Formal Greeting, Self-Introduction & Purpose (Bullet 1a)",
+      stage: "Semi-Formal Greeting, Member Context & Purpose",
       badgeColor: "#1e3a8a",
       bgColor: "#eff6ff",
       borderColor: "#bfdbfe",
       textColor: "#1d4ed8",
-      summary: "Address unknown provider formally ('Dear Sir or Madam,') → Introduce name, study-abroad programme & student ID → State purpose clearly (reporting a major accommodation problem)."
+      summary:
+        "Address manager respectfully by surname ('Dear Mr. Bennett,') → Establish identity as a regular library member → Frame feedback constructively ('shortcomings that I feel should be brought to your attention')."
     },
     {
       step: "2. Body Para 1 (Bullet 1)",
-      stage: "Major Accommodation Problem in Detail",
+      stage: "Poor Library Experience in Specific Detail",
       badgeColor: "#dc2626",
       bgColor: "#fef2f2",
       borderColor: "#fecaca",
       textColor: "#b91c1c",
-      summary: "Placed in a cramped basement shared room instead of a private studio → Malfunctioning heating & persistent dampness/odour disrupting sleep and academic concentration."
+      summary:
+        "Highlight concrete negative aspects: loud reading room (unchallenged phone calls), poorly organised shelving aisles, painfully slow public computers, and faulty desk lamps."
     },
     {
       step: "3. Body Para 2 (Bullet 2)",
-      stage: "Expected vs Actual Accommodation",
+      stage: "Why the Library Urgently Needs Alteration",
       badgeColor: "#d97706",
       bgColor: "#fffbeb",
       borderColor: "#fde68a",
       textColor: "#b45309",
-      summary: "Cite brochure & signed booking confirmation guaranteeing a bright self-contained studio, en-suite bathroom, central heating, and high-speed Wi-Fi for which an extra fee was paid."
+      summary:
+        "Explain the library's role as a vital community learning hub for students, job seekers & elderly residents → Warn politely that persistent neglect could drive loyal patrons away."
     },
     {
       step: "4. Body Para 3 (Bullet 3)",
-      stage: "Firm, Practical Resolution Request",
+      stage: "Practical, Actionable Ideas for Change",
       badgeColor: "#047857",
       bgColor: "#ecfdf5",
       borderColor: "#a7f3d0",
       textColor: "#047857",
-      summary: "Request urgent relocation to a contracted studio by Friday — or comparable partner housing at no extra charge / a prompt partial refund."
+      summary:
+        "Propose three realistic upgrades: clearly signposted quiet vs collaborative zones, upgraded PCs/lighting + self-checkout kiosk, and clearer shelf genre signage."
     },
     {
       step: "5. Closing & Sign-off",
-      stage: "Formal Expectation & Exact Formal Sign-off",
+      stage: "Courteous Appreciation & Exact Semi-Formal Sign-off",
       badgeColor: "#0f172a",
       bgColor: "#f8fafc",
       borderColor: "#cbd5e1",
       textColor: "#0f172a",
-      summary: "Expect prompt written confirmation + pair 'Dear Sir or Madam,' strictly with 'Yours faithfully,' and full name ('Arpit Patel')."
+      summary:
+        "Thank the manager warmly for considering your suggestions + pair 'Dear Mr. Bennett,' strictly with 'Yours sincerely,' and full name ('Arpit Patel')."
     }
   ],
 
   pptFormatRules: [
     {
       stage: "1. Salutation",
-      description: "Strict formal greeting for an unnamed organisation ('Dear Sir or Madam,').",
-      specificRule: "Because you are writing to a course provider without a named contact, open with 'Dear Sir or Madam,' followed by a comma."
+      description: "Respectful semi-formal greeting with title + surname ('Dear Mr. Bennett,').",
+      specificRule:
+        "Because this is a Semi-Formal letter to a local library manager, address a named manager ('Dear Mr. Bennett,') and pair it strictly with 'Yours sincerely,'."
     },
     {
       stage: "2. Opening (Paragraph 1)",
-      description: "Introduce yourself clearly and state the exact formal purpose.",
-      specificRule: "Give your full name, enrolled programme, and student ID, then state directly: 'I am writing to formally report a serious problem with the accommodation arranged on my behalf.'"
+      description: "Establish community connection and state constructive purpose politely.",
+      specificRule:
+        "Mention you are a regular member who recently visited, appreciate the library's value, and introduce the shortcomings calmly without sounding hostile."
     },
     {
       stage: "3. Body Para 1 (Bullet 1)",
-      description: "Describe the major accommodation problem concretely (no informal rant).",
-      specificRule: "Detail specific, measurable defects (cramped basement shared room, malfunctioning heating, wall dampness) and explain their direct impact on your rest and coursework."
+      description: "Describe the poor experience with clear, observable examples.",
+      specificRule:
+        "Cover multiple specific negative aspects ('various negative aspects'): noisy reading room, disorganised shelves, slow public computers, and broken desk lamps."
     },
     {
       stage: "4. Body Para 2 (Bullet 2)",
-      description: "Contrast clearly with the accommodation promised in your booking.",
-      specificRule: "Reference official documentation (programme brochure & signed confirmation): bright self-contained single studio, en-suite bathroom, central heating, Wi-Fi, and supplementary fee paid."
+      description: "Explain WHY the library needs alteration for the wider community.",
+      specificRule:
+        "Connect the defects to real community stakes—students, job seekers, and seniors need a quiet, reliable learning hub, or membership and literacy support will decline."
     },
     {
       stage: "5. Body Para 3 (Bullet 3)",
-      description: "Ask the provider to resolve the issue with a clear timeline and options.",
-      specificRule: "Use formal diplomatic phrasing ('I kindly request that you resolve this discrepancy as a matter of urgency...') specifying relocation by Friday or partner housing / partial refund."
+      description: "Present structured, practical ideas for change (First / Second / Finally).",
+      specificRule:
+        "Use polite suggestion phrasing ('I would like to suggest a few practical upgrades...') covering quiet/collaborative zoning, hardware/lighting repairs + self-checkout, and clearer shelf signage."
     },
     {
       stage: "6. Closing & Sign-off",
-      description: "Formal closing line + exact matching sign-off and full name.",
-      specificRule: "End with 'I look forward to your prompt written confirmation.' followed strictly by 'Yours faithfully,' and your full name ('Arpit Patel') — zero contractions anywhere."
+      description: "Appreciative semi-formal closing + matching sign-off and full name.",
+      specificRule:
+        "Close with courteous goodwill ('Thank you very much for considering these suggestions...') followed strictly by 'Yours sincerely,' and full name ('Arpit Patel')."
     }
   ],
 
@@ -165,55 +176,55 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
     {
       id: "bullet-1",
       bulletNumber: 1,
-      promptText: "Introduce yourself and describe the problem",
-      targetParagraph: "Opening + Body Paragraph 1",
-      linkerRule: "Direct factual opening (zero informal filler; state identity + exact defects clearly)",
+      promptText: "Describe the poor experience you had",
+      targetParagraph: "Body Paragraph 1",
+      linkerRule: "Measured factual detail ('During my visit, I struggled to... In addition, ... while...')",
       explanation:
-        "Identify your name, course, and student ID in the Opening, then detail the specific defects (cramped shared basement room, broken heating, dampness) and their effect on your studies.",
+        "Report multiple concrete shortcomings ('various negative aspects') calmly: noise from mobile phone calls in the reading room, disorganised shelving aisles, sluggish computers, and broken desk lamps.",
       modelExcerpt:
-        "Upon arriving at Oakwood Residence last Sunday, I was dismayed to discover that I had been placed in a cramped, poorly ventilated shared room on the basement level rather than a private studio. Worse still, the heating system is malfunctioning despite chilly evening temperatures, and persistent dampness along the exterior wall has caused an unpleasant odour that makes it extremely difficult to sleep or concentrate on my coursework.",
+        "During my visit, I struggled to find a quiet place to study because the main reading room was noticeably loud, with mobile phone conversations going unchallenged near the study desks. In addition, several shelving aisles were poorly organised, making it frustrating to locate reference books, while the public computers were painfully slow and two of the four desk lamps in my section were out of order.",
       keyCollocations: [
-        "formally report a serious problem",
-        "poorly ventilated shared room",
-        "malfunctioning heating system",
-        "persistent dampness",
-        "concentrate on my coursework"
+        "main reading room",
+        "going unchallenged",
+        "poorly organised shelving aisles",
+        "painfully slow",
+        "out of order"
       ]
     },
     {
       id: "bullet-2",
       bulletNumber: 2,
-      promptText: "Describe the accommodation you thought you were getting",
+      promptText: "Explain why you feel the library needs alteration",
       targetParagraph: "Body Paragraph 2",
-      linkerRule: "Contrast & contractual reference ('Prior to my departure, your official brochure... explicitly guaranteed...')",
+      linkerRule: "Community impact & conditional consequence ('I believe these issues urgently require attention because... If ... persist, ...')",
       explanation:
-        "Contrast your current room sharply against the exact features promised in the brochure and signed booking confirmation (self-contained studio, en-suite, heating, Wi-Fi, location, extra fee).",
+        "Show thoughtful civic awareness: explain who depends on the library (students, job seekers, elderly residents) and warn politely how ongoing neglect undermines community literacy and patronage.",
       modelExcerpt:
-        "Prior to my departure, your official programme brochure and my signed booking confirmation explicitly guaranteed a bright, self-contained single studio with an en-suite bathroom, reliable central heating, and high-speed Wi-Fi within fifteen minutes of the main campus. I paid a substantial supplementary fee specifically for these standards so that I could study comfortably and independently throughout the semester.",
+        "I believe these issues urgently require attention because a public library serves as a vital learning hub for students, job seekers, and elderly residents who rely on a calm, dependable workspace. If noise levels, outdated technology, and poor lighting persist, loyal patrons may gradually stop visiting, undermining the library's central role in supporting community literacy and lifelong education.",
       keyCollocations: [
-        "signed booking confirmation",
-        "explicitly guaranteed",
-        "self-contained single studio",
-        "en-suite bathroom",
-        "substantial supplementary fee"
+        "vital learning hub",
+        "calm, dependable workspace",
+        "outdated technology",
+        "loyal patrons",
+        "lifelong education"
       ]
     },
     {
       id: "bullet-3",
       bulletNumber: 3,
-      promptText: "Ask the provider to solve the problem",
+      promptText: "Include ideas for the change",
       targetParagraph: "Body Paragraph 3",
-      linkerRule: "Polite yet firm formal request ('Accordingly, I kindly request that you resolve this discrepancy...')",
+      linkerRule: "Constructive sequenced proposals ('I would like to suggest a few practical upgrades. First, ... Second, ... Finally, ...')",
       explanation:
-        "Propose a clear, reasonable solution with a specific deadline (relocation to contracted studio by Friday) plus fair fallback options (partner housing at no extra cost or partial refund).",
+        "Directly match your ideas to the exact problems raised in Body 1: quiet vs collaborative zones, computer/lighting upgrades + digital self-checkout kiosk, and reorganised shelves with clear genre signage.",
       modelExcerpt:
-        "Accordingly, I kindly request that you resolve this discrepancy as a matter of urgency by relocating me to a private studio matching the specifications in my contract no later than Friday. Should an equivalent room not be immediately available, I would expect either a transfer to comparable partner housing at no extra cost or a prompt partial refund reflecting the reduced quality of my current room.",
+        "To improve the overall experience, I would like to suggest a few practical upgrades. First, designating a clearly signposted quiet study zone alongside a separate collaborative area would satisfy both silent readers and group visitors. Second, updating the public computers, repairing faulty lighting, and introducing a digital self-checkout kiosk would greatly improve efficiency. Finally, reorganising key shelves with clearer genre signage would help members locate materials independently.",
       keyCollocations: [
-        "resolve this discrepancy",
-        "as a matter of urgency",
-        "matching the specifications",
-        "comparable partner housing",
-        "prompt partial refund"
+        "practical upgrades",
+        "clearly signposted quiet study zone",
+        "separate collaborative area",
+        "digital self-checkout kiosk",
+        "clearer genre signage"
       ]
     }
   ],
@@ -221,160 +232,159 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
   paragraphs: [
     {
       id: "opening",
-      title: "Opening Paragraph: Self-Introduction & Purpose (Bullet 1a)",
-      purpose: "Identify yourself (name, course, student ID) and state your formal complaint immediately",
-      bulletRef: 1,
-      text: "My name is Arpit Patel, and I am currently enrolled in your Autumn Business Management study-abroad programme in London (Student ID: UK-4821). I am writing to formally report a serious and unacceptable problem with the student accommodation arranged on my behalf by your organisation.",
-      wordCount: 44,
-      ruleHighlight: "Crisp formal opening: full identity, course context, and unambiguous statement of purpose (zero contractions)."
+      title: "Opening Paragraph: Member Context & Constructive Purpose",
+      purpose: "Establish your relationship as a regular library patron and introduce feedback politely",
+      text: "I am writing as a regular member of Central Public Library following my visit yesterday afternoon. While I have long valued our local library, I unfortunately encountered several shortcomings that I feel should be brought to your attention.",
+      wordCount: 38,
+      ruleHighlight: "Ideal semi-formal balance: opens with genuine appreciation before introducing constructive criticism."
     },
     {
       id: "body1",
-      title: "Body Paragraph 1: Major Accommodation Defects (Bullet 1b)",
-      purpose: "Specify the room mismatch, broken heating, dampness, and direct impact on sleep and study",
+      title: "Body Paragraph 1: Poor Library Experience (Bullet 1)",
+      purpose: "Detail multiple concrete negative aspects: noise, disorganised shelves, slow PCs, faulty lamps",
       bulletRef: 1,
-      text: "Upon arriving at Oakwood Residence last Sunday, I was dismayed to discover that I had been placed in a cramped, poorly ventilated shared room on the basement level rather than a private studio. Worse still, the heating system is malfunctioning despite chilly evening temperatures, and persistent dampness along the exterior wall has caused an unpleasant odour that makes it extremely difficult to sleep or concentrate on my coursework.",
-      wordCount: 68,
-      ruleHighlight: "Bullet 1 fully developed: concrete physical defects linked directly to academic disruption."
+      text: "During my visit, I struggled to find a quiet place to study because the main reading room was noticeably loud, with mobile phone conversations going unchallenged near the study desks. In addition, several shelving aisles were poorly organised, making it frustrating to locate reference books, while the public computers were painfully slow and two of the four desk lamps in my section were out of order.",
+      wordCount: 66,
+      ruleHighlight: "Bullet 1 fully developed: satisfies plural 'various negative aspects' with four specific, realistic observations."
     },
     {
       id: "body2",
-      title: "Body Paragraph 2: Promised Accommodation Standards (Bullet 2)",
-      purpose: "Cite official brochure & signed confirmation detailing the exact studio and extra fee paid",
+      title: "Body Paragraph 2: Why the Library Needs Alteration (Bullet 2)",
+      purpose: "Explain the library's vital community value and the risk of losing loyal patrons",
       bulletRef: 2,
-      text: "Prior to my departure, your official programme brochure and my signed booking confirmation explicitly guaranteed a bright, self-contained single studio with an en-suite bathroom, reliable central heating, and high-speed Wi-Fi within fifteen minutes of the main campus. I paid a substantial supplementary fee specifically for these standards so that I could study comfortably and independently throughout the semester.",
+      text: "I believe these issues urgently require attention because a public library serves as a vital learning hub for students, job seekers, and elderly residents who rely on a calm, dependable workspace. If noise levels, outdated technology, and poor lighting persist, loyal patrons may gradually stop visiting, undermining the library's central role in supporting community literacy and lifelong education.",
       wordCount: 58,
-      ruleHighlight: "Bullet 2 fully developed: contractual evidence contrasts promised standards sharply against reality."
+      ruleHighlight: "Bullet 2 fully developed: links physical defects to wider social impact using a crisp first-conditional warning."
     },
     {
       id: "body3",
-      title: "Body Paragraph 3: Urgent Resolution & Fallback Options (Bullet 3)",
-      purpose: "Request relocation by Friday or comparable partner housing / fair partial refund",
+      title: "Body Paragraph 3: Practical Ideas for Change (Bullet 3)",
+      purpose: "Offer three clear, realistic upgrades matching every problem mentioned earlier",
       bulletRef: 3,
-      text: "Accordingly, I kindly request that you resolve this discrepancy as a matter of urgency by relocating me to a private studio matching the specifications in my contract no later than Friday. Should an equivalent room not be immediately available, I would expect either a transfer to comparable partner housing at no extra cost or a prompt partial refund reflecting the reduced quality of my current room.",
-      wordCount: 66,
-      ruleHighlight: "Bullet 3 fully developed: polite yet firm formal request with deadline and Band 9 inverted conditional ('Should an equivalent room...')."
+      text: "To improve the overall experience, I would like to suggest a few practical upgrades. First, designating a clearly signposted quiet study zone alongside a separate collaborative area would satisfy both silent readers and group visitors. Second, updating the public computers, repairing faulty lighting, and introducing a digital self-checkout kiosk would greatly improve efficiency. Finally, reorganising key shelves with clearer genre signage would help members locate materials independently.",
+      wordCount: 67,
+      ruleHighlight: "Bullet 3 fully developed: polite modal recommendations ('would satisfy', 'would greatly improve') with First / Second / Finally signposting."
     },
     {
       id: "closing",
-      title: "Closing Paragraph: Formal Expectation of Prompt Action",
-      purpose: "Signal seriousness professionally and invite quick written confirmation",
-      text: "I trust that your accommodation office will treat this complaint with the seriousness it warrants, and I look forward to your prompt written confirmation.",
-      wordCount: 24,
-      ruleHighlight: "Classic formal closing paired cleanly with 'Yours faithfully,' and full name."
+      title: "Closing Paragraph: Courteous Goodwill & Appreciation",
+      purpose: "Thank the manager constructively and express hope for future improvements",
+      text: "Thank you very much for considering these suggestions. I hope this feedback proves helpful, and I look forward to seeing positive improvements during future visits.",
+      wordCount: 25,
+      ruleHighlight: "Warm yet respectful semi-formal close paired strictly with 'Yours sincerely,' and full name."
     }
   ],
 
-  modelLetter: `Dear Sir or Madam,
+  modelLetter: `Dear Mr. Bennett,
 
-My name is Arpit Patel, and I am currently enrolled in your Autumn Business Management study-abroad programme in London (Student ID: UK-4821). I am writing to formally report a serious and unacceptable problem with the student accommodation arranged on my behalf by your organisation.
+I am writing as a regular member of Central Public Library following my visit yesterday afternoon. While I have long valued our local library, I unfortunately encountered several shortcomings that I feel should be brought to your attention.
 
-Upon arriving at Oakwood Residence last Sunday, I was dismayed to discover that I had been placed in a cramped, poorly ventilated shared room on the basement level rather than a private studio. Worse still, the heating system is malfunctioning despite chilly evening temperatures, and persistent dampness along the exterior wall has caused an unpleasant odour that makes it extremely difficult to sleep or concentrate on my coursework.
+During my visit, I struggled to find a quiet place to study because the main reading room was noticeably loud, with mobile phone conversations going unchallenged near the study desks. In addition, several shelving aisles were poorly organised, making it frustrating to locate reference books, while the public computers were painfully slow and two of the four desk lamps in my section were out of order.
 
-Prior to my departure, your official programme brochure and my signed booking confirmation explicitly guaranteed a bright, self-contained single studio with an en-suite bathroom, reliable central heating, and high-speed Wi-Fi within fifteen minutes of the main campus. I paid a substantial supplementary fee specifically for these standards so that I could study comfortably and independently throughout the semester.
+I believe these issues urgently require attention because a public library serves as a vital learning hub for students, job seekers, and elderly residents who rely on a calm, dependable workspace. If noise levels, outdated technology, and poor lighting persist, loyal patrons may gradually stop visiting, undermining the library's central role in supporting community literacy and lifelong education.
 
-Accordingly, I kindly request that you resolve this discrepancy as a matter of urgency by relocating me to a private studio matching the specifications in my contract no later than Friday. Should an equivalent room not be immediately available, I would expect either a transfer to comparable partner housing at no extra cost or a prompt partial refund reflecting the reduced quality of my current room.
+To improve the overall experience, I would like to suggest a few practical upgrades. First, designating a clearly signposted quiet study zone alongside a separate collaborative area would satisfy both silent readers and group visitors. Second, updating the public computers, repairing faulty lighting, and introducing a digital self-checkout kiosk would greatly improve efficiency. Finally, reorganising key shelves with clearer genre signage would help members locate materials independently.
 
-I trust that your accommodation office will treat this complaint with the seriousness it warrants, and I look forward to your prompt written confirmation.
+Thank you very much for considering these suggestions. I hope this feedback proves helpful, and I look forward to seeing positive improvements during future visits.
 
-Yours faithfully,
+Yours sincerely,
 Arpit Patel`,
 
   toneGuidelines: [
     {
-      rule: "Pair 'Dear Sir or Madam,' strictly with 'Yours faithfully,' + full name",
-      doExample: "Dear Sir or Madam, ... Yours faithfully, Arpit Patel",
-      dontExample: "Dear Sir or Madam, ... Best wishes, Arpit"
+      rule: "Pair named semi-formal greeting ('Dear Mr. Bennett,') strictly with 'Yours sincerely,'",
+      doExample: "Dear Mr. Bennett, ... Yours sincerely, Arpit Patel",
+      dontExample: "Dear Mr. Bennett, ... Yours faithfully, Arpit"
     },
     {
-      rule: "Eliminate ALL contractions and slang throughout the letter",
-      doExample: "I am writing to formally report... it is extremely difficult to sleep...",
-      dontExample: "I'm writing because my room's terrible and I can't study at all!"
+      rule: "Sound constructive and civic-minded—never aggressive or rude",
+      doExample: "While I have long valued our local library, I unfortunately encountered several shortcomings...",
+      dontExample: "Your library is a complete mess and your staff never do their job!"
     },
     {
-      rule: "Remain firm, objective, and polite—never rude or emotional",
-      doExample: "I was dismayed to discover... I kindly request that you resolve this discrepancy...",
-      dontExample: "Your company cheated me and gave me a disgusting dungeon!"
+      rule: "Use polite softening modals ('would', 'could') when proposing ideas",
+      doExample: "I would like to suggest a few practical upgrades... designating a quiet zone would satisfy...",
+      dontExample: "You must immediately buy new computers and kick noisy people out!"
     },
     {
-      rule: "Use formal conditionals and precise contractual vocabulary",
-      doExample: "Should an equivalent room not be immediately available, I would expect a prompt partial refund.",
-      dontExample: "If you don't have another room, give me my money back right away."
+      rule: "Keep register polished and consistent (no slang or casual contractions)",
+      doExample: "I am writing as a regular member... Thank you very much for considering these suggestions.",
+      dontExample: "Hey Mr. Bennett, I'm just writing to say the library's kinda awful lately."
     }
   ],
 
   vocabList: [
     {
-      term: "Formally report",
-      definition: "To officially notify an organisation about a serious defect or breach of service.",
-      example: "I am writing to formally report a major issue with my assigned student housing.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Dismayed to discover",
-      definition: "Politely formal way of expressing shock and deep disappointment.",
-      example: "Upon arrival, I was dismayed to discover that my room was shared and unheated.",
+      term: "Encounter several shortcomings",
+      definition: "Polite semi-formal way to say you noticed multiple faults or weaknesses.",
+      example: "During my recent visit, I unfortunately encountered several shortcomings in the reading room.",
       category: "Problem Description"
     },
     {
-      term: "Poorly ventilated",
-      definition: "Lacking adequate airflow or fresh air circulation, often causing dampness.",
-      example: "A cramped, poorly ventilated basement room is unsuitable for long-term study.",
-      category: "Problem Description"
-    },
-    {
-      term: "Malfunctioning heating system",
-      definition: "A central heating unit that fails to operate reliably or maintain warmth.",
-      example: "The malfunctioning heating system left the room uncomfortably cold every evening.",
-      category: "Problem Description"
-    },
-    {
-      term: "Persistent dampness",
-      definition: "Ongoing moisture in walls or ceilings that causes odour and health discomfort.",
-      example: "Persistent dampness along the exterior wall has created an unpleasant smell.",
-      category: "Problem Description"
-    },
-    {
-      term: "Self-contained studio",
-      definition: "A private room equipped with its own bathroom and independent living amenities.",
-      example: "My booking confirmation guaranteed a bright, self-contained single studio.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Explicitly guaranteed",
-      definition: "Clearly and unmistakably promised in writing within official documents.",
-      example: "The official programme brochure explicitly guaranteed reliable high-speed Wi-Fi.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Substantial supplementary fee",
-      definition: "A significant extra charge paid for upgraded accommodation standards.",
-      example: "I paid a substantial supplementary fee specifically to secure private housing.",
+      term: "Brought to your attention",
+      definition: "Courteous phrase for informing a manager about issues needing action.",
+      example: "I encountered a few concerns that I feel should be brought to your attention.",
       category: "Professional Etiquette"
     },
     {
-      term: "Resolve this discrepancy",
-      definition: "To fix an unacceptable mismatch between what was promised and what was provided.",
-      example: "I kindly request that your office resolve this discrepancy without delay.",
+      term: "Going unchallenged",
+      definition: "Continuing without staff intervention or polite enforcement of rules.",
+      example: "Loud phone conversations were going unchallenged right beside the study desks.",
+      category: "Problem Description"
+    },
+    {
+      term: "Poorly organised shelving aisles",
+      definition: "Book rows where volumes are misplaced or lack clear categorisation.",
+      example: "Poorly organised shelving aisles made locating reference books unnecessarily frustrating.",
+      category: "Problem Description"
+    },
+    {
+      term: "Out of order",
+      definition: "Broken or temporarily not functioning properly.",
+      example: "Two of the four desk lamps in the quiet reading section were out of order.",
+      category: "Problem Description"
+    },
+    {
+      term: "Vital learning hub",
+      definition: "An indispensable community centre supporting study, research, and access to knowledge.",
+      example: "A public library serves as a vital learning hub for students and job seekers alike.",
+      category: "Formal Correspondence"
+    },
+    {
+      term: "Calm, dependable workspace",
+      definition: "A quiet, well-equipped environment visitors can rely on regularly.",
+      example: "Many local residents rely on the library for a calm, dependable workspace.",
+      category: "Professional Etiquette"
+    },
+    {
+      term: "Loyal patrons",
+      definition: "Regular, long-standing visitors and members of a library or public facility.",
+      example: "If these shortcomings persist, loyal patrons may gradually stop visiting.",
+      category: "Formal Correspondence"
+    },
+    {
+      term: "Lifelong education",
+      definition: "Ongoing learning and personal development across every stage of adulthood.",
+      example: "Well-maintained libraries play a central role in supporting community literacy and lifelong education.",
+      category: "Formal Correspondence"
+    },
+    {
+      term: "Clearly signposted quiet study zone",
+      definition: "A designated silent reading space marked with unmistakable visual notices.",
+      example: "Designating a clearly signposted quiet study zone would reduce background distractions.",
       category: "Constructive Solutions"
     },
     {
-      term: "As a matter of urgency",
-      definition: "Formal expression requesting immediate, high-priority action.",
-      example: "Please arrange my relocation to an appropriate studio as a matter of urgency.",
+      term: "Digital self-checkout kiosk",
+      definition: "An automated touchscreen station allowing members to borrow and return books quickly.",
+      example: "Introducing a digital self-checkout kiosk would greatly improve borrowing efficiency.",
       category: "Constructive Solutions"
     },
     {
-      term: "Comparable partner housing",
-      definition: "Alternative accommodation of equal standard managed by an affiliated provider.",
-      example: "If no studio is vacant, please transfer me to comparable partner housing at no extra cost.",
+      term: "Clearer genre signage",
+      definition: "Visible, well-labelled category signs helping visitors find books independently.",
+      example: "Reorganising key shelves with clearer genre signage would help members locate books faster.",
       category: "Constructive Solutions"
-    },
-    {
-      term: "Prompt partial refund",
-      definition: "A timely reimbursement returning the price difference for lower-standard service.",
-      example: "Otherwise, I would expect a prompt partial refund reflecting the reduced room quality.",
-      category: "Escalation & Legal Action"
     }
   ]
 };

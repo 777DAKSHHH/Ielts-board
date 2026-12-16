@@ -16,9 +16,9 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 01 / 09 • Question Briefing &amp; Topic Overview
         </span>
-        <h2 className="stage-title">IELTS Writing Task 2 — Newspapers vs Online News</h2>
+        <h2 className="stage-title">IELTS Writing Task 2 — Growing Domestic &amp; International Tourism</h2>
         <p className="stage-subtitle">
-          Examine the prompt, identify the Opinion (To What Extent Agree or Disagree) essay task, and master the 4-paragraph analytical architecture.
+          Examine the prompt, identify the neutral Advantages &amp; Disadvantages (Benefits &amp; Drawbacks) task, and master the 4-paragraph balanced architecture.
         </p>
       </div>
 
@@ -57,7 +57,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                   Task 2 Essay Type
                 </span>
                 <h4 style={{ fontSize: "1.15rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  Opinion Essay (To What Extent Agree or Disagree)
+                  Advantages &amp; Disadvantages Essay (Benefits &amp; Drawbacks)
                 </h4>
               </div>
             </div>
@@ -76,7 +76,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 gap: "5px"
               }}
             >
-              <ShieldCheck size={14} /> 4-Paragraph Opinion Architecture
+              <ShieldCheck size={14} /> 4-Paragraph Balanced Architecture
             </span>
           </div>
 
@@ -106,12 +106,12 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               Official Exam Prompt
             </span>
             <p style={{ margin: 0, fontSize: "1.12rem", fontWeight: 750, color: "#0f172a", lineHeight: 1.5 }}>
-              “Newspaper is the most important news source. Although more and more people read news on the internet, the newspaper will remain the most important source of news for the majority of the people.”
+              “Domestic and international tourism has become a big industry today.”
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "4px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#2563eb", fontWeight: 700, fontSize: "0.95rem" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2563eb" }} />
-                <span>To what extent do you agree or disagree?</span>
+                <span>What are the benefits and drawbacks of growing tourism?</span>
               </div>
             </div>
           </div>
@@ -133,7 +133,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 INTRO
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#581c87", fontWeight: 700, lineHeight: 1.4 }}>
-                Paraphrase the question + opinion
+                Paraphrase the question + balanced thesis (preview both sides)
               </p>
             </div>
 
@@ -149,10 +149,10 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               }}
             >
               <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#1e40af", textTransform: "uppercase" }}>
-                BODY 1
+                BODY 1 (BENEFITS)
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e3a8a", fontWeight: 700, lineHeight: 1.4 }}>
-                1 main reason + supporting reasons + example
+                Key benefits + supporting explanation + concrete example
               </p>
             </div>
 
@@ -168,10 +168,10 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               }}
             >
               <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#15803d", textTransform: "uppercase" }}>
-                BODY 2
+                BODY 2 (DRAWBACKS)
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#14532d", fontWeight: 700, lineHeight: 1.4 }}>
-                1 main reason + supporting reasons + example
+                Key drawbacks + supporting explanation + concrete example
               </p>
             </div>
 
@@ -190,7 +190,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 CON
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e293b", fontWeight: 700, lineHeight: 1.4 }}>
-                Sum-up all main reasons + restate opinion
+                Balanced sum-up of main benefits &amp; drawbacks (no new ideas)
               </p>
             </div>
           </div>
