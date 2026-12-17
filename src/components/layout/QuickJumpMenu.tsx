@@ -159,6 +159,14 @@ const QuickJumpDialogBody: React.FC<Omit<QuickJumpMenuProps, "isOpen">> = ({
       action: () => handleJumpTo("task1", 2)
     },
     {
+      label: "GT Reading Lab",
+      icon: BookOpen,
+      accent: "#0369a1",
+      bg: "#f0f9ff",
+      border: "#7dd3fc",
+      action: () => handleJumpTo("generalReading", 1)
+    },
+    {
       label: "General Letter",
       icon: Mail,
       accent: "#0f766e",
@@ -328,11 +336,12 @@ const QuickJumpDialogBody: React.FC<Omit<QuickJumpMenuProps, "isOpen">> = ({
           </div>
 
           {/* MODULE TABS STRIP */}
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: "8px" }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))", gap: "8px" }}>
             {(
               [
                 { id: "task1", label: "Task 1 (Academic)", meta: `${catalog.length} Lessons`, icon: BarChart3 },
                 { id: "task2", label: "Task 2 (Essay)", meta: "9 Steps", icon: PenTool },
+                { id: "generalReading", label: "GT Reading Lab", meta: "40 Qs", icon: BookOpen },
                 { id: "general1", label: "General Task 1", meta: "Letter", icon: Mail },
                 { id: "confusedWords", label: "English Nuance Lab", meta: "5 Eps", icon: Sparkles }
               ] as { id: ModuleType; label: string; meta: string; icon: React.FC<{ size?: number; color?: string }> }[]
@@ -346,7 +355,7 @@ const QuickJumpDialogBody: React.FC<Omit<QuickJumpMenuProps, "isOpen">> = ({
                   key={m.id}
                   whileTap={tactilePress}
                   onClick={() => {
-                    if (m.id === "general1" || m.id === "confusedWords") {
+                    if (m.id === "general1" || m.id === "generalReading" || m.id === "confusedWords") {
                       handleJumpTo(m.id, 1);
                     } else {
                       setBrowsingModule(m.id);

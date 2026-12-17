@@ -1,4 +1,4 @@
-export type ModuleType = "task1" | "task2" | "general1" | "confusedWords";
+export type ModuleType = "task1" | "task2" | "general1" | "generalReading" | "confusedWords";
 
 export interface StepDefinition {
   id: string;

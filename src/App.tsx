@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, Suspense, lazy } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { stageSlideVariants } from "./motion";
 
@@ -47,9 +47,15 @@ import { getTask1Steps, TASK2_STEPS, TASK2_TITLES } from "./config";
 import { Task1SessionProvider } from "./context/Task1SessionContext";
 import { useTask1Session } from "./context/useTask1Session";
 
-// Standalone Pages (General Training Task 1 & Confused Words Nuance Lab)
+// Standalone Pages (General Training Task 1, Reverse-Reading Lab & Confused Words Nuance Lab)
 import { GeneralTask1Page } from "./components/generalTask1/GeneralTask1Page";
 import { ConfusedWordsPage } from "./components/confusedWords/ConfusedWordsPage";
+
+const GeneralReadingPage = lazy(() =>
+  import("./components/generalReading/GeneralReadingPage").then((m) => ({
+    default: m.GeneralReadingPage
+  }))
+);
 
 function AppContent() {
   const { activeLesson } = useTask1Session();
@@ -89,6 +95,8 @@ function AppContent() {
       ? task1Titles
       : currentModule === "task2"
       ? TASK2_TITLES
+      : currentModule === "generalReading"
+      ? ["General Training Reading • Reverse-Engineering Proof Lab"]
       : currentModule === "confusedWords"
       ? ["English Nuance Lab • Below vs. Under vs. Underneath"]
       : ["General Training Task 1 Letter Masterclass"];
@@ -134,6 +142,20 @@ function AppContent() {
 
   // Render Active Stage Component
   const renderStageContent = () => {
+    if (currentModule === "generalReading") {
+      return (
+        <Suspense
+          fallback={
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", color: "#475569", fontWeight: 750 }}>
+              Loading General Reading Proof Lab…
+            </div>
+          }
+        >
+          <GeneralReadingPage onNavigateModule={handleSelectModule} />
+        </Suspense>
+      );
+    }
+
     if (currentModule === "general1") {
       return (
         <GeneralTask1Page

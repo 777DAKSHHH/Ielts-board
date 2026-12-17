@@ -93,6 +93,7 @@ export const TouchDock: React.FC<TouchDockProps> = ({
                   [
                     { id: "task1", label: "Task 1" },
                     { id: "task2", label: "Task 2" },
+                    { id: "generalReading", label: "Reading (GT)" },
                     { id: "general1", label: "General Letter" },
                     { id: "confusedWords", label: "Nuance Lab" }
                   ] as { id: ModuleType; label: string }[]

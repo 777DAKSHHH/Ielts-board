@@ -95,6 +95,8 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
       ? "T1"
       : currentModule === "task2"
       ? "T2"
+      : currentModule === "generalReading"
+      ? "GR"
       : currentModule === "general1"
       ? "GT"
       : "NL";
@@ -415,6 +417,26 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                   )}
                   <span style={{ position: "relative", zIndex: 1 }}>
                     Task 2<span className="header-module-detail"> (Essay)</span>
+                  </span>
+                </button>
+                <button
+                  onClick={() => onSelectModule("generalReading")}
+                  role="tab"
+                  aria-selected={currentModule === "generalReading"}
+                  className="liquid-bubble-btn"
+                  style={{
+                    color: currentModule === "generalReading" ? "#ffffff" : "var(--slate-600)"
+                  }}
+                >
+                  {currentModule === "generalReading" && (
+                    <motion.div
+                      layoutId="bubble-active-module"
+                      className="liquid-bubble-active-pill"
+                      transition={{ type: "spring", stiffness: 420, damping: 32 }}
+                    />
+                  )}
+                  <span style={{ position: "relative", zIndex: 1 }}>
+                    Reading<span className="header-module-detail"> (GT)</span>
                   </span>
                 </button>
               </div>
