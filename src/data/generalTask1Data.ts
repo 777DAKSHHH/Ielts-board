@@ -69,106 +69,106 @@ export interface GeneralTask1Data {
 }
 
 export const GENERAL_TASK1_DATA: GeneralTask1Data = {
-  id: "general-task1-public-library-improvement-semiformal",
+  id: "general-task1-foreign-friend-alternate-dates-informal",
   taskType: "IELTS General Training • Writing Task 1",
-  letterType: "Semi-Formal",
-  title: "Semi-Formal Letter: Feedback & Improvement Ideas for Public Library",
+  letterType: "Informal",
+  title: "Informal Letter: Suggesting Alternate Visit Dates to a Foreign Friend",
   questionText:
-    "WEDNESDAY (Semi Formal)\n\nYou have recently returned from a public library, and noticed various negative aspects that could be improved upon. Write a letter to the manager of the public library. In your letter,\n• Describe the poor experience you had\n• Explain why you feel the library needs alteration\n• Include ideas for the change",
-  salutation: "Dear Mr. Bennett,",
-  signoff: "Yours sincerely,",
-  senderName: "Arpit Patel",
-  wordCount: 261,
+    "FRIDAY (Informal)\n\nA foreign friend of yours plans to visit your place and stay with you, but you do not have time during those dates. Give your friend other alternate dates to come.\n\nIn your letter, you should:\n1. Apologize for it\n2. Explain why you will be busy\n3. Suggest an alternate day/date to come and explain why this would be better",
+  salutation: "Dear Lucas,",
+  signoff: "Warm wishes,",
+  senderName: "Arpit",
+  wordCount: 255,
 
   architectureRevision: [
     {
-      step: "1. Salutation & Opening",
-      stage: "Semi-Formal Greeting, Member Context & Purpose",
-      badgeColor: "#1e3a8a",
-      bgColor: "#eff6ff",
-      borderColor: "#bfdbfe",
-      textColor: "#1d4ed8",
-      summary:
-        "Address manager respectfully by surname ('Dear Mr. Bennett,') → Establish identity as a regular library member → Frame feedback constructively ('shortcomings that I feel should be brought to your attention')."
-    },
-    {
-      step: "2. Body Para 1 (Bullet 1)",
-      stage: "Poor Library Experience in Specific Detail",
-      badgeColor: "#dc2626",
-      bgColor: "#fef2f2",
-      borderColor: "#fecaca",
-      textColor: "#b91c1c",
-      summary:
-        "Highlight concrete negative aspects: loud reading room (unchallenged phone calls), poorly organised shelving aisles, painfully slow public computers, and faulty desk lamps."
-    },
-    {
-      step: "3. Body Para 2 (Bullet 2)",
-      stage: "Why the Library Urgently Needs Alteration",
+      step: "1. Salutation & Opening (Bullet 1)",
+      stage: "Warm Greeting + Sincere Apology",
       badgeColor: "#d97706",
       bgColor: "#fffbeb",
       borderColor: "#fde68a",
       textColor: "#b45309",
       summary:
-        "Explain the library's role as a vital community learning hub for students, job seekers & elderly residents → Warn politely that persistent neglect could drive loyal patrons away."
+        "Open warmly with first name ('Dear Lucas,') → Show genuine excitement about his visit → Apologize warmly for not being free from 10th–15th July."
     },
     {
-      step: "4. Body Para 3 (Bullet 3)",
-      stage: "Practical, Actionable Ideas for Change",
+      step: "2. Body Para 1 (Bullet 2)",
+      stage: "Why You Will Be Too Busy",
+      badgeColor: "#dc2626",
+      bgColor: "#fef2f2",
+      borderColor: "#fecaca",
+      textColor: "#b91c1c",
+      summary:
+        "Give concrete, relatable reasons: leading a major client project rollout + late evenings + 2-day out-of-town conference (13th–14th July) so you'd hate leaving him alone."
+    },
+    {
+      step: "3. Body Para 2 (Bullet 3a)",
+      stage: "Suggest Clear Alternate Dates",
+      badgeColor: "#2563eb",
+      bgColor: "#eff6ff",
+      borderColor: "#bfdbfe",
+      textColor: "#1d4ed8",
+      summary:
+        "Propose specific new dates ('pushing your trip back by two weeks to 24th–30th July') → Confirm your calendar is completely clear."
+    },
+    {
+      step: "4. Body Para 3 (Bullet 3b)",
+      stage: "Why Those Dates Are Much Better",
       badgeColor: "#047857",
       bgColor: "#ecfdf5",
       borderColor: "#a7f3d0",
       textColor: "#047857",
       summary:
-        "Propose three realistic upgrades: clearly signposted quiet vs collaborative zones, upgraded PCs/lighting + self-checkout kiosk, and clearer shelf genre signage."
+        "Sell the upgrade: 4 days of annual leave, airport pickup, full local tour, the city's annual summer food & music festival, plus cooler weather."
     },
     {
       step: "5. Closing & Sign-off",
-      stage: "Courteous Appreciation & Exact Semi-Formal Sign-off",
+      stage: "Friendly Re-Apology & Informal Sign-off",
       badgeColor: "#0f172a",
       bgColor: "#f8fafc",
       borderColor: "#cbd5e1",
       textColor: "#0f172a",
       summary:
-        "Thank the manager warmly for considering your suggestions + pair 'Dear Mr. Bennett,' strictly with 'Yours sincerely,' and full name ('Arpit Patel')."
+        "Reiterate warm apology, ask him to drop a message after checking flights, and pair 'Dear Lucas,' strictly with 'Warm wishes,' + first name ('Arpit')."
     }
   ],
 
   pptFormatRules: [
     {
       stage: "1. Salutation",
-      description: "Respectful semi-formal greeting with title + surname ('Dear Mr. Bennett,').",
+      description: "Warm informal greeting using your friend's first name only ('Dear Lucas,').",
       specificRule:
-        "Because this is a Semi-Formal letter to a local library manager, address a named manager ('Dear Mr. Bennett,') and pair it strictly with 'Yours sincerely,'."
+        "Never use titles ('Mr.') or 'Dear Sir or Madam' in an Informal letter—open warmly with 'Dear [First Name],'."
     },
     {
-      stage: "2. Opening (Paragraph 1)",
-      description: "Establish community connection and state constructive purpose politely.",
+      stage: "2. Opening (Bullet 1 — Apology)",
+      description: "Friendly opener + genuine excitement + sincere apology.",
       specificRule:
-        "Mention you are a regular member who recently visited, appreciate the library's value, and introduce the shortcomings calmly without sounding hostile."
+        "Start with a warm personal greeting ('I hope you're doing great!'), show you're thrilled about his visit, and apologize naturally ('I'm really sorry to let you down...')."
     },
     {
-      stage: "3. Body Para 1 (Bullet 1)",
-      description: "Describe the poor experience with clear, observable examples.",
+      stage: "3. Body Para 1 (Bullet 2 — Why Busy)",
+      description: "Explain your exact schedule conflict warmly (no stiff corporate jargon).",
       specificRule:
-        "Cover multiple specific negative aspects ('various negative aspects'): noisy reading room, disorganised shelves, slow public computers, and broken desk lamps."
+        "Give specific commitments (major client project rollout, late evenings, two-day conference in Mumbai) and show you care about being a good host."
     },
     {
-      stage: "4. Body Para 2 (Bullet 2)",
-      description: "Explain WHY the library needs alteration for the wider community.",
+      stage: "4. Body Para 2 (Bullet 3a — Alternate Dates)",
+      description: "Propose clear, specific alternate dates casually.",
       specificRule:
-        "Connect the defects to real community stakes—students, job seekers, and seniors need a quiet, reliable learning hub, or membership and literacy support will decline."
+        "Use natural suggestion phrasing ('Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July?')."
     },
     {
-      stage: "5. Body Para 3 (Bullet 3)",
-      description: "Present structured, practical ideas for change (First / Second / Finally).",
+      stage: "5. Body Para 3 (Bullet 3b — Why Better)",
+      description: "Give 2–3 enticing reasons why the new dates beat the original ones.",
       specificRule:
-        "Use polite suggestion phrasing ('I would like to suggest a few practical upgrades...') covering quiet/collaborative zoning, hardware/lighting repairs + self-checkout, and clearer shelf signage."
+        "Highlight personal availability (annual leave, airport pickup) plus a special local highlight (summer food & music festival + cooler weather)."
     },
     {
       stage: "6. Closing & Sign-off",
-      description: "Appreciative semi-formal closing + matching sign-off and full name.",
+      description: "Friendly call-to-action + warm informal sign-off + first name only.",
       specificRule:
-        "Close with courteous goodwill ('Thank you very much for considering these suggestions...') followed strictly by 'Yours sincerely,' and full name ('Arpit Patel')."
+        "Wrap up naturally ('Drop me a message... I can't wait to catch up!') followed by 'Warm wishes,' and your first name only ('Arpit')—never 'Yours faithfully/sincerely'."
     }
   ],
 
@@ -176,55 +176,54 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
     {
       id: "bullet-1",
       bulletNumber: 1,
-      promptText: "Describe the poor experience you had",
-      targetParagraph: "Body Paragraph 1",
-      linkerRule: "Measured factual detail ('During my visit, I struggled to... In addition, ... while...')",
+      promptText: "Apologize for it",
+      targetParagraph: "Opening Paragraph",
+      linkerRule: "Warm personal opening + heartfelt informal apology ('I was genuinely thrilled..., so I'm really sorry to let you down...')",
       explanation:
-        "Report multiple concrete shortcomings ('various negative aspects') calmly: noise from mobile phone calls in the reading room, disorganised shelving aisles, sluggish computers, and broken desk lamps.",
+        "Balance genuine enthusiasm about seeing your friend with a sincere, natural apology for not being available on his original dates (10th–15th July).",
       modelExcerpt:
-        "During my visit, I struggled to find a quiet place to study because the main reading room was noticeably loud, with mobile phone conversations going unchallenged near the study desks. In addition, several shelving aisles were poorly organised, making it frustrating to locate reference books, while the public computers were painfully slow and two of the four desk lamps in my section were out of order.",
+        "I hope you're doing great and keeping well! I was genuinely thrilled to hear that you're planning to visit me from 10th to 15th July, so I'm really sorry to let you down, but I unfortunately won't be able to host you during those exact dates.",
       keyCollocations: [
-        "main reading room",
-        "going unchallenged",
-        "poorly organised shelving aisles",
-        "painfully slow",
-        "out of order"
+        "genuinely thrilled",
+        "really sorry to let you down",
+        "won't be able to host you",
+        "those exact dates"
       ]
     },
     {
       id: "bullet-2",
       bulletNumber: 2,
-      promptText: "Explain why you feel the library needs alteration",
-      targetParagraph: "Body Paragraph 2",
-      linkerRule: "Community impact & conditional consequence ('I believe these issues urgently require attention because... If ... persist, ...')",
+      promptText: "Explain why you will be busy",
+      targetParagraph: "Body Paragraph 1",
+      linkerRule: "Conversational cause-effect ('The timing couldn't be trickier because... On top of... I'd hate for you to...')",
       explanation:
-        "Show thoughtful civic awareness: explain who depends on the library (students, job seekers, elderly residents) and warn politely how ongoing neglect undermines community literacy and patronage.",
+        "Give two realistic, concrete commitments (leading a major client project rollout + a two-day out-of-town conference) and explain that you don't want him left exploring alone.",
       modelExcerpt:
-        "I believe these issues urgently require attention because a public library serves as a vital learning hub for students, job seekers, and elderly residents who rely on a calm, dependable workspace. If noise levels, outdated technology, and poor lighting persist, loyal patrons may gradually stop visiting, undermining the library's central role in supporting community literacy and lifelong education.",
+        "The timing couldn't be trickier because our company is launching a major client project right in the middle of that week, and I'm leading the final rollout. On top of working late evenings at the office, I also have to fly out to Mumbai for a two-day conference on the 13th and 14th. I'd hate for you to travel all this way only to be left exploring on your own.",
       keyCollocations: [
-        "vital learning hub",
-        "calm, dependable workspace",
-        "outdated technology",
-        "loyal patrons",
-        "lifelong education"
+        "timing couldn't be trickier",
+        "leading the final rollout",
+        "on top of working late",
+        "travel all this way",
+        "left exploring on your own"
       ]
     },
     {
       id: "bullet-3",
       bulletNumber: 3,
-      promptText: "Include ideas for the change",
-      targetParagraph: "Body Paragraph 3",
-      linkerRule: "Constructive sequenced proposals ('I would like to suggest a few practical upgrades. First, ... Second, ... Finally, ...')",
+      promptText: "Suggest an alternate day/date to come and explain why this would be better",
+      targetParagraph: "Body Paragraphs 2 & 3",
+      linkerRule: "Casual proposal + enthusiastic payoff ('Instead, how about pushing your trip back...? Coming at the end of July would actually be far better...')",
       explanation:
-        "Directly match your ideas to the exact problems raised in Body 1: quiet vs collaborative zones, computer/lighting upgrades + digital self-checkout kiosk, and reorganised shelves with clear genre signage.",
+        "Offer specific alternate dates (24th–30th July) and justify why they are much better: 4 days of annual leave, airport pickup, full sightseeing, the annual summer food & music festival, and cooler weather.",
       modelExcerpt:
-        "To improve the overall experience, I would like to suggest a few practical upgrades. First, designating a clearly signposted quiet study zone alongside a separate collaborative area would satisfy both silent readers and group visitors. Second, updating the public computers, repairing faulty lighting, and introducing a digital self-checkout kiosk would greatly improve efficiency. Finally, reorganising key shelves with clearer genre signage would help members locate materials independently.",
+        "Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July? ... Coming at the end of July would actually be far better for both of us. I've taken four days of annual leave, which means I'll be completely free to pick you up from the airport and show you around properly. Even better, our city's annual summer food and music festival runs that weekend, and the weather will be noticeably cooler too.",
       keyCollocations: [
-        "practical upgrades",
-        "clearly signposted quiet study zone",
-        "separate collaborative area",
-        "digital self-checkout kiosk",
-        "clearer genre signage"
+        "pushing your trip back",
+        "cleared the entire week",
+        "four days of annual leave",
+        "show you around properly",
+        "noticeably cooler"
       ]
     }
   ],
@@ -232,159 +231,160 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
   paragraphs: [
     {
       id: "opening",
-      title: "Opening Paragraph: Member Context & Constructive Purpose",
-      purpose: "Establish your relationship as a regular library patron and introduce feedback politely",
-      text: "I am writing as a regular member of Central Public Library following my visit yesterday afternoon. While I have long valued our local library, I unfortunately encountered several shortcomings that I feel should be brought to your attention.",
-      wordCount: 38,
-      ruleHighlight: "Ideal semi-formal balance: opens with genuine appreciation before introducing constructive criticism."
+      title: "Opening Paragraph: Warm Greeting & Sincere Apology (Bullet 1)",
+      purpose: "Greet your friend warmly, show excitement about the visit, and apologize clearly",
+      bulletRef: 1,
+      text: "I hope you're doing great and keeping well! I was genuinely thrilled to hear that you're planning to visit me from 10th to 15th July, so I'm really sorry to let you down, but I unfortunately won't be able to host you during those exact dates.",
+      wordCount: 46,
+      ruleHighlight: "Authentic informal tone: natural contractions ('you're', 'I'm', 'won't') + warm idiom ('let you down')."
     },
     {
       id: "body1",
-      title: "Body Paragraph 1: Poor Library Experience (Bullet 1)",
-      purpose: "Detail multiple concrete negative aspects: noise, disorganised shelves, slow PCs, faulty lamps",
-      bulletRef: 1,
-      text: "During my visit, I struggled to find a quiet place to study because the main reading room was noticeably loud, with mobile phone conversations going unchallenged near the study desks. In addition, several shelving aisles were poorly organised, making it frustrating to locate reference books, while the public computers were painfully slow and two of the four desk lamps in my section were out of order.",
-      wordCount: 66,
-      ruleHighlight: "Bullet 1 fully developed: satisfies plural 'various negative aspects' with four specific, realistic observations."
+      title: "Body Paragraph 1: Why You Will Be Busy (Bullet 2)",
+      purpose: "Explain the project rollout, late evenings, and out-of-town conference warmly",
+      bulletRef: 2,
+      text: "The timing couldn't be trickier because our company is launching a major client project right in the middle of that week, and I'm leading the final rollout. On top of working late evenings at the office, I also have to fly out to Mumbai for a two-day conference on the 13th and 14th. I'd hate for you to travel all this way only to be left exploring on your own.",
+      wordCount: 70,
+      ruleHighlight: "Bullet 2 fully developed: specific commitments plus thoughtful care for your guest's experience."
     },
     {
       id: "body2",
-      title: "Body Paragraph 2: Why the Library Needs Alteration (Bullet 2)",
-      purpose: "Explain the library's vital community value and the risk of losing loyal patrons",
-      bulletRef: 2,
-      text: "I believe these issues urgently require attention because a public library serves as a vital learning hub for students, job seekers, and elderly residents who rely on a calm, dependable workspace. If noise levels, outdated technology, and poor lighting persist, loyal patrons may gradually stop visiting, undermining the library's central role in supporting community literacy and lifelong education.",
-      wordCount: 58,
-      ruleHighlight: "Bullet 2 fully developed: links physical defects to wider social impact using a crisp first-conditional warning."
+      title: "Body Paragraph 2: Alternate Dates Suggestion (Bullet 3a)",
+      purpose: "Propose specific replacement dates (24th–30th July) and invite flight confirmation",
+      bulletRef: 3,
+      text: "Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July? I've already checked my calendar and cleared the entire week so we won't have to rush anything. Just let me know if those dates work with your flights before you book.",
+      wordCount: 48,
+      ruleHighlight: "Conversational suggestion ('how about pushing your trip back...?') with exact, concrete dates."
     },
     {
       id: "body3",
-      title: "Body Paragraph 3: Practical Ideas for Change (Bullet 3)",
-      purpose: "Offer three clear, realistic upgrades matching every problem mentioned earlier",
+      title: "Body Paragraph 3: Why Those Dates Would Be Better (Bullet 3b)",
+      purpose: "Give compelling reasons: annual leave, airport pickup, local festival, and cooler weather",
       bulletRef: 3,
-      text: "To improve the overall experience, I would like to suggest a few practical upgrades. First, designating a clearly signposted quiet study zone alongside a separate collaborative area would satisfy both silent readers and group visitors. Second, updating the public computers, repairing faulty lighting, and introducing a digital self-checkout kiosk would greatly improve efficiency. Finally, reorganising key shelves with clearer genre signage would help members locate materials independently.",
-      wordCount: 67,
-      ruleHighlight: "Bullet 3 fully developed: polite modal recommendations ('would satisfy', 'would greatly improve') with First / Second / Finally signposting."
+      text: "Coming at the end of July would actually be far better for both of us. I've taken four days of annual leave, which means I'll be completely free to pick you up from the airport and show you around properly. Even better, our city's annual summer food and music festival runs that weekend, and the weather will be noticeably cooler too.",
+      wordCount: 61,
+      ruleHighlight: "Bullet 3 fully developed: blends personal availability with exciting local attractions and weather."
     },
     {
       id: "closing",
-      title: "Closing Paragraph: Courteous Goodwill & Appreciation",
-      purpose: "Thank the manager constructively and express hope for future improvements",
-      text: "Thank you very much for considering these suggestions. I hope this feedback proves helpful, and I look forward to seeing positive improvements during future visits.",
+      title: "Closing Paragraph: Warm Re-Apology & Friendly Call-to-Action",
+      purpose: "Reiterate apology lightly and invite a quick reply",
+      text: "Once again, I'm truly sorry for the last-minute change of plans. Drop me a message once you've checked your schedule—I can't wait to catch up!",
       wordCount: 25,
-      ruleHighlight: "Warm yet respectful semi-formal close paired strictly with 'Yours sincerely,' and full name."
+      ruleHighlight: "Warm idiomatic close ('Drop me a message', 'can't wait to catch up!') paired with 'Warm wishes, Arpit'."
     }
   ],
 
-  modelLetter: `Dear Mr. Bennett,
+  modelLetter: `Dear Lucas,
 
-I am writing as a regular member of Central Public Library following my visit yesterday afternoon. While I have long valued our local library, I unfortunately encountered several shortcomings that I feel should be brought to your attention.
+I hope you're doing great and keeping well! I was genuinely thrilled to hear that you're planning to visit me from 10th to 15th July, so I'm really sorry to let you down, but I unfortunately won't be able to host you during those exact dates.
 
-During my visit, I struggled to find a quiet place to study because the main reading room was noticeably loud, with mobile phone conversations going unchallenged near the study desks. In addition, several shelving aisles were poorly organised, making it frustrating to locate reference books, while the public computers were painfully slow and two of the four desk lamps in my section were out of order.
+The timing couldn't be trickier because our company is launching a major client project right in the middle of that week, and I'm leading the final rollout. On top of working late evenings at the office, I also have to fly out to Mumbai for a two-day conference on the 13th and 14th. I'd hate for you to travel all this way only to be left exploring on your own.
 
-I believe these issues urgently require attention because a public library serves as a vital learning hub for students, job seekers, and elderly residents who rely on a calm, dependable workspace. If noise levels, outdated technology, and poor lighting persist, loyal patrons may gradually stop visiting, undermining the library's central role in supporting community literacy and lifelong education.
+Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July? I've already checked my calendar and cleared the entire week so we won't have to rush anything. Just let me know if those dates work with your flights before you book.
 
-To improve the overall experience, I would like to suggest a few practical upgrades. First, designating a clearly signposted quiet study zone alongside a separate collaborative area would satisfy both silent readers and group visitors. Second, updating the public computers, repairing faulty lighting, and introducing a digital self-checkout kiosk would greatly improve efficiency. Finally, reorganising key shelves with clearer genre signage would help members locate materials independently.
+Coming at the end of July would actually be far better for both of us. I've taken four days of annual leave, which means I'll be completely free to pick you up from the airport and show you around properly. Even better, our city's annual summer food and music festival runs that weekend, and the weather will be noticeably cooler too.
 
-Thank you very much for considering these suggestions. I hope this feedback proves helpful, and I look forward to seeing positive improvements during future visits.
+Once again, I'm truly sorry for the last-minute change of plans. Drop me a message once you've checked your schedule—I can't wait to catch up!
 
-Yours sincerely,
-Arpit Patel`,
+Warm wishes,
+Arpit`,
 
   toneGuidelines: [
     {
-      rule: "Pair named semi-formal greeting ('Dear Mr. Bennett,') strictly with 'Yours sincerely,'",
-      doExample: "Dear Mr. Bennett, ... Yours sincerely, Arpit Patel",
-      dontExample: "Dear Mr. Bennett, ... Yours faithfully, Arpit"
+      rule: "Pair first-name salutation ('Dear Lucas,') with a warm informal sign-off + first name only",
+      doExample: "Dear Lucas, ... Warm wishes, Arpit",
+      dontExample: "Dear Mr. Lucas, ... Yours faithfully, Arpit Patel"
     },
     {
-      rule: "Sound constructive and civic-minded—never aggressive or rude",
-      doExample: "While I have long valued our local library, I unfortunately encountered several shortcomings...",
-      dontExample: "Your library is a complete mess and your staff never do their job!"
+      rule: "Use natural contractions throughout to sound genuinely friendly",
+      doExample: "I'm really sorry to let you down... I've taken four days of annual leave...",
+      dontExample: "I am writing to formally apologize because I shall not be available to accommodate you."
     },
     {
-      rule: "Use polite softening modals ('would', 'could') when proposing ideas",
-      doExample: "I would like to suggest a few practical upgrades... designating a quiet zone would satisfy...",
-      dontExample: "You must immediately buy new computers and kick noisy people out!"
+      rule: "Use natural phrasal verbs & everyday idioms instead of stiff business phrases",
+      doExample: "pushing your trip back / show you around properly / drop me a message / catch up",
+      dontExample: "postpone your itinerary / provide a guided tour / remit correspondence at your earliest convenience"
     },
     {
-      rule: "Keep register polished and consistent (no slang or casual contractions)",
-      doExample: "I am writing as a regular member... Thank you very much for considering these suggestions.",
-      dontExample: "Hey Mr. Bennett, I'm just writing to say the library's kinda awful lately."
+      rule: "Show warmth and genuine care for your friend's trip experience",
+      doExample: "I'd hate for you to travel all this way only to be left exploring on your own.",
+      dontExample: "My corporate schedule does not permit guest entertainment during those dates."
     }
   ],
 
   vocabList: [
     {
-      term: "Encounter several shortcomings",
-      definition: "Polite semi-formal way to say you noticed multiple faults or weaknesses.",
-      example: "During my recent visit, I unfortunately encountered several shortcomings in the reading room.",
-      category: "Problem Description"
+      term: "Let you down",
+      definition: "Natural informal phrasal verb meaning to disappoint someone by changing plans.",
+      example: "I'm really sorry to let you down, but I won't be free during those exact dates.",
+      category: "Informal Conversational"
     },
     {
-      term: "Brought to your attention",
-      definition: "Courteous phrase for informing a manager about issues needing action.",
-      example: "I encountered a few concerns that I feel should be brought to your attention.",
-      category: "Professional Etiquette"
+      term: "The timing couldn't be trickier",
+      definition: "Warm conversational way of saying the schedule clash is very inconvenient.",
+      example: "The timing couldn't be trickier because our biggest project launches that week.",
+      category: "Informal Conversational"
     },
     {
-      term: "Going unchallenged",
-      definition: "Continuing without staff intervention or polite enforcement of rules.",
-      example: "Loud phone conversations were going unchallenged right beside the study desks.",
-      category: "Problem Description"
+      term: "Leading the final rollout",
+      definition: "Being in charge of launching a major work project at its busiest stage.",
+      example: "I'm leading the final rollout of a client project right in the middle of July.",
+      category: "Corporate Operations"
     },
     {
-      term: "Poorly organised shelving aisles",
-      definition: "Book rows where volumes are misplaced or lack clear categorisation.",
-      example: "Poorly organised shelving aisles made locating reference books unnecessarily frustrating.",
-      category: "Problem Description"
+      term: "On top of",
+      definition: "Natural conversational linker meaning 'in addition to' when stacking commitments.",
+      example: "On top of working late evenings, I also have to attend a two-day conference.",
+      category: "Informal Conversational"
     },
     {
-      term: "Out of order",
-      definition: "Broken or temporarily not functioning properly.",
-      example: "Two of the four desk lamps in the quiet reading section were out of order.",
-      category: "Problem Description"
+      term: "Travel all this way",
+      definition: "Idiomatic expression emphasising the long journey a foreign friend is making.",
+      example: "I'd hate for you to travel all this way only to be left exploring on your own.",
+      category: "Personal Impressions"
     },
     {
-      term: "Vital learning hub",
-      definition: "An indispensable community centre supporting study, research, and access to knowledge.",
-      example: "A public library serves as a vital learning hub for students and job seekers alike.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Calm, dependable workspace",
-      definition: "A quiet, well-equipped environment visitors can rely on regularly.",
-      example: "Many local residents rely on the library for a calm, dependable workspace.",
-      category: "Professional Etiquette"
-    },
-    {
-      term: "Loyal patrons",
-      definition: "Regular, long-standing visitors and members of a library or public facility.",
-      example: "If these shortcomings persist, loyal patrons may gradually stop visiting.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Lifelong education",
-      definition: "Ongoing learning and personal development across every stage of adulthood.",
-      example: "Well-maintained libraries play a central role in supporting community literacy and lifelong education.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Clearly signposted quiet study zone",
-      definition: "A designated silent reading space marked with unmistakable visual notices.",
-      example: "Designating a clearly signposted quiet study zone would reduce background distractions.",
+      term: "Push your trip back",
+      definition: "Natural phrasal verb meaning to reschedule a visit to slightly later dates.",
+      example: "How about pushing your trip back by two weeks to the end of July?",
       category: "Constructive Solutions"
     },
     {
-      term: "Digital self-checkout kiosk",
-      definition: "An automated touchscreen station allowing members to borrow and return books quickly.",
-      example: "Introducing a digital self-checkout kiosk would greatly improve borrowing efficiency.",
+      term: "Cleared the entire week",
+      definition: "Freed up your schedule completely so you have zero competing obligations.",
+      example: "I've already checked my calendar and cleared the entire week for your visit.",
       category: "Constructive Solutions"
     },
     {
-      term: "Clearer genre signage",
-      definition: "Visible, well-labelled category signs helping visitors find books independently.",
-      example: "Reorganising key shelves with clearer genre signage would help members locate books faster.",
-      category: "Constructive Solutions"
+      term: "Annual leave",
+      definition: "Paid holiday days booked off from work.",
+      example: "I've taken four days of annual leave so I'll be completely free to hang out.",
+      category: "Corporate Operations"
+    },
+    {
+      term: "Show you around properly",
+      definition: "Take a visiting friend to see all the best local spots without rushing.",
+      example: "I'll pick you up from the airport and show you around properly.",
+      category: "Personal Impressions"
+    },
+    {
+      term: "Noticeably cooler",
+      definition: "Clearly more comfortable and pleasant in temperature.",
+      example: "By late July, the weather will be noticeably cooler for sightseeing.",
+      category: "Personal Impressions"
+    },
+    {
+      term: "Drop me a message",
+      definition: "Warm, relaxed informal expression asking a friend to text or write back.",
+      example: "Drop me a message once you've checked your flight options.",
+      category: "Informal Conversational"
+    },
+    {
+      term: "Can't wait to catch up",
+      definition: "Enthusiastic closing idiom expressing excitement to reunite and share news.",
+      example: "It's been ages since we last met—I can't wait to catch up!",
+      category: "Informal Conversational"
     }
   ]
 };

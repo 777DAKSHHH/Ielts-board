@@ -1,0 +1,381 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Biofuel production: how ethanol is made - 16:9 Smartboard Vector Diagram">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="co2ArcGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="50%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+
+  <!-- Top Title Header Bar -->
+  <rect x="28" y="20" width="1544" height="84" rx="18" fill="url(#headerGrad)"/>
+  <rect x="48" y="37" width="176" height="30" rx="8" fill="#16a34a"/>
+  <text x="136" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#ffffff" letter-spacing="0.8">CYCLICAL PROCESS</text>
+  <text x="242" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" fill="#ffffff">Biofuel Production: How Ethanol Is Made</text>
+  <text x="242" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" fill="#cbd5e1">Closed-Loop Carbon Cycle • Phase 1: Natural Growth &amp; Mechanical Prep (1–4) → Phase 2: Chemical Processing, Fuel Use &amp; CO₂ Return (5–8)</text>
+
+  <!-- Right Legend Pills in Header -->
+  <rect x="1310" y="38" width="112" height="44" rx="10" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="1366" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#bfdbfe">STAGES</text>
+  <text x="1366" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="900" fill="#ffffff">8 Steps</text>
+
+  <rect x="1434" y="38" width="118" height="44" rx="10" fill="#065f46" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1493" y="57" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#a7f3d0">LOOP TYPE</text>
+  <text x="1493" y="74" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="900" fill="#ffffff">Closed CO₂</text>
+
+  <!-- Main Workspace Container -->
+  <rect x="28" y="118" width="1544" height="642" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" filter="url(#cardShadow)"/>
+
+  <!-- Phase Background Bands (Subtle Visual Grouping for Body 1 vs Body 2) -->
+  <rect x="46" y="136" width="1310" height="278" rx="16" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="68" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900" fill="#15803d" letter-spacing="0.8">PHASE 1 (BODY 1): NATURAL GROWTH, HARVESTING &amp; CELLULOSE PREPARATION</text>
+
+  <rect x="46" y="428" width="1310" height="314" rx="16" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <text x="68" y="454" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="900" fill="#1d4ed8" letter-spacing="0.8">PHASE 2 (BODY 2): CHEMICAL PROCESSING, FERMENTATION, ETHANOL USE &amp; CO₂ RETURN</text>
+
+  <!-- ======================================================================= -->
+  <!-- ROW 1 — PHASE 1: STAGES 1 TO 4 (LEFT TO RIGHT)                          -->
+  <!-- ======================================================================= -->
+
+  <!-- STAGE 01: Energy + Plants & Trees Grow -->
+  <g transform="translate(68, 178)">
+    <rect width="278" height="218" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#16a34a"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 01</text>
+    <text x="262" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#15803d">NATURAL INPUT</text>
+
+    <!-- Sun + CO2 Icon -->
+    <circle cx="62" cy="74" r="17" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+    <g stroke="#d97706" stroke-width="2.2" stroke-linecap="round">
+      <line x1="62" y1="48" x2="62" y2="53"/>
+      <line x1="62" y1="95" x2="62" y2="100"/>
+      <line x1="36" y1="74" x2="41" y2="74"/>
+      <line x1="83" y1="74" x2="88" y2="74"/>
+      <line x1="44" y1="56" x2="48" y2="60"/>
+      <line x1="76" y1="88" x2="80" y2="92"/>
+      <line x1="80" y1="56" x2="76" y2="60"/>
+      <line x1="48" y1="88" x2="44" y2="92"/>
+    </g>
+    <rect x="98" y="54" width="164" height="38" rx="9" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+    <text x="180" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#92400e">Energy Input:</text>
+    <text x="180" y="85" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#b45309">Sunlight + Carbon Dioxide</text>
+
+    <!-- Trees Icon -->
+    <g transform="translate(36, 108)">
+      <rect x="26" y="42" width="10" height="22" fill="#92400e"/>
+      <polygon points="31,2 8,44 54,44" fill="#16a34a"/>
+      <rect x="68" y="46" width="8" height="18" fill="#78350f"/>
+      <circle cx="72" cy="34" r="18" fill="#22c55e"/>
+    </g>
+
+    <text x="132" y="138" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="900" fill="#0f172a">Plants &amp; Trees</text>
+    <text x="132" y="158" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="900" fill="#16a34a">Grow</text>
+    <rect x="14" y="182" width="250" height="24" rx="7" fill="#dcfce7"/>
+    <text x="139" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#166534">Active: absorb sunlight &amp; CO₂</text>
+  </g>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="350" y1="286" x2="398" y2="286" stroke="#16a34a" stroke-width="4" marker-end="url(#arrowGreen)"/>
+
+  <!-- STAGE 02: Harvesting -->
+  <g transform="translate(406, 178)">
+    <rect width="276" height="218" rx="16" fill="#ffffff" stroke="#15803d" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#15803d"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 02</text>
+    <text x="260" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#15803d">AGRICULTURAL</text>
+
+    <!-- Tractor & Crops Icon -->
+    <g transform="translate(52, 54)">
+      <!-- Crops -->
+      <g stroke="#65a30d" stroke-width="3" stroke-linecap="round">
+        <line x1="12" y1="62" x2="12" y2="30"/>
+        <line x1="24" y1="62" x2="24" y2="26"/>
+        <line x1="36" y1="62" x2="36" y2="32"/>
+        <line x1="48" y1="62" x2="48" y2="28"/>
+      </g>
+      <!-- Tractor Body -->
+      <rect x="74" y="24" width="66" height="28" rx="6" fill="#0f766e"/>
+      <rect x="108" y="6" width="30" height="22" rx="4" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.5"/>
+      <rect x="64" y="42" width="18" height="10" rx="2" fill="#475569"/>
+      <!-- Wheels -->
+      <circle cx="88" cy="54" r="11" fill="#1e293b" stroke="#94a3b8" stroke-width="3"/>
+      <circle cx="128" cy="50" r="16" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+    </g>
+
+    <text x="138" y="148" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="900" fill="#0f172a">Harvesting</text>
+    <text x="138" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#475569">Mature crops &amp; wood cut by tractor</text>
+    <rect x="14" y="182" width="248" height="24" rx="7" fill="#dcfce7"/>
+    <text x="138" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#166534">Passive: are harvested mechanically</text>
+  </g>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="686" y1="286" x2="734" y2="286" stroke="#16a34a" stroke-width="4" marker-end="url(#arrowGreen)"/>
+
+  <!-- STAGE 03: Pre-processing -->
+  <g transform="translate(742, 178)">
+    <rect width="276" height="218" rx="16" fill="#ffffff" stroke="#0d9488" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#0d9488"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 03</text>
+    <text x="260" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#0f766e">MECHANICAL</text>
+
+    <!-- Shredder Machine Icon -->
+    <g transform="translate(80, 50)">
+      <polygon points="18,10 94,10 82,42 30,42" fill="#99f6e4" stroke="#0f766e" stroke-width="2.5"/>
+      <rect x="26" y="42" width="60" height="30" rx="5" fill="#0f766e"/>
+      <rect x="90" y="48" width="22" height="24" rx="4" fill="#64748b"/>
+      <!-- Pellets/Chips output -->
+      <circle cx="14" cy="70" r="3.5" fill="#0d9488"/>
+      <circle cx="6" cy="76" r="3" fill="#0d9488"/>
+      <circle cx="20" cy="77" r="3" fill="#0d9488"/>
+      <circle cx="12" cy="62" r="2.5" fill="#14b8a6"/>
+    </g>
+
+    <text x="138" y="148" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="900" fill="#0f172a">Pre-processing</text>
+    <text x="138" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#475569">Shredded &amp; ground into fine particles</text>
+    <rect x="14" y="182" width="248" height="24" rx="7" fill="#ccfbf1"/>
+    <text x="138" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#115e59">Passive: is fed &amp; pre-processed</text>
+  </g>
+
+  <!-- Arrow 03 -> 04 -->
+  <line x1="1022" y1="286" x2="1070" y2="286" stroke="#16a34a" stroke-width="4" marker-end="url(#arrowGreen)"/>
+
+  <!-- STAGE 04: Cellulose -->
+  <g transform="translate(1078, 178)">
+    <rect width="258" height="218" rx="16" fill="#ffffff" stroke="#0284c7" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#0284c7"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 04</text>
+    <text x="242" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#0369a1">INTERMEDIATE</text>
+
+    <!-- Cellulose Fibres Icon -->
+    <g transform="translate(46, 62)" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round">
+      <path d="M10,36 C45,10 105,60 156,24"/>
+      <path d="M18,52 C60,22 110,14 152,48" stroke="#0ea5e9"/>
+      <path d="M24,20 C75,54 115,38 148,14" stroke="#0369a1"/>
+      <path d="M8,44 C55,62 115,28 160,40" stroke="#38bdf8" stroke-width="3"/>
+    </g>
+
+    <text x="129" y="148" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="900" fill="#0f172a">Cellulose</text>
+    <text x="129" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#475569">Extracted fibrous plant material</text>
+    <rect x="14" y="182" width="230" height="24" rx="7" fill="#e0f2fe"/>
+    <text x="129" y="198" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#075985">Output: Cellulose → Lab Plant</text>
+  </g>
+
+  <!-- S-Curve Connector from Stage 04 down & across to Stage 05 (Bottom-Left) -->
+  <path d="M1207,398 L1207,418 L207,418 L207,464" fill="none" stroke="#2563eb" stroke-width="4" stroke-dasharray="10,6" marker-end="url(#arrowBlue)"/>
+
+  <!-- ======================================================================= -->
+  <!-- ROW 2 — PHASE 2: STAGES 5 TO 8 (LEFT TO RIGHT)                          -->
+  <!-- ======================================================================= -->
+
+  <!-- STAGE 05: Processing -->
+  <g transform="translate(68, 472)">
+    <rect width="278" height="248" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#2563eb"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 05</text>
+    <text x="262" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#1d4ed8">CHEMICAL LAB</text>
+
+    <!-- Chemical Flasks & Refinery Icon -->
+    <g transform="translate(62, 50)">
+      <rect x="10" y="16" width="24" height="62" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+      <line x1="10" y1="34" x2="34" y2="34" stroke="#2563eb" stroke-width="2"/>
+      <line x1="10" y1="54" x2="34" y2="54" stroke="#2563eb" stroke-width="2"/>
+      <!-- Erlenmeyer Flask 1 -->
+      <path d="M62,16 L76,16 L76,34 L94,78 L44,78 L62,34 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+      <path d="M51,60 L87,60 L92,76 L46,76 Z" fill="#3b82f6" opacity="0.65"/>
+      <!-- Erlenmeyer Flask 2 -->
+      <path d="M114,24 L126,24 L126,40 L142,78 L98,78 L114,40 Z" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2.5"/>
+      <path d="M104,64 L136,64 L140,76 L100,76 Z" fill="#6366f1" opacity="0.65"/>
+    </g>
+
+    <text x="139" y="156" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="900" fill="#0f172a">Processing</text>
+    <text x="139" y="177" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#475569">Chemical breakdown of cellulose</text>
+    <text x="139" y="195" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#475569">inside industrial facility</text>
+    <rect x="14" y="210" width="250" height="24" rx="7" fill="#dbeafe"/>
+    <text x="139" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#1e40af">Passive: is chemically processed</text>
+  </g>
+
+  <!-- Arrow 05 -> 06 -->
+  <line x1="350" y1="596" x2="398" y2="596" stroke="#2563eb" stroke-width="4" marker-end="url(#arrowBlue)"/>
+
+  <!-- STAGE 06: Sugars + Microbes Added -->
+  <g transform="translate(406, 472)">
+    <rect width="276" height="248" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#7c3aed"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 06</text>
+    <text x="260" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#6d28d9">BIO-FERMENTATION</text>
+
+    <!-- Sugar Molecule Icon (Left) -->
+    <g transform="translate(34, 52)">
+      <polygon points="36,10 60,24 60,52 36,66 12,52 12,24" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+      <circle cx="36" cy="10" r="5" fill="#7c3aed"/>
+      <circle cx="60" cy="24" r="5" fill="#7c3aed"/>
+      <circle cx="60" cy="52" r="5" fill="#7c3aed"/>
+      <circle cx="36" cy="66" r="5" fill="#7c3aed"/>
+      <circle cx="12" cy="52" r="5" fill="#7c3aed"/>
+      <circle cx="12" cy="24" r="5" fill="#7c3aed"/>
+      <text x="36" y="88" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#5b21b6">Sugars</text>
+    </g>
+
+    <!-- Plus Sign -->
+    <text x="134" y="98" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="900" fill="#7c3aed">+</text>
+
+    <!-- Microbes Petri Lens Icon (Right) -->
+    <g transform="translate(162, 50)">
+      <circle cx="40" cy="40" r="32" fill="#ede9fe" stroke="#6d28d9" stroke-width="2.5"/>
+      <ellipse cx="28" cy="30" rx="9" ry="4" transform="rotate(-25 28 30)" fill="#7c3aed"/>
+      <ellipse cx="52" cy="36" rx="9" ry="4" transform="rotate(35 52 36)" fill="#6d28d9"/>
+      <ellipse cx="36" cy="54" rx="8" ry="4" transform="rotate(15 36 54)" fill="#8b5cf6"/>
+      <text x="40" y="90" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#5b21b6">Microbes</text>
+    </g>
+
+    <text x="138" y="168" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="900" fill="#0f172a">Sugars + Microbes</text>
+    <text x="138" y="190" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#475569">Microorganisms ferment sugars</text>
+    <rect x="14" y="210" width="248" height="24" rx="7" fill="#ede9fe"/>
+    <text x="138" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#5b21b6">Passive: microbes are added</text>
+  </g>
+
+  <!-- Arrow 06 -> 07 -->
+  <line x1="686" y1="596" x2="734" y2="596" stroke="#d97706" stroke-width="4" marker-end="url(#arrowAmber)"/>
+
+  <!-- STAGE 07: Ethanol Produced -->
+  <g transform="translate(742, 472)">
+    <rect width="234" height="248" rx="16" fill="#fffbeb" stroke="#d97706" stroke-width="3" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#d97706"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 07</text>
+    <text x="220" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#b45309">BIOFUEL</text>
+
+    <!-- Biofuel Drop Icon -->
+    <path d="M117,52 C117,52 148,90 148,112 C148,130 134,143 117,143 C100,143 86,130 86,112 C86,90 117,52 117,52 Z" fill="#f59e0b" stroke="#b45309" stroke-width="3"/>
+    <path d="M107,114 C107,104 114,94 117,88" fill="none" stroke="#fef3c7" stroke-width="3.5" stroke-linecap="round"/>
+
+    <text x="117" y="175" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="900" fill="#92400e">ETHANOL</text>
+    <text x="117" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#78350f">Finished liquid biofuel</text>
+    <rect x="14" y="210" width="206" height="24" rx="7" fill="#fde68a"/>
+    <text x="117" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#92400e">End Product → Transport</text>
+  </g>
+
+  <!-- Arrow 07 -> 08 -->
+  <line x1="980" y1="596" x2="1028" y2="596" stroke="#dc2626" stroke-width="4" marker-end="url(#arrowRed)"/>
+
+  <!-- STAGE 08: Transport Fuel Use (Cars, Trucks, Planes) -->
+  <g transform="translate(1036, 472)">
+    <rect width="300" height="248" rx="16" fill="#ffffff" stroke="#dc2626" stroke-width="2.5" filter="url(#cardShadow)"/>
+    <rect x="14" y="12" width="76" height="24" rx="7" fill="#dc2626"/>
+    <text x="52" y="29" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#ffffff">STAGE 08</text>
+    <text x="284" y="29" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#b91c1c">COMBUSTION</text>
+
+    <!-- 3 Vehicle Rows -->
+    <!-- Car -->
+    <g transform="translate(18, 48)">
+      <rect width="264" height="44" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+      <path d="M22,28 L28,16 L54,16 L62,28 Z" fill="#dc2626"/>
+      <rect x="16" y="26" width="54" height="10" rx="3" fill="#b91c1c"/>
+      <circle cx="28" cy="36" r="5" fill="#1e293b"/>
+      <circle cx="58" cy="36" r="5" fill="#1e293b"/>
+      <text x="86" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Cars</text>
+      <text x="252" y="27" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#dc2626">→ CO₂</text>
+    </g>
+
+    <!-- Truck -->
+    <g transform="translate(18, 100)">
+      <rect width="264" height="44" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+      <rect x="16" y="12" width="38" height="22" rx="3" fill="#ea580c"/>
+      <rect x="54" y="18" width="16" height="16" rx="3" fill="#c2410c"/>
+      <circle cx="26" cy="36" r="5" fill="#1e293b"/>
+      <circle cx="44" cy="36" r="5" fill="#1e293b"/>
+      <circle cx="62" cy="36" r="5" fill="#1e293b"/>
+      <text x="86" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Trucks / Lorries</text>
+      <text x="252" y="27" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#dc2626">→ CO₂</text>
+    </g>
+
+    <!-- Aeroplane -->
+    <g transform="translate(18, 152)">
+      <rect width="264" height="44" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+      <path d="M16,24 L68,24 L56,16 L44,16 L36,24 L24,18 L18,18 Z" fill="#dc2626"/>
+      <line x1="36" y1="24" x2="48" y2="34" stroke="#991b1b" stroke-width="4" stroke-linecap="round"/>
+      <text x="86" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Aeroplanes</text>
+      <text x="252" y="27" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#dc2626">→ CO₂</text>
+    </g>
+
+    <rect x="14" y="210" width="272" height="24" rx="7" fill="#fee2e2"/>
+    <text x="150" y="226" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#991b1b">CO₂ released → absorbed by plants</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- RIGHT SWEEPING CLOSED-LOOP CO2 RETURN CHANNEL (STAGE 08 -> STAGE 01)    -->
+  <!-- ======================================================================= -->
+  <rect x="1374" y="136" width="180" height="606" rx="18" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <path d="M1464,650 L1464,206" stroke="url(#co2ArcGrad)" stroke-width="14" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+
+  <!-- Feed Arrows from Stage 08 into CO2 Column -->
+  <line x1="1338" y1="544" x2="1442" y2="544" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arrowRed)"/>
+  <line x1="1338" y1="596" x2="1442" y2="596" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arrowRed)"/>
+  <line x1="1338" y1="648" x2="1442" y2="648" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arrowRed)"/>
+
+  <!-- CO2 Vertical Return Labels -->
+  <rect x="1390" y="428" width="148" height="54" rx="10" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="1464" y="451" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="900" fill="#dc2626">Carbon Dioxide</text>
+  <text x="1464" y="471" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#991b1b">Exhaust Gas (CO₂)</text>
+
+  <rect x="1390" y="280" width="148" height="58" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+  <text x="1464" y="304" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900" fill="#15803d">CYCLE RESTARTS</text>
+  <text x="1464" y="324" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#166534">Re-absorbed in Stage 01</text>
+
+  <!-- Return Arrow Top across to Stage 01 -->
+  <path d="M1464,186 L1464,146 L207,146 L207,172" fill="none" stroke="#16a34a" stroke-width="4" stroke-dasharray="10,6" marker-end="url(#arrowGreen)"/>
+
+  <!-- ======================================================================= -->
+  <!-- BOTTOM 4-KPI SMARTBOARD TEACHING RIBBON                                 -->
+  <!-- ======================================================================= -->
+  <g transform="translate(28, 776)">
+    <!-- KPI 1 -->
+    <rect x="0" y="0" width="374" height="104" rx="16" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/>
+    <text x="20" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#15803d" letter-spacing="0.6">01 · OVERVIEW HOOK</text>
+    <text x="20" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="900" fill="#0f172a">Closed-Loop Carbon Cycle</text>
+    <text x="20" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#475569">Natural growth + industrial + biological steps</text>
+
+    <!-- KPI 2 -->
+    <rect x="390" y="0" width="374" height="104" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+    <text x="410" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#1d4ed8" letter-spacing="0.6">02 · BODY 1 SPLIT (STAGES 1–4)</text>
+    <text x="410" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="900" fill="#0f172a">Plants → Harvest → Cellulose</text>
+    <text x="410" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#475569">Sunlight + CO₂ → tractor → pre-processing</text>
+
+    <!-- KPI 3 -->
+    <rect x="780" y="0" width="374" height="104" rx="16" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+    <text x="800" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#6d28d9" letter-spacing="0.6">03 · BODY 2 SPLIT (STAGES 5–8)</text>
+    <text x="800" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="900" fill="#0f172a">Sugars → Microbes → Ethanol</text>
+    <text x="800" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#475569">Fuels cars, trucks &amp; planes → CO₂ loops back</text>
+
+    <!-- KPI 4 -->
+    <rect x="1170" y="0" width="374" height="104" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+    <text x="1190" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="900" fill="#b45309" letter-spacing="0.6">04 · BAND 9 GRAMMAR KEY</text>
+    <text x="1190" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="900" fill="#0f172a">Active + Passive Mix</text>
+    <text x="1190" y="82" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#475569">Plants grow (active) · Cellulose is broken down</text>
+  </g>
+</svg>

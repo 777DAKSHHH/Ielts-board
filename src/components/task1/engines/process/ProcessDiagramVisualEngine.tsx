@@ -7,10 +7,15 @@ import {
   ChevronLeft,
   Eye,
   Wrench,
-  Sparkles
+  Sparkles,
+  LayoutGrid,
+  Orbit,
+  Play,
+  Pause
 } from "lucide-react";
 import type { ProcessVisualConfig, ProcessFeatureRef } from "../../../../types/task1Universal";
 import type { VisualEngineProps } from "../types";
+import { InteractiveCircularProcessSvg } from "./InteractiveCircularProcessSvg";
 
 export const ProcessDiagramVisualEngine: React.FC<VisualEngineProps<ProcessVisualConfig>> = ({
   config,
@@ -21,6 +26,10 @@ export const ProcessDiagramVisualEngine: React.FC<VisualEngineProps<ProcessVisua
   const [stepByStepActive, setStepByStepActive] = useState<boolean>(false);
   const [revealedCount, setRevealedCount] = useState<number>(1);
   const [showPassiveCues, setShowPassiveCues] = useState<boolean>(true);
+  const [layoutMode, setLayoutMode] = useState<"wheel" | "cards">(
+    config.flowType === "cyclical" ? "wheel" : "cards"
+  );
+  const [animateFlow, setAnimateFlow] = useState<boolean>(true);
 
   const selectedFeature = features.find((f) => f.id === selectedFeatureId);
   const activeRef: ProcessFeatureRef | null =
@@ -56,6 +65,17 @@ export const ProcessDiagramVisualEngine: React.FC<VisualEngineProps<ProcessVisua
     }
   };
 
+  const handleStepCycle = (delta: -1 | 1) => {
+    const activeId = activeRef?.stageIds[0];
+    const currentIdx = Math.max(0, config.stages.findIndex((s) => s.id === activeId));
+    const maxAllowed = stepByStepActive ? visibleCount : totalStages;
+    const nextIdx = (currentIdx + delta + maxAllowed) % maxAllowed;
+    const target = config.stages[nextIdx];
+    if (target) {
+      handleStageTap(target.id);
+    }
+  };
+
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "10px", width: "100%" }}>
       {/* Top Toolbar: Flow Type Badge + Step-by-Step Reveal + Passive Voice Toggle */}
@@ -83,6 +103,87 @@ export const ProcessDiagramVisualEngine: React.FC<VisualEngineProps<ProcessVisua
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap" }}>
+          {config.flowType === "cyclical" && (
+            <div
+              style={{
+                display: "inline-flex",
+                background: "#f1f5f9",
+                padding: "2px",
+                borderRadius: "9px",
+                border: "1px solid #e2e8f0",
+                gap: "2px"
+              }}
+            >
+              <button
+                type="button"
+                onClick={() => setLayoutMode("wheel")}
+                style={{
+                  minHeight: "30px",
+                  padding: "0 9px",
+                  borderRadius: "7px",
+                  border: "none",
+                  background: layoutMode === "wheel" ? "#0f172a" : "transparent",
+                  color: layoutMode === "wheel" ? "#ffffff" : "#475569",
+                  fontSize: "0.72rem",
+                  fontWeight: 800,
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "4px",
+                  cursor: "pointer"
+                }}
+              >
+                <Orbit size={13} />
+                <span>Cycle Wheel</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setLayoutMode("cards")}
+                style={{
+                  minHeight: "30px",
+                  padding: "0 9px",
+                  borderRadius: "7px",
+                  border: "none",
+                  background: layoutMode === "cards" ? "#0f172a" : "transparent",
+                  color: layoutMode === "cards" ? "#ffffff" : "#475569",
+                  fontSize: "0.72rem",
+                  fontWeight: 800,
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "4px",
+                  cursor: "pointer"
+                }}
+              >
+                <LayoutGrid size={13} />
+                <span>Cards</span>
+              </button>
+            </div>
+          )}
+
+          {config.flowType === "cyclical" && layoutMode === "wheel" && (
+            <button
+              type="button"
+              onClick={() => setAnimateFlow((a) => !a)}
+              style={{
+                minHeight: "34px",
+                padding: "0 9px",
+                borderRadius: "8px",
+                border: animateFlow ? "1.5px solid #16a34a" : "1px solid #cbd5e1",
+                background: animateFlow ? "#f0fdf4" : "#ffffff",
+                color: animateFlow ? "#15803d" : "#475569",
+                fontSize: "0.72rem",
+                fontWeight: 750,
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "4px",
+                cursor: "pointer"
+              }}
+              title="Toggle live animated cycle flow"
+            >
+              {animateFlow ? <Pause size={12} /> : <Play size={12} />}
+              <span>{animateFlow ? "Live Flow" : "Paused"}</span>
+            </button>
+          )}
+
           <button
             type="button"
             onClick={() => setShowPassiveCues((p) => !p)}
@@ -203,7 +304,20 @@ export const ProcessDiagramVisualEngine: React.FC<VisualEngineProps<ProcessVisua
         </div>
       )}
 
-      {/* Stage Flow Grid */}
+      {/* Interactive Circular Wheel SVG OR Stage Flow Grid */}
+      {config.flowType === "cyclical" && layoutMode === "wheel" ? (
+        <InteractiveCircularProcessSvg
+          config={config}
+          activeStageIds={activeRef?.stageIds ?? []}
+          visibleCount={visibleCount}
+          showPassiveCues={showPassiveCues}
+          animateFlow={animateFlow}
+          onTapStage={handleStageTap}
+          onRevealNext={handleRevealNext}
+          onStepPrev={() => handleStepCycle(-1)}
+          onStepNext={() => handleStepCycle(1)}
+        />
+      ) : (
       <div
         style={{
           background: "#f8fafc",
@@ -335,6 +449,7 @@ export const ProcessDiagramVisualEngine: React.FC<VisualEngineProps<ProcessVisua
           );
         })}
       </div>
+      )}
 
       {/* Cyclical Loop Return Banner */}
       {config.flowType === "cyclical" && (

@@ -566,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (detailing multiple negative experiences, explaining why the library needs alteration for the community, and proposing three practical upgrades) with courteous semi-formal tone.
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (sincere apology, clear explanation of why you are busy with a project launch &amp; conference, specific alternate dates 24th–30th July, and compelling reasons why those dates are better) in an authentic informal tone.
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Clear 5-paragraph progression from appreciative member opening → concrete shortcomings → community stakes → sequenced improvements (First / Second / Finally) → polite closing.
+                  <strong>Coherence &amp; Cohesion:</strong> Natural 5-paragraph progression from warm greeting &amp; apology → schedule conflict → alternate date proposal → why late July is better → friendly sign-off.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Authentic Band 9 semi-formal feedback collocations (&lsquo;encountered several shortcomings&rsquo;, &lsquo;going unchallenged&rsquo;, &lsquo;vital learning hub&rsquo;, &lsquo;loyal patrons&rsquo;, &lsquo;digital self-checkout kiosk&rsquo;, &lsquo;clearer genre signage&rsquo;).
+                  <strong>Lexical Resource:</strong> Authentic Band 9 informal idioms &amp; phrasal verbs (&lsquo;let you down&rsquo;, &lsquo;timing couldn&rsquo;t be trickier&rsquo;, &lsquo;pushing your trip back&rsquo;, &lsquo;show you around properly&rsquo;, &lsquo;drop me a message&rsquo;, &lsquo;catch up&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> First-conditional warning (&lsquo;If noise levels, outdated technology, and poor lighting persist...&rsquo;), polite modal recommendations (&lsquo;would satisfy&rsquo;, &lsquo;would greatly improve&rsquo;), and exact salutation/sign-off pairing (&lsquo;Dear Mr. Bennett,&rsquo; ↔ &lsquo;Yours sincerely,&rsquo;).
+                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural contractions throughout (&lsquo;you&rsquo;re&rsquo;, &lsquo;I&rsquo;m&rsquo;, &lsquo;won&rsquo;t&rsquo;, &lsquo;I&rsquo;d&rsquo;, &lsquo;I&rsquo;ve&rsquo;), non-defining relative clause (&lsquo;which means I&rsquo;ll be completely free...&rsquo;), and exact informal pairing (&lsquo;Dear Lucas,&rsquo; ↔ &lsquo;Warm wishes, Arpit&rsquo;).
                 </div>
               </div>
             </div>
@@ -705,7 +705,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   {data.letterType} Lexical Vault &amp; Collocations
                 </h3>
                 <p style={{ fontSize: "0.84rem", color: "#64748b", margin: 0 }}>
-                  {data.vocabList.length} high-scoring Band 9 collocations and constructive feedback expressions for authentic {data.letterType.toLowerCase()} letter writing.
+                  {data.vocabList.length} high-scoring Band 9 idioms, phrasal verbs, and warm conversational expressions for authentic {data.letterType.toLowerCase()} letter writing.
                 </p>
               </div>
             </div>
@@ -818,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Public Library Manager (named community authority figure). Semi-Formal Register: &lsquo;Dear Mr. Bennett,&rsquo; paired strictly with &lsquo;Yours sincerely,&rsquo; and full name.
+                  Close Foreign Friend (Lucas). Warm Informal Register: &lsquo;Dear Lucas,&rsquo; paired with &lsquo;Warm wishes,&rsquo; and first name only (&lsquo;Arpit&rsquo;).
                 </p>
               </div>
 
@@ -827,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Recent disappointing visit to a public library: reporting noise, disorganised aisles, slow PCs &amp; broken lamps, explaining community need for alteration, and proposing realistic upgrades.
+                  Rescheduling a foreign friend&rsquo;s stay: apologizing warmly, explaining a work rollout &amp; conference clash, suggesting 24th–30th July, and highlighting annual leave, a city festival &amp; cooler weather.
                 </p>
               </div>
 
@@ -836,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Courteous, civic-minded, constructive semi-formal tone — appreciative opening, specific shortcomings, polite modal proposals, and 5-paragraph architecture.
+                  Warm, enthusiastic, natural informal tone — contractions, conversational phrasal verbs, genuine hospitality, and 5-paragraph architecture.
                 </p>
               </div>
             </div>

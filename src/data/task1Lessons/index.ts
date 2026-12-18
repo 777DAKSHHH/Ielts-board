@@ -1,13 +1,26 @@
 import type { Task1Lesson, Task1LessonMeta } from "../../types/task1Universal";
+import { BIOFUEL_ETHANOL_PROCESS_LESSON } from "./biofuelEthanolProcessLesson";
 import { DANCE_CLASSES_MIXED_LESSON } from "./danceClassesMixedLesson";
 import { UNIVERSITY_SPORTS_CENTRE_LESSON } from "./universitySportsCentreLesson";
 import { UK_TRAVEL_MIXED_LESSON } from "./ukTravelMixedLesson";
 import { EIFFEL_TOWER_MAPS_LESSON } from "./eiffelTowerMapsLesson";
 import { ISLIP_MAPS_LESSON } from "./islipMapsLesson";
 
-export const DEFAULT_TASK1_LESSON_ID = DANCE_CLASSES_MIXED_LESSON.id;
+export const DEFAULT_TASK1_LESSON_ID = BIOFUEL_ETHANOL_PROCESS_LESSON.id;
 
 export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
+  {
+    id: BIOFUEL_ETHANOL_PROCESS_LESSON.id,
+    title: BIOFUEL_ETHANOL_PROCESS_LESSON.title,
+    shortTitle: BIOFUEL_ETHANOL_PROCESS_LESSON.shortTitle,
+    questionType: BIOFUEL_ETHANOL_PROCESS_LESSON.questionType,
+    questionTypeLabel: BIOFUEL_ETHANOL_PROCESS_LESSON.questionTypeLabel,
+    examSource: BIOFUEL_ETHANOL_PROCESS_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#16a34a",
+    featureCount: BIOFUEL_ETHANOL_PROCESS_LESSON.features.length,
+    wordCount: BIOFUEL_ETHANOL_PROCESS_LESSON.modelAnswer.wordCount
+  },
   {
     id: DANCE_CLASSES_MIXED_LESSON.id,
     title: DANCE_CLASSES_MIXED_LESSON.title,
@@ -143,6 +156,7 @@ export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
 ];
 
 const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
+  [BIOFUEL_ETHANOL_PROCESS_LESSON.id]: async () => BIOFUEL_ETHANOL_PROCESS_LESSON,
   [DANCE_CLASSES_MIXED_LESSON.id]: async () => DANCE_CLASSES_MIXED_LESSON,
   [UNIVERSITY_SPORTS_CENTRE_LESSON.id]: async () => UNIVERSITY_SPORTS_CENTRE_LESSON,
   [UK_TRAVEL_MIXED_LESSON.id]: async () => UK_TRAVEL_MIXED_LESSON,
@@ -163,13 +177,13 @@ const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
 };
 
 export function getDefaultTask1Lesson(): Task1Lesson {
-  return DANCE_CLASSES_MIXED_LESSON;
+  return BIOFUEL_ETHANOL_PROCESS_LESSON;
 }
 
 export async function loadTask1LessonById(lessonId: string): Promise<Task1Lesson> {
   const loader = LESSON_LOADERS[lessonId];
   if (!loader) {
-    return DANCE_CLASSES_MIXED_LESSON;
+    return BIOFUEL_ETHANOL_PROCESS_LESSON;
   }
   return loader();
 }
