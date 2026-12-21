@@ -1607,12 +1607,331 @@ export const CONFUSED_WORDS_EPISODE_5: ConfusedWordsSeriesData = {
   ]
 };
 
+/* ==========================================================================
+   EPISODE 06: ECONOMIC vs. ECONOMICAL vs. FINANCIAL
+   Macroeconomic Systems vs. Cost-Efficiency & Thrift vs. Money, Budgets & Funding
+   ========================================================================== */
+export const CONFUSED_WORDS_EPISODE_6: ConfusedWordsSeriesData = {
+  seriesId: "episode-6",
+  episodeNumber: 6,
+  seriesTitle: "English Nuance Lab • Commonly Confused Words",
+  seriesSubtitle: "Master macroeconomic systems versus cost-saving efficiency versus direct money & funding in IELTS Writing & Speaking.",
+  episodeTitle: "Economic vs. Economical vs. Financial",
+  targetWords: ["ECONOMIC", "ECONOMICAL", "FINANCIAL"],
+
+  classroomPrompt: {
+    leadQuestion: "Classroom Challenge: Why does 'The country is facing a severe economical crisis' immediately drop an IELTS candidate's Lexical Resource score?",
+    subtext: "Before revealing the breakdown, ask students these 3 quick questions to separate economy-wide systems, cost-efficiency, and cash/funding.",
+    discussionQuestions: [
+      {
+        id: 1,
+        question: "If a hybrid car uses very little petrol, is it 'economic', 'economical', or 'financial'?",
+        hint: "Think 'cost-effective / thrifty / avoids waste' — the word ending in -AL!"
+      },
+      {
+        id: 2,
+        question: "If a university student needs scholarship money from their parents or a bank, is that 'economic support' or 'financial support'?",
+        hint: "Direct cash, budgets, loans, or funding always take FINANCIAL."
+      },
+      {
+        id: 3,
+        question: "Why do economists say 'economic growth' and 'economic downturn' instead of 'economical growth'?",
+        hint: "ECONOMIC describes the national or global economy (GDP, trade, jobs, industry)."
+      }
+    ]
+  },
+
+  words: [
+    {
+      word: "ECONOMIC",
+      pronunciation: "/ˌiː.kəˈnɒm.ɪk/",
+      partOfSpeech: "Adjective (Relating to the Economy, Trade & Industry)",
+      themeColor: "#2563eb",
+      bgLight: "#eff6ff",
+      borderColor: "#bfdbfe",
+      coreConcept: "Connected with the Economy, GDP, Trade, Employment, or Wealth Production",
+      visualMetaphor: "The National Macroeconomic Engine",
+      visualMetaphorDetail:
+        "Picture a country's entire commercial engine—factories, ports, GDP charts, inflation, and national job markets. Whenever you talk about a nation's or region's economy as a whole, you MUST use ECONOMIC.",
+      keyRule:
+        "Always describes the broader economy, industry, trade, or policy (economic growth, economic crisis, economic development, economic inequality).",
+      usageDomains: [
+        {
+          domainTitle: "Macroeconomic Growth & Crises",
+          description: "Discussing national prosperity, recessions, inflation, or GDP in IELTS Task 2.",
+          examples: [
+            "Sustained economic growth depends on skilled labour and transparent governance.",
+            "Small businesses often struggle to survive prolonged economic downturns."
+          ]
+        },
+        {
+          domainTitle: "Government Policy & Reform",
+          description: "Describing state-level fiscal strategies, trade deals, and industrial development.",
+          examples: [
+            "Governments introduce targeted economic policies to curb unemployment in rural regions.",
+            "Tourism has become a vital pillar of economic development across Southeast Asia."
+          ]
+        },
+        {
+          domainTitle: "Socioeconomic Disparities",
+          description: "Analysing wealth gaps, social mobility, and regional opportunity.",
+          examples: [
+            "Widening economic inequality can undermine social cohesion in major cities.",
+            "Improved public transport generates measurable economic benefits for outlying suburbs."
+          ]
+        }
+      ],
+      abstractIdioms: [
+        {
+          phrase: "Economic powerhouse",
+          meaning: "A nation or city with immense industrial output and global trade influence."
+        },
+        {
+          phrase: "Economic viability",
+          meaning: "Whether a large project or industry can succeed and sustain itself in the market."
+        },
+        {
+          phrase: "Economic stagnation",
+          meaning: "A prolonged period of slow or zero national growth accompanied by high unemployment."
+        }
+      ],
+      memoryHack:
+        "ECONOMIC ends in '-IC' = 'In the Country's economy' (GDP, trade, jobs, national policy).",
+      commonPitfall:
+        "Writing 'The nation suffered an economical crisis' ❌. 'Economical' means money-saving; a national recession is an ECONOMIC crisis!",
+      sampleSentence:
+        "Inclusive corporate governance strengthens productivity and contributes to long-term national economic stability."
+    },
+    {
+      word: "ECONOMICAL",
+      pronunciation: "/ˌiː.kəˈnɒm.ɪ.kəl/",
+      partOfSpeech: "Adjective (Cost-Effective, Thrifty & Resource-Saving)",
+      themeColor: "#059669",
+      bgLight: "#ecfdf5",
+      borderColor: "#a7f3d0",
+      coreConcept: "Using Money, Fuel, Time, or Resources Carefully Without Waste",
+      visualMetaphor: "The Precision Eco-Mode Fuel Gauge",
+      visualMetaphorDetail:
+        "Picture a green 'ECO' fuel-saver button on a modern electric car or smart home thermostat. ECONOMICAL never means 'about the national economy'—it means cheap to run, thrifty, and free of waste.",
+      keyRule:
+        "Describes vehicles, appliances, habits, or methods that save money, fuel, time, or materials (economical car, economical use of space).",
+      usageDomains: [
+        {
+          domainTitle: "Transport & Energy Efficiency",
+          description: "Comparing fuel-efficient vehicles, renewable systems, or home heating.",
+          examples: [
+            "Electric commuters are far more economical to run than traditional petrol SUVs.",
+            "LED lighting offers an economical alternative to incandescent factory bulbs."
+          ]
+        },
+        {
+          domainTitle: "Household & Business Thrift",
+          description: "Smart purchasing, bulk buying, and eliminating operational waste.",
+          examples: [
+            "Cooking fresh meals at home is both healthier and more economical than daily takeaways.",
+            "Front-line staff often propose economical workflow fixes that cut manufacturing waste."
+          ]
+        },
+        {
+          domainTitle: "Smart Use of Non-Monetary Resources",
+          description: "Using time, space, or words efficiently with zero excess.",
+          examples: [
+            "Compact apartments require an economical use of vertical storage space.",
+            "Band 9 writers adopt an economical style that expresses complex ideas without wordiness."
+          ]
+        }
+      ],
+      abstractIdioms: [
+        {
+          phrase: "Economical with resources",
+          meaning: "Carefully avoiding unnecessary expenditure of materials, energy, or budget."
+        },
+        {
+          phrase: "Economical with the truth",
+          meaning: "A witty formal understatement meaning deliberately leaving out key facts."
+        },
+        {
+          phrase: "Cost-effective & economical",
+          meaning: "Delivering strong practical value while keeping running costs minimal."
+        }
+      ],
+      memoryHack:
+        "ECONOMICAL ends in '-CAL' = 'Cuts All Losses / saves Cash & fuel' (Thrifty & waste-free).",
+      commonPitfall:
+        "Saying 'This train ticket is very economic' ❌. A budget-friendly, money-saving option is ECONOMICAL!",
+      sampleSentence:
+        "Investing in modern public rail networks provides commuters with a cleaner and more economical alternative to private driving."
+    },
+    {
+      word: "FINANCIAL",
+      pronunciation: "/faɪˈnæn.ʃəl/",
+      partOfSpeech: "Adjective (Relating Directly to Money, Banking & Budgets)",
+      themeColor: "#d97706",
+      bgLight: "#fffbeb",
+      borderColor: "#fde68a",
+      coreConcept: "Directly Involving Cash, Budgets, Loans, Investments, Salaries, or Funding",
+      visualMetaphor: "The Corporate Ledger & Bank Vault",
+      visualMetaphorDetail:
+        "Picture balance sheets, company budgets, student scholarships, bank loans, and monthly salaries. Whenever you are talking directly about money management, funding, or corporate accounts—not the whole national economy—use FINANCIAL.",
+      keyRule:
+        "Used for personal, institutional, or corporate money matters (financial visibility, financial support, financial burden, financial literacy).",
+      usageDomains: [
+        {
+          domainTitle: "Corporate Budgets & Management",
+          description: "Describing company cash flow, profit visibility, audits, and investments.",
+          examples: [
+            "Senior managers typically hold broader financial visibility across company budgets.",
+            "Start-ups require reliable financial backing before expanding into overseas markets."
+          ]
+        },
+        {
+          domainTitle: "Personal & Family Money Matters",
+          description: "Discussing household debt, tuition aid, savings, and independence.",
+          examples: [
+            "Rising tuition fees place a heavy financial burden on working-class families.",
+            "Schools should teach practical financial literacy alongside traditional mathematics."
+          ]
+        },
+        {
+          domainTitle: "Banking, Institutions & Aid",
+          description: "Referring to banks, grants, incentives, and official funding packages.",
+          examples: [
+            "Governments can offer financial incentives to encourage solar panel adoption.",
+            "International financial institutions regulate cross-border lending standards."
+          ]
+        }
+      ],
+      abstractIdioms: [
+        {
+          phrase: "Financial burden",
+          meaning: "A heavy, stressful monetary cost placed on a family, business, or taxpayer."
+        },
+        {
+          phrase: "Financial visibility",
+          meaning: "Clear insight into an organisation's revenues, expenses, and cash reserves."
+        },
+        {
+          phrase: "Financial independence",
+          meaning: "Earning or possessing enough money to support oneself without external aid."
+        }
+      ],
+      memoryHack:
+        "FINANCIAL starts with 'FIN-' = 'Funds, Income & Net-worth' (Actual cash, budgets & loans).",
+      commonPitfall:
+        "Writing 'The scholarship gave her economic support' ❌. Direct money or funding for a person/company is FINANCIAL support!",
+      sampleSentence:
+        "Without transparent financial planning and disciplined budgeting, even innovative companies risk severe cash-flow shortages."
+    }
+  ],
+
+  matrixComparison: [
+    {
+      feature: "Core Meaning",
+      wordValues: {
+        ECONOMIC: "Relating to the national/global economy, GDP, jobs & trade",
+        ECONOMICAL: "Thrifty, cheap to run, fuel/money-saving, avoiding waste",
+        FINANCIAL: "Relating directly to money, budgets, loans, banking & funding"
+      }
+    },
+    {
+      feature: "Typical Band 9 Collocations",
+      wordValues: {
+        ECONOMIC: "economic growth, economic crisis, economic policy",
+        ECONOMICAL: "economical car, economical method, economical use of space",
+        FINANCIAL: "financial support, financial burden, financial visibility"
+      }
+    },
+    {
+      feature: "Scope / Scale",
+      wordValues: {
+        ECONOMIC: "Macro-level (countries, regions, industries, markets)",
+        ECONOMICAL: "Efficiency-level (products, habits, workflows, consumption)",
+        FINANCIAL: "Money-level (individuals, families, companies, banks)"
+      }
+    },
+    {
+      feature: "Common IELTS Trap",
+      wordValues: {
+        ECONOMIC: "Never use for 'cheap to run' ('economic car' ❌)",
+        ECONOMICAL: "Never use for national GDP ('economical downturn' ❌)",
+        FINANCIAL: "Use for cash/grants—not macro trade systems"
+      }
+    },
+    {
+      feature: "Band 9 IELTS Sample Sentence",
+      wordValues: {
+        ECONOMIC: "“Tourism drives rapid economic growth in coastal regions.”",
+        ECONOMICAL: "“Hybrid buses are far more economical to operate daily.”",
+        FINANCIAL: "“Senior leaders hold broader financial visibility over budgets.”"
+      }
+    }
+  ],
+
+  practiceDrills: [
+    {
+      id: 1,
+      sentence: "Following the pandemic, many developing nations introduced bold _____ reforms to revive trade and reduce unemployment.",
+      blankWord: "economic",
+      options: ["economic", "economical", "financial"],
+      explanation:
+        "Correct! 'Economic reforms' refers to national macroeconomic policy affecting trade, GDP, and employment.",
+      ruleTag: "Macroeconomic Policy"
+    },
+    {
+      id: 2,
+      sentence: "Purchasing a compact electric hatchback is far more _____ in the long run because charging costs a fraction of petrol.",
+      blankWord: "economical",
+      options: ["economic", "economical", "financial"],
+      explanation:
+        "Correct! 'Economical' means cost-effective, fuel-saving, and inexpensive to operate without waste.",
+      ruleTag: "Cost-Saving Efficiency"
+    },
+    {
+      id: 3,
+      sentence: "University scholarships provide vital _____ assistance to gifted students from low-income households.",
+      blankWord: "financial",
+      options: ["economic", "economical", "financial"],
+      explanation:
+        "Correct! Direct funding, grants, or money given to individuals always takes 'financial assistance'.",
+      ruleTag: "Direct Money & Funding"
+    },
+    {
+      id: 4,
+      sentence: "Senior executives rely on broader _____ visibility across company accounts before approving major corporate restructurings.",
+      blankWord: "financial",
+      options: ["economic", "economical", "financial"],
+      explanation:
+        "Correct! Company accounts, budgets, and cash reserves are strictly 'financial' matters.",
+      ruleTag: "Corporate Budgets & Accounts"
+    },
+    {
+      id: 5,
+      sentence: "A sudden collapse in global exports triggered the worst _____ recession the region had experienced in three decades.",
+      blankWord: "economic",
+      options: ["economic", "economical", "financial"],
+      explanation:
+        "Correct! A national or regional recession affecting exports and GDP is an 'economic recession'—never 'economical'.",
+      ruleTag: "National Economy Scale"
+    },
+    {
+      id: 6,
+      sentence: "Factory workers suggested a more _____ packaging design that cut cardboard waste by 30% without weakening durability.",
+      blankWord: "economical",
+      options: ["economic", "economical", "financial"],
+      explanation:
+        "Correct! Cutting material waste and saving resources is the exact textbook use of 'economical'.",
+      ruleTag: "Resource & Waste Reduction"
+    }
+  ]
+};
+
 export const CONFUSED_WORDS_EPISODES: ConfusedWordsSeriesData[] = [
   CONFUSED_WORDS_EPISODE_1,
   CONFUSED_WORDS_EPISODE_2,
   CONFUSED_WORDS_EPISODE_3,
   CONFUSED_WORDS_EPISODE_4,
-  CONFUSED_WORDS_EPISODE_5
+  CONFUSED_WORDS_EPISODE_5,
+  CONFUSED_WORDS_EPISODE_6
 ];
 
 

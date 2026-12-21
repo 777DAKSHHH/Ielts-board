@@ -612,7 +612,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Strategic Linker Placement Principle
               </h4>
               <p style={{ fontSize: "0.88rem", color: "var(--slate-700)", lineHeight: 1.5, margin: 0 }}>
-                Position discourse markers purposefully across the 4-paragraph Benefits &amp; Drawbacks structure to preview both sides neutrally, develop economic &amp; cultural benefits in Body 1, pivot cleanly to environmental &amp; social drawbacks in Body 2, and conclude with balanced synthesis.
+                Position discourse markers purposefully across the 5-paragraph Discussion + Opinion structure to frame both views neutrally in Intro, discuss View 1 objectively in Body 1, discuss View 2 objectively in Body 2, present your dedicated Opinion in Body 3, and conclude with a crisp synthesis.
               </p>
             </div>
           </div>
@@ -630,7 +630,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
             <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
               <Sparkles size={18} color="#c2410c" />
               <h4 style={{ fontSize: "1rem", fontWeight: 800, color: "#9a3412", margin: 0 }}>
-                Essential Linkers by Functional Purpose (Benefits &amp; Drawbacks Essay Bank)
+                Essential Linkers by Functional Purpose (Discussion + Opinion Essay Bank)
               </h4>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "12px" }}>
@@ -835,7 +835,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Fluid Lexical Precision ("Sugar Dissolved in Water")
               </h4>
               <p style={{ fontSize: "0.92rem", color: "var(--slate-700)", lineHeight: 1.55, margin: 0 }}>
-                High-level vocabulary must never feel like heavy boulders dropped awkwardly into a sentence. Like <strong>sugar completely dissolved in a glass of water</strong>, expressions such as <em>catalyst for economic growth</em>, <em>overtourism</em>, <em>habitat degradation</em>, and <em>local displacement</em> should enrich the meaning and elevate the analytical register effortlessly—without sounding mechanical, pretentiously archaic, or robotic.
+                High-level vocabulary must never feel like heavy boulders dropped awkwardly into a sentence. Like <strong>sugar completely dissolved in a glass of water</strong>, expressions such as <em>top-down management</em>, <em>operational bottlenecks</em>, <em>sense of ownership</em>, and <em>participatory systems</em> should enrich the meaning and elevate the analytical register effortlessly—without sounding mechanical, pretentiously archaic, or robotic.
               </p>
             </div>
           </div>

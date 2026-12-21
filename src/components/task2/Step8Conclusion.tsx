@@ -10,25 +10,25 @@ const CONCLUSION_VARIATIONS = [
     id: "standard",
     title: "Style 1: Official Curriculum Model",
     badge: "Band 9 • Exact Curriculum Model",
-    summary: "Summarises Body 1's benefits (job creation, economic revenue, cultural exchange) and Body 2's drawbacks (carbon emissions, ecological degradation, local displacement) cleanly and neutrally.",
+    summary: "Acknowledges View 1's speed & accountability, clearly reaffirms support for inclusive decision-making (View 2), and synthesises the winning executive + employee balance.",
     text: TASK2_DATA.sampleConclusion,
-    breakdown: "Sentence 1 — Recap Main Benefits (Body 1) | Sentence 2 — Balanced Contrast + Recap Main Drawbacks (Body 2)."
+    breakdown: "Sentence 1 — Concede View 1 + Restate Clear Opinion | Sentence 2 — Synthesise Executive Oversight + Front-Line Input."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Sustainability Synthesis",
+    title: "Style 2: Academic Governance Synthesis",
     badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated academic register uniting regional prosperity and cross-cultural understanding against climate intensity and urban overtourism.",
-    text: "To conclude, the rapid rise of domestic and international travel serves as a vital catalyst for regional prosperity, employment, and cross-cultural appreciation. At the same time, unchecked mass tourism exacts a steep toll through rising aviation emissions, fragile habitat damage, and escalating housing costs for local inhabitants.",
-    breakdown: "Sentence 1 — Elevated recap of economic & cultural benefits | Sentence 2 — Crisp parallel recap of environmental & social drawbacks."
+    summary: "Elevated corporate-governance register uniting decisive executive crisis control with participatory workplace innovation.",
+    text: "To conclude, although top-down leadership remains indispensable during urgent, high-stakes corporate crises, I contend that empowering employees across every tier produces far stronger organisations. Blending strategic oversight with participatory front-line input elevates morale, deepens staff loyalty, and drives sustainable business growth.",
+    breakdown: "Sentence 1 — Concessive view summary + firm personal stance | Sentence 2 — Elevated recap uniting morale, retention & growth."
   },
   {
     id: "rapid-exam",
     title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "Concise, balanced conclusion ideal when only 3 minutes remain in the official exam.",
-    text: "In summary, growing domestic and international tourism delivers major economic benefits through jobs, visitor spending, and cultural exchange. However, it also creates significant drawbacks, including higher carbon emissions, environmental damage, and overcrowding for local communities.",
-    breakdown: "Sentence 1 — Direct benefits summary | Sentence 2 — Direct drawbacks summary (zero new ideas)."
+    summary: "Crisp, unmistakable conclusion ideal when only 3 minutes remain in the official exam.",
+    text: "In summary, even though manager-only decisions can be faster in emergencies, I firmly believe that involving employees in decision-making is the better approach. Listening to front-line workers improves practical ideas, raises motivation, and helps companies succeed over the long run.",
+    breakdown: "Sentence 1 — Brief View 1 nod + clear opinion restatement | Sentence 2 — Direct recap of Body 2's core benefits."
   }
 ];
 
@@ -49,9 +49,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Balanced Sum-Up of Benefits &amp; Drawbacks</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up Both Views + Restate Clear Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Summarise the main benefits (Body 1) and main drawbacks (Body 2) neutrally</strong> without inserting brand-new arguments or an unasked “outweigh” opinion.
+          Mandatory Conclusion Format: <strong>Acknowledge View 1 briefly, reaffirm your clear opinion supporting View 2, and sum up the winning synthesis</strong> without adding new arguments.
         </p>
       </div>
 
@@ -188,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Keep the Conclusion Balanced & Neutral",
-                  desc: "Match the prompt ('What are the benefits and drawbacks?')—give fair weight to both sides instead of suddenly arguing one side outweighs the other."
+                  title: "1. Restate Your Opinion Unmistakably",
+                  desc: "Ensure your closing verdict matches your Introduction and Body 2 100%—reaffirm clearly that inclusive decision-making brings greater overall benefits."
                 },
                 {
-                  title: "2. Sum-Up Both Body Paragraph Pillars",
-                  desc: "Recap Body 1 (job creation, economic revenue & cultural exchange) and Body 2 (carbon emissions, ecological degradation & local displacement)."
+                  title: "2. Acknowledge View 1 Concisely",
+                  desc: "Use a crisp 'while...' clause ('while centralised management offers speed and clear accountability') so both views remain properly wrapped up."
                 },
                 {
-                  title: "3. Never Introduce Brand-New Ideas or Solutions",
-                  desc: "Do not add unrelated policy proposals (such as tourist visas or airline taxes) at the very end when the prompt did not ask for solutions."
+                  title: "3. Never Introduce Brand-New Ideas",
+                  desc: "Do not introduce unrelated topics (such as labour unions or government corporate-tax laws) at the very end."
                 },
                 {
                   title: "4. Paraphrase Rather Than Copy-Paste",
-                  desc: "Use crisp academic synonyms ('undeniable advantages', 'economic revenue', 'ecological degradation', 'local displacement') to elevate Lexical Resource."
+                  desc: "Use elevated synonyms ('centralised management', 'executive oversight', 'front-line employee input', 'lasting competitive success')."
                 }
               ].map((item, idx) => (
                 <div

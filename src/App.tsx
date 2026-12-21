@@ -98,7 +98,7 @@ function AppContent() {
       : currentModule === "generalReading"
       ? ["General Training Reading • Reverse-Engineering Proof Lab"]
       : currentModule === "confusedWords"
-      ? ["English Nuance Lab • Below vs. Under vs. Underneath"]
+      ? ["English Nuance Lab • Economic vs. Economical vs. Financial"]
       : ["General Training Task 1 Letter Masterclass"];
 
   const currentStepTitle =
@@ -229,15 +229,7 @@ function AppContent() {
         case 1:
           return <Step1OverviewT2 onUnlockBypass={() => setCurrentStep(2)} isUnlocked={isUnlocked} />;
         case 2:
-          return (
-            <Step2BrainstormT2
-              formattedTime={timer.formatTime()}
-              isRunning={timer.isRunning}
-              isFinished={timer.isFinished}
-              onTimerToggle={timer.toggle}
-              onTimerReset={timer.reset}
-            />
-          );
+          return <Step2BrainstormT2 />;
         case 3:
           return <Step3BrainstormChallengeT2 />;
         case 4:

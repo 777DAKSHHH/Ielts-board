@@ -563,7 +563,7 @@ export const IslandHeader: React.FC<IslandHeaderProps> = ({
                     {currentModule === "general1"
                       ? "5-Paragraph Letter Masterclass"
                       : currentModule === "confusedWords"
-                      ? "5-Episode Vocabulary Series"
+                      ? "6-Episode Vocabulary Series"
                       : currentModule === "task1"
                       ? `${activeLesson.shortTitle} · Step ${currentStep}/${totalSteps}`
                       : `Step ${currentStep} of ${totalSteps}`}

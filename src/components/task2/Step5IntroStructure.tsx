@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "Both domestic and international travel have expanded into one of the world's largest economic sectors in recent decades.";
+    "Opinions remain divided over whether corporate decisions should rest exclusively with senior managers or involve input from the wider workforce.";
   const sentence2 =
-    "While the rapid growth of tourism brings substantial economic prosperity and cultural exchange, it also generates serious environmental damage and social strain for host destinations.";
+    "Although executives must inevitably take the lead on urgent, high-stakes matters, I believe that including employees in decision-making ultimately delivers stronger innovation, higher morale, and better long-term business performance.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -25,11 +25,11 @@ export const Step5IntroStructureT2: React.FC = () => {
     <div className="stage-card-wrapper">
       <div>
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
-          Step 05 / 09 • Sample Introduction &amp; Balanced Thesis
+          Step 05 / 09 • Sample Introduction &amp; Clear Opinion
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Balanced Thesis</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase Both Views + Give Your Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question + Sentence 2: Preview both benefits and drawbacks neutrally</strong> (no forced “outweigh” opinion).
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase both views neutrally + Sentence 2: State your clear opinion upfront</strong>.
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Paraphrases “Domestic and international tourism has become a big industry today” cleanly (“expanded into one of the world&rsquo;s largest economic sectors in recent decades”).
+                Paraphrases both views cleanly (“corporate decisions should rest exclusively with senior managers” vs “involve input from the wider workforce”).
               </span>
             </div>
 
@@ -117,7 +117,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span className="apple-badge neutral" style={{ background: "#dcfce7", color: "#166534", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Balanced Thesis (Preview Both Sides)
+                  Sentence 2 • Nuanced Opinion + 3-Pillar Preview
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “What are the benefits and drawbacks?” neutrally—previewing Body 1 (economic prosperity &amp; cultural exchange) and Body 2 (environmental damage &amp; social strain) without forcing an unasked “outweigh” verdict.
+                Answers “give your opinion” unmistakably right in Paragraph 1 (“I believe that including employees...”) while conceding executives&rsquo; vital role on urgent, high-stakes matters.
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Paraphrase 'Big Industry Today' Naturally",
-                desc: "Upgrade 'has become a big industry today' to 'have expanded into one of the world's largest economic sectors in recent decades'."
+                rule: "1. Paraphrase BOTH Views Without Copying 'Managers Only'",
+                desc: "Upgrade 'taken by their managers only' to 'rest exclusively with senior managers' and 'include all the employees' to 'involve input from the wider workforce'."
               },
               {
-                rule: "2. Keep Both 'Domestic' & 'International' Scope",
-                desc: "Retain both domestic and international travel right in Sentence 1 so your scope matches the exam prompt 100%."
+                rule: "2. State Your Own Opinion Right in Paragraph 1",
+                desc: "Never wait until the Conclusion to reveal your stance—examiners look for a clear, consistent opinion from Sentence 2 onwards."
               },
               {
-                rule: "3. Preview Both Benefits & Drawbacks in Sentence 2",
-                desc: "Use a crisp 'While..., it also...' complex sentence to signpost Body 1 (economic prosperity & cultural exchange) and Body 2 (environmental damage & social strain)."
+                rule: "3. Use a Concessive Opener for Band 9 Nuance",
+                desc: "'Although executives must inevitably take the lead on urgent, high-stakes matters, I believe...' avoids naive all-or-nothing claims."
               },
               {
-                rule: "4. Avoid Adding an Unasked 'Outweigh' Opinion",
-                desc: "This prompt asks objectively for 'benefits and drawbacks'—save evaluative 'outweigh' verdicts for prompts that explicitly ask 'Do the advantages outweigh the disadvantages?'."
+                rule: "4. Preview Your Winning Reasons Cleanly",
+                desc: "Signpost Body 2's core benefits upfront: stronger innovation, higher morale, and better long-term business performance."
               }
             ].map((item, idx) => (
               <div

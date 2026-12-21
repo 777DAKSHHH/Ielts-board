@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Benefits &amp; Drawbacks: Answer the question aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Discuss Both Views + Opinion: Answer aloud first, check the lens, then reveal the one-liner IELTS idea.
           </p>
         </div>
 
@@ -616,15 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isBenefitCard = index < 2;
+              const isView1Card = index === 0;
               const pillLabel =
                 index === 0
-                  ? "BENEFIT 01"
+                  ? "VIEW 1 · MGRS"
                   : index === 1
-                    ? "BENEFIT 02"
+                    ? "VIEW 2 · INSIGHT"
                     : index === 2
-                      ? "DRAWBACK 01"
-                      : "DRAWBACK 02";
+                      ? "VIEW 2 · MORALE"
+                      : "OPINION NUANCE";
 
               return (
                 <button
@@ -636,15 +636,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                     borderRadius: "14px",
                     border:
                       index === active
-                        ? isBenefitCard
-                          ? "2px solid #16a34a"
-                          : "2px solid #dc2626"
+                        ? isView1Card
+                          ? "2px solid #2563eb"
+                          : "2px solid #16a34a"
                         : "1px solid var(--border-subtle)",
                     background:
                       index === active
-                        ? isBenefitCard
-                          ? "#f0fdf4"
-                          : "#fef2f2"
+                        ? isView1Card
+                          ? "#eff6ff"
+                          : "#f0fdf4"
                         : "#fff",
                     color: "var(--slate-800)",
                     fontWeight: index === active ? 700 : 550,
@@ -686,8 +686,8 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
                           fontWeight: 800,
                           padding: "2px 6px",
                           borderRadius: "4px",
-                          background: isBenefitCard ? "#dcfce7" : "#fee2e2",
-                          color: isBenefitCard ? "#166534" : "#991b1b"
+                          background: isView1Card ? "#dbeafe" : "#dcfce7",
+                          color: isView1Card ? "#1e40af" : "#166534"
                         }}
                       >
                         {pillLabel}
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Does this prompt ask for an opinion ('outweigh'), or an objective summary of BOTH benefits and drawbacks?",
-                "What are two distinct benefits of tourism—one economic and one cultural or conservation-based?",
-                "How do short-term holiday rentals and overtourism affect ordinary residents in famous cities?",
-                "Can you name one destination that thrives on tourism and one city protesting against overtourism?"
+                "Notice this is a 'Discuss both views AND give your opinion' prompt—where must your opinion appear?",
+                "Name one urgent decision that should stay with senior managers—and explain why.",
+                "What daily workflow problems do front-line employees see that distant boardrooms miss?",
+                "How does Toyota's participatory model prove employee inclusion boosts company performance?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“How can growing domestic and international tourism lift millions out of poverty in one region while sparking resident protests and ecological damage in another?”"}
+                "“Should managers decide EVERYTHING alone, or do the world's strongest companies combine executive oversight with active front-line employee input?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Economic Stimulus</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Cultural Exchange</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Carbon Footprint</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Overtourism &amp; Rents</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Executive Speed</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Front-Line Insight</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Sense of Ownership</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Hybrid Oversight</span>
               </div>
             </div>
           </div>

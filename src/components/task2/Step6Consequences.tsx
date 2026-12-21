@@ -30,13 +30,13 @@ export const Step6ConsequencesT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#eff6ff", color: "#1e40af" }}
         >
-          Step 06 / 09 • Benefits Idea Bank (Body Paragraph 1)
+          Step 06 / 09 • 1st View Idea Bank (Managers Only — Body 1)
         </span>
         <h2 className="stage-title">
-          Benefits of Growing Tourism — Economic, Cultural &amp; Conservation Gains
+          1st View (Body 1): Why Some Believe Only Managers Should Decide
         </h2>
         <p className="stage-subtitle">
-          Explore 6 core student benefits and 6 deeper faculty perspectives to craft a rich, concrete Body Paragraph 1 covering both domestic and international travel.
+          Explore 6 core arguments and 6 deeper faculty perspectives to present the 1st view fairly and objectively in Body Paragraph 1.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({benefitIdeas.length} Core Benefits)
+          Student Idea Bank ({benefitIdeas.length} View 1 Points)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Tourism-Benefit Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Executive-Authority Perspectives)
         </button>
       </div>
 
@@ -179,7 +179,7 @@ export const Step6ConsequencesT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {benefitIdeas.length} Benefits
+                All {benefitIdeas.length} View 1 Points
               </button>
               {benefitIdeas.map((c, idx) => (
                 <button
@@ -198,7 +198,7 @@ export const Step6ConsequencesT2: React.FC = () => {
                     transition: "all 0.12s ease"
                   }}
                 >
-                  Benefit {idx + 1}
+                  Point {idx + 1}
                 </button>
               ))}
             </div>
@@ -251,7 +251,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             <SpotlightDeck
               items={filteredIdeas}
               accentColor="#2563eb"
-              deckLabel="Benefits of Growing Tourism — 1-Card Smartboard Spotlight"
+              deckLabel="View 1: Managers Only — 1-Card Smartboard Spotlight"
               renderCard={(c) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#eff6ff", color: "#1e40af", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
-                  Faculty Angle 0{idx + 1} • Tourism Benefits
+                  Faculty Angle 0{idx + 1} • View 1 (Managers Only)
                 </span>
                 <button
                   onClick={() => handleCopy(`agree-faculty-${idx}`, `${fp.name}: ${fp.development}`)}

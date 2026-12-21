@@ -18,17 +18,8 @@ import {
   ADVANTAGES_IDEA_BANK,
   DISADVANTAGES_IDEA_BANK
 } from "../../data/task2Data";
-import { TouchTimer } from "../common/TouchTimer";
 import { SectionJumpBar } from "../common/SectionJumpBar";
 import { tactilePress } from "../../motion";
-
-interface Step2BrainstormProps {
-  formattedTime: string;
-  isRunning: boolean;
-  isFinished: boolean;
-  onTimerToggle: () => void;
-  onTimerReset: () => void;
-}
 
 const ESSAY_FORMAT_STEPS = [
   {
@@ -36,28 +27,35 @@ const ESSAY_FORMAT_STEPS = [
     label: "INTRO",
     badgeBg: "rgba(147, 51, 234, 0.12)",
     badgeColor: "#7e22ce",
-    formatRule: "Paraphrase the question + balanced thesis (preview both benefits & drawbacks)"
+    formatRule: "Paraphrase both views cleanly + state your clear opinion upfront"
   },
   {
     stepNum: "2",
     label: "BODY 1",
     badgeBg: "rgba(37, 99, 235, 0.12)",
     badgeColor: "#2563eb",
-    formatRule: "Key benefits (economic & cultural) + supporting explanation + concrete example"
+    formatRule: "1st View (Managers Only): main reasons + supporting explanation + example"
   },
   {
     stepNum: "3",
     label: "BODY 2",
-    badgeBg: "rgba(220, 38, 38, 0.12)",
-    badgeColor: "#dc2626",
-    formatRule: "Key drawbacks (environmental & social) + supporting explanation + concrete example"
+    badgeBg: "rgba(22, 163, 74, 0.12)",
+    badgeColor: "#15803d",
+    formatRule: "2nd View (Include All Employees): main reasons + supporting explanation + example"
   },
   {
     stepNum: "4",
+    label: "BODY 3",
+    badgeBg: "rgba(217, 119, 6, 0.14)",
+    badgeColor: "#b45309",
+    formatRule: "Opinion (Solely Your View): state your clear personal stance + justification + support"
+  },
+  {
+    stepNum: "5",
     label: "CON",
     badgeBg: "rgba(15, 23, 42, 0.12)",
     badgeColor: "#0f172a",
-    formatRule: "Balanced sum-up of main benefits & drawbacks cleanly (no forced opinion)"
+    formatRule: "Sum-up both views concisely + restate your clear opinion"
   }
 ];
 
@@ -91,13 +89,7 @@ const TARGET_LEXIS = TASK2_DATA.vocabList.map((v) => ({
   note: v.meaning
 }));
 
-export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
-  formattedTime,
-  isRunning,
-  isFinished,
-  onTimerToggle,
-  onTimerReset
-}) => {
+export const Step2BrainstormT2: React.FC = () => {
   const [activeTab, setActiveTab] = useState<"all" | "benefits" | "drawbacks" | "chains" | "map">("all");
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [isFormatRevealed, setIsFormatRevealed] = useState(false);
@@ -122,9 +114,9 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         <span className="apple-badge accent" style={{ marginBottom: "6px" }}>
           Step 02 / 09 • Task Question, Essay Format &amp; Student Idea Bank
         </span>
-        <h2 className="stage-title">Deconstruct Task 2: Growing Domestic &amp; International Tourism</h2>
+        <h2 className="stage-title">Deconstruct Task 2: Managers Only vs Including All Employees</h2>
         <p className="stage-subtitle">
-          Examine the prompt, review the 4-paragraph Benefits &amp; Drawbacks essay format, and explore the Student Idea Bank (6 Benefits &amp; 6 Drawbacks with concrete real-world examples).
+          Examine the prompt, review the 5-paragraph Discussion + Opinion format (Body 1: 1st View · Body 2: 2nd View · Body 3: Opinion), and explore the Student Idea Bank.
         </p>
       </div>
 
@@ -137,19 +129,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
         ]}
       />
 
-      {/* Focus Timer */}
-      <div id="t2-s2-prompt" style={{ marginBottom: "14px", scrollMarginTop: "56px" }}>
-        <TouchTimer
-          formattedTime={formattedTime}
-          isRunning={isRunning}
-          isFinished={isFinished}
-          onToggle={onTimerToggle}
-          onReset={onTimerReset}
-          instruction="Focus Timer: 3 minutes to select 2 clear Benefits (Body 1) and 2 clear Drawbacks (Body 2) covering BOTH domestic and international tourism with real-world examples."
-        />
-      </div>
-
-      <div className="stage-grid-2col">
+      <div id="t2-s2-prompt" className="stage-grid-2col" style={{ scrollMarginTop: "56px" }}>
         {/* Left Column: Question Card */}
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
@@ -202,25 +182,10 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 </p>
               ))}
             </div>
-
-            <div
-              style={{
-                marginTop: "16px",
-                background: "#eff6ff",
-                border: "1px solid #bfdbfe",
-                borderRadius: "12px",
-                padding: "12px 14px",
-                fontSize: "0.86rem",
-                color: "#1e40af",
-                lineHeight: 1.5
-              }}
-            >
-              <strong>Examiner Strategy:</strong> This prompt asks neutrally for <strong>“benefits and drawbacks”</strong> (NOT “outweigh”). Cover <strong>both domestic and international tourism</strong>, dedicate Body 1 cleanly to Benefits and Body 2 to Drawbacks, and finish with a balanced Conclusion.
-            </div>
           </div>
         </div>
 
-        {/* Right Column: Standard 4-Paragraph Opinion Format Card */}
+        {/* Right Column: Standard 5-Paragraph Discussion + Opinion Format Card */}
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
             style={{
@@ -297,7 +262,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                   color: "#1d4ed8"
                 }}
               >
-                ⚡ Essay Format: <strong>4-Paragraph Benefits &amp; Drawbacks Architecture</strong>
+                ⚡ Essay Format: <strong>5-Paragraph Discussion + Opinion Architecture</strong>
               </div>
 
               <div
@@ -404,7 +369,7 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                       Format Hidden
                     </h4>
                     <p style={{ fontSize: "0.86rem", color: "var(--slate-500)", margin: "4px 0 0", lineHeight: 1.45 }}>
-                      Ask students to recall the 4-paragraph Benefits &amp; Drawbacks format, then click to reveal.
+                      Ask students to recall the 5-paragraph Discussion + Opinion format (Body 1: 1st View · Body 2: 2nd View · Body 3: Opinion), then click to reveal.
                     </p>
                   </div>
 
@@ -508,16 +473,16 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "benefits" ? "#16a34a" : "transparent",
-                color: activeTab === "benefits" ? "#ffffff" : "#15803d",
+                background: activeTab === "benefits" ? "#2563eb" : "transparent",
+                color: activeTab === "benefits" ? "#ffffff" : "#1e40af",
                 fontWeight: activeTab === "benefits" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "benefits" ? "0 2px 6px rgba(22,163,74,0.3)" : "none",
+                boxShadow: activeTab === "benefits" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🟢 Benefits ({ADVANTAGES_IDEA_BANK.length})
+              🔵 View 1: Managers Only ({ADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("drawbacks")}
@@ -525,16 +490,16 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "drawbacks" ? "#dc2626" : "transparent",
-                color: activeTab === "drawbacks" ? "#ffffff" : "#991b1b",
+                background: activeTab === "drawbacks" ? "#16a34a" : "transparent",
+                color: activeTab === "drawbacks" ? "#ffffff" : "#15803d",
                 fontWeight: activeTab === "drawbacks" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "drawbacks" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
+                boxShadow: activeTab === "drawbacks" ? "0 2px 6px rgba(22,163,74,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔴 Drawbacks ({DISADVANTAGES_IDEA_BANK.length})
+              🟢 View 2: Include Employees ({DISADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("chains")}
@@ -627,13 +592,13 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
               const isBenefit = idea.type === "benefits";
               const isCopied = copiedId === idea.id;
 
-              const cardBg = isBenefit ? "#f7fef9" : "#fffbfb";
-              const cardBorder = isBenefit ? "1.5px solid #bbf7d0" : "1.5px solid #fecaca";
-              const badgeBg = isBenefit ? "rgba(22, 163, 74, 0.12)" : "rgba(220, 38, 38, 0.12)";
-              const badgeColor = isBenefit ? "#15803d" : "#dc2626";
+              const cardBg = isBenefit ? "#f8faff" : "#f7fef9";
+              const cardBorder = isBenefit ? "1.5px solid #bfdbfe" : "1.5px solid #bbf7d0";
+              const badgeBg = isBenefit ? "rgba(37, 99, 235, 0.12)" : "rgba(22, 163, 74, 0.12)";
+              const badgeColor = isBenefit ? "#2563eb" : "#15803d";
               const badgeLabel = isBenefit
-                ? "Benefit • Body Paragraph 1"
-                : "Drawback • Body Paragraph 2";
+                ? "View 1: Managers Only • Body 1"
+                : "View 2: Include Employees • Body 2 (Opinion)";
 
               return (
                 <div
@@ -813,24 +778,24 @@ export const Step2BrainstormT2: React.FC<Step2BrainstormProps> = ({
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {/* Benefits Column */}
-              <div style={{ background: "rgba(22, 163, 74, 0.14)", border: "1.5px solid rgba(34, 197, 94, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(34, 197, 94, 0.3)", paddingBottom: "8px" }}>
-                  <ShieldCheck size={18} color="#4ade80" />
-                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>Benefits of Growing Tourism (Body 1)</strong>
+              {/* View 1 Column */}
+              <div style={{ background: "rgba(37, 99, 235, 0.14)", border: "1.5px solid rgba(59, 130, 246, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(59, 130, 246, 0.3)", paddingBottom: "8px" }}>
+                  <ShieldCheck size={18} color="#60a5fa" />
+                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>View 1: Managers Only (Body 1)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.problems.map((p) => (
                   <div key={p} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ color: "#4ade80", fontWeight: 800 }}>•</span> {p}
+                    <span style={{ color: "#60a5fa", fontWeight: 800 }}>•</span> {p}
                   </div>
                 ))}
               </div>
 
-              {/* Drawbacks Column */}
-              <div style={{ background: "rgba(239, 68, 68, 0.12)", border: "1.5px solid rgba(239, 68, 68, 0.35)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(239, 68, 68, 0.3)", paddingBottom: "8px" }}>
-                  <Scale size={18} color="#f87171" />
-                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Drawbacks of Growing Tourism (Body 2)</strong>
+              {/* View 2 Column */}
+              <div style={{ background: "rgba(22, 163, 74, 0.14)", border: "1.5px solid rgba(34, 197, 94, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(34, 197, 94, 0.3)", paddingBottom: "8px" }}>
+                  <Scale size={18} color="#4ade80" />
+                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>View 2: Include Employees (Body 2 + Opinion)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.solutions.map((s) => (
                   <div key={s} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>

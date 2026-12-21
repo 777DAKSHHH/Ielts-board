@@ -50,7 +50,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
               }}
             >
               <Sparkles size={16} color="#a5b4fc" />
-              <span>Nuance Lab (Below / Under / Underneath)</span>
+              <span>Nuance Lab (Economic / Economical / Financial)</span>
               <span
                 style={{
                   fontSize: "0.70rem",
@@ -61,7 +61,7 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                   fontWeight: 750
                 }}
               >
-                5 Ep
+                Ep 06
               </span>
             </button>
           )}
@@ -263,15 +263,15 @@ export const Step8Connectors: React.FC<Step8ConnectorsProps> = ({
                   </div>
                   <div>
                     <strong style={{ fontSize: "1.05rem", color: "#0f172a" }}>English Nuance Lab (Words Often Misunderstood)</strong>
-                    <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Complete 5-Episode Series • Ep 01 to Ep 05 • Affect / Effect • Comprise / Compose • Specially / Especially</div>
+                    <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Complete 6-Episode Series • Ep 01 to Ep 06 • Economic / Economical / Financial • Specially / Especially</div>
                   </div>
                 </div>
                 <span style={{ fontSize: "0.74rem", background: "#dbeafe", color: "#1e40af", fontWeight: 750, padding: "3px 10px", borderRadius: "6px", border: "1px solid #bfdbfe", flexShrink: 0 }}>
-                  5 Episodes Active
+                  6 Episodes Active
                 </span>
               </div>
               <p style={{ fontSize: "0.86rem", color: "#475569", margin: "4px 0 0", lineHeight: 1.5 }}>
-                Interactive SmartBoard lesson: Master classic vocabulary traps including Prepositions (Below/Under), Transitive Verbs (Rise/Raise), Influence (Affect/Effect), Part-Whole (Comprise/Compose), and Custom Purpose (Specially/Especially).
+                Interactive SmartBoard lesson: Master classic IELTS vocabulary traps including Prepositions (Below/Under), Verbs (Rise/Raise), Causation (Affect/Effect), Composition (Comprise/Compose), Emphasis (Specially/Especially), and New Ep 06: Economic vs. Economical vs. Financial.
               </p>
               <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "#2563eb", fontSize: "0.88rem", fontWeight: 750, marginTop: "6px" }}>
                 <span>Launch Nuance Lab Page</span>

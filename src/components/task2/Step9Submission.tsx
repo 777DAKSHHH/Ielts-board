@@ -25,15 +25,17 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const introText = TASK2_DATA.sampleIntro;
   const body1Text = formatBodyPara(0);
   const body2Text = formatBodyPara(1);
+  const body3Text = formatBodyPara(2);
   const conclusionText = TASK2_DATA.sampleConclusion;
 
   const introWords = countWords(introText);
   const body1Words = countWords(body1Text);
   const body2Words = countWords(body2Text);
+  const body3Words = countWords(body3Text);
   const conclusionWords = countWords(conclusionText);
-  const totalWords = introWords + body1Words + body2Words + conclusionWords;
+  const totalWords = introWords + body1Words + body2Words + body3Words + conclusionWords;
 
-  const fullModelEssay = [introText, body1Text, body2Text, conclusionText].join("\n\n");
+  const fullModelEssay = [introText, body1Text, body2Text, body3Text, conclusionText].filter(Boolean).join("\n\n");
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -51,7 +53,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Concise one-liner revision checks for your Band 9 Advantages &amp; Disadvantages Essay (Growing Domestic &amp; International Tourism).
+            Concise one-liner revision checks for your Band 9 Discussion + Opinion Essay (Managers Only vs Including All Employees).
           </p>
         </div>
 
@@ -77,7 +79,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               }}
             >
               <Sparkles size={14} color="#a5b4fc" />
-              <span>Nuance Lab (Below / Under / Underneath)</span>
+              <span>Nuance Lab (Economic / Economical / Financial)</span>
               <span
                 style={{
                   fontSize: "0.70rem",
@@ -88,7 +90,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
                   fontWeight: 750
                 }}
               >
-                Ep 01
+                Ep 06
               </span>
             </button>
           )}
@@ -119,7 +121,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
       {/* Sunday-Style Sticky Section Jump Bar */}
       <SectionJumpBar
         sections={[
-          { id: "t2-s9-arch", num: "01", label: "4-Para Architecture" },
+          { id: "t2-s9-arch", num: "01", label: "5-Para Architecture" },
           { id: "t2-s9-checks", num: "02", label: "Band 9 Checkpoints" },
           { id: "t2-s9-model", num: "03", label: `${totalWords}-Word Model Essay` },
           ...(onNavigateToNuanceLab ? [{ id: "t2-s9-nuance", num: "04", label: "Nuance Lab" }] : [])
@@ -131,14 +133,14 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <ExamTelemetryStrip
           metrics={[
             { label: "Model Length", value: `${totalWords} Words`, sublabel: "Band 9 Target Range", accent: "#2563eb" },
-            { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · B1 · B2 · Con", accent: "#7c3aed" },
-            { label: "Essay Type", value: "Benefits & Drawbacks", sublabel: "Balanced & objective", accent: "#dc2626" },
+            { label: "Paragraphs", value: "5 Parts", sublabel: "Intro · B1 · B2 · B3 · Con", accent: "#7c3aed" },
+            { label: "Essay Type", value: "Discuss + Opinion", sublabel: "2 Views + Opinion Para", accent: "#dc2626" },
             { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
           ]}
         />
       </div>
 
-      {/* SECTION 1: 4-PARAGRAPH PAIRED CAUSE & EFFECT ARCHITECTURE */}
+      {/* SECTION 1: 5-PARAGRAPH DISCUSSION + OPINION ARCHITECTURE */}
       <div
         id="t2-s9-arch"
         style={{
@@ -157,7 +159,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            4-Paragraph Benefits &amp; Drawbacks Architecture (One-Liner Revision)
+            5-Paragraph Discussion + Opinion Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -168,10 +170,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 1. INTRO
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + balanced thesis</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase both views + clear opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Paraphrase domestic &amp; international tourism growth and preview both economic/cultural benefits and environmental/social drawbacks neutrally.
+              Paraphrase managers-only vs employee-inclusion views and state clearly that while executives lead high-stakes strategy, including employees yields stronger innovation, morale, and performance.
             </p>
           </div>
 
@@ -181,10 +183,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>Key benefits + supporting explanation + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1st View (Managers Only) + support + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
-              Economic stimulus, foreign exchange, hospitality jobs, heritage funding &amp; cultural exchange → Example: Thailand &amp; Spain supporting guesthouses, artisans, and restored landmarks.
+              Top-down speed, financial visibility, clear accountability &amp; confidentiality → Example: rapid executive calls during sudden supply-chain disruptions or restructurings prevent costly paralysis.
             </p>
           </div>
 
@@ -194,10 +196,23 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>Key drawbacks + supporting explanation + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>2nd View (Include All Employees) + support + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
-              Aviation carbon footprint, habitat degradation &amp; overtourism short-term rentals displacing locals → Example: Venice &amp; Barcelona resident protests against soaring rents and overcrowding.
+              Front-line staff spot operational bottlenecks boardrooms overlook while gaining morale → Example: Toyota empowering factory workers to propose workflow fixes and stop lines for quality.
+            </p>
+          </div>
+
+          {/* Body 3 — Opinion */}
+          <div style={{ background: "#fffbeb", border: "1px solid #fde68a", borderRadius: "10px", padding: "10px 14px" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#d97706", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+                4. BODY 3
+              </span>
+              <strong style={{ fontSize: "0.86rem", color: "#b45309" }}>Opinion (Solely Your Personal Stance)</strong>
+            </div>
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#78350f", lineHeight: 1.45 }}>
+              Executives must still handle urgent confidential calls, yet structured employee input prevents groupthink, deepens ownership, and strengthens talent retention for lasting competitive success.
             </p>
           </div>
 
@@ -205,12 +220,12 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. CON
+                5. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Balanced sum-up of benefits &amp; drawbacks</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up both views + restate opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Recap jobs, economic revenue, and cultural exchange alongside rising carbon emissions, ecological degradation, and local displacement—zero new ideas.
+              Acknowledge executive speed/accountability, reaffirm inclusive decision-making, and unite executive oversight with front-line input—zero new ideas.
             </p>
           </div>
         </div>
@@ -241,10 +256,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Response", rule: "Fully balanced coverage of BOTH benefits and drawbacks across domestic and international tourism, without forcing an unsolicited 'outweigh' opinion." },
-            { tag: "Coherence & Cohesion", rule: "4-Paragraph Balanced Architecture flows cleanly: Intro → Body 1 (On the one hand: Economic & Cultural Benefits) → Body 2 (On the other hand: Climate & Overtourism Drawbacks) → Conclusion." },
-            { tag: "Lexical Resource", rule: "Authentic Band 9 tourism collocations: 'catalyst for economic growth', 'foreign exchange', 'heritage preservation', 'habitat degradation', 'short-term holiday rentals', 'local displacement'." },
-            { tag: "Grammatical Range", rule: "Controlled complex structures: concessive thesis ('While..., it also...'), parallel triads, em-dash parentheticals, and participial results ('pricing local residents out... and eroding...')." }
+            { tag: "Task Response", rule: "Objectively develops BOTH views (1st View in Body 1; 2nd View in Body 2) and dedicates Body 3 solely to a clear, mature Opinion consistent with Intro and Conclusion." },
+            { tag: "Coherence & Cohesion", rule: "5-Paragraph Discussion + Opinion Architecture flows seamlessly: Intro → Body 1 (1st View) → Body 2 (2nd View) → Body 3 (Opinion: 'In my view...') → Conclusion." },
+            { tag: "Lexical Resource", rule: "Authentic Band 9 corporate management collocations: 'top-down management', 'bird's-eye understanding', 'costly paralysis', 'operational bottlenecks', 'sense of ownership', 'participatory systems'." },
+            { tag: "Grammatical Range", rule: "Controlled complex structures: concessive thesis ('Although executives...'), participial results ('enabling swift calls...', 'turning passive rule-followers into...'), and crisp em-dash emphasis." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -294,7 +309,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <Scale size={16} color="var(--apple-blue)" />
             <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-              Complete Band 9 Model Essay ({totalWords} Words • 4 Paragraphs)
+              Complete Band 9 Model Essay ({totalWords} Words • 5 Paragraphs)
             </h3>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
@@ -321,13 +336,16 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <strong>1. Intro ({introWords} Words):</strong> {introText}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body 1 — Key Benefits ({body1Words} Words):</strong> {body1Text}
+              <strong>2. Body 1 — 1st View: Managers Only ({body1Words} Words):</strong> {body1Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body 2 — Key Drawbacks ({body2Words} Words):</strong> {body2Text}
+              <strong>3. Body 2 — 2nd View: Include All Employees ({body2Words} Words):</strong> {body2Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
+              <strong>4. Body 3 — Dedicated Opinion ({body3Words} Words):</strong> {body3Text}
+            </p>
+            <p style={{ margin: 0 }}>
+              <strong>5. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
             </p>
           </div>
         )}
@@ -383,15 +401,15 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
                 </div>
                 <div>
                   <strong style={{ fontSize: "1.05rem", color: "#0f172a" }}>English Nuance Lab (Words Often Misunderstood)</strong>
-                  <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Complete 5-Episode Series • Ep 01 to Ep 05 • Affect / Effect • Comprise / Compose • Specially / Especially</div>
+                  <div style={{ fontSize: "0.78rem", color: "#64748b" }}>Complete 6-Episode Series • Ep 01 to Ep 06 • Economic / Economical / Financial • Specially / Especially</div>
                 </div>
               </div>
               <span style={{ fontSize: "0.74rem", background: "#dbeafe", color: "#1e40af", fontWeight: 750, padding: "3px 10px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
-                5 Episodes Active
+                6 Episodes Active
               </span>
             </div>
             <p style={{ fontSize: "0.86rem", color: "#475569", margin: "4px 0 0", lineHeight: 1.5 }}>
-              Interactive SmartBoard lesson: Master classic vocabulary traps including Prepositions (Below/Under), Transitive Verbs (Rise/Raise), Influence (Affect/Effect), Part-Whole (Comprise/Compose), and Custom Purpose (Specially/Especially).
+              Interactive SmartBoard lesson: Master classic IELTS vocabulary traps including Prepositions (Below/Under), Verbs (Rise/Raise), Causation (Affect/Effect), Composition (Comprise/Compose), Emphasis (Specially/Especially), and New Ep 06: Economic vs. Economical vs. Financial.
             </p>
             <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "#2563eb", fontSize: "0.88rem", fontWeight: 750, marginTop: "6px" }}>
               <span>Launch Nuance Lab Page</span>
