@@ -566,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (sincere apology, clear explanation of why you are busy with a project launch &amp; conference, specific alternate dates 24th–30th July, and compelling reasons why those dates are better) in an authentic informal tone.
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (varied two-year achievements across process efficiency, 96% client retention &amp; mentoring; sincere commitment to growing with the company; and a polite meeting request to discuss promotion) in a consistent formal register.
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Natural 5-paragraph progression from warm greeting &amp; apology → schedule conflict → alternate date proposal → why late July is better → friendly sign-off.
+                  <strong>Coherence &amp; Cohesion:</strong> Polished 5-paragraph progression from formal purpose → varied achievements → long-term loyalty &amp; vision → flexible meeting request → courteous sign-off.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Authentic Band 9 informal idioms &amp; phrasal verbs (&lsquo;let you down&rsquo;, &lsquo;timing couldn&rsquo;t be trickier&rsquo;, &lsquo;pushing your trip back&rsquo;, &lsquo;show you around properly&rsquo;, &lsquo;drop me a message&rsquo;, &lsquo;catch up&rsquo;).
+                  <strong>Lexical Resource:</strong> Authentic Band 9 business &amp; formal correspondence collocations (&lsquo;exceeded performance benchmarks&rsquo;, &lsquo;client onboarding workflow&rsquo;, &lsquo;turnaround times&rsquo;, &lsquo;retention rate&rsquo;, &lsquo;growing alongside the company&rsquo;, &lsquo;higher strategic level&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural contractions throughout (&lsquo;you&rsquo;re&rsquo;, &lsquo;I&rsquo;m&rsquo;, &lsquo;won&rsquo;t&rsquo;, &lsquo;I&rsquo;d&rsquo;, &lsquo;I&rsquo;ve&rsquo;), non-defining relative clause (&lsquo;which means I&rsquo;ll be completely free...&rsquo;), and exact informal pairing (&lsquo;Dear Lucas,&rsquo; ↔ &lsquo;Warm wishes, Arpit&rsquo;).
+                  <strong>Grammatical Range &amp; Accuracy:</strong> Zero contractions throughout, participial clauses (&lsquo;reducing average turnaround times...&rsquo;), non-defining relative clause (&lsquo;each of whom now independently manages...&rsquo;), and exact formal pairing (&lsquo;Dear Mr. Henderson,&rsquo; ↔ &lsquo;Yours sincerely, Arpit Patel&rsquo;).
                 </div>
               </div>
             </div>
@@ -818,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Close Foreign Friend (Lucas). Warm Informal Register: &lsquo;Dear Lucas,&rsquo; paired with &lsquo;Warm wishes,&rsquo; and first name only (&lsquo;Arpit&rsquo;).
+                  Line Manager (Mr. Henderson). Strict Formal Register: &lsquo;Dear Mr. Henderson,&rsquo; paired with &lsquo;Yours sincerely,&rsquo; and full name (&lsquo;Arpit Patel&rsquo;).
                 </p>
               </div>
 
@@ -827,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Rescheduling a foreign friend&rsquo;s stay: apologizing warmly, explaining a work rollout &amp; conference clash, suggesting 24th–30th July, and highlighting annual leave, a city festival &amp; cooler weather.
+                  Internal promotion request after two years: highlighting varied achievements (workflow, retention, mentoring), expressing long-term commitment to the company, and scheduling a promotion discussion meeting.
                 </p>
               </div>
 
@@ -836,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Warm, enthusiastic, natural informal tone — contractions, conversational phrasal verbs, genuine hospitality, and 5-paragraph architecture.
+                  Respectful, confident formal business tone — zero contractions, quantified multi-dimensional achievements, polite modal requests, and crisp 5-paragraph architecture.
                 </p>
               </div>
             </div>

@@ -69,106 +69,106 @@ export interface GeneralTask1Data {
 }
 
 export const GENERAL_TASK1_DATA: GeneralTask1Data = {
-  id: "general-task1-foreign-friend-alternate-dates-informal",
+  id: "general-task1-promotion-request-formal",
   taskType: "IELTS General Training • Writing Task 1",
-  letterType: "Informal",
-  title: "Informal Letter: Suggesting Alternate Visit Dates to a Foreign Friend",
+  letterType: "Formal",
+  title: "Formal Letter: Requesting a Promotion After Two Years with Your Company",
   questionText:
-    "FRIDAY (Informal)\n\nA foreign friend of yours plans to visit your place and stay with you, but you do not have time during those dates. Give your friend other alternate dates to come.\n\nIn your letter, you should:\n1. Apologize for it\n2. Explain why you will be busy\n3. Suggest an alternate day/date to come and explain why this would be better",
-  salutation: "Dear Lucas,",
-  signoff: "Warm wishes,",
-  senderName: "Arpit",
-  wordCount: 255,
+    "WEDNESDAY (Formal)\n\nYou have been working with your company for two years and are interested in a promotion. Write a letter to the manager. In your letter,\n\n- Explain your varied achievements over the past two years\n- Express your interest in going with the company\n- Ask for a meeting to discuss a potential promotion",
+  salutation: "Dear Mr. Henderson,",
+  signoff: "Yours sincerely,",
+  senderName: "Arpit Patel",
+  wordCount: 226,
 
   architectureRevision: [
     {
-      step: "1. Salutation & Opening (Bullet 1)",
-      stage: "Warm Greeting + Sincere Apology",
-      badgeColor: "#d97706",
-      bgColor: "#fffbeb",
-      borderColor: "#fde68a",
-      textColor: "#b45309",
-      summary:
-        "Open warmly with first name ('Dear Lucas,') → Show genuine excitement about his visit → Apologize warmly for not being free from 10th–15th July."
-    },
-    {
-      step: "2. Body Para 1 (Bullet 2)",
-      stage: "Why You Will Be Too Busy",
-      badgeColor: "#dc2626",
-      bgColor: "#fef2f2",
-      borderColor: "#fecaca",
-      textColor: "#b91c1c",
-      summary:
-        "Give concrete, relatable reasons: leading a major client project rollout + late evenings + 2-day out-of-town conference (13th–14th July) so you'd hate leaving him alone."
-    },
-    {
-      step: "3. Body Para 2 (Bullet 3a)",
-      stage: "Suggest Clear Alternate Dates",
-      badgeColor: "#2563eb",
+      step: "1. Salutation & Opening",
+      stage: "Formal Title + Clear Purpose Statement",
+      badgeColor: "#1d4ed8",
       bgColor: "#eff6ff",
       borderColor: "#bfdbfe",
-      textColor: "#1d4ed8",
+      textColor: "#1e40af",
       summary:
-        "Propose specific new dates ('pushing your trip back by two weeks to 24th–30th July') → Confirm your calendar is completely clear."
+        "Open formally with manager's surname ('Dear Mr. Henderson,') → Mark two rewarding years at the firm → State your purpose clearly: applying to be considered for a promotion."
     },
     {
-      step: "4. Body Para 3 (Bullet 3b)",
-      stage: "Why Those Dates Are Much Better",
+      step: "2. Body Para 1 (Bullet 1)",
+      stage: "Varied Achievements Over 2 Years",
       badgeColor: "#047857",
       bgColor: "#ecfdf5",
       borderColor: "#a7f3d0",
       textColor: "#047857",
       summary:
-        "Sell the upgrade: 4 days of annual leave, airport pickup, full local tour, the city's annual summer food & music festival, plus cooler weather."
+        "Show VARIED impact across 3 areas: operational efficiency (cut onboarding turnaround by 25%), client retention (96% key account renewal), and team leadership (mentored 4 junior staff)."
+    },
+    {
+      step: "3. Body Para 2 (Bullet 2)",
+      stage: "Commitment to Growing with the Company",
+      badgeColor: "#7c3aed",
+      bgColor: "#f5f3ff",
+      borderColor: "#ddd6fe",
+      textColor: "#6d28d9",
+      summary:
+        "Express genuine long-term loyalty → Praise the company's collaborative culture & regional expansion → State clearly you want to build your future career internally."
+    },
+    {
+      step: "4. Body Para 3 (Bullet 3)",
+      stage: "Formal Meeting Request",
+      badgeColor: "#d97706",
+      bgColor: "#fffbeb",
+      borderColor: "#fde68a",
+      textColor: "#b45309",
+      summary:
+        "Politely request a brief meeting next week (propose Tuesday or Thursday afternoon) to review your record, discuss potential promotion pathways, and welcome constructive feedback."
     },
     {
       step: "5. Closing & Sign-off",
-      stage: "Friendly Re-Apology & Informal Sign-off",
+      stage: "Courteous Formal Close + 'Yours sincerely,'",
       badgeColor: "#0f172a",
       bgColor: "#f8fafc",
       borderColor: "#cbd5e1",
       textColor: "#0f172a",
       summary:
-        "Reiterate warm apology, ask him to drop a message after checking flights, and pair 'Dear Lucas,' strictly with 'Warm wishes,' + first name ('Arpit')."
+        "Thank the manager for their guidance and consideration → Pair 'Dear Mr. Henderson,' strictly with 'Yours sincerely,' + full name ('Arpit Patel') — zero contractions."
     }
   ],
 
   pptFormatRules: [
     {
       stage: "1. Salutation",
-      description: "Warm informal greeting using your friend's first name only ('Dear Lucas,').",
+      description: "Strict formal greeting using your manager's title and surname ('Dear Mr. Henderson,').",
       specificRule:
-        "Never use titles ('Mr.') or 'Dear Sir or Madam' in an Informal letter—open warmly with 'Dear [First Name],'."
+        "Because you have worked with your manager for two years, you know their surname—use 'Dear Mr. [Surname],' (never first name alone in a Formal letter)."
     },
     {
-      stage: "2. Opening (Bullet 1 — Apology)",
-      description: "Friendly opener + genuine excitement + sincere apology.",
+      stage: "2. Opening (Formal Purpose)",
+      description: "Direct, respectful opening stating your tenure and promotion interest immediately.",
       specificRule:
-        "Start with a warm personal greeting ('I hope you're doing great!'), show you're thrilled about his visit, and apologize naturally ('I'm really sorry to let you down...')."
+        "Avoid casual greetings ('How are you?') and contractions—write 'I am writing to formally express my interest in being considered for a promotion...'"
     },
     {
-      stage: "3. Body Para 1 (Bullet 2 — Why Busy)",
-      description: "Explain your exact schedule conflict warmly (no stiff corporate jargon).",
+      stage: "3. Body Para 1 (Bullet 1 — Varied Achievements)",
+      description: "Highlight genuinely VARIED accomplishments (efficiency, clients, and mentoring).",
       specificRule:
-        "Give specific commitments (major client project rollout, late evenings, two-day conference in Mumbai) and show you care about being a good host."
+        "Notice the word 'varied': do not list only sales! Combine process improvement (25% faster onboarding), client retention (96%), and mentoring 4 junior associates."
     },
     {
-      stage: "4. Body Para 2 (Bullet 3a — Alternate Dates)",
-      description: "Propose clear, specific alternate dates casually.",
+      stage: "4. Body Para 2 (Bullet 2 — Going/Growing Forward)",
+      description: "Show strong long-term loyalty and enthusiasm for growing alongside the organisation.",
       specificRule:
-        "Use natural suggestion phrasing ('Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July?')."
+        "Connect your personal career ambition directly to the company's upcoming regional expansion and collaborative culture."
     },
     {
-      stage: "5. Body Para 3 (Bullet 3b — Why Better)",
-      description: "Give 2–3 enticing reasons why the new dates beat the original ones.",
+      stage: "5. Body Para 3 (Bullet 3 — Meeting Request)",
+      description: "Request a structured one-to-one meeting with polite flexibility.",
       specificRule:
-        "Highlight personal availability (annual leave, airport pickup) plus a special local highlight (summer food & music festival + cooler weather)."
+        "Use polite modal framing ('I would greatly appreciate the opportunity to meet with you next week...') and offer concrete time windows while respecting their schedule."
     },
     {
       stage: "6. Closing & Sign-off",
-      description: "Friendly call-to-action + warm informal sign-off + first name only.",
+      description: "Formal gratitude + exact 'Yours sincerely,' + full name.",
       specificRule:
-        "Wrap up naturally ('Drop me a message... I can't wait to catch up!') followed by 'Warm wishes,' and your first name only ('Arpit')—never 'Yours faithfully/sincerely'."
+        "Pair 'Dear Mr. Henderson,' strictly with 'Yours sincerely,' and your full name ('Arpit Patel')—never 'Cheers' or 'Best wishes'."
     }
   ],
 
@@ -176,54 +176,55 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
     {
       id: "bullet-1",
       bulletNumber: 1,
-      promptText: "Apologize for it",
-      targetParagraph: "Opening Paragraph",
-      linkerRule: "Warm personal opening + heartfelt informal apology ('I was genuinely thrilled..., so I'm really sorry to let you down...')",
+      promptText: "Explain your varied achievements over the past two years",
+      targetParagraph: "Body Paragraph 1",
+      linkerRule: "Measurable multi-dimensional impact ('Over the past twenty-four months, I have... In addition to..., I have also mentored...')",
       explanation:
-        "Balance genuine enthusiasm about seeing your friend with a sincere, natural apology for not being available on his original dates (10th–15th July).",
+        "Deliver genuinely varied achievements covering three distinct pillars: operational efficiency (25% faster client onboarding), commercial results (96% key-account retention), and leadership (mentoring four junior associates).",
       modelExcerpt:
-        "I hope you're doing great and keeping well! I was genuinely thrilled to hear that you're planning to visit me from 10th to 15th July, so I'm really sorry to let you down, but I unfortunately won't be able to host you during those exact dates.",
+        "Over the past twenty-four months, I have consistently exceeded my performance benchmarks across several areas. Most notably, I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent while maintaining a 96 per cent retention rate across key corporate accounts. In addition to my individual targets, I have also mentored four junior associates, each of whom now independently manages client portfolios.",
       keyCollocations: [
-        "genuinely thrilled",
-        "really sorry to let you down",
-        "won't be able to host you",
-        "those exact dates"
+        "consistently exceeded performance benchmarks",
+        "redesigned our client onboarding workflow",
+        "reducing average turnaround times",
+        "retention rate across key accounts",
+        "mentored four junior associates"
       ]
     },
     {
       id: "bullet-2",
       bulletNumber: 2,
-      promptText: "Explain why you will be busy",
-      targetParagraph: "Body Paragraph 1",
-      linkerRule: "Conversational cause-effect ('The timing couldn't be trickier because... On top of... I'd hate for you to...')",
+      promptText: "Express your interest in going with the company",
+      targetParagraph: "Body Paragraph 2",
+      linkerRule: "Long-term commitment & shared vision ('What motivates me most is my strong commitment to growing alongside the company...')",
       explanation:
-        "Give two realistic, concrete commitments (leading a major client project rollout + a two-day out-of-town conference) and explain that you don't want him left exploring alone.",
+        "Communicate genuine loyalty and enthusiasm for continuing long-term with the organisation, linking your ambition for greater responsibility to the company's upcoming regional expansion.",
       modelExcerpt:
-        "The timing couldn't be trickier because our company is launching a major client project right in the middle of that week, and I'm leading the final rollout. On top of working late evenings at the office, I also have to fly out to Mumbai for a two-day conference on the 13th and 14th. I'd hate for you to travel all this way only to be left exploring on your own.",
+        "What motivates me most is my strong commitment to growing alongside the company over the long term. I deeply value our collaborative team culture and the ambitious regional expansion planned for next year, and I am eager to contribute at a higher strategic level rather than seeking progression elsewhere.",
       keyCollocations: [
-        "timing couldn't be trickier",
-        "leading the final rollout",
-        "on top of working late",
-        "travel all this way",
-        "left exploring on your own"
+        "strong commitment to growing alongside",
+        "collaborative team culture",
+        "ambitious regional expansion",
+        "contribute at a higher strategic level",
+        "seeking progression elsewhere"
       ]
     },
     {
       id: "bullet-3",
       bulletNumber: 3,
-      promptText: "Suggest an alternate day/date to come and explain why this would be better",
-      targetParagraph: "Body Paragraphs 2 & 3",
-      linkerRule: "Casual proposal + enthusiastic payoff ('Instead, how about pushing your trip back...? Coming at the end of July would actually be far better...')",
+      promptText: "Ask for a meeting to discuss a potential promotion",
+      targetParagraph: "Body Paragraph 3",
+      linkerRule: "Polite formal modal request ('With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting...')",
       explanation:
-        "Offer specific alternate dates (24th–30th July) and justify why they are much better: 4 days of annual leave, airport pickup, full sightseeing, the annual summer food & music festival, and cooler weather.",
+        "Politely request a meeting at the manager's convenience (proposing Tuesday or Thursday afternoon next week) to review your record, explore potential promotion opportunities, and receive constructive guidance.",
       modelExcerpt:
-        "Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July? ... Coming at the end of July would actually be far better for both of us. I've taken four days of annual leave, which means I'll be completely free to pick you up from the airport and show you around properly. Even better, our city's annual summer food and music festival runs that weekend, and the weather will be noticeably cooler too.",
+        "With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting with you next week to discuss a potential promotion and how I can best prepare for greater leadership responsibilities. I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.",
       keyCollocations: [
-        "pushing your trip back",
-        "cleared the entire week",
-        "four days of annual leave",
-        "show you around properly",
-        "noticeably cooler"
+        "greatly appreciate the opportunity",
+        "schedule a brief meeting",
+        "discuss a potential promotion",
+        "greater leadership responsibilities",
+        "suits your schedule"
       ]
     }
   ],
@@ -231,160 +232,159 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
   paragraphs: [
     {
       id: "opening",
-      title: "Opening Paragraph: Warm Greeting & Sincere Apology (Bullet 1)",
-      purpose: "Greet your friend warmly, show excitement about the visit, and apologize clearly",
-      bulletRef: 1,
-      text: "I hope you're doing great and keeping well! I was genuinely thrilled to hear that you're planning to visit me from 10th to 15th July, so I'm really sorry to let you down, but I unfortunately won't be able to host you during those exact dates.",
-      wordCount: 46,
-      ruleHighlight: "Authentic informal tone: natural contractions ('you're', 'I'm', 'won't') + warm idiom ('let you down')."
+      title: "Opening Paragraph: Tenure & Formal Promotion Interest",
+      purpose: "State your two-year tenure respectfully and declare your formal purpose immediately",
+      text: "I am writing to formally express my interest in being considered for a promotion as I complete my second rewarding year as a Senior Operations Executive with our firm.",
+      wordCount: 29,
+      ruleHighlight: "Crisp formal opener: zero contractions ('I am writing to formally express...'), clear role and tenure."
     },
     {
       id: "body1",
-      title: "Body Paragraph 1: Why You Will Be Busy (Bullet 2)",
-      purpose: "Explain the project rollout, late evenings, and out-of-town conference warmly",
-      bulletRef: 2,
-      text: "The timing couldn't be trickier because our company is launching a major client project right in the middle of that week, and I'm leading the final rollout. On top of working late evenings at the office, I also have to fly out to Mumbai for a two-day conference on the 13th and 14th. I'd hate for you to travel all this way only to be left exploring on your own.",
-      wordCount: 70,
-      ruleHighlight: "Bullet 2 fully developed: specific commitments plus thoughtful care for your guest's experience."
+      title: "Body Paragraph 1: Varied Achievements Over Two Years (Bullet 1)",
+      purpose: "Prove varied impact across workflow efficiency, client retention, and team mentoring",
+      bulletRef: 1,
+      text: "Over the past twenty-four months, I have consistently exceeded my performance benchmarks across several areas. Most notably, I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent while maintaining a 96 per cent retention rate across key corporate accounts. In addition to my individual targets, I have also mentored four junior associates, each of whom now independently manages client portfolios.",
+      wordCount: 64,
+      ruleHighlight: "Bullet 1 mastered: 3 genuinely VARIED achievements (process, clients, mentoring) backed by crisp metrics."
     },
     {
       id: "body2",
-      title: "Body Paragraph 2: Alternate Dates Suggestion (Bullet 3a)",
-      purpose: "Propose specific replacement dates (24th–30th July) and invite flight confirmation",
-      bulletRef: 3,
-      text: "Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July? I've already checked my calendar and cleared the entire week so we won't have to rush anything. Just let me know if those dates work with your flights before you book.",
-      wordCount: 48,
-      ruleHighlight: "Conversational suggestion ('how about pushing your trip back...?') with exact, concrete dates."
+      title: "Body Paragraph 2: Commitment to Growing with the Company (Bullet 2)",
+      purpose: "Express long-term loyalty and eagerness to progress internally during company expansion",
+      bulletRef: 2,
+      text: "What motivates me most is my strong commitment to growing alongside the company over the long term. I deeply value our collaborative team culture and the ambitious regional expansion planned for next year, and I am eager to contribute at a higher strategic level rather than seeking progression elsewhere.",
+      wordCount: 49,
+      ruleHighlight: "Bullet 2 mastered: blends company loyalty with forward-looking strategic ambition."
     },
     {
       id: "body3",
-      title: "Body Paragraph 3: Why Those Dates Would Be Better (Bullet 3b)",
-      purpose: "Give compelling reasons: annual leave, airport pickup, local festival, and cooler weather",
+      title: "Body Paragraph 3: Requesting a Meeting (Bullet 3)",
+      purpose: "Politely propose a meeting next week with flexible timing to discuss promotion prospects",
       bulletRef: 3,
-      text: "Coming at the end of July would actually be far better for both of us. I've taken four days of annual leave, which means I'll be completely free to pick you up from the airport and show you around properly. Even better, our city's annual summer food and music festival runs that weekend, and the weather will be noticeably cooler too.",
-      wordCount: 61,
-      ruleHighlight: "Bullet 3 fully developed: blends personal availability with exciting local attractions and weather."
+      text: "With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting with you next week to discuss a potential promotion and how I can best prepare for greater leadership responsibilities. I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.",
+      wordCount: 56,
+      ruleHighlight: "Bullet 3 mastered: respectful modal phrasing ('I would greatly appreciate...') + concrete yet flexible scheduling."
     },
     {
       id: "closing",
-      title: "Closing Paragraph: Warm Re-Apology & Friendly Call-to-Action",
-      purpose: "Reiterate apology lightly and invite a quick reply",
-      text: "Once again, I'm truly sorry for the last-minute change of plans. Drop me a message once you've checked your schedule—I can't wait to catch up!",
-      wordCount: 25,
-      ruleHighlight: "Warm idiomatic close ('Drop me a message', 'can't wait to catch up!') paired with 'Warm wishes, Arpit'."
+      title: "Closing Paragraph: Formal Appreciation & Sign-off",
+      purpose: "Thank the manager for ongoing support and close with strict formal convention",
+      text: "Thank you very much for your continued guidance and for considering my request. I look forward to speaking with you soon.",
+      wordCount: 21,
+      ruleHighlight: "Exact formal pairing: 'Dear Mr. Henderson,' ↔ 'Yours sincerely, Arpit Patel'."
     }
   ],
 
-  modelLetter: `Dear Lucas,
+  modelLetter: `Dear Mr. Henderson,
 
-I hope you're doing great and keeping well! I was genuinely thrilled to hear that you're planning to visit me from 10th to 15th July, so I'm really sorry to let you down, but I unfortunately won't be able to host you during those exact dates.
+I am writing to formally express my interest in being considered for a promotion as I complete my second rewarding year as a Senior Operations Executive with our firm.
 
-The timing couldn't be trickier because our company is launching a major client project right in the middle of that week, and I'm leading the final rollout. On top of working late evenings at the office, I also have to fly out to Mumbai for a two-day conference on the 13th and 14th. I'd hate for you to travel all this way only to be left exploring on your own.
+Over the past twenty-four months, I have consistently exceeded my performance benchmarks across several areas. Most notably, I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent while maintaining a 96 per cent retention rate across key corporate accounts. In addition to my individual targets, I have also mentored four junior associates, each of whom now independently manages client portfolios.
 
-Instead, how about pushing your trip back by two weeks and coming from 24th to 30th July? I've already checked my calendar and cleared the entire week so we won't have to rush anything. Just let me know if those dates work with your flights before you book.
+What motivates me most is my strong commitment to growing alongside the company over the long term. I deeply value our collaborative team culture and the ambitious regional expansion planned for next year, and I am eager to contribute at a higher strategic level rather than seeking progression elsewhere.
 
-Coming at the end of July would actually be far better for both of us. I've taken four days of annual leave, which means I'll be completely free to pick you up from the airport and show you around properly. Even better, our city's annual summer food and music festival runs that weekend, and the weather will be noticeably cooler too.
+With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting with you next week to discuss a potential promotion and how I can best prepare for greater leadership responsibilities. I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.
 
-Once again, I'm truly sorry for the last-minute change of plans. Drop me a message once you've checked your schedule—I can't wait to catch up!
+Thank you very much for your continued guidance and for considering my request. I look forward to speaking with you soon.
 
-Warm wishes,
-Arpit`,
+Yours sincerely,
+Arpit Patel`,
 
   toneGuidelines: [
     {
-      rule: "Pair first-name salutation ('Dear Lucas,') with a warm informal sign-off + first name only",
-      doExample: "Dear Lucas, ... Warm wishes, Arpit",
-      dontExample: "Dear Mr. Lucas, ... Yours faithfully, Arpit Patel"
+      rule: "Pair formal surname salutation ('Dear Mr. Henderson,') with 'Yours sincerely,' + full name",
+      doExample: "Dear Mr. Henderson, ... Yours sincerely, Arpit Patel",
+      dontExample: "Hi Mark, ... Warm wishes, Arpit"
     },
     {
-      rule: "Use natural contractions throughout to sound genuinely friendly",
-      doExample: "I'm really sorry to let you down... I've taken four days of annual leave...",
-      dontExample: "I am writing to formally apologize because I shall not be available to accommodate you."
+      rule: "Avoid contractions completely to preserve a polished formal business register",
+      doExample: "I am writing to formally express... I would greatly appreciate the opportunity...",
+      dontExample: "I'm writing because I'd really love a quick chat about getting promoted."
     },
     {
-      rule: "Use natural phrasal verbs & everyday idioms instead of stiff business phrases",
-      doExample: "pushing your trip back / show you around properly / drop me a message / catch up",
-      dontExample: "postpone your itinerary / provide a guided tour / remit correspondence at your earliest convenience"
+      rule: "Sound confident yet respectful — quantify achievements without boasting or demanding",
+      doExample: "I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent.",
+      dontExample: "I am clearly the hardest worker here, so I deserve a promotion immediately."
     },
     {
-      rule: "Show warmth and genuine care for your friend's trip experience",
-      doExample: "I'd hate for you to travel all this way only to be left exploring on your own.",
-      dontExample: "My corporate schedule does not permit guest entertainment during those dates."
+      rule: "Frame your meeting request politely with flexible scheduling",
+      doExample: "I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.",
+      dontExample: "Please meet me on Tuesday at 3 PM to confirm my new salary."
     }
   ],
 
   vocabList: [
     {
-      term: "Let you down",
-      definition: "Natural informal phrasal verb meaning to disappoint someone by changing plans.",
-      example: "I'm really sorry to let you down, but I won't be free during those exact dates.",
-      category: "Informal Conversational"
+      term: "Formally express my interest",
+      definition: "Polite, professional way to announce your candidacy for a role or promotion.",
+      example: "I am writing to formally express my interest in being considered for a promotion.",
+      category: "Formal Correspondence"
     },
     {
-      term: "The timing couldn't be trickier",
-      definition: "Warm conversational way of saying the schedule clash is very inconvenient.",
-      example: "The timing couldn't be trickier because our biggest project launches that week.",
-      category: "Informal Conversational"
-    },
-    {
-      term: "Leading the final rollout",
-      definition: "Being in charge of launching a major work project at its busiest stage.",
-      example: "I'm leading the final rollout of a client project right in the middle of July.",
+      term: "Performance benchmarks",
+      definition: "Official company targets or measurable quality standards used to evaluate staff.",
+      example: "Over the past twenty-four months, I have consistently exceeded my performance benchmarks.",
       category: "Corporate Operations"
     },
     {
-      term: "On top of",
-      definition: "Natural conversational linker meaning 'in addition to' when stacking commitments.",
-      example: "On top of working late evenings, I also have to attend a two-day conference.",
-      category: "Informal Conversational"
-    },
-    {
-      term: "Travel all this way",
-      definition: "Idiomatic expression emphasising the long journey a foreign friend is making.",
-      example: "I'd hate for you to travel all this way only to be left exploring on your own.",
-      category: "Personal Impressions"
-    },
-    {
-      term: "Push your trip back",
-      definition: "Natural phrasal verb meaning to reschedule a visit to slightly later dates.",
-      example: "How about pushing your trip back by two weeks to the end of July?",
-      category: "Constructive Solutions"
-    },
-    {
-      term: "Cleared the entire week",
-      definition: "Freed up your schedule completely so you have zero competing obligations.",
-      example: "I've already checked my calendar and cleared the entire week for your visit.",
-      category: "Constructive Solutions"
-    },
-    {
-      term: "Annual leave",
-      definition: "Paid holiday days booked off from work.",
-      example: "I've taken four days of annual leave so I'll be completely free to hang out.",
+      term: "Client onboarding workflow",
+      definition: "The structured step-by-step process used to welcome and set up new clients.",
+      example: "I redesigned our client onboarding workflow to eliminate recurring delays.",
       category: "Corporate Operations"
     },
     {
-      term: "Show you around properly",
-      definition: "Take a visiting friend to see all the best local spots without rushing.",
-      example: "I'll pick you up from the airport and show you around properly.",
-      category: "Personal Impressions"
+      term: "Turnaround times",
+      definition: "The total time required to complete a business task or client request.",
+      example: "Streamlining the process reduced average turnaround times by 25 per cent.",
+      category: "Corporate Operations"
     },
     {
-      term: "Noticeably cooler",
-      definition: "Clearly more comfortable and pleasant in temperature.",
-      example: "By late July, the weather will be noticeably cooler for sightseeing.",
-      category: "Personal Impressions"
+      term: "Retention rate",
+      definition: "The percentage of existing clients or employees who remain loyal over time.",
+      example: "I maintained a 96 per cent retention rate across key corporate accounts.",
+      category: "Corporate Operations"
     },
     {
-      term: "Drop me a message",
-      definition: "Warm, relaxed informal expression asking a friend to text or write back.",
-      example: "Drop me a message once you've checked your flight options.",
-      category: "Informal Conversational"
+      term: "Mentored junior associates",
+      definition: "Guided, trained, and supported less experienced colleagues to build their skills.",
+      example: "I have mentored four junior associates who now manage portfolios independently.",
+      category: "Professional Etiquette"
     },
     {
-      term: "Can't wait to catch up",
-      definition: "Enthusiastic closing idiom expressing excitement to reunite and share news.",
-      example: "It's been ages since we last met—I can't wait to catch up!",
-      category: "Informal Conversational"
+      term: "Growing alongside the company",
+      definition: "Developing your long-term career within the same expanding organisation.",
+      example: "What motivates me most is my strong commitment to growing alongside the company.",
+      category: "Professional Etiquette"
+    },
+    {
+      term: "Collaborative team culture",
+      definition: "A supportive workplace environment where colleagues share ideas and solve problems together.",
+      example: "I deeply value our collaborative team culture and transparent leadership.",
+      category: "Professional Etiquette"
+    },
+    {
+      term: "Higher strategic level",
+      definition: "Taking responsibility for broader planning, leadership, and long-term decisions.",
+      example: "I am eager to contribute at a higher strategic level during next year's expansion.",
+      category: "Corporate Operations"
+    },
+    {
+      term: "With this in mind",
+      definition: "Polite formal transition phrase linking your justification directly to your request.",
+      example: "With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting.",
+      category: "Formal Correspondence"
+    },
+    {
+      term: "Leadership responsibilities",
+      definition: "Duties involving guiding teams, making decisions, and overseeing wider deliverables.",
+      example: "I would welcome your advice on how to prepare for greater leadership responsibilities.",
+      category: "Professional Etiquette"
+    },
+    {
+      term: "Suits your schedule",
+      definition: "Respectful formal phrase offering flexibility around a senior manager's availability.",
+      example: "I would be pleased to adjust to any time that suits your schedule.",
+      category: "Formal Correspondence"
     }
   ]
 };

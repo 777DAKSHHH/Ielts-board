@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" width="1000" height="840" role="img" aria-labelledby="libTitle libDesc">
+  <title id="libTitle">Central Library — Floor Plan 20 Years Ago vs Today</title>
+  <desc id="libDesc">Architectural vector floor plans comparing Central Library 20 years ago (top) with Central Library today (bottom), showing the removal of central tables and chairs, expansion of the north-west children's storytelling and sofa room, conversion of the reading room into a computer room, relocation of adult fiction books alongside an information desk and three self-service machines, a new lecture room in the north-east, and a café replacing the curved enquiry desk in the south-east.</desc>
+
+  <defs>
+    <pattern id="subtleFloor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e2e8f0" stroke-width="0.7" />
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .wall { fill: none; stroke: #0f172a; stroke-width: 2.8; stroke-linejoin: miter; }
+      .inner-wall { fill: none; stroke: #334155; stroke-width: 2.0; }
+      .door-arc { fill: none; stroke: #64748b; stroke-width: 1.5; stroke-dasharray: 4 3; }
+      .door-leaf { stroke: #0f172a; stroke-width: 2.2; stroke-linecap: round; }
+      .room-label { fill: #0f172a; font-size: 16.5px; font-weight: 800; text-anchor: middle; }
+      .room-sub { fill: #475569; font-size: 13.5px; font-weight: 700; text-anchor: middle; }
+      .small-label { fill: #0f172a; font-size: 13.5px; font-weight: 800; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Crisp Light Architectural Background -->
+  <rect x="0" y="0" width="1000" height="840" rx="16" fill="#ffffff" />
+
+  <!-- ========================================================================
+       TOP HALF: CENTRAL LIBRARY 20 YEARS AGO  [y = 56 .. 376]
+       ======================================================================== -->
+  <rect x="290" y="14" width="420" height="30" rx="9" fill="#0f172a" />
+  <text x="500" y="34" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="800" letter-spacing="0.04em" class="mono">CENTRAL LIBRARY 20 YEARS AGO</text>
+
+  <!-- Outer Floor Base -->
+  <rect x="120" y="56" width="760" height="320" fill="#f8fafc" />
+  <rect x="420" y="56" width="160" height="320" fill="url(#subtleFloor)" opacity="0.6" />
+
+  <!-- Top-Left Room: CDs, videos, computer games (x=120..420, y=56..148) -->
+  <rect x="120" y="56" width="300" height="92" fill="#eff6ff" />
+  <polyline points="120,148 362,148" class="inner-wall" />
+  <polyline points="396,148 420,148 420,56" class="inner-wall" />
+  <!-- Door swing inward top-left -->
+  <line x1="396" y1="148" x2="396" y2="116" class="door-leaf" />
+  <path d="M 362 148 A 34 34 0 0 1 396 116" class="door-arc" />
+  <text x="270" y="96" class="sans room-label" fill="#1e3a8a">CDs, videos,</text>
+  <text x="270" y="118" class="sans room-label" fill="#1e3a8a">computer games</text>
+
+  <!-- Middle-Left Open Area: Adult fiction books (x=120..420, y=148..284) -->
+  <rect x="120" y="148" width="300" height="136" fill="#ffffff" opacity="0.7" />
+  <text x="270" y="222" class="sans room-label">Adult fiction books</text>
+
+  <!-- Bottom-Left Room: Reading room (newspapers & magazines) (x=120..420, y=284..376) -->
+  <rect x="120" y="284" width="300" height="92" fill="#fefce8" />
+  <polyline points="120,284 362,284" class="inner-wall" />
+  <polyline points="396,284 420,284 420,376" class="inner-wall" />
+  <!-- Door swing inward bottom-left -->
+  <line x1="396" y1="284" x2="396" y2="316" class="door-leaf" />
+  <path d="M 362 284 A 34 34 0 0 0 396 316" class="door-arc" />
+  <text x="270" y="324" class="sans room-label" fill="#713f12">Reading room</text>
+  <text x="270" y="346" class="sans room-sub" fill="#854d0e">(newspapers &amp; magazines)</text>
+
+  <!-- Centre: Two Round Tables & 8 Chairs Each (cx=500, cy=158 and cy=236) -->
+  <g stroke="#334155" stroke-width="1.8" fill="#ffffff">
+    <!-- Top Round Table -->
+    <circle cx="500" cy="158" r="24" fill="#f1f5f9" stroke="#0f172a" stroke-width="2" />
+    <circle cx="500" cy="126" r="5" />
+    <circle cx="523" cy="135" r="5" />
+    <circle cx="532" cy="158" r="5" />
+    <circle cx="523" cy="181" r="5" />
+    <circle cx="500" cy="190" r="5" />
+    <circle cx="477" cy="181" r="5" />
+    <circle cx="468" cy="158" r="5" />
+    <circle cx="477" cy="135" r="5" />
+    <!-- Bottom Round Table -->
+    <circle cx="500" cy="236" r="24" fill="#f1f5f9" stroke="#0f172a" stroke-width="2" />
+    <circle cx="500" cy="204" r="5" />
+    <circle cx="523" cy="213" r="5" />
+    <circle cx="532" cy="236" r="5" />
+    <circle cx="523" cy="259" r="5" />
+    <circle cx="500" cy="268" r="5" />
+    <circle cx="477" cy="259" r="5" />
+    <circle cx="468" cy="236" r="5" />
+    <circle cx="477" cy="213" r="5" />
+  </g>
+  <text x="500" y="312" class="sans room-label" font-size="15.5">Tables &amp;</text>
+  <text x="500" y="332" class="sans room-label" font-size="15.5">chairs</text>
+
+  <!-- Top-Right Room: Children's books (x=580..880, y=56..148) -->
+  <rect x="580" y="56" width="300" height="92" fill="#f0fdf4" />
+  <polyline points="580,56 580,148 604,148" class="inner-wall" />
+  <polyline points="638,148 880,148" class="inner-wall" />
+  <!-- Door swing inward top-right -->
+  <line x1="604" y1="148" x2="604" y2="116" class="door-leaf" />
+  <path d="M 638 148 A 34 34 0 0 0 604 116" class="door-arc" />
+  <text x="735" y="108" class="sans room-label" fill="#14532d">Children's books</text>
+
+  <!-- Middle-Right Open Area: Adult non-fiction books (x=580..880, y=148..284) -->
+  <rect x="580" y="148" width="300" height="136" fill="#ffffff" opacity="0.7" />
+  <text x="735" y="222" class="sans room-label">Adult non-fiction books</text>
+
+  <!-- Bottom-Right Curved Enquiry Desk (x=580..880, y=284..376) -->
+  <path d="M 580 376 Q 596 284 696 284 L 880 284 L 880 376 Z" fill="#fdf2f8" />
+  <path d="M 580 376 Q 596 284 696 284 L 880 284" class="inner-wall" />
+  <text x="742" y="324" class="sans room-label" fill="#831843">Enquiry desk</text>
+  <text x="742" y="346" class="sans room-sub" fill="#9d174d">(tickets, book returns, etc.)</text>
+
+  <!-- Outer Perimeter Wall (Top Plan) -->
+  <rect x="120" y="56" width="760" height="320" class="wall" />
+
+  <!-- Entrance Door (Bottom Centre, Top Plan) -->
+  <rect x="448" y="371" width="104" height="10" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+  <line x1="448" y1="376" x2="552" y2="376" stroke="#0f172a" stroke-width="1.2" />
+  <text x="500" y="399" class="sans small-label">Entrance</text>
+
+  <!-- Subtle Compass Rose (Top Plan, Far Right Margin) -->
+  <g transform="translate(940, 216)">
+    <line x1="0" y1="-26" x2="0" y2="26" stroke="#334155" stroke-width="2" />
+    <line x1="-26" y1="0" x2="26" y2="0" stroke="#334155" stroke-width="2" />
+    <polygon points="0,-31 -4,-22 4,-22" fill="#0f172a" />
+    <polygon points="0,31 -4,22 4,22" fill="#334155" />
+    <polygon points="-31,0 -22,-4 -22,4" fill="#334155" />
+    <polygon points="31,0 22,-4 22,4" fill="#334155" />
+    <text x="0" y="-36" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a" class="mono">N</text>
+    <text x="0" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" class="mono">S</text>
+    <text x="-40" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" class="mono">W</text>
+    <text x="40" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" class="mono">E</text>
+  </g>
+
+  <!-- ========================================================================
+       DIVIDER BANNER
+       ======================================================================== -->
+  <line x1="80" y1="418" x2="920" y2="418" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5" />
+
+  <!-- ========================================================================
+       BOTTOM HALF: CENTRAL LIBRARY TODAY  [y = 472 .. 792]
+       ======================================================================== -->
+  <rect x="330" y="430" width="340" height="30" rx="9" fill="#1d4ed8" />
+  <text x="500" y="450" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="800" letter-spacing="0.04em" class="mono">CENTRAL LIBRARY TODAY</text>
+
+  <!-- Outer Floor Base -->
+  <rect x="120" y="472" width="760" height="320" fill="#f8fafc" />
+  <rect x="420" y="472" width="160" height="320" fill="url(#subtleFloor)" opacity="0.7" />
+
+  <!-- Top-Left ENLARGED Room: Storytelling events + 2 Sofas + Children's fiction books (x=120..420, y=472..616) -->
+  <rect x="120" y="472" width="300" height="144" fill="#f0fdf4" />
+  <polyline points="120,616 362,616" class="inner-wall" />
+  <polyline points="396,616 420,616 420,472" class="inner-wall" />
+  <!-- Door swing inward -->
+  <line x1="396" y1="616" x2="396" y2="584" class="door-leaf" />
+  <path d="M 362 616 A 34 34 0 0 1 396 584" class="door-arc" />
+
+  <!-- L-Shaped Sofa 1 (Top-Left Corner) -->
+  <path d="M 128 480 H 214 V 508 H 158 V 536 H 128 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.8" />
+  <text x="171" y="499" class="sans" font-size="13" font-weight="800" text-anchor="middle" fill="#14532d">Sofa</text>
+
+  <!-- L-Shaped Sofa 2 (Middle-Right Inside Room) -->
+  <path d="M 384 516 H 412 V 572 H 326 V 544 H 384 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.8" />
+  <text x="369" y="563" class="sans" font-size="13" font-weight="800" text-anchor="middle" fill="#14532d">Sofa</text>
+
+  <!-- Room Labels -->
+  <text x="294" y="502" class="sans room-label" font-size="15.5" fill="#14532d">Storytelling</text>
+  <text x="294" y="521" class="sans room-label" font-size="15.5" fill="#14532d">events</text>
+  <text x="242" y="598" class="sans room-label" font-size="15.5" fill="#14532d">Children's fiction books</text>
+
+  <!-- Middle-Left Open Area: All reference books (x=120..420, y=616..700) -->
+  <rect x="120" y="616" width="300" height="84" fill="#ffffff" opacity="0.8" />
+  <text x="270" y="664" class="sans room-label">All reference books</text>
+
+  <!-- Bottom-Left Room: Computer room (x=120..420, y=700..792) -->
+  <rect x="120" y="700" width="300" height="92" fill="#eff6ff" />
+  <polyline points="120,700 420,700 420,716" class="inner-wall" />
+  <polyline points="420,750 420,792" class="inner-wall" />
+  <!-- Door swing inward on right wall -->
+  <line x1="420" y1="716" x2="388" y2="716" class="door-leaf" />
+  <path d="M 420 750 A 34 34 0 0 1 388 716" class="door-arc" />
+  <text x="270" y="752" class="sans room-label" fill="#1e3a8a">Computer room</text>
+
+  <!-- Top-Right Room: Lecture room (x=580..880, y=472..564) -->
+  <rect x="580" y="472" width="300" height="92" fill="#f5f3ff" />
+  <polyline points="580,472 580,564 604,564" class="inner-wall" />
+  <polyline points="638,564 880,564" class="inner-wall" />
+  <!-- Door swing inward -->
+  <line x1="604" y1="564" x2="604" y2="532" class="door-leaf" />
+  <path d="M 638 564 A 34 34 0 0 0 604 532" class="door-arc" />
+  <text x="735" y="524" class="sans room-label" fill="#4c1d95">Lecture room</text>
+
+  <!-- Middle-Right Open Area: Adult fiction books + Information desk + 3 Self-service machines (x=580..880, y=564..700) -->
+  <rect x="580" y="564" width="300" height="136" fill="#ffffff" opacity="0.85" />
+  <text x="730" y="594" class="sans room-label" font-size="15.5">Adult fiction books</text>
+
+  <!-- Information desk box -->
+  <rect x="640" y="608" width="180" height="28" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+  <text x="730" y="627" class="sans small-label" fill="#78350f">Information desk</text>
+
+  <!-- Self-service machines label + 3 kiosks -->
+  <text x="730" y="658" class="sans small-label" fill="#0f172a">Self-service machines</text>
+  <rect x="622" y="668" width="54" height="18" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8" />
+  <rect x="703" y="668" width="54" height="18" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8" />
+  <rect x="784" y="668" width="54" height="18" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8" />
+
+  <!-- Bottom-Right Enclosed Room: Café (x=580..880, y=700..792) -->
+  <rect x="580" y="700" width="300" height="92" fill="#fff7ed" />
+  <polyline points="880,700 580,700 580,716" class="inner-wall" />
+  <polyline points="580,750 580,792" class="inner-wall" />
+  <!-- Door swing inward on left wall -->
+  <line x1="580" y1="716" x2="612" y2="716" class="door-leaf" />
+  <path d="M 580 750 A 34 34 0 0 0 612 716" class="door-arc" />
+  <text x="735" y="752" class="sans room-label" fill="#9a3412">Café</text>
+
+  <!-- Outer Perimeter Wall (Bottom Plan) -->
+  <rect x="120" y="472" width="760" height="320" class="wall" />
+
+  <!-- Entrance Door (Bottom Centre, Bottom Plan) -->
+  <rect x="448" y="787" width="104" height="10" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+  <line x1="448" y1="792" x2="552" y2="792" stroke="#0f172a" stroke-width="1.2" />
+  <text x="500" y="815" class="sans small-label">Entrance</text>
+
+  <!-- Subtle Compass Rose (Bottom Plan, Far Right Margin) -->
+  <g transform="translate(940, 632)">
+    <line x1="0" y1="-26" x2="0" y2="26" stroke="#334155" stroke-width="2" />
+    <line x1="-26" y1="0" x2="26" y2="0" stroke="#334155" stroke-width="2" />
+    <polygon points="0,-31 -4,-22 4,-22" fill="#0f172a" />
+    <polygon points="0,31 -4,22 4,22" fill="#334155" />
+    <polygon points="-31,0 -22,-4 -22,4" fill="#334155" />
+    <polygon points="31,0 22,-4 22,4" fill="#334155" />
+    <text x="0" y="-36" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a" class="mono">N</text>
+    <text x="0" y="45" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" class="mono">S</text>
+    <text x="-40" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" class="mono">W</text>
+    <text x="40" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#475569" class="mono">E</text>
+  </g>
+</svg>
