@@ -30,13 +30,13 @@ export const Step7EvaluationT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#fef2f2", color: "#991b1b" }}
         >
-          Step 07 / 09 • 2nd View (Body 2) &amp; Opinion (Body 3) Idea Bank
+          Step 07 / 09 • Negative Points (-ve) Idea Bank
         </span>
         <h2 className="stage-title">
-          2nd View (Body 2) &amp; Opinion (Body 3): Including All Employees in Decisions
+          Negative Points (-ve): Why Shopping at Large Centres Can Be Seen as Negative
         </h2>
         <p className="stage-subtitle">
-          Present the 2nd view objectively in Body 2 (front-line insight &amp; Toyota&rsquo;s participatory model), then dedicate Body 3 solely to your clear Opinion (ownership, morale &amp; balanced oversight).
+          Explore 6 formal Negative (-ve) points and 6 deeper faculty perspectives covering independent retailers, town centres, private vehicle use, and unplanned spending.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({drawbackPoints.length} View 2 Points)
+          Student Idea Bank ({drawbackPoints.length} Negative / -ve Points)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Participatory-Leadership Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Negative Perspectives)
         </button>
       </div>
 
@@ -179,7 +179,7 @@ export const Step7EvaluationT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {drawbackPoints.length} View 2 Points
+                All {drawbackPoints.length} Negative (-ve) Points
               </button>
               {drawbackPoints.map((s, idx) => (
                 <button
@@ -251,7 +251,7 @@ export const Step7EvaluationT2: React.FC = () => {
             <SpotlightDeck
               items={filteredPoints}
               accentColor="#dc2626"
-              deckLabel="View 2: Include All Employees — 1-Card Smartboard Spotlight"
+              deckLabel="Negative Points (-ve) — 1-Card Smartboard Spotlight"
               renderCard={(s) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step7EvaluationT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
-                  Faculty Angle 0{idx + 1} • View 2 (Include Employees)
+                  Faculty Angle 0{idx + 1} • Negative (-ve) Perspective
                 </span>
                 <button
                   onClick={() => handleCopy(`faculty-${idx}`, `${fs.name}: ${fs.development}`)}

@@ -6,63 +6,63 @@ export const TASK2_STEPS: StepDefinition[] = [
     stepNumber: 1,
     title: "Question Briefing & Topic Overview",
     badge: "Step 01 / 09 • Topic Briefing",
-    description: "Corporate Decision-Making: Managers Only vs All Employees (Discuss Both Views + Opinion)"
+    description: "Large Shopping Centres & Malls: Positive or Negative Development? (Opinion Essay)"
   },
   {
     id: "task2-step2",
     stepNumber: 2,
-    title: "Task Question & 5-Paragraph Format Panel",
+    title: "Task Question & 4-Paragraph Format Panel",
     badge: "Step 02 / 09 • Task Reveal & Essay Format",
-    description: "Deconstruct the Prompt & Master the 5-Paragraph Discussion + Opinion Architecture (Intro · B1 · B2 · B3 Opinion · Con)"
+    description: "Deconstruct the Prompt & Master the 4-Paragraph Opinion Format (Intro · Body 1 · Body 2 · Con)"
   },
   {
     id: "task2-step3",
     stepNumber: 3,
     title: "Guided Brainstorm Challenge",
     badge: "Step 03 / 09 • Guided Brainstorm Challenge",
-    description: "Think First. Reveal Later. (4 Core Cards: Executive Speed, Front-Line Innovation, Ownership & Morale, 'All Decisions' Nuance)"
+    description: "Think First. Reveal Later. (4 Core Cards: Independent Retailers, Private Vehicles, Unplanned Spending, Formal 4-Para Precision)"
   },
   {
     id: "task2-step4",
     stepNumber: 4,
     title: "Academic Power Vocabulary",
     badge: "Step 04 / 09 • Lexical Resource",
-    description: "Corporate Management & Workplace Culture: 18 Band 9 Items, Discussion Linkers & Fluid Lexicon"
+    description: "Formal Retail & Urban Lexis: 18 Natural Academic Items, Opinion Linkers & Fluid Lexicon"
   },
   {
     id: "task2-step5",
     stepNumber: 5,
     title: "Sample Introduction & Clear Opinion",
     badge: "Step 05 / 09 • Sample Introduction & Opinion",
-    description: "Format: Paraphrase both views + State clear opinion upfront"
+    description: "Format: Paraphrase the question + State your opinion clearly in formal academic English"
   },
   {
     id: "task2-step6",
     stepNumber: 6,
-    title: "Idea Bank: View 1 — Managers Only (Body 1)",
-    badge: "Step 06 / 09 • View 1: Top-Down Management",
-    description: "Explore 6 Core Arguments & 6 Deeper Faculty Perspectives for Executive-Only Decision-Making"
+    title: "Idea Bank: Positive Points (+ve)",
+    badge: "Step 06 / 09 • Positive (+ve) Points",
+    description: "Explore 6 Formal Positive (+ve) Points & 6 Deeper Faculty Perspectives on Large Shopping Centres"
   },
   {
     id: "task2-step7",
     stepNumber: 7,
-    title: "Idea Bank: 2nd View (Body 2) & Opinion (Body 3)",
-    badge: "Step 07 / 09 • 2nd View & Dedicated Opinion",
-    description: "Explore 6 Core Arguments & 6 Deeper Faculty Perspectives Supporting Employee Participation & Your Body 3 Opinion"
+    title: "Idea Bank: Negative Points (-ve)",
+    badge: "Step 07 / 09 • Negative (-ve) Points",
+    description: "Explore 6 Formal Negative (-ve) Points & 6 Deeper Faculty Perspectives on Large Shopping Centres"
   },
   {
     id: "task2-step8",
     stepNumber: 8,
     title: "Sample Conclusion & Synthesis",
     badge: "Step 08 / 09 • Sample Conclusion & Synthesis",
-    description: "Format: Sum-up both views + Restate clear opinion cleanly (no new ideas)"
+    description: "Format: Sum-up all main points + Restate your opinion cleanly in formal English"
   },
   {
     id: "task2-step9",
     stepNumber: 9,
-    title: "Final 5-Paragraph Structure & Model Essay",
+    title: "Final 4-Paragraph Structure & Model Essay",
     badge: "Step 09 / 09 • Final Structure & Revision",
-    description: "Review the 5-Paragraph Band 9 Model Essay (Body 1 · Body 2 · Body 3 Opinion), Checkpoints & Nuance Lab Ep 06"
+    description: "Review the 4-Paragraph Band 9 Formal Model Essay (Intro · Body 1 · Body 2 · Con), Checkpoints & Nuance Lab Ep 06"
   }
 ];
 

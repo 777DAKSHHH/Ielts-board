@@ -27,35 +27,28 @@ const ESSAY_FORMAT_STEPS = [
     label: "INTRO",
     badgeBg: "rgba(147, 51, 234, 0.12)",
     badgeColor: "#7e22ce",
-    formatRule: "Paraphrase both views cleanly + state your clear opinion upfront"
+    formatRule: "Paraphrase the question + opinion"
   },
   {
     stepNum: "2",
     label: "BODY 1",
     badgeBg: "rgba(37, 99, 235, 0.12)",
     badgeColor: "#2563eb",
-    formatRule: "1st View (Managers Only): main reasons + supporting explanation + example"
+    formatRule: "On your opinion side: 1 main reason + supporting reasons + example"
   },
   {
     stepNum: "3",
     label: "BODY 2",
-    badgeBg: "rgba(22, 163, 74, 0.12)",
-    badgeColor: "#15803d",
-    formatRule: "2nd View (Include All Employees): main reasons + supporting explanation + example"
+    badgeBg: "rgba(220, 38, 38, 0.12)",
+    badgeColor: "#dc2626",
+    formatRule: "On your opinion side: 1 main reason + supporting reasons + example"
   },
   {
     stepNum: "4",
-    label: "BODY 3",
-    badgeBg: "rgba(217, 119, 6, 0.14)",
-    badgeColor: "#b45309",
-    formatRule: "Opinion (Solely Your View): state your clear personal stance + justification + support"
-  },
-  {
-    stepNum: "5",
     label: "CON",
     badgeBg: "rgba(15, 23, 42, 0.12)",
     badgeColor: "#0f172a",
-    formatRule: "Sum-up both views concisely + restate your clear opinion"
+    formatRule: "Sum-up all the main points + restate opinion"
   }
 ];
 
@@ -114,9 +107,9 @@ export const Step2BrainstormT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "6px" }}>
           Step 02 / 09 • Task Question, Essay Format &amp; Student Idea Bank
         </span>
-        <h2 className="stage-title">Deconstruct Task 2: Managers Only vs Including All Employees</h2>
+        <h2 className="stage-title">Deconstruct Task 2: Large Shopping Centres &amp; Malls</h2>
         <p className="stage-subtitle">
-          Examine the prompt, review the 5-paragraph Discussion + Opinion format (Body 1: 1st View · Body 2: 2nd View · Body 3: Opinion), and explore the Student Idea Bank.
+          Examine the prompt, review the 4-paragraph Opinion format (Intro · Body 1 · Body 2 · Con), and explore the formal Student Idea Bank.
         </p>
       </div>
 
@@ -185,7 +178,7 @@ export const Step2BrainstormT2: React.FC = () => {
           </div>
         </div>
 
-        {/* Right Column: Standard 5-Paragraph Discussion + Opinion Format Card */}
+        {/* Right Column: Standard 4-Paragraph Opinion Format Card */}
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
             style={{
@@ -262,7 +255,7 @@ export const Step2BrainstormT2: React.FC = () => {
                   color: "#1d4ed8"
                 }}
               >
-                ⚡ Essay Format: <strong>5-Paragraph Discussion + Opinion Architecture</strong>
+                ⚡ Essay Format: <strong>4-Paragraph Opinion Architecture</strong>
               </div>
 
               <div
@@ -369,7 +362,7 @@ export const Step2BrainstormT2: React.FC = () => {
                       Format Hidden
                     </h4>
                     <p style={{ fontSize: "0.86rem", color: "var(--slate-500)", margin: "4px 0 0", lineHeight: 1.45 }}>
-                      Ask students to recall the 5-paragraph Discussion + Opinion format (Body 1: 1st View · Body 2: 2nd View · Body 3: Opinion), then click to reveal.
+                      Ask students to recall the 4-paragraph Opinion format (Intro · Body 1 · Body 2 · Con), then click to reveal.
                     </p>
                   </div>
 
@@ -473,16 +466,16 @@ export const Step2BrainstormT2: React.FC = () => {
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "benefits" ? "#2563eb" : "transparent",
-                color: activeTab === "benefits" ? "#ffffff" : "#1e40af",
+                background: activeTab === "benefits" ? "#16a34a" : "transparent",
+                color: activeTab === "benefits" ? "#ffffff" : "#15803d",
                 fontWeight: activeTab === "benefits" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "benefits" ? "0 2px 6px rgba(37,99,235,0.3)" : "none",
+                boxShadow: activeTab === "benefits" ? "0 2px 6px rgba(22,163,74,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🔵 View 1: Managers Only ({ADVANTAGES_IDEA_BANK.length})
+              🟢 Positive Points (+ve) ({ADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("drawbacks")}
@@ -490,16 +483,16 @@ export const Step2BrainstormT2: React.FC = () => {
                 padding: "6px 14px",
                 borderRadius: "8px",
                 border: "none",
-                background: activeTab === "drawbacks" ? "#16a34a" : "transparent",
-                color: activeTab === "drawbacks" ? "#ffffff" : "#15803d",
+                background: activeTab === "drawbacks" ? "#dc2626" : "transparent",
+                color: activeTab === "drawbacks" ? "#ffffff" : "#991b1b",
                 fontWeight: activeTab === "drawbacks" ? 800 : 600,
                 fontSize: "0.82rem",
-                boxShadow: activeTab === "drawbacks" ? "0 2px 6px rgba(22,163,74,0.3)" : "none",
+                boxShadow: activeTab === "drawbacks" ? "0 2px 6px rgba(220,38,38,0.3)" : "none",
                 cursor: "pointer",
                 transition: "all 0.15s ease"
               }}
             >
-              🟢 View 2: Include Employees ({DISADVANTAGES_IDEA_BANK.length})
+              🔴 Negative Points (-ve) ({DISADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("chains")}
@@ -592,13 +585,13 @@ export const Step2BrainstormT2: React.FC = () => {
               const isBenefit = idea.type === "benefits";
               const isCopied = copiedId === idea.id;
 
-              const cardBg = isBenefit ? "#f8faff" : "#f7fef9";
-              const cardBorder = isBenefit ? "1.5px solid #bfdbfe" : "1.5px solid #bbf7d0";
-              const badgeBg = isBenefit ? "rgba(37, 99, 235, 0.12)" : "rgba(22, 163, 74, 0.12)";
-              const badgeColor = isBenefit ? "#2563eb" : "#15803d";
+              const cardBg = isBenefit ? "#f0fdf4" : "#fef2f2";
+              const cardBorder = isBenefit ? "1.5px solid #bbf7d0" : "1.5px solid #fecaca";
+              const badgeBg = isBenefit ? "rgba(22, 163, 74, 0.12)" : "rgba(220, 38, 38, 0.12)";
+              const badgeColor = isBenefit ? "#15803d" : "#dc2626";
               const badgeLabel = isBenefit
-                ? "View 1: Managers Only • Body 1"
-                : "View 2: Include Employees • Body 2 (Opinion)";
+                ? "+ve Point • Positive Development"
+                : "-ve Point • Negative Development";
 
               return (
                 <div
@@ -778,28 +771,28 @@ export const Step2BrainstormT2: React.FC = () => {
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {/* View 1 Column */}
-              <div style={{ background: "rgba(37, 99, 235, 0.14)", border: "1.5px solid rgba(59, 130, 246, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(59, 130, 246, 0.3)", paddingBottom: "8px" }}>
-                  <ShieldCheck size={18} color="#60a5fa" />
-                  <strong style={{ fontSize: "1rem", color: "#93c5fd" }}>View 1: Managers Only (Body 1)</strong>
+              {/* Positive (+ve) Column */}
+              <div style={{ background: "rgba(22, 163, 74, 0.14)", border: "1.5px solid rgba(34, 197, 94, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(34, 197, 94, 0.3)", paddingBottom: "8px" }}>
+                  <ShieldCheck size={18} color="#4ade80" />
+                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>Positive Points (+ve)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.problems.map((p) => (
                   <div key={p} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ color: "#60a5fa", fontWeight: 800 }}>•</span> {p}
+                    <span style={{ color: "#4ade80", fontWeight: 800 }}>+</span> {p}
                   </div>
                 ))}
               </div>
 
-              {/* View 2 Column */}
-              <div style={{ background: "rgba(22, 163, 74, 0.14)", border: "1.5px solid rgba(34, 197, 94, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(34, 197, 94, 0.3)", paddingBottom: "8px" }}>
-                  <Scale size={18} color="#4ade80" />
-                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>View 2: Include Employees (Body 2 + Opinion)</strong>
+              {/* Negative (-ve) Column */}
+              <div style={{ background: "rgba(220, 38, 38, 0.14)", border: "1.5px solid rgba(248, 113, 113, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(248, 113, 113, 0.3)", paddingBottom: "8px" }}>
+                  <Scale size={18} color="#f87171" />
+                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Negative Points (-ve)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.solutions.map((s) => (
                   <div key={s} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ color: "#f87171", fontWeight: 800 }}>•</span> {s}
+                    <span style={{ color: "#f87171", fontWeight: 800 }}>−</span> {s}
                   </div>
                 ))}
               </div>

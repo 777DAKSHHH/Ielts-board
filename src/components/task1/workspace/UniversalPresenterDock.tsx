@@ -1,11 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import {
   Sparkles,
-  ShieldCheck,
-  CheckCircle2,
   FileText,
-  BookOpen,
-  BarChart2,
   ChevronLeft,
   ChevronRight
 } from "lucide-react";
@@ -165,7 +161,7 @@ export const UniversalPresenterDock: React.FC<UniversalPresenterDockProps> = ({
         <div style={{ display: "flex", gap: "3px", background: "#f1f5f9", padding: "3px", borderRadius: "9px" }}>
           {(
             [
-              { id: "feature", label: "Feed" },
+              { id: "feature", label: "Points" },
               { id: "prompt", label: "Prompt" },
               { id: "all", label: `All (${lesson.features.length})` }
             ] as { id: PresenterDockTab; label: string }[]
@@ -196,7 +192,7 @@ export const UniversalPresenterDock: React.FC<UniversalPresenterDockProps> = ({
         </div>
       </div>
 
-      {/* TAB 1: STANDARDISED 5-SECTION FEATURE FEED (High-Readability Smartboard Typography) */}
+      {/* TAB 1: EXTREME SHORT ONE-LINER POINTS ONLY */}
       {dockTab === "feature" && (
         <div
           ref={feedRef}
@@ -204,7 +200,7 @@ export const UniversalPresenterDock: React.FC<UniversalPresenterDockProps> = ({
           style={{
             display: "flex",
             flexDirection: "column",
-            gap: "14px",
+            gap: "10px",
             overflowY: "auto",
             flex: 1,
             minHeight: 0,
@@ -221,29 +217,29 @@ export const UniversalPresenterDock: React.FC<UniversalPresenterDockProps> = ({
                 }}
                 onClick={() => onSelectFeature(feat.id)}
                 style={{
-                  background: "#ffffff",
+                  background: isActive ? `${feat.color}0a` : "#ffffff",
                   border: isActive ? `2px solid ${feat.color}` : "1.5px solid #e2e8f0",
-                  borderRadius: "14px",
-                  padding: "14px 16px",
-                  boxShadow: isActive ? `0 6px 20px ${feat.color}20` : "0 1px 4px rgba(15, 23, 42, 0.03)",
-                  opacity: isActive ? 1 : 0.9,
+                  borderRadius: "13px",
+                  padding: "12px 14px",
+                  boxShadow: isActive ? `0 4px 16px ${feat.color}1c` : "0 1px 3px rgba(15, 23, 42, 0.03)",
+                  opacity: isActive ? 1 : 0.85,
                   cursor: "pointer",
                   display: "flex",
                   flexDirection: "column",
-                  gap: "11px",
+                  gap: "8px",
                   transition: "border-color 0.16s ease, opacity 0.16s ease"
                 }}
               >
-                {/* Card Header */}
+                {/* Compact Title Header */}
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: "8px", minWidth: 0 }}>
                     <span
                       style={{
-                        padding: "3px 8px",
-                        borderRadius: "7px",
+                        padding: "2px 7px",
+                        borderRadius: "6px",
                         background: feat.color,
                         color: "#ffffff",
-                        fontSize: "0.74rem",
+                        fontSize: "0.72rem",
                         fontWeight: 850,
                         fontFamily: "var(--font-mono)",
                         flexShrink: 0
@@ -251,188 +247,53 @@ export const UniversalPresenterDock: React.FC<UniversalPresenterDockProps> = ({
                     >
                       F{feat.number}
                     </span>
-                    <div style={{ minWidth: 0 }}>
-                      <div style={{ fontSize: "0.96rem", fontWeight: 850, color: "#0f172a", lineHeight: 1.2 }}>
-                        {feat.shortTitle}
-                      </div>
-                      <div style={{ fontSize: "0.72rem", fontWeight: 700, color: "#64748b", lineHeight: 1.2, marginTop: "1px" }}>
-                        {feat.shortSubtitle}
-                      </div>
-                    </div>
+                    <span style={{ fontSize: "0.90rem", fontWeight: 850, color: "#0f172a", lineHeight: 1.2 }}>
+                      {feat.shortTitle}
+                    </span>
                   </div>
                   {isActive && (
                     <span
                       style={{
-                        fontSize: "0.66rem",
+                        fontSize: "0.64rem",
                         fontWeight: 850,
-                        padding: "2px 7px",
-                        borderRadius: "6px",
+                        padding: "2px 6px",
+                        borderRadius: "5px",
                         background: `${feat.color}18`,
                         color: feat.color,
-                        border: `1px solid ${feat.color}40`,
                         whiteSpace: "nowrap",
                         flexShrink: 0
                       }}
                     >
-                      ★ ACTIVE
+                      ACTIVE
                     </span>
                   )}
                 </div>
 
-                {/* COMPACT ONE-LINER STACK (5 Anchors — Instant Smartboard Recall) */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "7px" }}>
-                  {/* 01: KEY POINT (One-liner) */}
-                  <TeachingRevealBox
-                    mode={teachingMode}
-                    hideInGuided={false}
-                    hideInPractice={true}
-                    label="Key Point"
-                    accentColor={feat.color}
-                    resetKey={`${lesson.id}-${feat.id}`}
+                {/* Single Crisp One-Liner Point Only */}
+                <TeachingRevealBox
+                  mode={teachingMode}
+                  hideInGuided={true}
+                  hideInPractice={true}
+                  label="Reveal Point"
+                  accentColor={feat.color}
+                  resetKey={`${lesson.id}-${feat.id}`}
+                >
+                  <div
+                    style={{
+                      background: "#ffffff",
+                      border: `1px solid ${isActive ? `${feat.color}40` : "#e2e8f0"}`,
+                      borderLeft: `3.5px solid ${feat.color}`,
+                      borderRadius: "9px",
+                      padding: "9px 11px",
+                      fontSize: "0.90rem",
+                      color: "#0f172a",
+                      lineHeight: 1.4,
+                      fontWeight: 700
+                    }}
                   >
-                    <div
-                      style={{
-                        background: "#f8fafc",
-                        border: "1px solid #e2e8f0",
-                        borderRadius: "9px",
-                        padding: "7px 10px",
-                        fontSize: "0.84rem",
-                        color: "#0f172a",
-                        lineHeight: 1.4,
-                        fontWeight: 650
-                      }}
-                    >
-                      <span style={{ fontFamily: "var(--font-mono)", fontWeight: 850, fontSize: "0.68rem", color: "#475569", marginRight: "6px" }}>
-                        01 POINT:
-                      </span>
-                      {feat.description}
-                    </div>
-                  </TeachingRevealBox>
-
-                  {/* 02: BAND 9 ONE-LINER */}
-                  <TeachingRevealBox
-                    mode={teachingMode}
-                    hideInGuided={true}
-                    hideInPractice={true}
-                    label="Band 9 Line"
-                    accentColor={feat.color}
-                    resetKey={`${lesson.id}-${feat.id}`}
-                  >
-                    <div
-                      style={{
-                        background: `${feat.color}0c`,
-                        border: `1px solid ${feat.color}28`,
-                        borderLeft: `3.5px solid ${feat.color}`,
-                        borderRadius: "9px",
-                        padding: "8px 11px",
-                        fontSize: "0.88rem",
-                        color: "#0f172a",
-                        lineHeight: 1.45,
-                        fontStyle: "italic",
-                        fontWeight: 700
-                      }}
-                    >
-                      <span style={{ fontFamily: "var(--font-mono)", fontStyle: "normal", fontWeight: 850, fontSize: "0.66rem", color: feat.color, marginRight: "6px", display: "inline-flex", alignItems: "center", gap: "3px" }}>
-                        <BookOpen size={11} /> 02 BAND 9:
-                      </span>
-                      {feat.modelSentence}
-                    </div>
-                  </TeachingRevealBox>
-
-                  {/* 03: GRAMMAR CUE (One-liner) */}
-                  <TeachingRevealBox
-                    mode={teachingMode}
-                    hideInGuided={true}
-                    hideInPractice={true}
-                    label="Grammar Cue"
-                    accentColor="#16a34a"
-                    resetKey={`${lesson.id}-${feat.id}`}
-                  >
-                    <div
-                      style={{
-                        display: "flex",
-                        alignItems: "flex-start",
-                        gap: "6px",
-                        background: "#f0fdf4",
-                        border: "1px solid #bbf7d0",
-                        borderRadius: "9px",
-                        padding: "7px 10px",
-                        fontSize: "0.80rem",
-                        color: "#14532d",
-                        lineHeight: 1.38,
-                        fontWeight: 600
-                      }}
-                    >
-                      <CheckCircle2 size={14} color="#16a34a" style={{ flexShrink: 0, marginTop: "2px" }} />
-                      <span>
-                        <strong style={{ fontFamily: "var(--font-mono)", fontSize: "0.68rem", color: "#15803d", marginRight: "5px" }}>
-                          03 GRAMMAR:
-                        </strong>
-                        {feat.grammaticalFocus}
-                      </span>
-                    </div>
-                  </TeachingRevealBox>
-
-                  {/* 04: EXAMINER TIP (One-liner) */}
-                  <TeachingRevealBox
-                    mode={teachingMode}
-                    hideInGuided={false}
-                    hideInPractice={true}
-                    label="Exam Tip"
-                    accentColor="#b45309"
-                    resetKey={`${lesson.id}-${feat.id}`}
-                  >
-                    <div
-                      style={{
-                        display: "flex",
-                        alignItems: "flex-start",
-                        gap: "6px",
-                        background: "#fffbeb",
-                        border: "1px solid #fde68a",
-                        borderRadius: "9px",
-                        padding: "7px 10px",
-                        fontSize: "0.80rem",
-                        color: "#78350f",
-                        lineHeight: 1.38,
-                        fontWeight: 600
-                      }}
-                    >
-                      <ShieldCheck size={14} color="#b45309" style={{ flexShrink: 0, marginTop: "2px" }} />
-                      <span>
-                        <strong style={{ fontFamily: "var(--font-mono)", fontSize: "0.68rem", color: "#b45309", marginRight: "5px" }}>
-                          04 TIP:
-                        </strong>
-                        {feat.examinerFocus}
-                      </span>
-                    </div>
-                  </TeachingRevealBox>
-
-                  {/* 05: QUICK METRICS CHIPS */}
-                  {feat.metrics.length > 0 && (
-                    <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap", paddingTop: "2px" }}>
-                      <span style={{ fontSize: "0.66rem", fontWeight: 850, color: "#64748b", fontFamily: "var(--font-mono)", display: "inline-flex", alignItems: "center", gap: "3px" }}>
-                        <BarChart2 size={11} /> 05:
-                      </span>
-                      {feat.metrics.map((met, idx) => (
-                        <span
-                          key={idx}
-                          style={{
-                            background: "#f1f5f9",
-                            border: "1px solid #cbd5e1",
-                            borderRadius: "7px",
-                            padding: "3px 8px",
-                            fontSize: "0.75rem",
-                            color: "#0f172a",
-                            fontWeight: 700
-                          }}
-                        >
-                          <span style={{ color: "#64748b", fontWeight: 700 }}>{met.label}: </span>
-                          {met.value}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                </div>
+                    {feat.description}
+                  </div>
+                </TeachingRevealBox>
               </div>
             );
           })}
@@ -524,10 +385,10 @@ export const UniversalPresenterDock: React.FC<UniversalPresenterDockProps> = ({
                   </span>
                   <div style={{ minWidth: 0, flex: 1 }}>
                     <strong style={{ color: "#0f172a", fontSize: "0.88rem", display: "block", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
-                      {feat.title}
+                      {feat.shortTitle}
                     </strong>
                     <div style={{ fontSize: "0.76rem", color: "#64748b", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
-                      {feat.roleTag}
+                      {feat.description}
                     </div>
                   </div>
                 </div>

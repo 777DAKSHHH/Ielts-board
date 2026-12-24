@@ -9,26 +9,26 @@ const CONCLUSION_VARIATIONS = [
   {
     id: "standard",
     title: "Style 1: Official Curriculum Model",
-    badge: "Band 9 • Exact Curriculum Model",
-    summary: "Acknowledges View 1's speed & accountability, clearly reaffirms support for inclusive decision-making (View 2), and synthesises the winning executive + employee balance.",
+    badge: "Band 9 • Natural Formal Model",
+    summary: "Briefly notes practical convenience, clearly restates the negative opinion, and sums up both Body 1 (independent local businesses) and Body 2 (car use & unnecessary consumption) in natural formal English.",
     text: TASK2_DATA.sampleConclusion,
-    breakdown: "Sentence 1 — Concede View 1 + Restate Clear Opinion | Sentence 2 — Synthesise Executive Oversight + Front-Line Input."
+    breakdown: "Sentence 1 — Restate Clear Opinion | Sentence 2 — Sum Up Body 1 (Local Businesses) + Body 2 (Car Use & Unnecessary Consumption)."
   },
   {
     id: "academic",
-    title: "Style 2: Academic Governance Synthesis",
-    badge: "Band 9 • Advanced Lexicon",
-    summary: "Elevated corporate-governance register uniting decisive executive crisis control with participatory workplace innovation.",
-    text: "To conclude, although top-down leadership remains indispensable during urgent, high-stakes corporate crises, I contend that empowering employees across every tier produces far stronger organisations. Blending strategic oversight with participatory front-line input elevates morale, deepens staff loyalty, and drives sustainable business growth.",
-    breakdown: "Sentence 1 — Concessive view summary + firm personal stance | Sentence 2 — Elevated recap uniting morale, retention & growth."
+    title: "Style 2: Formal Academic Synthesis",
+    badge: "Band 9 • Measured Register",
+    summary: "Calm, formal academic tone summarising both main body arguments cleanly without exaggerated wording.",
+    text: "To conclude, while large shopping complexes can be convenient for everyday errands, I consider the shift towards them to be a negative development overall. Weakening small local retailers while increasing private vehicle travel and unnecessary spending creates long-term economic and environmental problems.",
+    breakdown: "Sentence 1 — Measured restatement of opinion | Sentence 2 — Clean formal summary of Body 1 and Body 2."
   },
   {
     id: "rapid-exam",
     title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "Crisp, unmistakable conclusion ideal when only 3 minutes remain in the official exam.",
-    text: "In summary, even though manager-only decisions can be faster in emergencies, I firmly believe that involving employees in decision-making is the better approach. Listening to front-line workers improves practical ideas, raises motivation, and helps companies succeed over the long run.",
-    breakdown: "Sentence 1 — Brief View 1 nod + clear opinion restatement | Sentence 2 — Direct recap of Body 2's core benefits."
+    summary: "Simple, natural, strictly formal 2-sentence conclusion ideal when only 3 minutes remain.",
+    text: "In summary, despite the convenience of shopping in one place, I believe that the growing preference for large malls is largely negative. It harms small neighbourhood businesses and leads to greater car use and wasteful spending.",
+    breakdown: "Sentence 1 — Clear opinion restatement | Sentence 2 — Direct recap of Body 1 and Body 2 main points."
   }
 ];
 
@@ -49,9 +49,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up Both Views + Restate Clear Opinion</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up All Main Points + Restate Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Acknowledge View 1 briefly, reaffirm your clear opinion supporting View 2, and sum up the winning synthesis</strong> without adding new arguments.
+          Mandatory Conclusion Format: <strong>Sum up the main points from Body 1 and Body 2 and restate your opinion clearly in natural formal English</strong> without introducing new arguments.
         </p>
       </div>
 
@@ -188,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Restate Your Opinion Unmistakably",
-                  desc: "Ensure your closing verdict matches your Introduction and Body 2 100%—reaffirm clearly that inclusive decision-making brings greater overall benefits."
+                  title: "1. Restate Your Opinion Clearly",
+                  desc: "Ensure your closing statement matches your Introduction and Bodies 1–2 cleanly—reaffirm that the growing reliance on large shopping centres is a negative development overall."
                 },
                 {
-                  title: "2. Acknowledge View 1 Concisely",
-                  desc: "Use a crisp 'while...' clause ('while centralised management offers speed and clear accountability') so both views remain properly wrapped up."
+                  title: "2. Sum Up Both Main Points Naturally",
+                  desc: "Bring together Body 1 (undermining independent local businesses) and Body 2 (increasing car use and unnecessary consumption) in one concise sentence."
                 },
                 {
                   title: "3. Never Introduce Brand-New Ideas",
-                  desc: "Do not introduce unrelated topics (such as labour unions or government corporate-tax laws) at the very end."
+                  desc: "Do not introduce unrelated topics (such as online retail regulation or tax policy) in the final paragraph."
                 },
                 {
-                  title: "4. Paraphrase Rather Than Copy-Paste",
-                  desc: "Use elevated synonyms ('centralised management', 'executive oversight', 'front-line employee input', 'lasting competitive success')."
+                  title: "4. Keep Language Formal and Unforced",
+                  desc: "Paraphrase smoothly using natural academic wording ('practical convenience', 'undermine independent local businesses', 'lasting economic and environmental harm')."
                 }
               ].map((item, idx) => (
                 <div

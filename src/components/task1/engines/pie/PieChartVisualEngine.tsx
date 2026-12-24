@@ -22,10 +22,11 @@ function describeDonutArc(
   endAngle: number
 ) {
   const sweep = endAngle - startAngle;
-  const largeArc = sweep > 180 ? 1 : 0;
+  const clampedEnd = sweep >= 359.5 ? startAngle + 359.5 : endAngle;
+  const largeArc = clampedEnd - startAngle > 180 ? 1 : 0;
   const outerStart = polarToCartesian(cx, cy, outerR, startAngle);
-  const outerEnd = polarToCartesian(cx, cy, outerR, endAngle);
-  const innerEnd = polarToCartesian(cx, cy, innerR, endAngle);
+  const outerEnd = polarToCartesian(cx, cy, outerR, clampedEnd);
+  const innerEnd = polarToCartesian(cx, cy, innerR, clampedEnd);
   const innerStart = polarToCartesian(cx, cy, innerR, startAngle);
 
   return [
@@ -47,22 +48,40 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
   const [activeLens, setActiveLens] = useState<PieLens>("all");
   const [selectedCatOverride, setSelectedCatOverride] = useState<string | null>(null);
 
+  const unit = config.unit || "%";
+  const isPercent = unit === "%";
+  const formatVal = (v: number) => (isPercent ? `${v}%` : `${v}`);
+  const isFourChartGrid = config.charts.length === 4;
+
   const selectedFeature = features.find((f) => f.id === selectedFeatureId);
   const activeRef: PieChartFeatureRef | null =
     selectedFeature?.visualRef.kind === "pie_chart" ? selectedFeature.visualRef : null;
 
-  // Calculate shifts between Chart 0 and Last Chart (if >= 2 charts)
-  const firstChart = config.charts[0];
-  const lastChart = config.charts[config.charts.length - 1];
+  // Compute comparison pairs: for 4 charts compare (0→1) and (2→3); otherwise compare (0→last)
+  const pairIndices: [number, number][] =
+    isFourChartGrid
+      ? [
+          [0, 1],
+          [2, 3]
+        ]
+      : config.charts.length >= 2
+      ? [[0, config.charts.length - 1]]
+      : [];
 
   const categoryDeltas = config.categories.map((cat) => {
-    const v0 = firstChart?.slices.find((s) => s.categoryId === cat.id)?.value ?? 0;
-    const v1 = lastChart?.slices.find((s) => s.categoryId === cat.id)?.value ?? 0;
-    return { category: cat, v0, v1, delta: v1 - v0 };
+    const pairs = pairIndices.map(([a, b]) => {
+      const ca = config.charts[a];
+      const cb = config.charts[b];
+      const v0 = ca?.slices.find((s) => s.categoryId === cat.id)?.value ?? 0;
+      const v1 = cb?.slices.find((s) => s.categoryId === cat.id)?.value ?? 0;
+      return { fromTitle: ca?.title || "", toTitle: cb?.title || "", v0, v1, delta: v1 - v0 };
+    });
+    const maxAbsDelta = pairs.reduce((m, p) => Math.max(m, Math.abs(p.delta)), 0);
+    return { category: cat, pairs, maxAbsDelta };
   });
 
   const biggestShiftCatId = categoryDeltas.reduce(
-    (best, cur) => (Math.abs(cur.delta) > Math.abs(best.delta) ? cur : best),
+    (best, cur) => (cur.maxAbsDelta > best.maxAbsDelta ? cur : best),
     categoryDeltas[0]
   )?.category.id;
 
@@ -74,13 +93,15 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
       return catId === biggestShiftCatId;
     }
     if (activeLens === "largest") {
-      const slices = config.charts[chartIdx]?.slices ?? [];
+      const slices = (config.charts[chartIdx]?.slices ?? []).filter((s) => s.value > 0);
+      if (slices.length === 0) return false;
       const maxVal = Math.max(...slices.map((s) => s.value));
       const slice = slices.find((s) => s.categoryId === catId);
       return slice?.value === maxVal;
     }
     if (activeLens === "smallest") {
-      const slices = config.charts[chartIdx]?.slices ?? [];
+      const slices = (config.charts[chartIdx]?.slices ?? []).filter((s) => s.value > 0);
+      if (slices.length === 0) return false;
       const minVal = Math.min(...slices.map((s) => s.value));
       const slice = slices.find((s) => s.categoryId === catId);
       return slice?.value === minVal;
@@ -91,11 +112,22 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
     return catMatch && chartMatch;
   };
 
-  const handleCategoryTap = (catId: string) => {
+  const handleCategoryTap = (catId: string, chartIdx?: number) => {
     setSelectedCatOverride((prev) => (prev === catId ? null : catId));
-    const match = features.find(
+    // Prefer a feature matching both chartIdx and catId if available
+    const exactMatch =
+      chartIdx !== undefined
+        ? features.find(
+            (f) =>
+              f.visualRef.kind === "pie_chart" &&
+              f.visualRef.categoryIds.includes(catId) &&
+              (!f.visualRef.chartIndices || f.visualRef.chartIndices.includes(chartIdx))
+          )
+        : undefined;
+    const fallbackMatch = features.find(
       (f) => f.visualRef.kind === "pie_chart" && f.visualRef.categoryIds.includes(catId)
     );
+    const match = exactMatch || fallbackMatch;
     if (match) onSelectFeature(match.id);
   };
 
@@ -111,11 +143,12 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
     ? categoryDeltas.find((d) => d.category.id === focusedCategoryId)
     : null;
 
-  const size = inModal ? 240 : 210;
+  const size = isFourChartGrid ? (inModal ? 196 : 162) : inModal ? 240 : 210;
   const cx = size / 2;
   const cy = size / 2;
-  const outerR = size * 0.41;
-  const innerR = size * 0.21;
+  const outerR = size * 0.42;
+  const innerR = size * 0.22;
+  const gridCols = isFourChartGrid ? 2 : Math.min(config.charts.length, 3);
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "10px", width: "100%" }}>
@@ -174,7 +207,9 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
       {/* Synchronized Interactive Category Legend */}
       <div style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
         {config.categories.map((cat) => {
-          const isActive = focusedCategoryId === cat.id || Boolean(activeRef?.categoryIds.includes(cat.id));
+          const isActive =
+            focusedCategoryId === cat.id ||
+            (!selectedCatOverride && activeLens === "all" && Boolean(activeRef?.categoryIds.includes(cat.id)));
           return (
             <button
               key={cat.id}
@@ -202,24 +237,26 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
         })}
       </div>
 
-      {/* Side-by-Side Donut / Pie Panels */}
+      {/* Interactive Vector Pie Grid (2×2 for 4 charts, 2–3 cols otherwise) */}
       <div
         style={{
           display: "grid",
-          gridTemplateColumns: `repeat(${Math.min(config.charts.length, 3)}, minmax(180px, 1fr))`,
+          gridTemplateColumns: `repeat(${gridCols}, minmax(180px, 1fr))`,
           gap: "12px",
           background: "#f8fafc",
           border: "1px solid #e2e8f0",
           borderRadius: "14px",
-          padding: "14px"
+          padding: "12px"
         }}
       >
         {config.charts.map((chart, chartIdx) => {
           const total = chart.slices.reduce((acc, s) => acc + s.value, 0) || 100;
-          const arcs = chart.slices.reduce<
+          const nonZeroSlices = chart.slices.filter((s) => s.value > 0);
+          const arcs = nonZeroSlices.reduce<
             {
               categoryId: string;
               value: number;
+              sharePct: number;
               startAngle: number;
               endAngle: number;
               midAngle: number;
@@ -228,12 +265,14 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
             }[]
           >((acc, slice) => {
             const prevEnd = acc.length > 0 ? acc[acc.length - 1].endAngle : 0;
+            const sharePct = (slice.value / total) * 100;
             const sweep = (slice.value / total) * 360;
             const endAngle = prevEnd + sweep;
             const cat = config.categories.find((c) => c.id === slice.categoryId);
             acc.push({
               categoryId: slice.categoryId,
               value: slice.value,
+              sharePct,
               startAngle: prevEnd,
               endAngle,
               midAngle: prevEnd + sweep / 2,
@@ -250,19 +289,19 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
                 background: "#ffffff",
                 border: "1.5px solid #e2e8f0",
                 borderRadius: "14px",
-                padding: "12px",
+                padding: isFourChartGrid ? "10px 12px" : "12px",
                 display: "flex",
                 flexDirection: "column",
                 alignItems: "center",
-                gap: "8px"
+                gap: "6px"
               }}
             >
               <div style={{ textAlign: "center" }}>
-                <strong style={{ fontSize: "0.90rem", color: "#0f172a", display: "block" }}>
+                <strong style={{ fontSize: "0.88rem", color: "#0f172a", display: "block" }}>
                   {chart.title}
                 </strong>
                 {chart.subtitle && (
-                  <span style={{ fontSize: "0.70rem", color: "#64748b", fontWeight: 650 }}>
+                  <span style={{ fontSize: "0.70rem", color: "#64748b", fontWeight: 700 }}>
                     {chart.subtitle}
                   </span>
                 )}
@@ -277,13 +316,14 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
                 {arcs.map((arc) => {
                   const highlighted = isCategoryHighlighted(arc.categoryId, chartIdx);
                   const isSingleFocus = focusedCategoryId === arc.categoryId;
+                  const gap = arc.endAngle - arc.startAngle > 4 ? 0.8 : 0.25;
                   const path = describeDonutArc(
                     cx,
                     cy,
-                    isSingleFocus ? outerR + 5 : outerR,
+                    isSingleFocus ? outerR + 4 : outerR,
                     innerR,
                     arc.startAngle,
-                    arc.endAngle - 0.8
+                    arc.endAngle - gap
                   );
                   const labelPos = polarToCartesian(cx, cy, (outerR + innerR) / 2, arc.midAngle);
 
@@ -292,93 +332,144 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
                       key={arc.categoryId}
                       style={{
                         cursor: "pointer",
-                        opacity: highlighted ? 1 : 0.24,
+                        opacity: highlighted ? 1 : 0.22,
                         transition: "opacity 0.16s ease"
                       }}
-                      onClick={() => handleCategoryTap(arc.categoryId)}
+                      onClick={() => handleCategoryTap(arc.categoryId, chartIdx)}
                     >
+                      <title>{`${chart.title} — ${arc.label}: ${formatVal(arc.value)}${isPercent ? "" : ` ${unit}`} (${arc.sharePct.toFixed(1)}%)`}</title>
                       <path
                         d={path}
                         fill={arc.color}
                         stroke="#ffffff"
-                        strokeWidth={2}
+                        strokeWidth={1.8}
                       />
-                      {arc.value >= 10 && (
+                      {arc.sharePct >= 8 && (
                         <text
                           x={labelPos.x}
                           y={labelPos.y + 4}
                           textAnchor="middle"
-                          fontSize="11.5"
+                          fontSize={isFourChartGrid ? "10.5" : "11.5"}
                           fontWeight="850"
                           fill="#ffffff"
                           style={{ fontFamily: "var(--font-mono)", pointerEvents: "none" }}
                         >
-                          {arc.value}%
+                          {formatVal(arc.value)}
                         </text>
                       )}
                     </g>
                   );
                 })}
-                {/* Center Total */}
-                <text
-                  x={cx}
-                  y={cy + 4}
-                  textAnchor="middle"
-                  fontSize="12"
-                  fontWeight="850"
-                  fill="#0f172a"
-                  style={{ fontFamily: "var(--font-mono)" }}
-                >
-                  {total}%
-                </text>
+
+                {/* Center Total Readout */}
+                {isPercent ? (
+                  <text
+                    x={cx}
+                    y={cy + 4}
+                    textAnchor="middle"
+                    fontSize="12"
+                    fontWeight="850"
+                    fill="#0f172a"
+                    style={{ fontFamily: "var(--font-mono)" }}
+                  >
+                    {total}%
+                  </text>
+                ) : (
+                  <g>
+                    <text
+                      x={cx}
+                      y={cy - 1}
+                      textAnchor="middle"
+                      fontSize={isFourChartGrid ? "13.5" : "15"}
+                      fontWeight="900"
+                      fill="#0f172a"
+                      style={{ fontFamily: "var(--font-mono)" }}
+                    >
+                      {total}
+                    </text>
+                    <text
+                      x={cx}
+                      y={cy + 12}
+                      textAnchor="middle"
+                      fontSize="9"
+                      fontWeight="750"
+                      fill="#64748b"
+                      style={{ fontFamily: "var(--font-mono)" }}
+                    >
+                      {unit}
+                    </text>
+                  </g>
+                )}
               </svg>
 
-              {/* Crisp Data Readout Rows (guarantees small slices like 4% stay legible!) */}
-              <div style={{ width: "100%", display: "flex", flexDirection: "column", gap: "4px" }}>
-                {chart.slices.map((s) => {
-                  const cat = config.categories.find((c) => c.id === s.categoryId);
-                  const highlighted = isCategoryHighlighted(s.categoryId, chartIdx);
-                  return (
-                    <button
-                      key={s.categoryId}
-                      type="button"
-                      onClick={() => handleCategoryTap(s.categoryId)}
-                      style={{
-                        display: "flex",
-                        alignItems: "center",
-                        justifyContent: "space-between",
-                        padding: "4px 7px",
-                        borderRadius: "7px",
-                        border: highlighted && focusedCategoryId === s.categoryId ? `1.5px solid ${cat?.color}` : "1px solid transparent",
-                        background: highlighted && focusedCategoryId === s.categoryId ? `${cat?.color}12` : "#f8fafc",
-                        cursor: "pointer",
-                        opacity: highlighted ? 1 : 0.45
-                      }}
-                    >
-                      <span style={{ display: "inline-flex", alignItems: "center", gap: "5px", fontSize: "0.74rem", fontWeight: 700, color: "#334155" }}>
-                        <span style={{ width: "8px", height: "8px", borderRadius: "2px", background: cat?.color }} />
-                        {cat?.shortLabel || cat?.label}
-                      </span>
-                      <strong style={{ fontSize: "0.78rem", fontFamily: "var(--font-mono)", color: "#0f172a" }}>
-                        {s.value}%
-                      </strong>
-                    </button>
-                  );
-                })}
+              {/* Compact Clickable Data Readout Chips (keeps small 2-unit slices 100% legible!) */}
+              <div
+                style={{
+                  width: "100%",
+                  display: "grid",
+                  gridTemplateColumns: isFourChartGrid ? "1fr 1fr" : "1fr",
+                  gap: "4px"
+                }}
+              >
+                {chart.slices
+                  .filter((s) => s.value > 0)
+                  .map((s) => {
+                    const cat = config.categories.find((c) => c.id === s.categoryId);
+                    const highlighted = isCategoryHighlighted(s.categoryId, chartIdx);
+                    const isFocused = highlighted && focusedCategoryId === s.categoryId;
+                    return (
+                      <button
+                        key={s.categoryId}
+                        type="button"
+                        onClick={() => handleCategoryTap(s.categoryId, chartIdx)}
+                        style={{
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "space-between",
+                          padding: "3px 6px",
+                          borderRadius: "6px",
+                          border: isFocused ? `1.5px solid ${cat?.color}` : "1px solid transparent",
+                          background: isFocused ? `${cat?.color}12` : "#f8fafc",
+                          cursor: "pointer",
+                          opacity: highlighted ? 1 : 0.42
+                        }}
+                      >
+                        <span
+                          style={{
+                            display: "inline-flex",
+                            alignItems: "center",
+                            gap: "4px",
+                            fontSize: "0.71rem",
+                            fontWeight: 700,
+                            color: "#334155",
+                            whiteSpace: "nowrap",
+                            overflow: "hidden",
+                            textOverflow: "ellipsis"
+                          }}
+                        >
+                          <span style={{ width: "7px", height: "7px", borderRadius: "2px", background: cat?.color, flexShrink: 0 }} />
+                          {cat?.shortLabel || cat?.label}
+                        </span>
+                        <strong style={{ fontSize: "0.74rem", fontFamily: "var(--font-mono)", color: "#0f172a", marginLeft: "4px" }}>
+                          {formatVal(s.value)}
+                        </strong>
+                      </button>
+                    );
+                  })}
               </div>
             </div>
           );
         })}
       </div>
 
-      {/* Cross-Pie Percentage-Point Shift Ribbon */}
-      {config.charts.length > 1 && (
+      {/* Cross-Pie Shift Comparison Ribbon */}
+      {pairIndices.length > 0 && (
         <div
           style={{
             background: focusedDelta ? `${focusedDelta.category.color}12` : "#eff6ff",
             border: `1.5px solid ${focusedDelta ? `${focusedDelta.category.color}45` : "#bfdbfe"}`,
             borderRadius: "12px",
-            padding: "9px 12px",
+            padding: "8px 12px",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
@@ -387,31 +478,35 @@ export const PieChartVisualEngine: React.FC<VisualEngineProps<PieChartVisualConf
           }}
         >
           {focusedDelta ? (
-            <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", fontSize: "0.80rem", fontWeight: 750, color: "#0f172a" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: "10px", flexWrap: "wrap", fontSize: "0.78rem", fontWeight: 750, color: "#0f172a" }}>
               <span style={{ color: focusedDelta.category.color, fontWeight: 850 }}>
-                {focusedDelta.category.label} Shift:
+                {focusedDelta.category.label}:
               </span>
-              <span style={{ fontFamily: "var(--font-mono)" }}>
-                {firstChart.title}: {focusedDelta.v0}% → {lastChart.title}: {focusedDelta.v1}%
-              </span>
-              <span
-                style={{
-                  background: "#ffffff",
-                  border: `1px solid ${focusedDelta.category.color}50`,
-                  color: focusedDelta.delta >= 0 ? "#15803d" : "#b91c1c",
-                  padding: "2px 8px",
-                  borderRadius: "6px",
-                  fontFamily: "var(--font-mono)",
-                  fontWeight: 850
-                }}
-              >
-                {focusedDelta.delta >= 0 ? "+" : ""}
-                {focusedDelta.delta} percentage points
-              </span>
+              {focusedDelta.pairs.map((p, idx) => (
+                <span key={idx} style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
+                  <span style={{ fontFamily: "var(--font-mono)" }}>
+                    {p.fromTitle}: {formatVal(p.v0)} → {p.toTitle}: {formatVal(p.v1)}
+                  </span>
+                  <span
+                    style={{
+                      background: "#ffffff",
+                      border: `1px solid ${focusedDelta.category.color}50`,
+                      color: p.delta > 0 ? "#15803d" : p.delta < 0 ? "#b91c1c" : "#475569",
+                      padding: "1px 6px",
+                      borderRadius: "6px",
+                      fontFamily: "var(--font-mono)",
+                      fontWeight: 850
+                    }}
+                  >
+                    {p.delta > 0 ? "+" : ""}
+                    {p.delta} {isPercent ? "pp" : unit}
+                  </span>
+                </span>
+              ))}
             </div>
           ) : (
-            <span style={{ fontSize: "0.76rem", fontWeight: 700, color: "#1e40af" }}>
-              Tap any slice or legend category to sync across both pies and inspect exact percentage-point shifts.
+            <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "#1e40af" }}>
+              Tap any slice or legend pill to highlight that fuel source across all charts and compare exact shifts.
             </span>
           )}
         </div>

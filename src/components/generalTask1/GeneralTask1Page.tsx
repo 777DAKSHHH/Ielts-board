@@ -566,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (varied two-year achievements across process efficiency, 96% client retention &amp; mentoring; sincere commitment to growing with the company; and a polite meeting request to discuss promotion) in a consistent formal register.
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (clear reason for writing with two-year reliable payment history, honest temporary explanation covering a medical bill and payroll delay, and an exact repayment date of 15th May via online bank transfer plus a £300 upfront option).
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Polished 5-paragraph progression from formal purpose → varied achievements → long-term loyalty &amp; vision → flexible meeting request → courteous sign-off.
+                  <strong>Coherence &amp; Cohesion:</strong> Clear, natural 4-paragraph progression from polite request → temporary setback → concrete repayment plan → courteous apology and follow-up.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Authentic Band 9 business &amp; formal correspondence collocations (&lsquo;exceeded performance benchmarks&rsquo;, &lsquo;client onboarding workflow&rsquo;, &lsquo;turnaround times&rsquo;, &lsquo;retention rate&rsquo;, &lsquo;growing alongside the company&rsquo;, &lsquo;higher strategic level&rsquo;).
+                  <strong>Lexical Resource:</strong> Authentic, unforced semi-formal expressions (&lsquo;usual due date&rsquo;, &lsquo;temporary financial difficulty&rsquo;, &lsquo;compounded by&rsquo;, &lsquo;administrative delay&rsquo;, &lsquo;salary will clear&rsquo;, &lsquo;settle the remaining £650&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> Zero contractions throughout, participial clauses (&lsquo;reducing average turnaround times...&rsquo;), non-defining relative clause (&lsquo;each of whom now independently manages...&rsquo;), and exact formal pairing (&lsquo;Dear Mr. Henderson,&rsquo; ↔ &lsquo;Yours sincerely, Arpit Patel&rsquo;).
+                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural polite indirect questions (&lsquo;whether you would allow me...&rsquo;), non-defining relative clause (&lsquo;which means my April salary...&rsquo;), conditional offer (&lsquo;If it would be helpful...&rsquo;), and exact semi-formal pairing (&lsquo;Dear Mr. Brooks,&rsquo; ↔ &lsquo;Kind regards, Arpit Patel&rsquo;).
                 </div>
               </div>
             </div>
@@ -818,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Line Manager (Mr. Henderson). Strict Formal Register: &lsquo;Dear Mr. Henderson,&rsquo; paired with &lsquo;Yours sincerely,&rsquo; and full name (&lsquo;Arpit Patel&rsquo;).
+                  Landlord (Mr. Brooks). Respectful Semi-Formal Register: &lsquo;Dear Mr. Brooks,&rsquo; paired with &lsquo;Kind regards,&rsquo; and full name (&lsquo;Arpit Patel&rsquo;).
                 </p>
               </div>
 
@@ -827,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Internal promotion request after two years: highlighting varied achievements (workflow, retention, mentoring), expressing long-term commitment to the company, and scheduling a promotion discussion meeting.
+                  Requesting a short rent extension for Flat 4B, Oakwood Court: citing a two-year on-time record, explaining an unexpected medical bill &amp; payroll delay, and committing to online bank transfer by 15th May.
                 </p>
               </div>
 
@@ -836,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Respectful, confident formal business tone — zero contractions, quantified multi-dimensional achievements, polite modal requests, and crisp 5-paragraph architecture.
+                  Honest, calm, respectful semi-formal tone — responsible accountability, clear temporary cause, exact repayment date &amp; method, and natural 4-paragraph structure.
                 </p>
               </div>
             </div>

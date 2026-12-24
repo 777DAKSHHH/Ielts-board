@@ -25,17 +25,15 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const introText = TASK2_DATA.sampleIntro;
   const body1Text = formatBodyPara(0);
   const body2Text = formatBodyPara(1);
-  const body3Text = formatBodyPara(2);
   const conclusionText = TASK2_DATA.sampleConclusion;
 
   const introWords = countWords(introText);
   const body1Words = countWords(body1Text);
   const body2Words = countWords(body2Text);
-  const body3Words = countWords(body3Text);
   const conclusionWords = countWords(conclusionText);
-  const totalWords = introWords + body1Words + body2Words + body3Words + conclusionWords;
+  const totalWords = introWords + body1Words + body2Words + conclusionWords;
 
-  const fullModelEssay = [introText, body1Text, body2Text, body3Text, conclusionText].filter(Boolean).join("\n\n");
+  const fullModelEssay = [introText, body1Text, body2Text, conclusionText].filter(Boolean).join("\n\n");
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -53,7 +51,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Concise one-liner revision checks for your Band 9 Discussion + Opinion Essay (Managers Only vs Including All Employees).
+            Concise one-liner revision checks for your Band 9 Positive or Negative Development Essay (Large Shopping Centres &amp; Malls).
           </p>
         </div>
 
@@ -121,7 +119,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
       {/* Sunday-Style Sticky Section Jump Bar */}
       <SectionJumpBar
         sections={[
-          { id: "t2-s9-arch", num: "01", label: "5-Para Architecture" },
+          { id: "t2-s9-arch", num: "01", label: "4-Para Architecture" },
           { id: "t2-s9-checks", num: "02", label: "Band 9 Checkpoints" },
           { id: "t2-s9-model", num: "03", label: `${totalWords}-Word Model Essay` },
           ...(onNavigateToNuanceLab ? [{ id: "t2-s9-nuance", num: "04", label: "Nuance Lab" }] : [])
@@ -133,14 +131,14 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <ExamTelemetryStrip
           metrics={[
             { label: "Model Length", value: `${totalWords} Words`, sublabel: "Band 9 Target Range", accent: "#2563eb" },
-            { label: "Paragraphs", value: "5 Parts", sublabel: "Intro · B1 · B2 · B3 · Con", accent: "#7c3aed" },
-            { label: "Essay Type", value: "Discuss + Opinion", sublabel: "2 Views + Opinion Para", accent: "#dc2626" },
+            { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · Body 1 · Body 2 · Con", accent: "#7c3aed" },
+            { label: "Essay Type", value: "Pos / Neg Opinion", sublabel: "2 Opinion Body Paras", accent: "#dc2626" },
             { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
           ]}
         />
       </div>
 
-      {/* SECTION 1: 5-PARAGRAPH DISCUSSION + OPINION ARCHITECTURE */}
+      {/* SECTION 1: 4-PARAGRAPH OPINION ARCHITECTURE */}
       <div
         id="t2-s9-arch"
         style={{
@@ -159,7 +157,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            5-Paragraph Discussion + Opinion Architecture (One-Liner Revision)
+            4-Paragraph Opinion Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -170,10 +168,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 1. INTRO
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase both views + clear opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Paraphrase managers-only vs employee-inclusion views and state clearly that while executives lead high-stakes strategy, including employees yields stronger innovation, morale, and performance.
+              Paraphrase consumers choosing large shopping centres over neighbourhood stores and state clearly that this is a largely negative development due to local business decline, excessive consumption, and car reliance.
             </p>
           </div>
 
@@ -183,36 +181,23 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#2563eb", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>1st View (Managers Only) + support + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#1e40af" }}>On your opinion side — 1st main reason + support + example</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e3a8a", lineHeight: 1.45 }}>
-              Top-down speed, financial visibility, clear accountability &amp; confidentiality → Example: rapid executive calls during sudden supply-chain disruptions or restructurings prevent costly paralysis.
+              Large chains buy stock in bulk and undercut family-owned shops → high-street decline, reduced employment diversity &amp; loss of distinctive character → Example: out-of-town retail parks causing shop closures in UK town centres.
             </p>
           </div>
 
           {/* Body 2 */}
-          <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "10px 14px" }}>
+          <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>2nd View (Include All Employees) + support + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>On your opinion side — 2nd main reason + support + example</strong>
             </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
-              Front-line staff spot operational bottlenecks boardrooms overlook while gaining morale → Example: Toyota empowering factory workers to propose workflow fixes and stop lines for quality.
-            </p>
-          </div>
-
-          {/* Body 3 — Opinion */}
-          <div style={{ background: "#fffbeb", border: "1px solid #fde68a", borderRadius: "10px", padding: "10px 14px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#d97706", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. BODY 3
-              </span>
-              <strong style={{ fontSize: "0.86rem", color: "#b45309" }}>Opinion (Solely Your Personal Stance)</strong>
-            </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#78350f", lineHeight: 1.45 }}>
-              Executives must still handle urgent confidential calls, yet structured employee input prevents groupthink, deepens ownership, and strengthens talent retention for lasting competitive success.
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
+              Outskirts locations with large parking encourage driving (traffic &amp; emissions), while commercial environments encourage unplanned spending → Example: shoppers buying extra clothes/household goods, adding financial strain &amp; packaging waste.
             </p>
           </div>
 
@@ -220,12 +205,12 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                5. CON
+                4. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up both views + restate opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main points + restate opinion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Acknowledge executive speed/accountability, reaffirm inclusive decision-making, and unite executive oversight with front-line input—zero new ideas.
+              Briefly note practical convenience, restate the negative opinion clearly, and summarise harm to local businesses alongside increased car use and unnecessary consumption.
             </p>
           </div>
         </div>
@@ -256,10 +241,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Response", rule: "Objectively develops BOTH views (1st View in Body 1; 2nd View in Body 2) and dedicates Body 3 solely to a clear, mature Opinion consistent with Intro and Conclusion." },
-            { tag: "Coherence & Cohesion", rule: "5-Paragraph Discussion + Opinion Architecture flows seamlessly: Intro → Body 1 (1st View) → Body 2 (2nd View) → Body 3 (Opinion: 'In my view...') → Conclusion." },
-            { tag: "Lexical Resource", rule: "Authentic Band 9 corporate management collocations: 'top-down management', 'bird's-eye understanding', 'costly paralysis', 'operational bottlenecks', 'sense of ownership', 'participatory systems'." },
-            { tag: "Grammatical Range", rule: "Controlled complex structures: concessive thesis ('Although executives...'), participial results ('enabling swift calls...', 'turning passive rule-followers into...'), and crisp em-dash emphasis." }
+            { tag: "Task Response", rule: "Answers 'Positive or Negative?' directly and consistently across all 4 paragraphs, developing two distinct, well-supported reasons firmly on your opinion side." },
+            { tag: "Coherence & Cohesion", rule: "Natural 4-paragraph progression: Intro (paraphrase + opinion) → Body 1 (economic & town-centre impact) → Body 2 ('In addition to these economic effects,': transport & spending) → Conclusion." },
+            { tag: "Lexical Resource", rule: "Natural, strictly formal IELTS collocations with zero forced buzzwords: 'independent retailers', 'buy stock in bulk', 'employment diversity', 'distinctive character', 'reliance on private vehicles', 'unplanned spending'." },
+            { tag: "Grammatical Range", rule: "Controlled formal structures: relative clauses ('which reduces local employment diversity...'), causal clauses ('Because such complexes are frequently situated...'), and participial results ('leading to...', 'generating...')." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -309,7 +294,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <Scale size={16} color="var(--apple-blue)" />
             <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-              Complete Band 9 Model Essay ({totalWords} Words • 5 Paragraphs)
+              Complete Band 9 Model Essay ({totalWords} Words • 4 Paragraphs)
             </h3>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
@@ -336,16 +321,13 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <strong>1. Intro ({introWords} Words):</strong> {introText}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body 1 — 1st View: Managers Only ({body1Words} Words):</strong> {body1Text}
+              <strong>2. Body Para 1 — Opinion Reason 1: Independent Retailers ({body1Words} Words):</strong> {body1Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body 2 — 2nd View: Include All Employees ({body2Words} Words):</strong> {body2Text}
+              <strong>3. Body Para 2 — Opinion Reason 2: Environment &amp; Consumption ({body2Words} Words):</strong> {body2Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Body 3 — Dedicated Opinion ({body3Words} Words):</strong> {body3Text}
-            </p>
-            <p style={{ margin: 0 }}>
-              <strong>5. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
+              <strong>4. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
             </p>
           </div>
         )}

@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Discuss Both Views + Opinion: Answer aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Positive or Negative Development: Answer aloud first, check the lens, then reveal the one-liner IELTS idea.
           </p>
         </div>
 
@@ -619,12 +619,12 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
               const isView1Card = index === 0;
               const pillLabel =
                 index === 0
-                  ? "VIEW 1 · MGRS"
+                  ? "BODY 1 · LOCAL"
                   : index === 1
-                    ? "VIEW 2 · INSIGHT"
+                    ? "BODY 2 · CARS"
                     : index === 2
-                      ? "VIEW 2 · MORALE"
-                      : "OPINION NUANCE";
+                      ? "BODY 2 · SPEND"
+                      : "FORMAL TONE";
 
               return (
                 <button
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Notice this is a 'Discuss both views AND give your opinion' prompt—where must your opinion appear?",
-                "Name one urgent decision that should stay with senior managers—and explain why.",
-                "What daily workflow problems do front-line employees see that distant boardrooms miss?",
-                "How does Toyota's participatory model prove employee inclusion boosts company performance?"
+                "Why do small, independent retailers struggle to compete with multinational chains?",
+                "What happens to traditional high streets and employment diversity when local shops close?",
+                "How does building shopping centres on city outskirts affect private car use and emissions?",
+                "Why do shoppers frequently spend more on unnecessary items inside modern malls?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“Should managers decide EVERYTHING alone, or do the world's strongest companies combine executive oversight with active front-line employee input?”"}
+                "“Although large shopping centres offer practical convenience, do their economic and environmental consequences make this trend largely negative overall?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Executive Speed</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Front-Line Insight</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Sense of Ownership</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Hybrid Oversight</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Local Retailers</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Private Vehicles</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Unplanned Spending</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Formal Register</span>
               </div>
             </div>
           </div>

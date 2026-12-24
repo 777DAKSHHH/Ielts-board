@@ -69,106 +69,90 @@ export interface GeneralTask1Data {
 }
 
 export const GENERAL_TASK1_DATA: GeneralTask1Data = {
-  id: "general-task1-promotion-request-formal",
+  id: "general-task1-late-rent-request-semiformal",
   taskType: "IELTS General Training • Writing Task 1",
-  letterType: "Formal",
-  title: "Formal Letter: Requesting a Promotion After Two Years with Your Company",
+  letterType: "Semi-Formal",
+  title: "Semi-Formal Letter: Requesting a Short Extension to Pay Rent Late",
   questionText:
-    "WEDNESDAY (Formal)\n\nYou have been working with your company for two years and are interested in a promotion. Write a letter to the manager. In your letter,\n\n- Explain your varied achievements over the past two years\n- Express your interest in going with the company\n- Ask for a meeting to discuss a potential promotion",
-  salutation: "Dear Mr. Henderson,",
-  signoff: "Yours sincerely,",
+    "(Semi Formal)\n\nYou are experiencing a financial problem and want to ask your landlord if you can pay your rent late. Write a letter to your landlord. In your letter,\n\n- Why are you writing to him?\n- Why can't you pay the rent?\n- By when and how do you plan to pay the rent?",
+  salutation: "Dear Mr. Brooks,",
+  signoff: "Kind regards,",
   senderName: "Arpit Patel",
-  wordCount: 226,
+  wordCount: 232,
 
   architectureRevision: [
     {
-      step: "1. Salutation & Opening",
-      stage: "Formal Title + Clear Purpose Statement",
+      step: "1. Salutation & Opening (Bullet 1)",
+      stage: "Polite Greeting + Clear Purpose",
       badgeColor: "#1d4ed8",
       bgColor: "#eff6ff",
       borderColor: "#bfdbfe",
       textColor: "#1e40af",
       summary:
-        "Open formally with manager's surname ('Dear Mr. Henderson,') → Mark two rewarding years at the firm → State your purpose clearly: applying to be considered for a promotion."
+        "Greet landlord respectfully by surname ('Dear Mr. Brooks,') → Reference Flat 4B, Oakwood Court & your reliable payment record → Politely request a short delay for this month's rent."
     },
     {
-      step: "2. Body Para 1 (Bullet 1)",
-      stage: "Varied Achievements Over 2 Years",
+      step: "2. Body Para 1 (Bullet 2)",
+      stage: "Honest Explanation of Financial Difficulty",
+      badgeColor: "#dc2626",
+      bgColor: "#fef2f2",
+      borderColor: "#fecaca",
+      textColor: "#b91c1c",
+      summary:
+        "Give a realistic, temporary reason: an unexpected urgent medical expense for your mother combined with a brief payroll delay from your employer—reassuring him it is a one-off issue."
+    },
+    {
+      step: "3. Body Para 2 (Bullet 3)",
+      stage: "Exact Repayment Date & Payment Method",
       badgeColor: "#047857",
       bgColor: "#ecfdf5",
       borderColor: "#a7f3d0",
       textColor: "#047857",
       summary:
-        "Show VARIED impact across 3 areas: operational efficiency (cut onboarding turnaround by 25%), client retention (96% key account renewal), and team leadership (mentored 4 junior staff)."
+        "Give a concrete date & method: full rent (£950) via direct online bank transfer no later than Friday, 15th May once salary clears on the 13th—plus offer £300 upfront now if helpful."
     },
     {
-      step: "3. Body Para 2 (Bullet 2)",
-      stage: "Commitment to Growing with the Company",
-      badgeColor: "#7c3aed",
-      bgColor: "#f5f3ff",
-      borderColor: "#ddd6fe",
-      textColor: "#6d28d9",
-      summary:
-        "Express genuine long-term loyalty → Praise the company's collaborative culture & regional expansion → State clearly you want to build your future career internally."
-    },
-    {
-      step: "4. Body Para 3 (Bullet 3)",
-      stage: "Formal Meeting Request",
-      badgeColor: "#d97706",
-      bgColor: "#fffbeb",
-      borderColor: "#fde68a",
-      textColor: "#b45309",
-      summary:
-        "Politely request a brief meeting next week (propose Tuesday or Thursday afternoon) to review your record, discuss potential promotion pathways, and welcome constructive feedback."
-    },
-    {
-      step: "5. Closing & Sign-off",
-      stage: "Courteous Formal Close + 'Yours sincerely,'",
+      step: "4. Closing & Sign-off",
+      stage: "Sincere Apology & Semi-Formal Sign-off",
       badgeColor: "#0f172a",
       bgColor: "#f8fafc",
       borderColor: "#cbd5e1",
       textColor: "#0f172a",
       summary:
-        "Thank the manager for their guidance and consideration → Pair 'Dear Mr. Henderson,' strictly with 'Yours sincerely,' + full name ('Arpit Patel') — zero contractions."
+        "Apologise politely for the inconvenience, invite him to call or reply if he wants to discuss it, and pair 'Dear Mr. Brooks,' with 'Kind regards,' + full name ('Arpit Patel')."
     }
   ],
 
   pptFormatRules: [
     {
       stage: "1. Salutation",
-      description: "Strict formal greeting using your manager's title and surname ('Dear Mr. Henderson,').",
+      description: "Respectful semi-formal greeting with your landlord's surname ('Dear Mr. Brooks,').",
       specificRule:
-        "Because you have worked with your manager for two years, you know their surname—use 'Dear Mr. [Surname],' (never first name alone in a Formal letter)."
+        "A landlord is someone you know in a business capacity—use 'Dear Mr. [Surname],' (never 'Dear Sir or Madam' or first name alone)."
     },
     {
-      stage: "2. Opening (Formal Purpose)",
-      description: "Direct, respectful opening stating your tenure and promotion interest immediately.",
+      stage: "2. Opening (Bullet 1 — Why Writing)",
+      description: "Polite opening stating your tenancy and requesting a short rent extension.",
       specificRule:
-        "Avoid casual greetings ('How are you?') and contractions—write 'I am writing to formally express my interest in being considered for a promotion...'"
+        "Remind him gently of your two-year track record of on-time payments so your request immediately sounds responsible and trustworthy."
     },
     {
-      stage: "3. Body Para 1 (Bullet 1 — Varied Achievements)",
-      description: "Highlight genuinely VARIED accomplishments (efficiency, clients, and mentoring).",
+      stage: "3. Body Para 1 (Bullet 2 — Why You Cannot Pay)",
+      description: "Give a clear, honest, temporary explanation without oversharing.",
       specificRule:
-        "Notice the word 'varied': do not list only sales! Combine process improvement (25% faster onboarding), client retention (96%), and mentoring 4 junior associates."
+        "Explain two realistic, short-term factors (unexpected family medical costs + a temporary payroll processing delay) and clarify that your employment remains secure."
     },
     {
-      stage: "4. Body Para 2 (Bullet 2 — Going/Growing Forward)",
-      description: "Show strong long-term loyalty and enthusiasm for growing alongside the organisation.",
+      stage: "4. Body Para 2 (Bullet 3 — By When & How)",
+      description: "Commit to an exact calendar date and specific payment method.",
       specificRule:
-        "Connect your personal career ambition directly to the company's upcoming regional expansion and collaborative culture."
+        "Answer BOTH parts of Bullet 3: BY WHEN ('no later than Friday, 15th May') and HOW ('direct online bank transfer into your usual account'), plus offer a partial payment immediately."
     },
     {
-      stage: "5. Body Para 3 (Bullet 3 — Meeting Request)",
-      description: "Request a structured one-to-one meeting with polite flexibility.",
+      stage: "5. Closing & Sign-off",
+      description: "Sincere apology, invitation to talk, and polite semi-formal sign-off.",
       specificRule:
-        "Use polite modal framing ('I would greatly appreciate the opportunity to meet with you next week...') and offer concrete time windows while respecting their schedule."
-    },
-    {
-      stage: "6. Closing & Sign-off",
-      description: "Formal gratitude + exact 'Yours sincerely,' + full name.",
-      specificRule:
-        "Pair 'Dear Mr. Henderson,' strictly with 'Yours sincerely,' and your full name ('Arpit Patel')—never 'Cheers' or 'Best wishes'."
+        "Close with 'Kind regards,' (or 'Yours sincerely,') and your full name ('Arpit Patel')."
     }
   ],
 
@@ -176,55 +160,52 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
     {
       id: "bullet-1",
       bulletNumber: 1,
-      promptText: "Explain your varied achievements over the past two years",
-      targetParagraph: "Body Paragraph 1",
-      linkerRule: "Measurable multi-dimensional impact ('Over the past twenty-four months, I have... In addition to..., I have also mentored...')",
+      promptText: "Why are you writing to him?",
+      targetParagraph: "Opening Paragraph",
+      linkerRule: "Respectful opener + clear request ('I hope you are keeping well. I am writing regarding... to kindly ask whether...')",
       explanation:
-        "Deliver genuinely varied achievements covering three distinct pillars: operational efficiency (25% faster client onboarding), commercial results (96% key-account retention), and leadership (mentoring four junior associates).",
+        "State immediately that you are writing about this month's rent for Flat 4B, Oakwood Court to ask politely for a brief extension, noting your consistent record of paying on time.",
       modelExcerpt:
-        "Over the past twenty-four months, I have consistently exceeded my performance benchmarks across several areas. Most notably, I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent while maintaining a 96 per cent retention rate across key corporate accounts. In addition to my individual targets, I have also mentored four junior associates, each of whom now independently manages client portfolios.",
+        "I hope you are keeping well. I am writing regarding this month's rent for Flat 4B, Oakwood Court, to kindly ask whether you would allow me to make my payment slightly later than the usual due date of 1st May. As you know, I have paid my rent on time every month over the past two years, so I genuinely regret having to ask for this favour.",
       keyCollocations: [
-        "consistently exceeded performance benchmarks",
-        "redesigned our client onboarding workflow",
-        "reducing average turnaround times",
-        "retention rate across key accounts",
-        "mentored four junior associates"
+        "keeping well",
+        "usual due date",
+        "paid my rent on time",
+        "genuinely regret"
       ]
     },
     {
       id: "bullet-2",
       bulletNumber: 2,
-      promptText: "Express your interest in going with the company",
-      targetParagraph: "Body Paragraph 2",
-      linkerRule: "Long-term commitment & shared vision ('What motivates me most is my strong commitment to growing alongside the company...')",
+      promptText: "Why can't you pay the rent?",
+      targetParagraph: "Body Paragraph 1",
+      linkerRule: "Clear, transparent explanation ('Unfortunately, I have encountered a temporary financial difficulty... This situation has been compounded by...')",
       explanation:
-        "Communicate genuine loyalty and enthusiasm for continuing long-term with the organisation, linking your ambition for greater responsibility to the company's upcoming regional expansion.",
+        "Explain the temporary setback honestly and calmly: covering an unexpected hospital bill for your mother last week, combined with a short administrative delay in your company's monthly payroll.",
       modelExcerpt:
-        "What motivates me most is my strong commitment to growing alongside the company over the long term. I deeply value our collaborative team culture and the ambitious regional expansion planned for next year, and I am eager to contribute at a higher strategic level rather than seeking progression elsewhere.",
+        "Unfortunately, I have encountered a temporary financial difficulty this week. My mother required unexpected medical treatment a few days ago, and I used most of my immediate savings to cover her hospital bill. This situation has been compounded by a short administrative delay in my employer's payroll system, which means my April salary will be credited later than usual.",
       keyCollocations: [
-        "strong commitment to growing alongside",
-        "collaborative team culture",
-        "ambitious regional expansion",
-        "contribute at a higher strategic level",
-        "seeking progression elsewhere"
+        "temporary financial difficulty",
+        "unexpected medical treatment",
+        "immediate savings",
+        "administrative delay"
       ]
     },
     {
       id: "bullet-3",
       bulletNumber: 3,
-      promptText: "Ask for a meeting to discuss a potential promotion",
-      targetParagraph: "Body Paragraph 3",
-      linkerRule: "Polite formal modal request ('With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting...')",
+      promptText: "By when and how do you plan to pay the rent?",
+      targetParagraph: "Body Paragraph 2",
+      linkerRule: "Concrete commitment + exact date & method ('Our finance department has confirmed... I will transfer the full rent of £950 directly...')",
       explanation:
-        "Politely request a meeting at the manager's convenience (proposing Tuesday or Thursday afternoon next week) to review your record, explore potential promotion opportunities, and receive constructive guidance.",
+        "Commit clearly to both the exact deadline (no later than Friday, 15th May) and the payment method (direct online bank transfer into his account), while offering a partial £300 payment on 1st May as a gesture of good faith.",
       modelExcerpt:
-        "With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting with you next week to discuss a potential promotion and how I can best prepare for greater leadership responsibilities. I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.",
+        "Our finance department has confirmed that my salary will clear on Wednesday, 13th May. I will therefore transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May. If it would be helpful, I can also transfer £300 on 1st May and settle the remaining £650 as soon as my wages arrive.",
       keyCollocations: [
-        "greatly appreciate the opportunity",
-        "schedule a brief meeting",
-        "discuss a potential promotion",
-        "greater leadership responsibilities",
-        "suits your schedule"
+        "finance department has confirmed",
+        "transfer the full rent",
+        "online transfer",
+        "settle the remaining balance"
       ]
     }
   ],
@@ -232,158 +213,148 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
   paragraphs: [
     {
       id: "opening",
-      title: "Opening Paragraph: Tenure & Formal Promotion Interest",
-      purpose: "State your two-year tenure respectfully and declare your formal purpose immediately",
-      text: "I am writing to formally express my interest in being considered for a promotion as I complete my second rewarding year as a Senior Operations Executive with our firm.",
-      wordCount: 29,
-      ruleHighlight: "Crisp formal opener: zero contractions ('I am writing to formally express...'), clear role and tenure."
+      title: "Opening Paragraph: Polite Greeting & Purpose (Bullet 1)",
+      purpose: "Identify the flat, note your reliable two-year history, and politely request a short delay",
+      bulletRef: 1,
+      text: "I hope you are keeping well. I am writing regarding this month's rent for Flat 4B, Oakwood Court, to kindly ask whether you would allow me to make my payment slightly later than the usual due date of 1st May. As you know, I have paid my rent on time every month over the past two years, so I genuinely regret having to ask for this favour.",
+      wordCount: 67,
+      ruleHighlight: "Bullet 1 mastered: respectful semi-formal tone that builds trust by referencing a clean payment history."
     },
     {
       id: "body1",
-      title: "Body Paragraph 1: Varied Achievements Over Two Years (Bullet 1)",
-      purpose: "Prove varied impact across workflow efficiency, client retention, and team mentoring",
-      bulletRef: 1,
-      text: "Over the past twenty-four months, I have consistently exceeded my performance benchmarks across several areas. Most notably, I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent while maintaining a 96 per cent retention rate across key corporate accounts. In addition to my individual targets, I have also mentored four junior associates, each of whom now independently manages client portfolios.",
-      wordCount: 64,
-      ruleHighlight: "Bullet 1 mastered: 3 genuinely VARIED achievements (process, clients, mentoring) backed by crisp metrics."
+      title: "Body Paragraph 1: Temporary Financial Setback (Bullet 2)",
+      purpose: "Explain the unexpected medical expense and brief payroll delay honestly and calmly",
+      bulletRef: 2,
+      text: "Unfortunately, I have encountered a temporary financial difficulty this week. My mother required unexpected medical treatment a few days ago, and I used most of my immediate savings to cover her hospital bill. This situation has been compounded by a short administrative delay in my employer's payroll system, which means my April salary will be credited later than usual.",
+      wordCount: 59,
+      ruleHighlight: "Bullet 2 mastered: realistic, temporary explanation reassuring the landlord that income is stable."
     },
     {
       id: "body2",
-      title: "Body Paragraph 2: Commitment to Growing with the Company (Bullet 2)",
-      purpose: "Express long-term loyalty and eagerness to progress internally during company expansion",
-      bulletRef: 2,
-      text: "What motivates me most is my strong commitment to growing alongside the company over the long term. I deeply value our collaborative team culture and the ambitious regional expansion planned for next year, and I am eager to contribute at a higher strategic level rather than seeking progression elsewhere.",
-      wordCount: 49,
-      ruleHighlight: "Bullet 2 mastered: blends company loyalty with forward-looking strategic ambition."
-    },
-    {
-      id: "body3",
-      title: "Body Paragraph 3: Requesting a Meeting (Bullet 3)",
-      purpose: "Politely propose a meeting next week with flexible timing to discuss promotion prospects",
+      title: "Body Paragraph 2: Repayment Date & Method (Bullet 3)",
+      purpose: "State the exact deadline (15th May) and exact method (direct online bank transfer) plus partial upfront offer",
       bulletRef: 3,
-      text: "With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting with you next week to discuss a potential promotion and how I can best prepare for greater leadership responsibilities. I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.",
-      wordCount: 56,
-      ruleHighlight: "Bullet 3 mastered: respectful modal phrasing ('I would greatly appreciate...') + concrete yet flexible scheduling."
+      text: "Our finance department has confirmed that my salary will clear on Wednesday, 13th May. I will therefore transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May. If it would be helpful, I can also transfer £300 on 1st May and settle the remaining £650 as soon as my wages arrive.",
+      wordCount: 62,
+      ruleHighlight: "Bullet 3 mastered: answers BOTH 'by when' (15th May) and 'how' (direct online bank transfer) responsibly."
     },
     {
       id: "closing",
-      title: "Closing Paragraph: Formal Appreciation & Sign-off",
-      purpose: "Thank the manager for ongoing support and close with strict formal convention",
-      text: "Thank you very much for your continued guidance and for considering my request. I look forward to speaking with you soon.",
-      wordCount: 21,
-      ruleHighlight: "Exact formal pairing: 'Dear Mr. Henderson,' ↔ 'Yours sincerely, Arpit Patel'."
+      title: "Closing Paragraph: Apology & Polite Follow-Up",
+      purpose: "Apologise sincerely for any inconvenience and invite a quick reply or call",
+      text: "I sincerely apologise for any inconvenience this may cause and greatly appreciate your understanding. Please let me know if this arrangement is acceptable, or feel free to call me if you would like to discuss it further.",
+      wordCount: 37,
+      ruleHighlight: "Natural semi-formal close paired strictly with 'Kind regards, Arpit Patel'."
     }
   ],
 
-  modelLetter: `Dear Mr. Henderson,
+  modelLetter: `Dear Mr. Brooks,
 
-I am writing to formally express my interest in being considered for a promotion as I complete my second rewarding year as a Senior Operations Executive with our firm.
+I hope you are keeping well. I am writing regarding this month's rent for Flat 4B, Oakwood Court, to kindly ask whether you would allow me to make my payment slightly later than the usual due date of 1st May. As you know, I have paid my rent on time every month over the past two years, so I genuinely regret having to ask for this favour.
 
-Over the past twenty-four months, I have consistently exceeded my performance benchmarks across several areas. Most notably, I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent while maintaining a 96 per cent retention rate across key corporate accounts. In addition to my individual targets, I have also mentored four junior associates, each of whom now independently manages client portfolios.
+Unfortunately, I have encountered a temporary financial difficulty this week. My mother required unexpected medical treatment a few days ago, and I used most of my immediate savings to cover her hospital bill. This situation has been compounded by a short administrative delay in my employer's payroll system, which means my April salary will be credited later than usual.
 
-What motivates me most is my strong commitment to growing alongside the company over the long term. I deeply value our collaborative team culture and the ambitious regional expansion planned for next year, and I am eager to contribute at a higher strategic level rather than seeking progression elsewhere.
+Our finance department has confirmed that my salary will clear on Wednesday, 13th May. I will therefore transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May. If it would be helpful, I can also transfer £300 on 1st May and settle the remaining £650 as soon as my wages arrive.
 
-With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting with you next week to discuss a potential promotion and how I can best prepare for greater leadership responsibilities. I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.
+I sincerely apologise for any inconvenience this may cause and greatly appreciate your understanding. Please let me know if this arrangement is acceptable, or feel free to call me if you would like to discuss it further.
 
-Thank you very much for your continued guidance and for considering my request. I look forward to speaking with you soon.
-
-Yours sincerely,
+Kind regards,
 Arpit Patel`,
 
   toneGuidelines: [
     {
-      rule: "Pair formal surname salutation ('Dear Mr. Henderson,') with 'Yours sincerely,' + full name",
-      doExample: "Dear Mr. Henderson, ... Yours sincerely, Arpit Patel",
-      dontExample: "Hi Mark, ... Warm wishes, Arpit"
+      rule: "Pair surname salutation ('Dear Mr. Brooks,') with a polite semi-formal sign-off + full name",
+      doExample: "Dear Mr. Brooks, ... Kind regards, Arpit Patel",
+      dontExample: "Hey John, ... Cheers, Arpit"
     },
     {
-      rule: "Avoid contractions completely to preserve a polished formal business register",
-      doExample: "I am writing to formally express... I would greatly appreciate the opportunity...",
-      dontExample: "I'm writing because I'd really love a quick chat about getting promoted."
+      rule: "Sound polite, transparent, and responsible—neither overly stiff nor overly casual",
+      doExample: "I hope you are keeping well. I am writing regarding this month's rent to kindly ask whether...",
+      dontExample: "I hereby formally notify you of a temporary liquidity shortfall affecting my rental obligations."
     },
     {
-      rule: "Sound confident yet respectful — quantify achievements without boasting or demanding",
-      doExample: "I redesigned our client onboarding workflow, reducing average turnaround times by 25 per cent.",
-      dontExample: "I am clearly the hardest worker here, so I deserve a promotion immediately."
+      rule: "Reassure your landlord by stressing that the setback is temporary and giving a concrete plan",
+      doExample: "Our finance department has confirmed that my salary will clear on Wednesday, 13th May.",
+      dontExample: "I am completely broke right now and will pay you whenever I get some cash."
     },
     {
-      rule: "Frame your meeting request politely with flexible scheduling",
-      doExample: "I am available on Tuesday or Thursday afternoon, though I would be pleased to adjust to any time that suits your schedule.",
-      dontExample: "Please meet me on Tuesday at 3 PM to confirm my new salary."
+      rule: "Answer BOTH parts of Bullet 3 explicitly (exact date + exact payment method)",
+      doExample: "transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May.",
+      dontExample: "I will pay you sometime later next month."
     }
   ],
 
   vocabList: [
     {
-      term: "Formally express my interest",
-      definition: "Polite, professional way to announce your candidacy for a role or promotion.",
-      example: "I am writing to formally express my interest in being considered for a promotion.",
+      term: "Usual due date",
+      definition: "The regular calendar day each month on which a scheduled payment must be made.",
+      example: "I am writing to ask whether I could pay slightly later than the usual due date of 1st May.",
       category: "Formal Correspondence"
     },
     {
-      term: "Performance benchmarks",
-      definition: "Official company targets or measurable quality standards used to evaluate staff.",
-      example: "Over the past twenty-four months, I have consistently exceeded my performance benchmarks.",
-      category: "Corporate Operations"
-    },
-    {
-      term: "Client onboarding workflow",
-      definition: "The structured step-by-step process used to welcome and set up new clients.",
-      example: "I redesigned our client onboarding workflow to eliminate recurring delays.",
-      category: "Corporate Operations"
-    },
-    {
-      term: "Turnaround times",
-      definition: "The total time required to complete a business task or client request.",
-      example: "Streamlining the process reduced average turnaround times by 25 per cent.",
-      category: "Corporate Operations"
-    },
-    {
-      term: "Retention rate",
-      definition: "The percentage of existing clients or employees who remain loyal over time.",
-      example: "I maintained a 96 per cent retention rate across key corporate accounts.",
-      category: "Corporate Operations"
-    },
-    {
-      term: "Mentored junior associates",
-      definition: "Guided, trained, and supported less experienced colleagues to build their skills.",
-      example: "I have mentored four junior associates who now manage portfolios independently.",
+      term: "Genuinely regret",
+      definition: "Polite, natural way to express sincere apology without sounding overly dramatic.",
+      example: "Having always paid on time, I genuinely regret having to ask for this favour.",
       category: "Professional Etiquette"
     },
     {
-      term: "Growing alongside the company",
-      definition: "Developing your long-term career within the same expanding organisation.",
-      example: "What motivates me most is my strong commitment to growing alongside the company.",
-      category: "Professional Etiquette"
+      term: "Temporary financial difficulty",
+      definition: "A short-term cash-flow problem that will soon be resolved.",
+      example: "Unfortunately, I have encountered a temporary financial difficulty this week.",
+      category: "Problem Description"
     },
     {
-      term: "Collaborative team culture",
-      definition: "A supportive workplace environment where colleagues share ideas and solve problems together.",
-      example: "I deeply value our collaborative team culture and transparent leadership.",
-      category: "Professional Etiquette"
+      term: "Immediate savings",
+      definition: "Accessible emergency cash kept in a bank account for urgent needs.",
+      example: "I used most of my immediate savings to cover my mother's hospital bill.",
+      category: "Problem Description"
     },
     {
-      term: "Higher strategic level",
-      definition: "Taking responsibility for broader planning, leadership, and long-term decisions.",
-      example: "I am eager to contribute at a higher strategic level during next year's expansion.",
+      term: "Compounded by",
+      definition: "Made more difficult by a second problem occurring at the same time.",
+      example: "This situation has been compounded by a short administrative delay in payroll.",
+      category: "Problem Description"
+    },
+    {
+      term: "Administrative delay",
+      definition: "A brief hold-up caused by paperwork or internal processing rather than a job issue.",
+      example: "Due to an administrative delay, my April salary will be credited later than usual.",
       category: "Corporate Operations"
     },
     {
-      term: "With this in mind",
-      definition: "Polite formal transition phrase linking your justification directly to your request.",
-      example: "With this in mind, I would greatly appreciate the opportunity to schedule a brief meeting.",
-      category: "Formal Correspondence"
+      term: "Salary will clear",
+      definition: "Wages will finish processing and become available to spend in a bank account.",
+      example: "Our finance department has confirmed that my salary will clear on Wednesday, 13th May.",
+      category: "Corporate Operations"
     },
     {
-      term: "Leadership responsibilities",
-      definition: "Duties involving guiding teams, making decisions, and overseeing wider deliverables.",
-      example: "I would welcome your advice on how to prepare for greater leadership responsibilities.",
+      term: "Online bank transfer",
+      definition: "Sending money directly from one bank account to another electronically.",
+      example: "I will send the full rent directly into your account via online bank transfer.",
+      category: "Constructive Solutions"
+    },
+    {
+      term: "No later than",
+      definition: "Clear, reassuring deadline phrasing guaranteeing payment on or before a fixed date.",
+      example: "I will transfer the full £950 no later than Friday, 15th May.",
+      category: "Constructive Solutions"
+    },
+    {
+      term: "Settle the remaining balance",
+      definition: "Pay off the rest of an amount owed after making an initial partial payment.",
+      example: "I can pay £300 on 1st May and settle the remaining balance as soon as my wages arrive.",
+      category: "Constructive Solutions"
+    },
+    {
+      term: "Appreciate your understanding",
+      definition: "Courteous semi-formal expression thanking someone for their patience and flexibility.",
+      example: "I sincerely apologise for any inconvenience and greatly appreciate your understanding.",
       category: "Professional Etiquette"
     },
     {
-      term: "Suits your schedule",
-      definition: "Respectful formal phrase offering flexibility around a senior manager's availability.",
-      example: "I would be pleased to adjust to any time that suits your schedule.",
+      term: "Arrangement is acceptable",
+      definition: "Polite way to ask for confirmation that a proposed plan works for the other person.",
+      example: "Please let me know if this arrangement is acceptable, or feel free to call me.",
       category: "Formal Correspondence"
     }
   ]

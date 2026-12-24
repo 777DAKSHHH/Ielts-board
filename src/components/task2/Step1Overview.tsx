@@ -16,9 +16,9 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 01 / 09 • Question Briefing &amp; Topic Overview
         </span>
-        <h2 className="stage-title">IELTS Writing Task 2 — Managers Only vs Including All Employees</h2>
+        <h2 className="stage-title">IELTS Writing Task 2 — Large Shopping Centres &amp; Malls</h2>
         <p className="stage-subtitle">
-          Examine the prompt, identify the Discussion + Opinion (Discuss Both Views &amp; Give Your Opinion) task, and master the 5-paragraph Band 9 architecture.
+          Examine the prompt, identify the Positive or Negative Development (Opinion) task, and master the 4-paragraph formal IELTS architecture.
         </p>
       </div>
 
@@ -57,7 +57,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                   Task 2 Essay Type
                 </span>
                 <h4 style={{ fontSize: "1.15rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  Discussion + Opinion Essay (Discuss Both Views &amp; Give Opinion)
+                  Opinion Essay (Positive or Negative Development?)
                 </h4>
               </div>
             </div>
@@ -76,16 +76,16 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 gap: "5px"
               }}
             >
-              <ShieldCheck size={14} /> 5-Paragraph Discussion + Opinion Architecture
+              <ShieldCheck size={14} /> 4-Paragraph Opinion Architecture
             </span>
           </div>
 
           {/* Joby-Style Exam KPI Telemetry Strip */}
           <ExamTelemetryStrip
             metrics={[
-              { label: "Min Length", value: "250+ Words", sublabel: "Aim for 290–320", accent: "#2563eb" },
+              { label: "Min Length", value: "250+ Words", sublabel: "Aim for 270–295", accent: "#2563eb" },
               { label: "Time Budget", value: "40 Mins", sublabel: "5m Plan · 30m Write", accent: "#7c3aed" },
-              { label: "Structure", value: "5 Paragraphs", sublabel: "Intro · B1 · B2 · B3 · Con", accent: "#dc2626" },
+              { label: "Structure", value: "4 Paragraphs", sublabel: "Intro · Body 1 · Body 2 · Con", accent: "#dc2626" },
               { label: "Score Weight", value: "66% Task 2", sublabel: "Double Task 1 weight", accent: "#15803d" }
             ]}
           />
@@ -106,18 +106,18 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               Official Exam Prompt
             </span>
             <p style={{ margin: 0, fontSize: "1.12rem", fontWeight: 750, color: "#0f172a", lineHeight: 1.5 }}>
-              “Some people think that companies&rsquo; all decisions should be taken by their managers only, while others think that it is better to include all the employees in decision making.”
+              “In recent years, the majority of consumers prefer to shop from large shopping centres or malls.”
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "6px", marginTop: "4px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "8px", color: "#2563eb", fontWeight: 700, fontSize: "0.95rem" }}>
                 <span style={{ width: "6px", height: "6px", borderRadius: "50%", background: "#2563eb" }} />
-                <span>Discuss both the views and give your opinion.</span>
+                <span>Is this a positive or a negative development?</span>
               </div>
             </div>
           </div>
 
-          {/* Core Essay Architecture Breakdown (5-Paragraph Discussion + Opinion Format) */}
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: "10px" }}>
+          {/* Core Essay Architecture Breakdown (4-Paragraph Mandatory Opinion Format) */}
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "10px" }}>
             <div
               style={{
                 background: "#faf5ff",
@@ -133,7 +133,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 INTRO
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#581c87", fontWeight: 700, lineHeight: 1.4 }}>
-                Paraphrase both views + state your clear opinion
+                Paraphrase the question + opinion
               </p>
             </div>
 
@@ -149,17 +149,17 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
               }}
             >
               <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#1e40af", textTransform: "uppercase" }}>
-                BODY 1 (1ST VIEW)
+                BODY PARA 1 (OPINION)
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e3a8a", fontWeight: 700, lineHeight: 1.4 }}>
-                Managers-only view + supporting reasons + example
+                1 main reason + supporting reasons + example
               </p>
             </div>
 
             <div
               style={{
-                background: "#f0fdf4",
-                border: "1px solid #bbf7d0",
+                background: "#fef2f2",
+                border: "1px solid #fecaca",
                 borderRadius: "14px",
                 padding: "12px 14px",
                 display: "flex",
@@ -167,30 +167,11 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 gap: "4px"
               }}
             >
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#15803d", textTransform: "uppercase" }}>
-                BODY 2 (2ND VIEW)
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#dc2626", textTransform: "uppercase" }}>
+                BODY PARA 2 (OPINION)
               </span>
-              <p style={{ margin: 0, fontSize: "0.84rem", color: "#14532d", fontWeight: 700, lineHeight: 1.4 }}>
-                Include-employees view + supporting reasons + example
-              </p>
-            </div>
-
-            <div
-              style={{
-                background: "#fffbeb",
-                border: "1px solid #fde68a",
-                borderRadius: "14px",
-                padding: "12px 14px",
-                display: "flex",
-                flexDirection: "column",
-                gap: "4px"
-              }}
-            >
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "#b45309", textTransform: "uppercase" }}>
-                BODY 3 (OPINION)
-              </span>
-              <p style={{ margin: 0, fontSize: "0.84rem", color: "#78350f", fontWeight: 700, lineHeight: 1.4 }}>
-                Solely your personal opinion + clear justification
+              <p style={{ margin: 0, fontSize: "0.84rem", color: "#991b1b", fontWeight: 700, lineHeight: 1.4 }}>
+                1 main reason + supporting reasons + example
               </p>
             </div>
 
@@ -209,7 +190,7 @@ export const Step1OverviewT2: React.FC<Step1OverviewProps> = ({ onUnlockBypass }
                 CON
               </span>
               <p style={{ margin: 0, fontSize: "0.84rem", color: "#1e293b", fontWeight: 700, lineHeight: 1.4 }}>
-                Sum-up both views + restate your clear opinion
+                Sum-up all the main points + restate opinion
               </p>
             </div>
           </div>

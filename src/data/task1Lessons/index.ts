@@ -1,4 +1,5 @@
 import type { Task1Lesson, Task1LessonMeta } from "../../types/task1Universal";
+import { AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON } from "./australiaFranceElectricityPiesLesson";
 import { CENTRAL_LIBRARY_MAPS_LESSON } from "./centralLibraryMapsLesson";
 import { BIOFUEL_ETHANOL_PROCESS_LESSON } from "./biofuelEthanolProcessLesson";
 import { DANCE_CLASSES_MIXED_LESSON } from "./danceClassesMixedLesson";
@@ -7,9 +8,21 @@ import { UK_TRAVEL_MIXED_LESSON } from "./ukTravelMixedLesson";
 import { EIFFEL_TOWER_MAPS_LESSON } from "./eiffelTowerMapsLesson";
 import { ISLIP_MAPS_LESSON } from "./islipMapsLesson";
 
-export const DEFAULT_TASK1_LESSON_ID = CENTRAL_LIBRARY_MAPS_LESSON.id;
+export const DEFAULT_TASK1_LESSON_ID = AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.id;
 
 export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
+  {
+    id: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.id,
+    title: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.title,
+    shortTitle: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.shortTitle,
+    questionType: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.questionType,
+    questionTypeLabel: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.questionTypeLabel,
+    examSource: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#7c3aed",
+    featureCount: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.features.length,
+    wordCount: AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.modelAnswer.wordCount
+  },
   {
     id: CENTRAL_LIBRARY_MAPS_LESSON.id,
     title: CENTRAL_LIBRARY_MAPS_LESSON.title,
@@ -169,6 +182,7 @@ export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
 ];
 
 const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
+  [AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.id]: async () => AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON,
   [CENTRAL_LIBRARY_MAPS_LESSON.id]: async () => CENTRAL_LIBRARY_MAPS_LESSON,
   [BIOFUEL_ETHANOL_PROCESS_LESSON.id]: async () => BIOFUEL_ETHANOL_PROCESS_LESSON,
   [DANCE_CLASSES_MIXED_LESSON.id]: async () => DANCE_CLASSES_MIXED_LESSON,
@@ -191,13 +205,13 @@ const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
 };
 
 export function getDefaultTask1Lesson(): Task1Lesson {
-  return CENTRAL_LIBRARY_MAPS_LESSON;
+  return AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON;
 }
 
 export async function loadTask1LessonById(lessonId: string): Promise<Task1Lesson> {
   const loader = LESSON_LOADERS[lessonId];
   if (!loader) {
-    return CENTRAL_LIBRARY_MAPS_LESSON;
+    return AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON;
   }
   return loader();
 }

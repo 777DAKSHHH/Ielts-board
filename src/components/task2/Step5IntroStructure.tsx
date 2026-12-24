@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "Opinions remain divided over whether corporate decisions should rest exclusively with senior managers or involve input from the wider workforce.";
+    "In recent years, an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores.";
   const sentence2 =
-    "Although executives must inevitably take the lead on urgent, high-stakes matters, I believe that including employees in decision-making ultimately delivers stronger innovation, higher morale, and better long-term business performance.";
+    "In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -27,9 +27,9 @@ export const Step5IntroStructureT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 05 / 09 • Sample Introduction &amp; Clear Opinion
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase Both Views + Give Your Opinion</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase both views neutrally + Sentence 2: State your clear opinion upfront</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question naturally + Sentence 2: State your clear opinion in formal IELTS English</strong>.
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Paraphrases both views cleanly (“corporate decisions should rest exclusively with senior managers” vs “involve input from the wider workforce”).
+                Paraphrases the question naturally in calm, formal English (“chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores”).
               </span>
             </div>
 
@@ -116,8 +116,8 @@ export const Step5IntroStructureT2: React.FC = () => {
               }}
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                <span className="apple-badge neutral" style={{ background: "#dcfce7", color: "#166534", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Nuanced Opinion + 3-Pillar Preview
+                <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
+                  Sentence 2 • Clear Opinion + 2-Reason Preview
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “give your opinion” unmistakably right in Paragraph 1 (“I believe that including employees...”) while conceding executives&rsquo; vital role on urgent, high-stakes matters.
+                Answers “positive or negative?” directly (“In my view, this is a largely negative development”) and previews Body 1 (local businesses) and Body 2 (consumption &amp; private vehicles).
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Paraphrase BOTH Views Without Copying 'Managers Only'",
-                desc: "Upgrade 'taken by their managers only' to 'rest exclusively with senior managers' and 'include all the employees' to 'involve input from the wider workforce'."
+                rule: "1. Paraphrase Naturally Without Forced Synonyms",
+                desc: "Use clean, authentic formal English ('chosen to make their purchases at large shopping centres') rather than mechanical or journalistic expressions."
               },
               {
-                rule: "2. State Your Own Opinion Right in Paragraph 1",
-                desc: "Never wait until the Conclusion to reveal your stance—examiners look for a clear, consistent opinion from Sentence 2 onwards."
+                rule: "2. State Your Opinion Clearly in Sentence 2",
+                desc: "Answer the prompt directly ('In my view, this is a largely negative development') so your stance is unmistakable from the start."
               },
               {
-                rule: "3. Use a Concessive Opener for Band 9 Nuance",
-                desc: "'Although executives must inevitably take the lead on urgent, high-stakes matters, I believe...' avoids naive all-or-nothing claims."
+                rule: "3. Preview Both Opinion Body Paragraphs",
+                desc: "Outline Body 1 ('harms independent local businesses') and Body 2 ('encourages excessive consumption alongside greater reliance on private vehicles')."
               },
               {
-                rule: "4. Preview Your Winning Reasons Cleanly",
-                desc: "Signpost Body 2's core benefits upfront: stronger innovation, higher morale, and better long-term business performance."
+                rule: "4. Maintain Measured Academic Register",
+                desc: "Keep tone objective and formal—avoid colloquial phrases, dramatic exaggerations, or memorised template openers."
               }
             ].map((item, idx) => (
               <div

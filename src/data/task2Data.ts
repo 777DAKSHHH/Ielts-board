@@ -35,158 +35,158 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: VIEW 1 — MANAGERS ONLY (TOP-DOWN DECISION-MAKING)
+   STUDENT IDEA BANK: POSITIVE POINTS (+ve) — LARGE SHOPPING CENTRES
    ========================================================================== */
 export const ADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "view1-1",
-    badge: "View 1 • 01 · Speed & Decisive Action",
-    title: "Faster Decisions Without Endless Committee Delays",
+    id: "pos-1",
+    badge: "+ve Point • 01 · Practical Convenience",
+    title: "Purchasing Multiple Goods in a Single Location",
     mainIdea:
-      "Concentrating decision-making authority in the hands of managers allows organisations to act swiftly without time-consuming debates across large teams.",
+      "Large shopping centres allow consumers to buy groceries, clothing, electronics, and household supplies in one place, saving considerable time.",
     supportingReason:
-      "In fast-moving industries or sudden market downturns, waiting for consensus from hundreds of staff can cause costly paralysis and missed opportunities.",
+      "Working households with demanding schedules often find it far more efficient to complete several errands during a single visit rather than travelling between scattered street shops.",
     example:
-      "During sudden supply-chain disruptions or emergency budget cuts, rapid executive decisions keep operations running and protect jobs across the company.",
-    collocations: ["top-down management", "decisive action", "costly paralysis"]
+      "A busy parent can purchase weekly groceries, visit a pharmacy, and buy school clothing during one brief trip to a local shopping centre.",
+    collocations: ["practical convenience", "single location", "complete several errands"]
   },
   {
-    id: "view1-2",
-    badge: "View 1 • 02 · Strategic Expertise & Big-Picture Vision",
-    title: "Broader Financial Visibility and Executive Experience",
+    id: "pos-2",
+    badge: "+ve Point • 02 · Weather-Protected Comfort",
+    title: "Comfortable Indoor Environment in Extreme Climates",
     mainIdea:
-      "Senior managers generally hold years of leadership experience and a bird's-eye view of budgets, market rivals, and long-term corporate strategy.",
+      "Enclosed, temperature-controlled shopping centres enable residents to shop safely and comfortably regardless of heavy rain, intense heat, or severe winter cold.",
     supportingReason:
-      "Junior staff naturally focus on their own department's daily tasks and may lack the financial data needed to weigh company-wide trade-offs objectively.",
+      "Level walkways, escalators, and clean indoor facilities also make shopping more accessible for elderly residents and families with young children.",
     example:
-      "Decisions on international expansion, acquisitions, or capital investment require financial oversight that only senior executives and board members possess.",
-    collocations: ["bird's-eye understanding", "strategic consistency", "financial visibility"]
+      "In regions that experience extreme summer heat or freezing winters, indoor shopping centres provide practical year-round access to essential shops and services.",
+    collocations: ["temperature-controlled", "accessible facilities", "extreme climates"]
   },
   {
-    id: "view1-3",
-    badge: "View 1 • 03 · Clear Accountability",
-    title: "Unambiguous Responsibility When Outcomes Go Wrong",
+    id: "pos-3",
+    badge: "+ve Point • 03 · Choice and Competitive Pricing",
+    title: "Wider Selection of Goods and Lower Retail Prices",
     mainIdea:
-      "When managers alone make key calls, lines of accountability remain crystal clear if a policy succeeds or fails.",
+      "Having numerous competing brands under one roof allows shoppers to compare quality, features, and prices directly before making a purchase.",
     supportingReason:
-      "Group decision-making often dilutes responsibility—making it easy for departments to shift blame onto one another after an unsuccessful launch.",
+      "Large retail chains purchase stock in bulk, which often enables them to offer lower prices and regular discounts to budget-conscious consumers.",
     example:
-      "Boards and shareholders hold chief executives directly accountable for quarterly performance, ensuring disciplined risk assessment before approving plans.",
-    collocations: ["clear accountability", "ultimate responsibility", "risk assessment"]
+      "Consumers buying winter coats or electronic appliances can easily compare warranties and prices across several neighbouring retailers within minutes.",
+    collocations: ["competitive pricing", "buy stock in bulk", "budget-conscious consumers"]
   },
   {
-    id: "view1-4",
-    badge: "View 1 • 04 · Confidentiality & Commercial Security",
-    title: "Protecting Sensitive Trade Secrets and Financial Plans",
+    id: "pos-4",
+    badge: "+ve Point • 04 · Local Employment Opportunities",
+    title: "Generating Large-Scale Retail and Service Jobs",
     mainIdea:
-      "Limiting strategic discussions to senior management prevents premature leaks of confidential mergers, pricing changes, or product prototypes.",
+      "Major shopping centres provide substantial employment across retail sales, food services, administration, security, and building maintenance.",
     supportingReason:
-      "Sharing sensitive commercial data with the entire workforce raises the risk of accidental leaks to competitors or panic over unfinalised proposals.",
+      "Flexible part-time shifts offer valuable entry-level income for university students, recent graduates, and local residents seeking steady work.",
     example:
-      "Technology firms restrict unannounced product designs and merger negotiations strictly to senior leadership until official public launches.",
-    collocations: ["confidential information", "commercial sensitivity", "premature leaks"]
+      "A single regional shopping centre typically supports thousands of direct retail positions alongside transport and supply roles in surrounding districts.",
+    collocations: ["employment opportunities", "entry-level roles", "retail and service sectors"]
   },
   {
-    id: "view1-5",
-    badge: "View 1 • 05 · Managing Unpopular Yet Necessary Calls",
-    title: "Making Objective Tough Choices Without Bias",
+    id: "pos-5",
+    badge: "+ve Point • 05 · Integrated Leisure Facilities",
+    title: "Combining Everyday Shopping with Dining and Entertainment",
     mainIdea:
-      "Managers are better positioned to make painful but necessary decisions—such as restructuring or trimming underperforming divisions—objectively.",
+      "Modern shopping centres often include cinemas, restaurants, and family play areas alongside retail stores, creating convenient leisure destinations.",
     supportingReason:
-      "Employees directly affected by cost-cutting or shift changes inevitably face personal conflicts of interest that prevent impartial judgement.",
+      "Families and friends can combine shopping with a meal or film without needing to arrange separate transport between different parts of the city.",
     example:
-      "Closing an unprofitable regional branch to save the wider firm is rarely voted for by local staff, yet executive leadership must act to preserve survival.",
-    collocations: ["impartial judgement", "corporate restructuring", "difficult calls"]
+      "Many families spend weekend afternoons at a shopping centre where children can dine, attend a cinema screening, and shop in a single supervised space.",
+    collocations: ["leisure destinations", "dining and entertainment", "supervised space"]
   },
   {
-    id: "view1-6",
-    badge: "View 1 • 06 · Unified Brand & Direction",
-    title: "Consistent Vision Across Large Multinational Teams",
+    id: "pos-6",
+    badge: "+ve Point • 06 · Dedicated Parking and Transport Links",
+    title: "Convenient Parking and Organised Accessibility",
     mainIdea:
-      "Centralised leadership keeps thousands of employees aligned behind one coherent company mission rather than pulling in conflicting directions.",
+      "Purpose-built shopping centres usually provide ample parking spaces and organised public transport stops, avoiding the congestion of narrow historic streets.",
     supportingReason:
-      "Without a single authoritative chain of command, competing departmental agendas can fracture workflows and confuse customers.",
+      "Carrying bulky household purchases or weekly food shopping is significantly easier when parking or bus interchanges are located directly beside the stores.",
     example:
-      "Global retail chains rely on headquarters to standardise pricing, safety policies, and brand identity seamlessly across hundreds of stores.",
-    collocations: ["centralised leadership", "chain of command", "coherent vision"]
+      "Major urban shopping complexes connected directly to metro or bus stations make transporting heavy household items straightforward for residents.",
+    collocations: ["extensive parking facilities", "public transport links", "bulky household items"]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: VIEW 2 — INCLUDE ALL EMPLOYEES (SUPPORTED OPINION)
+   STUDENT IDEA BANK: NEGATIVE POINTS (-ve) — LARGE SHOPPING CENTRES
    ========================================================================== */
 export const DISADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "view2-1",
-    badge: "View 2 • 01 · Front-Line Insight & Practical Innovation",
-    title: "Spotting Operational Bottlenecks Distant Boardrooms Miss",
+    id: "neg-1",
+    badge: "-ve Point • 01 · Decline of Independent Retailers",
+    title: "Harming Small, Family-Owned Businesses",
     mainIdea:
-      "Front-line employees interact daily with customers, software, and workflows, giving them practical insights that senior executives rarely see first-hand.",
+      "The shift towards large shopping centres reduces customer numbers on neighbourhood streets, making it difficult for small, independent retailers to survive.",
     supportingReason:
-      "Inviting ideas from every level prevents unrealistic top-down policies and uncovers simple, cost-saving improvements right where work actually happens.",
+      "National and multinational chains inside shopping centres can buy stock in bulk and offer lower prices than family-owned shops can afford to match.",
     example:
-      "Global manufacturers such as Toyota built world-leading efficiency through participatory systems empowering factory workers to propose workflow fixes and stop lines for quality defects.",
-    collocations: ["front-line staff", "operational bottlenecks", "participatory systems"]
+      "In many parts of the United Kingdom, the growth of large out-of-town retail parks has contributed directly to widespread shop closures in historic town centres.",
+    collocations: ["independent retailers", "buy stock in bulk", "widespread shop closures"]
   },
   {
-    id: "view2-2",
-    badge: "View 2 • 02 · Ownership, Morale & Higher Productivity",
-    title: "Greater Sense of Ownership and Employee Motivation",
+    id: "neg-2",
+    badge: "-ve Point • 02 · Loss of Local Character",
+    title: "Commercial Uniformity and Reduced Employment Diversity",
     mainIdea:
-      "When workers have a genuine voice in workplace decisions, they feel valued and trusted—dramatically lifting morale and day-to-day commitment.",
+      "When identical chain stores replace local bakeries, bookshops, and specialist outlets, towns lose their distinctive character and local employment diversity.",
     supportingReason:
-      "People naturally put far more energy into executing plans they helped shape than passively obeying orders handed down without consultation.",
+      "Profits earned by multinational retail chains frequently leave the local area, whereas independent businesses tend to rely on nearby suppliers and services.",
     example:
-      "Engineering and design teams consulted on sprint priorities consistently report higher job satisfaction and stronger commitment to tight deadlines.",
-    collocations: ["sense of ownership", "workplace morale", "committed problem-solvers"]
+      "Traditional high streets that once featured third-generation family shops increasingly struggle to survive alongside standardised retail complexes.",
+    collocations: ["distinctive character", "employment diversity", "traditional high streets"]
   },
   {
-    id: "view2-3",
-    badge: "View 2 • 03 · Stronger Talent Retention",
-    title: "Reducing Staff Turnover and Recruiting Costs",
+    id: "neg-3",
+    badge: "-ve Point • 03 · Greater Reliance on Private Vehicles",
+    title: "Increased Traffic Congestion and Carbon Emissions",
     mainIdea:
-      "Inclusive companies retain skilled, ambitious professionals far longer than rigid authoritarian workplaces where ideas are ignored.",
+      "Because large shopping centres are frequently situated on the outskirts of cities with extensive parking facilities, shoppers are far more likely to drive than walk or use public transport.",
     supportingReason:
-      "Modern employees—especially younger knowledge workers—seek meaningful autonomy and respect; feeling unheard pushes top talent toward rival firms.",
+      "Higher volumes of private car journeys worsen traffic congestion on surrounding roads and steadily increase urban carbon emissions.",
     example:
-      "Tech and consulting firms that hold regular employee town halls and collaborative policy reviews experience noticeably lower staff attrition.",
-    collocations: ["talent retention", "staff turnover", "meaningful autonomy"]
+      "During weekends and holiday periods, large suburban retail complexes routinely cause long traffic delays on nearby highways and reduce local air quality.",
+    collocations: ["outskirts of cities", "reliance on private vehicles", "carbon emissions"]
   },
   {
-    id: "view2-4",
-    badge: "View 2 • 04 · Diverse Perspectives Prevent Groupthink",
-    title: "Catching Blind Spots Through Diverse Thinking",
+    id: "neg-4",
+    badge: "-ve Point • 04 · Unplanned Spending & Financial Strain",
+    title: "Commercial Environments Encouraging Excessive Consumption",
     mainIdea:
-      "Consulting employees across different ages, backgrounds, and departments exposes hidden flaws before expensive mistakes are launched.",
+      "The carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items.",
     supportingReason:
-      "Small, homogeneous executive boards frequently suffer from groupthink and echo-chamber overconfidence when no junior colleague feels safe challenging assumptions.",
+      "Promotional displays and extended browsing times lead households to spend beyond their original budget, creating avoidable financial strain.",
     example:
-      "Marketing campaigns reviewed by diverse cross-functional staff avoid cultural missteps that narrow executive committees sometimes overlook.",
-    collocations: ["prevent groupthink", "diverse perspectives", "blind spots"]
+      "Shoppers who visit a retail centre for a few essential goods frequently leave with additional clothing or household products they did not originally intend to buy.",
+    collocations: ["commercial environment", "unplanned spending", "avoidable financial strain"]
   },
   {
-    id: "view2-5",
-    badge: "View 2 • 05 · Smoother Change Implementation",
-    title: "Less Resistance When Rolling Out New Policies",
+    id: "neg-5",
+    badge: "-ve Point • 05 · Packaging Waste & Energy Demand",
+    title: "Higher Retail Waste and Heavy Electricity Consumption",
     mainIdea:
-      "New tools, shift patterns, or hybrid-work rules face far less pushback when employees help co-design them from the start.",
+      "Excessive shopping at large enclosed centres generates considerable packaging waste while huge buildings consume substantial electricity for continuous lighting and climate control.",
     supportingReason:
-      "Early consultation answers staff concerns transparently, turning potential sceptics into internal advocates during organisational transitions.",
+      "Compared with smaller street-level stores that use more natural light and generate less impulse turnover, large retail complexes carry a heavier environmental footprint.",
     example:
-      "Offices that survey employees before redesigning hybrid work schedules see much smoother adoption than firms announcing abrupt mandates overnight.",
-    collocations: ["smoother adoption", "transparent consultation", "internal advocates"]
+      "Seasonal sales inside major shopping centres produce sharp increases in discarded packaging, disposable bags, and short-lived consumer goods.",
+    collocations: ["packaging waste", "energy consumption", "environmental footprint"]
   },
   {
-    id: "view2-6",
-    badge: "View 2 • 06 · Growing Future Leaders Internally",
-    title: "Developing Tomorrow's Managers Through Real Responsibility",
+    id: "neg-6",
+    badge: "-ve Point • 06 · Reduced Access for Non-Drivers",
+    title: "Greater Difficulty for Elderly and Lower-Income Residents",
     mainIdea:
-      "Involving junior and mid-level staff in problem-solving builds strategic thinking and prepares an internal pipeline of capable future managers.",
+      "As local neighbourhood shops close down, residents without access to a private vehicle lose convenient walking access to everyday necessities.",
     supportingReason:
-      "Employees who never practice weighing trade-offs struggle when later promoted to leadership roles, forcing firms to hire costly external executives.",
+      "Travelling to out-of-town complexes requires additional bus fares, travel time, and physical effort when carrying heavy groceries home.",
     example:
-      "Companies running employee innovation committees routinely discover high-potential team leads ready for senior management promotion.",
-    collocations: ["leadership pipeline", "strategic thinking", "shared responsibility"]
+      "In residential areas where corner shops have disappeared, elderly residents often depend on relatives or infrequent bus routes to reach suburban retail centres.",
+    collocations: ["within walking distance", "essential goods", "private vehicles"]
   }
 ];
 
@@ -197,71 +197,71 @@ export const CAUSES_IDEA_BANK = ADVANTAGES_IDEA_BANK;
 export const EFFECTS_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 
 /* ==========================================================================
-   FACULTY DEEPER PERSPECTIVES — VIEW 1 VS VIEW 2
+   FACULTY DEEPER PERSPECTIVES — POSITIVE (+ve) & NEGATIVE (-ve)
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Decision Latency vs Market Velocity",
+    name: "Time Efficiency for Working Households",
     development:
-      "In volatile sectors (finance, aviation, emergency logistics), democratic voting can introduce fatal lag when a firm needs a single decisive call in hours."
+      "With dual-income families having less spare time for separate errands, grouping essential retail services under one roof addresses a genuine modern need."
   },
   {
-    name: "Information Asymmetry Across Hierarchies",
+    name: "Practical Role in Harsh Climates",
     development:
-      "Executives hold legal, tax, and competitor intelligence that cannot legally or practically be disclosed to every employee before deciding."
+      "In cities facing extreme summer heat or severe winters, climate-controlled shopping centres provide safe, accessible spaces that open streets cannot easily offer."
   },
   {
-    name: "Fiduciary Duty & Legal Liability",
+    name: "Consumer Protection and Standardised Facilities",
     development:
-      "Company directors carry formal legal accountability to regulators and shareholders—meaning final sign-off on high-risk compliance cannot be fully outsourced."
+      "Established retail centres typically provide reliable refund policies, regulated food hygiene, wheelchair access, and organised security."
   },
   {
-    name: "Avoiding 'Design by Committee' Dilution",
+    name: "Scale of Entry-Level Employment",
     development:
-      "Trying to please every stakeholder often waters bold innovation down into timid compromises that satisfy nobody."
+      "Large complexes provide predictable shifts and structured training opportunities for students and first-time employees entering the workforce."
   },
   {
-    name: "Crisis Command Structures",
+    name: "Transit-Integrated Urban Complexes",
     development:
-      "Just as hospitals and airlines switch to clear command hierarchies during emergencies, corporations rely on centralised authority when survival is at stake."
+      "In densely populated cities such as Singapore or Tokyo, shopping centres built directly above train stations can actually encourage public transit use."
   },
   {
-    name: "Scope Qualification (The Word 'All' in the Prompt!)",
+    name: "Classroom Note on +ve Points",
     development:
-      "Band 9 insight: Notice the prompt says 'ALL decisions should be taken by managers ONLY'—an extreme claim that is easy to evaluate critically while acknowledging management's vital core role."
+      "Students who choose the POSITIVE opinion can build Body 1 around practical convenience and choice, and Body 2 around employment and indoor leisure facilities."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "Psychological Safety & Continuous Improvement (Kaizen)",
+    name: "Local Economic Multiplier Effect",
     development:
-      "Toyota's famed Andon cord system proves that empowering front-line workers to flag flaws immediately outperforms rigid command-and-control factories."
+      "Independent retailers tend to spend a higher share of their earnings with local suppliers and service providers, whereas national chains centralise profits elsewhere."
   },
   {
-    name: "Consultative vs Consensus Model (Band 9 Nuance!)",
+    name: "Decline of Traditional Public Centres",
     development:
-      "Including employees does not mean voting on every minor invoice—it means structured consultation where staff shape operational choices while executives guide macro strategy."
+      "Historic high streets serve civic and social roles beyond retail; when shops close, town centres often suffer from falling investment and reduced vitality."
   },
   {
-    name: "Intrinsic Motivation in Knowledge Economies",
+    name: "Transport Patterns and Urban Planning",
     development:
-      "Modern service and tech work relies on creativity, not mechanical obedience; participatory cultures unlock discretionary effort that top-down orders cannot command."
+      "Out-of-town retail complexes reinforce car-centred urban design, making it much harder for municipal authorities to encourage walking or public transit."
   },
   {
-    name: "Early Error Detection & Risk Mitigation",
+    name: "Behavioural Design and Unplanned Spending",
     development:
-      "Front-line engineers, nurses, and customer agents spot product defects and policy failures months before negative metrics appear on executive dashboards."
+      "Store layouts, promotional displays, and extended browsing times are structured to turn focused errands into unplanned consumer purchases."
   },
   {
-    name: "Retention Economics",
+    name: "Energy Intensity and Retail Waste",
     development:
-      "Replacing skilled staff costs months of salary and institutional memory; participatory cultures slash attrition by making workers genuine stakeholders."
+      "Maintaining uniform lighting and artificial climate control across vast interior spaces consumes significantly more energy while encouraging higher packaging waste."
   },
   {
-    name: "Hybrid Governance Sweet Spot",
+    name: "Classroom Note on -ve Points",
     development:
-      "Top-performing modern companies combine executive oversight on high-stakes strategy with active employee participation on workflows, culture, and customer service."
+      "Our 4-paragraph model essay takes the NEGATIVE opinion—using Local Economy & Independent Retailers for Body 1 and Private Vehicles & Unplanned Consumption for Body 2."
   }
 ];
 
@@ -271,877 +271,852 @@ export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Body 1 Chain (View 1): Executive Authority → Speed, Strategy & Accountability",
-    subtitle: "Managers-Only View • Decisive Command",
+    title: "Body 1 Chain (Opinion Reason 1): Large Shopping Centres → Harm to Independent Retailers & Town Centres",
+    subtitle: "Body 1 • Local Economy & Community",
     steps: [
-      "Senior managers hold financial visibility & strategic experience",
-      "Restricting final authority avoids slow committee debates & leaks",
-      "Clear accountability lets firms pivot rapidly during market crises",
-      "Protects organisational stability during urgent high-stakes calls"
+      "Consumers shift regular shopping from neighbourhood streets to large retail centres",
+      "Large chains buy in bulk and offer prices small family businesses cannot match",
+      "Customer numbers decline on traditional high streets and independent shops close",
+      "Local employment diversity falls and towns lose their distinctive character"
     ]
   },
   {
     id: "chain-b",
-    title: "Body 2 Chain (View 2 + Opinion): Employee Inclusion → Innovation, Morale & Retention",
-    subtitle: "Participatory View • Supported Band 9 Stance",
+    title: "Body 2 Chain (Opinion Reason 2): Out-of-Town Centres → Private Car Use & Unnecessary Consumption",
+    subtitle: "Body 2 • Environment & Consumer Behaviour",
     steps: [
-      "Front-line staff face daily customer & workflow bottlenecks first-hand",
-      "Giving workers a genuine voice uncovers fixes boardrooms overlook",
-      "Participation builds ownership, lifts morale & cuts staff turnover",
-      "Companies achieve smarter innovation & lasting competitive success (e.g., Toyota)"
+      "Large complexes are situated on city outskirts with extensive parking facilities",
+      "Shoppers rely on private cars rather than walking, raising traffic and emissions",
+      "Carefully planned commercial environments encourage unplanned spending",
+      "Households face avoidable financial strain and higher packaging waste"
     ]
   }
 ];
 
 /* ==========================================================================
-   FUNCTIONAL DISCOURSE LINKERS (DISCUSSION + OPINION ESSAY BANK)
+   FUNCTIONAL DISCOURSE LINKERS (FORMAL IELTS OPINION ESSAY BANK)
    ========================================================================== */
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Framing Both Views & Stating Your Opinion (Intro)",
+    purpose: "Paraphrasing & Stating Your Opinion Clearly (Intro)",
     expressions: [
-      "Opinions remain divided over whether corporate decisions should rest exclusively with… or involve…",
-      "Although executives must inevitably take the lead on…, I believe that including employees…",
-      "While top-down authority has clear merits, I contend that participatory decision-making delivers…"
+      "In recent years, an increasing number of consumers have chosen to… rather than…",
+      "In my view, this is a largely negative development, as it… and encourages…",
+      "I believe that this shift has predominantly negative consequences for both local economies and the environment."
     ]
   },
   {
-    purpose: "Introducing View 1 Neutrally (Body 1 — Managers Only)",
+    purpose: "Introducing Body 1 (Opinion — Main Reason 1)",
     expressions: [
-      "On the one hand, advocates of top-down management argue that…",
-      "Proponents of centralised leadership point out that senior executives possess…",
-      "When ultimate responsibility rests with a small leadership team, companies can…"
+      "The primary concern with this trend is its damaging impact on…",
+      "Firstly, the growing dominance of large shopping centres undermines…",
+      "As customer numbers steadily decline on traditional high streets, many independent businesses are forced to…"
     ]
   },
   {
-    purpose: "Introducing View 2 + Your Opinion Clearly (Body 2)",
+    purpose: "Bridging Smoothly to Body 2 (Opinion — Main Reason 2)",
     expressions: [
-      "On the other hand, I agree with those who contend that involving employees…",
-      "Equally important, giving workers a genuine voice fosters…",
-      "From my perspective, consulting front-line staff transforms passive rule-followers into…"
+      "In addition to these economic effects, the growing preference for… creates significant…",
+      "Furthermore, the carefully planned commercial environment of modern malls often encourages…",
+      "Because such complexes are frequently situated on the outskirts of cities,…"
     ]
   },
   {
-    purpose: "Explaining Cause, Ownership & Performance",
+    purpose: "Developing Cause and Consequence Formally",
     expressions: [
-      "…enabling them to make difficult calls swiftly without endless committee debates…",
-      "…meaning they frequently spot practical improvements that distant boardrooms overlook.",
-      "…turning passive rule-followers into committed problem-solvers."
+      "…which reduces local employment diversity and causes towns to lose their distinctive character.",
+      "…leading to increased traffic congestion and carbon emissions.",
+      "…generating avoidable financial strain and packaging waste."
     ]
   },
   {
-    purpose: "Anchoring with Real-World Business Examples",
+    purpose: "Introducing Natural Academic Examples",
     expressions: [
-      "During sudden supply-chain disruptions or corporate restructurings, for example,…",
-      "Global manufacturers such as Toyota, for instance, famously built world-leading efficiency through…",
-      "This clearly demonstrates how employee empowerment strengthens long-term competitiveness."
+      "In many parts of the United Kingdom, for example, the growth of… has contributed directly to…",
+      "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with…",
+      "A clear illustration of this can be seen in…"
     ]
   },
   {
-    purpose: "Nuanced Synthesis (Band 9 Precision)",
+    purpose: "Measured Academic Qualification (Without Weakening Stance)",
     expressions: [
-      "Although executives must inevitably take the lead on urgent, high-stakes matters,…",
-      "While centralised management offers speed and clear accountability,…",
-      "By combining executive oversight with front-line employee input, companies unlock…"
+      "In conclusion, although large shopping centres may offer practical convenience, I believe that…",
+      "While shopping complexes certainly provide convenience for some households, their wider consequences remain concerning.",
+      "…causes lasting economic and environmental harm."
     ]
   },
   {
     purpose: "Concluding & Restating Your Opinion",
     expressions: [
-      "In conclusion, while centralised management offers…, I firmly believe that inclusive decision-making brings…",
-      "By combining executive oversight with front-line employee input, companies unlock…",
-      "Ultimately, empowering employees alongside capable leadership creates the most resilient businesses."
+      "In conclusion, although large shopping centres may offer…, I believe that the growing reliance on them is a negative development overall.",
+      "Their tendency to undermine… while increasing… causes lasting economic and environmental harm.",
+      "Overall, the long-term damage to local communities and the environment outweighs the convenience these centres provide."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATA OBJECT — MANAGERS ONLY VS ALL EMPLOYEES (DISCUSS + OPINION)
+   MASTER TASK 2 DATA OBJECT — LARGE SHOPPING CENTRES (FORMAL 4-PARA OPINION)
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "company-decision-making-managers-vs-employees",
-  taskType: "Discussion + Opinion Essay (Discuss Both Views & Give Your Opinion)",
-  title: "Corporate Decision-Making: Managers Only vs Including All Employees",
+  id: "large-shopping-centres-malls-positive-or-negative",
+  taskType: "Opinion Essay (Positive or Negative Development?)",
+  title: "Large Shopping Centres and Malls: Positive or Negative Development?",
   questionText:
-    "Some people think that companies' all decisions should be taken by their managers only, while others think that it is better to include all the employees in decision making.\n\nDiscuss both the views and give your opinion.",
+    "In recent years, the majority of consumers prefer to shop from large shopping centres or malls.\n\nIs this a positive or a negative development?",
   audioUrl: "",
   timingSeconds: 180,
 
   sampleIntro:
-    "Opinions remain divided over whether corporate decisions should rest exclusively with senior managers or involve input from the wider workforce. Although executives must inevitably take the lead on urgent, high-stakes matters, I believe that including employees in decision-making ultimately delivers stronger innovation, higher morale, and better long-term business performance.",
+    "In recent years, an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores. In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.",
 
   sampleConclusion:
-    "In conclusion, while centralised management offers speed and clear accountability during high-stakes strategic decisions, I firmly believe that inclusive decision-making brings greater overall benefits. By combining executive oversight with front-line employee input, companies unlock practical innovation, stronger workplace morale, and lasting competitive success.",
+    "In conclusion, although large shopping centres may offer practical convenience, I believe that the growing reliance on them is a negative development overall. Their tendency to undermine independent local businesses while increasing car use and unnecessary consumption causes lasting economic and environmental harm.",
 
   recommendedPosition:
-    "Discuss BOTH views fairly, then clearly support View 2 (including employees in decision-making) with Band 9 nuance: executives must lead urgent high-stakes strategy, yet involving employees delivers superior front-line innovation, morale, and long-term performance.",
+    "Follow the clear 4-Paragraph Opinion Structure: state your negative stance clearly in the Introduction, devote Body 1 to harm to independent local businesses and town centres, devote Body 2 to private car reliance, emissions, and unplanned consumption, and summarise both main points in the Conclusion.",
 
   strongestArgument:
-    "Body 1 discusses View 1 objectively (executive speed, financial visibility & crisis accountability); Body 2 discusses View 2 objectively (front-line insight, workplace morale & Toyota's participatory model); Body 3 presents your Opinion solely (why combining executive oversight with structured employee input wins long-term).",
+    "Body 1 (Opinion — Main Reason 1): Large retail chains undercut family-owned businesses and weaken traditional town centres; Body 2 (Opinion — Main Reason 2): Out-of-town complexes increase car use, traffic emissions, unplanned spending, and packaging waste.",
 
   introPlanningPoints: [
-    "Sentence 1: Paraphrase BOTH sides neutrally ('Opinions remain divided over whether corporate decisions should rest exclusively with senior managers or involve input from the wider workforce.').",
-    "Sentence 2: Declare your clear opinion immediately ('Although executives must inevitably take the lead on urgent, high-stakes matters, I believe that including employees in decision-making ultimately delivers stronger innovation, higher morale, and better long-term business performance.')."
+    "Sentence 1: Paraphrase the prompt naturally and formally ('an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores').",
+    "Sentence 2: State your clear opinion directly and preview both body reasons ('In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.')."
   ],
 
   conclusionPlanningPoints: [
-    "Sentence 1: Acknowledge View 1 briefly ('while centralised management offers speed and clear accountability...') and restate your clear preference for View 2 ('I firmly believe that inclusive decision-making brings greater overall benefits.').",
-    "Sentence 2: Sum up the winning synthesis cleanly ('combining executive oversight with front-line employee input' → practical innovation, workplace morale & lasting competitive success)."
+    "Sentence 1: Briefly acknowledge practical convenience in a short clause ('although large shopping centres may offer practical convenience') and restate your opinion clearly ('I believe that the growing reliance on them is a negative development overall.').",
+    "Sentence 2: Sum up BOTH Body 1 and Body 2 reasons in fresh formal wording ('undermine independent local businesses while increasing car use and unnecessary consumption')."
   ],
 
   classroomDiscussion: {
     question:
-      "Notice the extreme wording in View 1 ('ALL decisions... managers ONLY'): why does acknowledging managers' role in crises while supporting employee inclusion make your opinion far stronger than an all-or-nothing stance?",
+      "When most residents stop visiting local neighbourhood shops and buy almost everything at large shopping centres, what happens to the local economy, traffic levels, and spending habits?",
     followUps: [
-      "Give one decision a CEO must make quickly without a company-wide vote (e.g., emergency restructuring or confidential merger).",
-      "Give one area where front-line staff know far more than top executives (e.g., customer pain points or daily workflow bottlenecks).",
-      "How does feeling heard—or ignored—change an employee's motivation and loyalty to a company?"
+      "Why do small family-owned shops struggle to match the prices offered by large retail chains?",
+      "How does the location of large shopping centres on the outskirts of cities change how people travel?",
+      "Why do shoppers frequently spend more money in a modern mall than they originally planned?"
     ],
     pedagogicalInsight:
-      "In this 5-Paragraph Discussion + Opinion format, examiners check TWO things: (1) Did you explain View 1 fairly in Body 1 and View 2 fairly in Body 2? (2) Is your OWN opinion unmistakable in Intro, dedicated Body 3 (Opinion), and Conclusion?"
+      "In a 4-paragraph Positive or Negative essay, keep BOTH body paragraphs firmly on your opinion side (Body 1 = Economic & Community Harm; Body 2 = Environmental & Consumerism Harm) and maintain calm, natural formal academic language throughout."
   },
 
   workbookTopSix: [
-    "Top-Down Management & Decisive Crisis Action",
-    "Strategic Financial Visibility & Clear Accountability",
-    "Front-Line Insights & Spotting Operational Bottlenecks",
-    "Sense of Ownership, Morale & Talent Retention",
-    "Participatory Systems (Toyota Continuous Improvement)",
-    "Balanced Synthesis: Executive Oversight + Employee Input"
+    "Decline of Small, Independent Retailers",
+    "Loss of Distinctive Character in Traditional Town Centres",
+    "Reduced Local Employment Diversity & Economic Circulation",
+    "Greater Reliance on Private Vehicles & Traffic Congestion",
+    "Unplanned Spending & Excessive Consumption",
+    "Avoidable Financial Strain & Packaging Waste"
   ],
 
   modelSentences: {
     positive:
-      "On the one hand, advocates of top-down management argue that restricting authority to executives ensures decisive action, accountability, and strategic consistency.",
+      "The primary concern with this trend is its damaging impact on small, independent retailers and local economies.",
     balanced:
-      "On the other hand, I agree with those who contend that involving employees across all levels creates smarter, more resilient organisations."
+      "In addition to these economic effects, the growing preference for large shopping centres creates significant environmental and behavioural problems."
   },
 
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "view1-1",
-        label: "Speed & decisive crisis action",
-        note: "Small leadership teams act fast without committee paralysis."
+        id: "econ-1",
+        label: "Independent shops forced to close",
+        note: "Large chains buy in bulk and offer prices small traders cannot match."
       },
       {
-        id: "view1-2",
-        label: "Strategic & financial visibility",
-        note: "Managers see budgets, rivals & long-term corporate priorities."
+        id: "econ-2",
+        label: "Loss of local town character",
+        note: "Traditional high streets decline and lose distinctive variety."
       },
       {
-        id: "view1-3",
-        label: "Clear accountability",
-        note: "Unambiguous ownership when tough decisions succeed or fail."
+        id: "econ-3",
+        label: "Reduced local employment diversity",
+        note: "Corporate chains replace family-run shops and local suppliers."
       },
       {
-        id: "view1-4",
-        label: "Commercial confidentiality",
-        note: "Protects sensitive mergers, pricing & restructuring plans."
+        id: "econ-4",
+        label: "Harder access for non-drivers",
+        note: "Elderly and lower-income residents lose walkable local stores."
       }
     ],
     solutions: [
       {
-        id: "view2-1",
-        label: "Front-line workflow insights",
-        note: "Staff spot customer & operational bottlenecks boardrooms miss."
+        id: "env-1",
+        label: "Greater reliance on private cars",
+        note: "Out-of-town complexes with large car parks increase driving."
       },
       {
-        id: "view2-2",
-        label: "Ownership & workplace morale",
-        note: "Having a voice turns rule-followers into committed problem-solvers."
+        id: "env-2",
+        label: "Traffic congestion & emissions",
+        note: "Concentrated car trips worsen air quality on surrounding roads."
       },
       {
-        id: "view2-3",
-        label: "Stronger talent retention",
-        note: "Valued workers stay longer, cutting costly staff turnover."
+        id: "env-3",
+        label: "Unplanned spending habits",
+        note: "Planned commercial layouts encourage buying unnecessary goods."
       },
       {
-        id: "view2-4",
-        label: "Participatory innovation (Toyota)",
-        note: "Empowering factory & office staff drives world-class efficiency."
+        id: "env-4",
+        label: "Packaging waste & energy use",
+        note: "Higher retail turnover and huge enclosed spaces raise waste and energy demand."
       }
     ],
     teachingRecommendation:
-      "Master the crisp 5-Paragraph Discussion + Opinion Architecture: INTRO (Paraphrase both views + Opinion), BODY 1 (1st View: Managers Only), BODY 2 (2nd View: Include All Employees), BODY 3 (Solely Your Opinion), CON (Sum-up + Restate Opinion)."
+      "Follow the 4-Paragraph Opinion Format cleanly: INTRO (Paraphrase + Opinion), BODY 1 (On your opinion: 1st main reason + support + example), BODY 2 (On your opinion: 2nd main reason + support + example), CON (Sum-up all main points + restate opinion)."
   },
 
   causesIdeaBank: ADVANTAGES_IDEA_BANK,
   solutionsIdeaBank: DISADVANTAGES_IDEA_BANK,
 
   /* ==========================================================================
-     5-PARAGRAPH DISCUSSION + OPINION ARCHITECTURE:
-     - INTRO: Paraphrase both views + state clear opinion
-     - BODY 1: 1st View (Managers Only) — objective discussion + example
-     - BODY 2: 2nd View (Include All Employees) — objective discussion + example
-     - BODY 3: Opinion — solely your personal stance + clear justification
-     - CON: Sum-up both views + restate opinion clearly
+     4-PARAGRAPH MANDATORY OPINION ARCHITECTURE:
+     - INTRO: Paraphrase the question + opinion
+     - BODY 1: On your opinion side (1 main reason + supporting reasons + example)
+     - BODY 2: On your opinion side (1 main reason + supporting reasons + example)
+     - CON: Sum-up all main points + restate opinion
      ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
-      side: "non_opinion",
-      title: "Body 1 (1st View — Managers Only): Decisive Action, Expertise & Accountability",
-      theme: "Top-Down Speed, Strategic Visibility & Crisis Leadership",
+      side: "strong_opinion",
+      title: "Body 1 (Opinion — Main Reason 1): Harm to Independent Retailers & Local Economies",
+      theme: "Small Business Closures, Bulk Purchasing & High-Street Decline",
       mainReason:
-        "On the one hand, advocates of top-down management argue that restricting authority to executives ensures decisive action, accountability, and strategic consistency.",
+        "The primary concern with this trend is its damaging impact on small, independent retailers and local economies.",
       supportingReasons:
-        "Senior leaders typically hold broader financial visibility and a bird's-eye understanding of long-term corporate priorities, enabling swift calls without endless committee debates or leaked confidential information.",
+        "Large shopping centres are typically dominated by national and multinational chains that can buy stock in bulk and offer lower prices than family-owned shops can afford to match. As customer numbers steadily decline on traditional high streets, many independent businesses are forced to close, which reduces local employment diversity and causes towns to lose their distinctive character.",
       example:
-        "During sudden supply-chain disruptions or corporate restructurings, for example, rapid executive decisions prevent costly paralysis that could threaten jobs across the organisation.",
+        "In many parts of the United Kingdom, for example, the growth of large out-of-town retail parks has contributed directly to widespread shop closures in historic town centres.",
       band9Snippet:
-        "“On the one hand, advocates of top-down management argue that restricting authority to executives ensures decisive action, accountability, and strategic consistency.”"
+        "“As customer numbers steadily decline on traditional high streets, many independent businesses are forced to close, which reduces local employment diversity and causes towns to lose their distinctive character.”"
     },
     {
       paraNumber: 2,
-      side: "non_opinion",
-      title: "Body 2 (2nd View — Include All Employees): Front-Line Insight, Morale & Retention",
-      theme: "Participatory Innovation, Ownership & Toyota Model",
-      mainReason:
-        "On the other hand, proponents of participatory workplaces contend that involving employees across all levels builds smarter, more resilient companies.",
-      supportingReasons:
-        "Front-line staff interact daily with customers and operational bottlenecks, meaning they frequently spot practical improvements that distant boardrooms overlook while gaining stronger workplace morale.",
-      example:
-        "Global manufacturers such as Toyota, for instance, achieved world-leading efficiency through participatory systems empowering factory workers to propose workflow fixes and halt lines whenever quality issues arise.",
-      band9Snippet:
-        "“Front-line staff interact daily with customers and operational bottlenecks, meaning they frequently spot practical improvements that distant boardrooms overlook.”"
-    },
-    {
-      paraNumber: 3,
       side: "strong_opinion",
-      title: "Body 3 (Opinion): Why Combining Executive Oversight with Employee Input Wins",
-      theme: "Dedicated Opinion Paragraph — Balanced Participatory Model",
+      title: "Body 2 (Opinion — Main Reason 2): Environmental Strain & Unplanned Consumption",
+      theme: "Private Vehicle Reliance, Emissions & Unnecessary Spending",
       mainReason:
-        "In my view, while executives must inevitably make urgent, confidential strategic calls, excluding employees from everyday decisions is short-sighted.",
+        "In addition to these economic effects, the growing preference for large shopping centres creates significant environmental and behavioural problems.",
       supportingReasons:
-        "When firms invite structured staff consultation on workflows, customer care, and workplace policies, they prevent costly boardroom groupthink and earn far faster buy-in during change.",
+        "Because such complexes are frequently situated on the outskirts of cities with extensive parking facilities, shoppers are far more likely to drive rather than walk or use public transport, leading to increased traffic congestion and carbon emissions. Furthermore, the carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items.",
       example:
-        "Giving workers a genuine voice fosters a deep sense of ownership and strengthens talent retention—turning passive rule-followers into committed problem-solvers who sustain lasting competitive success.",
+        "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with additional clothing or household products, generating avoidable financial strain and packaging waste.",
       band9Snippet:
-        "“In my view, while executives must inevitably make urgent, confidential strategic calls, excluding employees from everyday decisions is short-sighted.”"
+        "“Because such complexes are frequently situated on the outskirts of cities with extensive parking facilities, shoppers are far more likely to drive rather than walk or use public transport, leading to increased traffic congestion and carbon emissions.”"
     }
   ],
 
-  // 18 High-Band Vocabulary Items for Corporate Decision-Making
+  // 18 Natural, Formal Band 9 Vocabulary Items for Shopping Centres & Consumerism
   vocabList: [
     {
-      word: "Top-Down Management",
-      definition: "A hierarchical leadership style in which decisions are made by senior executives and passed downward.",
-      phonetic: "/ˌtɒp ˈdaʊn ˈmæn.ɪdʒ.mənt/",
-      term: "Top-Down Management",
-      meaning: "A system where bosses make all the decisions and staff follow them.",
-      example: "Advocates of top-down management argue that it ensures speed and strategic consistency.",
-      sampleSentence: "Advocates of top-down management argue that it ensures speed and strategic consistency.",
-      collocations: ["top-down management", "top-down directives", "centralised authority"]
+      word: "Independent Retailers",
+      definition: "Small, locally owned businesses that are not controlled by a large corporate chain.",
+      phonetic: "/ˌɪn.dɪˈpen.dənt ˈriː.teɪ.ləz/",
+      term: "Independent Retailers",
+      meaning: "Small neighbourhood shops owned and run by local people rather than big companies.",
+      example: "The shift towards large shopping centres has a damaging impact on small, independent retailers.",
+      sampleSentence: "The shift towards large shopping centres has a damaging impact on small, independent retailers.",
+      collocations: ["small, independent retailers", "family-owned shops", "local businesses"]
     },
     {
-      word: "Participatory Systems",
-      definition: "Workplace frameworks that actively invite staff at all levels to contribute ideas and decisions.",
-      phonetic: "/pɑːˌtɪs.ɪˈpeɪ.tər.i ˈsɪs.təmz/",
-      term: "Participatory Systems",
-      meaning: "Company setups where regular employees take part in making improvements and decisions.",
-      example: "Toyota built world-leading efficiency through participatory systems empowering factory staff.",
-      sampleSentence: "Toyota built world-leading efficiency through participatory systems empowering factory staff.",
-      collocations: ["participatory systems", "inclusive decision-making", "collaborative culture"]
+      word: "Multinational Chains",
+      definition: "Large retail corporations operating identical branches across multiple regions or countries.",
+      phonetic: "/ˌmʌl.tiˈnæʃ.ən.əl tʃeɪnz/",
+      term: "Multinational Chains",
+      meaning: "Very large brand-name companies with stores in many cities and countries.",
+      example: "Large shopping centres are typically dominated by national and multinational chains.",
+      sampleSentence: "Large shopping centres are typically dominated by national and multinational chains.",
+      collocations: ["national and multinational chains", "major retail chains", "corporate retailers"]
     },
     {
-      word: "Front-Line Staff",
-      definition: "Employees working directly with customers, products, or daily operations rather than in executive offices.",
-      phonetic: "/ˌfrʌnt ˈlaɪn stɑːf/",
-      term: "Front-Line Staff",
-      meaning: "Everyday workers dealing directly with customers or production tasks.",
-      example: "Front-line staff frequently spot practical improvements that distant boardrooms overlook.",
-      sampleSentence: "Front-line staff frequently spot practical improvements that distant boardrooms overlook.",
-      collocations: ["front-line staff", "front-line employee input", "operational insight"]
+      word: "Buy Stock in Bulk",
+      definition: "To purchase goods in very large quantities in order to secure lower unit costs.",
+      phonetic: "/baɪ stɒk ɪn bʌlk/",
+      term: "Buy Stock in Bulk",
+      meaning: "Buy huge quantities of products at once to get cheaper prices from suppliers.",
+      example: "Large chains can buy stock in bulk and offer lower prices than small shops can match.",
+      sampleSentence: "Large chains can buy stock in bulk and offer lower prices than small shops can match.",
+      collocations: ["buy stock in bulk", "lower unit costs", "competitive pricing"]
     },
     {
-      word: "Operational Bottlenecks",
-      definition: "Specific congestion points or inefficiencies inside daily workflows that slow down output.",
-      phonetic: "/ˌɒp.ərˈeɪ.ʃən.əl ˈbɒt.əl.neks/",
-      term: "Operational Bottlenecks",
-      meaning: "Daily workflow blockages that slow work down or frustrate customers.",
-      example: "Workers interacting with technical workflows spot operational bottlenecks quickly.",
-      sampleSentence: "Workers interacting with technical workflows spot operational bottlenecks quickly.",
-      collocations: ["operational bottlenecks", "workflow improvements", "practical fixes"]
+      word: "Traditional High Streets",
+      definition: "Main town-centre shopping roads lined with local shops, cafés, and community services.",
+      phonetic: "/trəˈdɪʃ.ən.əl haɪ striːts/",
+      term: "Traditional High Streets",
+      meaning: "The main local shopping streets in the centre of a town or city.",
+      example: "Customer numbers steadily decline on traditional high streets when large retail parks open nearby.",
+      sampleSentence: "Customer numbers steadily decline on traditional high streets when large retail parks open nearby.",
+      collocations: ["traditional high streets", "historic town centres", "neighbourhood stores"]
     },
     {
-      word: "Sense of Ownership",
-      definition: "Personal pride and responsibility employees feel when they help shape workplace decisions.",
-      phonetic: "/sens əv ˈəʊ.nə.ʃɪp/",
-      term: "Sense of Ownership",
-      meaning: "Caring deeply about a project's success because you helped decide how to run it.",
-      example: "Giving workers a genuine voice fosters a deep sense of ownership and commitment.",
-      sampleSentence: "Giving workers a genuine voice fosters a deep sense of ownership and commitment.",
-      collocations: ["sense of ownership", "genuine voice", "committed problem-solvers"]
+      word: "Employment Diversity",
+      definition: "The presence of a healthy variety of job types and independent business owners in an area.",
+      phonetic: "/ɪmˈplɔɪ.mənt daɪˈvɜː.sə.ti/",
+      term: "Employment Diversity",
+      meaning: "Having many different kinds of jobs and small employers rather than only a few big firms.",
+      example: "Widespread shop closures reduce local employment diversity and weaken regional economies.",
+      sampleSentence: "Widespread shop closures reduce local employment diversity and weaken regional economies.",
+      collocations: ["local employment diversity", "regional employment", "economic resilience"]
     },
     {
-      word: "Talent Retention",
-      definition: "An organisation's ability to keep skilled, experienced employees from leaving for competitors.",
-      phonetic: "/ˈtæl.ənt rɪˈten.ʃən/",
-      term: "Talent Retention",
-      meaning: "Keeping good workers happy so they stay at the company long-term.",
-      example: "Inclusive workplaces boost job satisfaction and strengthen long-term talent retention.",
-      sampleSentence: "Inclusive workplaces boost job satisfaction and strengthen long-term talent retention.",
-      collocations: ["talent retention", "reduce staff turnover", "employee loyalty"]
+      word: "Distinctive Character",
+      definition: "The unique local atmosphere, architecture, and variety of shops that make a town memorable.",
+      phonetic: "/dɪˈstɪŋk.tɪv ˈkær.ək.tər/",
+      term: "Distinctive Character",
+      meaning: "The special local personality that makes one town feel different from another.",
+      example: "Replacing local shops with identical chains causes towns to lose their distinctive character.",
+      sampleSentence: "Replacing local shops with identical chains causes towns to lose their distinctive character.",
+      collocations: ["lose their distinctive character", "local identity", "commercial uniformity"]
     },
     {
-      word: "Decisive Action",
-      definition: "Prompt, firm choices made without hesitation during urgent or uncertain moments.",
-      phonetic: "/dɪˈsaɪ.sɪv ˈæk.ʃən/",
-      term: "Decisive Action",
-      meaning: "Quick, confident decisions taken when time matters.",
-      example: "Restricting authority to executives can ensure decisive action during market crises.",
-      sampleSentence: "Restricting authority to executives can ensure decisive action during market crises.",
-      collocations: ["decisive action", "swift executive decisions", "pivot rapidly"]
+      word: "Out-of-Town Retail Parks",
+      definition: "Large commercial shopping developments constructed outside central urban districts.",
+      phonetic: "/aʊt əv taʊn ˈriː.teɪl pɑːks/",
+      term: "Out-of-Town Retail Parks",
+      meaning: "Big shopping developments built outside the main town centre with large car parks.",
+      example: "The growth of out-of-town retail parks has contributed directly to shop closures downtown.",
+      sampleSentence: "The growth of out-of-town retail parks has contributed directly to shop closures downtown.",
+      collocations: ["out-of-town retail parks", "major retail complexes", "suburban developments"]
     },
     {
-      word: "Clear Accountability",
-      definition: "An unmistakable understanding of exactly who is responsible for the outcome of a decision.",
-      phonetic: "/klɪər əˌkaʊn.təˈbɪl.ə.ti/",
-      term: "Clear Accountability",
-      meaning: "Knowing clearly who is answerable if a plan succeeds or fails.",
-      example: "Centralised management offers speed and clear accountability in high-stakes decisions.",
-      sampleSentence: "Centralised management offers speed and clear accountability in high-stakes decisions.",
-      collocations: ["clear accountability", "ultimate responsibility", "executive oversight"]
+      word: "Widespread Shop Closures",
+      definition: "The permanent shutting down of numerous businesses across a district or town.",
+      phonetic: "/ˈwaɪd.spred ʃɒp ˈkləʊ.ʒəz/",
+      term: "Widespread Shop Closures",
+      meaning: "Many shops across a street or town closing down permanently.",
+      example: "Rising competition from large malls has led to widespread shop closures in historic centres.",
+      sampleSentence: "Rising competition from large malls has led to widespread shop closures in historic centres.",
+      collocations: ["widespread shop closures", "forced to close", "commercial decline"]
     },
     {
-      word: "Financial Visibility",
-      definition: "Full access to budgets, profit margins, cash flow, and company-wide financial performance.",
-      phonetic: "/faɪˈnæn.ʃəl ˌvɪz.əˈbɪl.ə.ti/",
-      term: "Financial Visibility",
-      meaning: "Seeing the complete financial picture of the entire business.",
-      example: "Senior managers typically possess broader financial visibility than junior staff.",
-      sampleSentence: "Senior managers typically possess broader financial visibility than junior staff.",
-      collocations: ["broader financial visibility", "corporate priorities", "strategic consistency"]
+      word: "Outskirts of Cities",
+      definition: "The outer residential or commercial edges located far from the central urban core.",
+      phonetic: "/ˈaʊt.skɜːts əv ˈsɪt.iz/",
+      term: "Outskirts of Cities",
+      meaning: "The outer edge of a city, away from the walkable downtown centre.",
+      example: "Large shopping centres are frequently situated on the outskirts of cities.",
+      sampleSentence: "Large shopping centres are frequently situated on the outskirts of cities.",
+      collocations: ["situated on the outskirts of cities", "outer urban areas", "extensive parking facilities"]
     },
     {
-      word: "Bird's-Eye Understanding",
-      definition: "A comprehensive high-level overview of how every department fits into company strategy.",
-      phonetic: "/ˌbɜːdz aɪ ˌʌn.dəˈstæn.dɪŋ/",
-      term: "Bird's-Eye Understanding",
-      meaning: "Seeing the whole company from above rather than just one small team.",
-      example: "Executives rely on a bird's-eye understanding of long-term corporate priorities.",
-      sampleSentence: "Executives rely on a bird's-eye understanding of long-term corporate priorities.",
-      collocations: ["bird's-eye understanding", "long-term priorities", "macro strategy"]
+      word: "Reliance on Private Vehicles",
+      definition: "Dependence on personal cars rather than walking, cycling, or public transit for daily travel.",
+      phonetic: "/rɪˈlaɪ.əns ɒn ˈpraɪ.vət ˈviː.ə.kəlz/",
+      term: "Reliance on Private Vehicles",
+      meaning: "Depending heavily on driving personal cars instead of walking or taking buses.",
+      example: "Out-of-town shopping centres encourage greater reliance on private vehicles.",
+      sampleSentence: "Out-of-town shopping centres encourage greater reliance on private vehicles.",
+      collocations: ["greater reliance on private vehicles", "public transport", "car use"]
     },
     {
-      word: "Costly Paralysis",
-      definition: "Expensive inability to act because too many people are debating or disagreeing.",
-      phonetic: "/ˈkɒst.li pəˈræl.ə.sɪs/",
-      term: "Costly Paralysis",
-      meaning: "Getting stuck doing nothing while arguing, costing the business money.",
-      example: "During sudden supply-chain disruptions, swift executive decisions prevent costly paralysis.",
-      sampleSentence: "During sudden supply-chain disruptions, swift executive decisions prevent costly paralysis.",
-      collocations: ["prevent costly paralysis", "endless committee debates", "decision lag"]
+      word: "Traffic Congestion",
+      definition: "Heavy road crowding that slows vehicles down and increases fuel use and exhaust emissions.",
+      phonetic: "/ˈtræf.ɪk kənˈdʒes.tʃən/",
+      term: "Traffic Congestion",
+      meaning: "Busy, slow-moving road traffic caused by too many vehicles travelling to the same place.",
+      example: "Driving to large shopping complexes leads to increased traffic congestion and carbon emissions.",
+      sampleSentence: "Driving to large shopping complexes leads to increased traffic congestion and carbon emissions.",
+      collocations: ["increased traffic congestion", "carbon emissions", "urban air quality"]
     },
     {
-      word: "Corporate Restructuring",
-      definition: "Reorganising a company's departments, finances, or workforce to stay competitive.",
-      phonetic: "/ˈkɔː.pər.ət ˌriːˈstrʌk.tʃər.ɪŋ/",
-      term: "Corporate Restructuring",
-      meaning: "Major company reorganisation during tough financial periods.",
-      example: "During corporate restructurings, leadership teams often must make urgent tough calls.",
-      sampleSentence: "During corporate restructurings, leadership teams often must make urgent tough calls.",
-      collocations: ["corporate restructuring", "market downturns", "difficult calls"]
+      word: "Commercial Environment",
+      definition: "A space intentionally organised around retail displays, promotions, and consumer spending.",
+      phonetic: "/kəˈmɜː.ʃəl ɪnˈvaɪ.rən.mənt/",
+      term: "Commercial Environment",
+      meaning: "An indoor space designed specifically to attract attention and encourage shopping.",
+      example: "The carefully planned commercial environment of modern malls encourages unplanned spending.",
+      sampleSentence: "The carefully planned commercial environment of modern malls encourages unplanned spending.",
+      collocations: ["carefully planned commercial environment", "retail setting", "promotional displays"]
     },
     {
-      word: "Distant Boardrooms",
-      definition: "Senior executive meeting rooms disconnected from day-to-day operational realities.",
-      phonetic: "/ˈdɪs.tənt ˈbɔːd.ruːmz/",
-      term: "Distant Boardrooms",
-      meaning: "Top-floor bosses who are out of touch with everyday shop-floor work.",
-      example: "Front-line workers notice practical fixes that distant boardrooms routinely overlook.",
-      sampleSentence: "Front-line workers notice practical fixes that distant boardrooms routinely overlook.",
-      collocations: ["distant boardrooms", "overlook practical improvements", "disconnect"]
+      word: "Unplanned Spending",
+      definition: "Purchasing extra items that a consumer had not intended to buy before entering a store.",
+      phonetic: "/ʌnˈplænd ˈspen.dɪŋ/",
+      term: "Unplanned Spending",
+      meaning: "Buying extra things on the spot that you did not actually plan to buy.",
+      example: "Modern malls often encourage unplanned spending on unnecessary items.",
+      sampleSentence: "Modern malls often encourage unplanned spending on unnecessary items.",
+      collocations: ["encourage unplanned spending", "unnecessary items", "excessive consumption"]
     },
     {
-      word: "Workplace Morale",
-      definition: "The overall confidence, enthusiasm, and emotional wellbeing of staff at work.",
-      phonetic: "/ˈwɜːk.pleɪs məˈrɑːl/",
-      term: "Workplace Morale",
-      meaning: "How happy, valued, and motivated employees feel at their jobs.",
-      example: "Inclusive decision-making unlocks practical innovation and stronger workplace morale.",
-      sampleSentence: "Inclusive decision-making unlocks practical innovation and stronger workplace morale.",
-      collocations: ["stronger workplace morale", "job satisfaction", "boost morale"]
+      word: "Essential Goods",
+      definition: "Basic everyday necessities such as food, medicine, and core household supplies.",
+      phonetic: "/ɪˈsen.ʃəl ɡʊdz/",
+      term: "Essential Goods",
+      meaning: "Everyday items people genuinely need to buy, such as groceries or basic supplies.",
+      example: "Shoppers visiting a mall for a few essential goods often leave with extra products.",
+      sampleSentence: "Shoppers visiting a mall for a few essential goods often leave with extra products.",
+      collocations: ["essential goods", "daily essentials", "non-essential purchases"]
     },
     {
-      word: "Passive Rule-Followers",
-      definition: "Workers who merely obey instructions mechanically without contributing initiative or ideas.",
-      phonetic: "/ˈpæs.ɪv ruːl ˈfɒl.əʊ.əz/",
-      term: "Passive Rule-Followers",
-      meaning: "Staff who only do what they are told and never try to improve things.",
-      example: "Empowering staff turns passive rule-followers into committed problem-solvers.",
-      sampleSentence: "Empowering staff turns passive rule-followers into committed problem-solvers.",
-      collocations: ["passive rule-followers", "committed problem-solvers", "active engagement"]
+      word: "Financial Strain",
+      definition: "Budgetary pressure or difficulty caused by spending beyond comfortable household limits.",
+      phonetic: "/faɪˈnæn.ʃəl streɪn/",
+      term: "Financial Strain",
+      meaning: "Money stress caused by buying too many extra items.",
+      example: "Frequent unplanned purchases can generate avoidable financial strain for families.",
+      sampleSentence: "Frequent unplanned purchases can generate avoidable financial strain for families.",
+      collocations: ["avoidable financial strain", "household budgets", "unnecessary expenditure"]
     },
     {
-      word: "Executive Oversight",
-      definition: "High-level supervision and strategic guidance maintained by senior leadership.",
-      phonetic: "/ɪɡˈzek.jʊ.tɪv ˈəʊ.və.saɪt/",
-      term: "Executive Oversight",
-      meaning: "Top managers guiding overall direction while listening to staff input.",
-      example: "Combining executive oversight with employee input creates the strongest organisations.",
-      sampleSentence: "Combining executive oversight with employee input creates the strongest organisations.",
-      collocations: ["executive oversight", "high-stakes strategic decisions", "balanced governance"]
+      word: "Packaging Waste",
+      definition: "Discarded plastic wrapping, boxes, and retail bags resulting from high-volume purchases.",
+      phonetic: "/ˈpæk.ɪ.dʒɪŋ weɪst/",
+      term: "Packaging Waste",
+      meaning: "Throwaway bags, boxes, and plastic wrappers produced by frequent shopping.",
+      example: "Excessive retail consumption generates avoidable financial strain and packaging waste.",
+      sampleSentence: "Excessive retail consumption generates avoidable financial strain and packaging waste.",
+      collocations: ["packaging waste", "environmental harm", "municipal waste"]
     },
     {
-      word: "Groupthink",
-      definition: "Poor collective judgement occurring when a small, uniform leadership group avoids dissent.",
-      phonetic: "/ˈɡruːp.θɪŋk/",
-      term: "Groupthink",
-      meaning: "When everyone in a small leadership circle agrees blindly and misses big mistakes.",
-      example: "Inviting diverse employee perspectives helps companies avoid executive groupthink.",
-      sampleSentence: "Inviting diverse employee perspectives helps companies avoid executive groupthink.",
-      collocations: ["prevent groupthink", "challenge assumptions", "diverse perspectives"]
+      word: "Practical Convenience",
+      definition: "The straightforward everyday ease of completing several tasks efficiently in one place.",
+      phonetic: "/ˈpræk.tɪ.kəl kənˈviː.ni.əns/",
+      term: "Practical Convenience",
+      meaning: "The real everyday usefulness of finding many different shops in one building.",
+      example: "Although large shopping centres offer practical convenience, their wider effects are negative.",
+      sampleSentence: "Although large shopping centres offer practical convenience, their wider effects are negative.",
+      collocations: ["practical convenience", "single location", "overall impact"]
     },
     {
-      word: "Competitive Success",
-      definition: "Sustained ability to outperform market rivals through efficiency and innovation.",
-      phonetic: "/kəmˈpet.ɪ.tɪv səkˈses/",
-      term: "Competitive Success",
-      meaning: "Long-term business strength that beats competing companies.",
-      example: "Inclusive organisations achieve stronger morale and lasting competitive success.",
-      sampleSentence: "Inclusive organisations achieve stronger morale and lasting competitive success.",
-      collocations: ["lasting competitive success", "resilient organisations", "long-term performance"]
+      word: "Undermine Local Businesses",
+      definition: "To gradually weaken the competitiveness and long-term survival of neighbourhood shops.",
+      phonetic: "/ˌʌn.dəˈmaɪn ˈləʊ.kəl ˈbɪz.nə.sɪz/",
+      term: "Undermine Local Businesses",
+      meaning: "Slowly weaken small local shops so it becomes very hard for them to survive.",
+      example: "Large retail complexes tend to undermine independent local businesses over time.",
+      sampleSentence: "Large retail complexes tend to undermine independent local businesses over time.",
+      collocations: ["undermine independent local businesses", "damaging impact", "economic harm"]
     }
   ],
 
   vocabHunt: [
-    "top-down management",
-    "participatory systems",
-    "front-line staff",
-    "operational bottlenecks",
-    "sense of ownership",
-    "talent retention",
-    "decisive action",
-    "clear accountability",
-    "financial visibility",
-    "bird's-eye understanding",
-    "costly paralysis",
-    "corporate restructuring",
-    "distant boardrooms",
-    "workplace morale",
-    "passive rule-followers",
-    "executive oversight",
-    "groupthink",
-    "competitive success"
+    "independent retailers",
+    "multinational chains",
+    "buy stock in bulk",
+    "traditional high streets",
+    "employment diversity",
+    "distinctive character",
+    "out-of-town retail parks",
+    "widespread shop closures",
+    "outskirts of cities",
+    "reliance on private vehicles",
+    "traffic congestion",
+    "commercial environment",
+    "unplanned spending",
+    "essential goods",
+    "financial strain",
+    "packaging waste",
+    "practical convenience",
+    "undermine local businesses"
   ],
 
   connectorsTier: {
     sTier: [
-      "Although executives must inevitably take the lead on urgent, high-stakes matters, I believe that…",
-      "On the one hand, advocates of top-down management argue that…",
-      "On the other hand, I agree with those who contend that involving employees…",
-      "By combining executive oversight with front-line employee input, companies unlock…"
+      "In my view, this is a largely negative development, as it…",
+      "The primary concern with this trend is its damaging impact on…",
+      "In addition to these economic effects, the growing preference for… creates…",
+      "In conclusion, although large shopping centres may offer practical convenience, I believe…"
     ],
     aTier: [
-      "When ultimate responsibility rests with a small leadership team, companies can pivot rapidly…",
-      "Equally important, giving workers a genuine voice fosters a deep sense of ownership…",
-      "In conclusion, while centralised management offers speed and clear accountability, I firmly believe…",
-      "…turning passive rule-followers into committed problem-solvers."
+      "As customer numbers steadily decline on traditional high streets,…",
+      "Because such complexes are frequently situated on the outskirts of cities,…",
+      "Furthermore, the carefully planned commercial environment of modern malls often encourages…",
+      "…which reduces local employment diversity and causes towns to lose their distinctive character."
     ],
     bTier: [
-      "During sudden supply-chain disruptions or corporate restructurings, for example,…",
-      "Global manufacturers such as Toyota, for instance, famously built world-leading efficiency…",
-      "…meaning they frequently spot practical improvements that distant boardrooms overlook."
+      "In many parts of the United Kingdom, for example, the growth of…",
+      "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with…",
+      "…leading to increased traffic congestion and carbon emissions."
     ]
   },
 
   strategicLinkers: [
     {
-      zone: "Zone 1: Introduction — Paraphrase Both Views + Clear Opinion",
+      zone: "Zone 1: Introduction — Formal Paraphrase + Clear Opinion",
       badge: "Opening Stance",
       placementRule:
-        "Paraphrase BOTH views neutrally in Sentence 1 and state your exact opinion clearly in Sentence 2 (acknowledging executives' crisis role while backing employee inclusion).",
+        "Paraphrase the consumer trend in clean formal English in Sentence 1, then state your clear opinion and preview BOTH Body 1 & Body 2 reasons in Sentence 2.",
       items: [
         {
-          phrase: "Opinions remain divided over whether corporate decisions should rest exclusively with… or involve…",
-          functionDesc: "Clean neutral paraphrase framing the exact Managers-Only vs All-Employees debate.",
+          phrase: "In recent years, an increasing number of consumers have chosen to… rather than…",
+          functionDesc: "Natural, formal IELTS paraphrase avoiding clumsy or forced vocabulary.",
           example:
-            "Opinions remain divided over whether corporate decisions should rest exclusively with senior managers or involve input from the wider workforce."
+            "In recent years, an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores."
         },
         {
-          phrase: "Although executives must inevitably take the lead on…, I believe that including employees…",
-          functionDesc: "Nuanced Band 9 thesis stating your clear opinion without sounding naive or one-sided.",
+          phrase: "In my view, this is a largely negative development, as it… and encourages…",
+          functionDesc: "Direct, authoritative academic thesis stating your exact opinion and two main reasons.",
           example:
-            "Although executives must inevitably take the lead on urgent, high-stakes matters, I believe that including employees in decision-making ultimately delivers stronger innovation, higher morale, and better long-term business performance."
+            "In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles."
         }
       ]
     },
     {
-      zone: "Zone 2: Body 1 — Discuss View 1 Fairly (Managers Only)",
-      badge: "View 1 Pillar",
+      zone: "Zone 2: Body 1 — Opinion Reason 1 (Local Businesses & Town Centres)",
+      badge: "Opinion Pillar 1",
       placementRule:
-        "Use objective attribution ('advocates of top-down management argue that...') so examiners see you presenting View 1 fairly without contradicting your own stance.",
+        "Open with a clear formal topic sentence, explain the economic mechanism (bulk purchasing → lower prices → shop closures), and anchor with a realistic example.",
       items: [
         {
-          phrase: "On the one hand, advocates of top-down management argue that…",
-          functionDesc: "Neutral attribution framing why supporters favour executive-only authority.",
+          phrase: "The primary concern with this trend is its damaging impact on…",
+          functionDesc: "Measured, formal academic topic sentence for Body Paragraph 1.",
           example:
-            "On the one hand, advocates of top-down management argue that restricting authority to executives ensures decisive action, accountability, and strategic consistency."
+            "The primary concern with this trend is its damaging impact on small, independent retailers and local economies."
         },
         {
-          phrase: "When ultimate responsibility rests with a small leadership team, companies can…",
-          functionDesc: "Logical development explaining how centralised speed protects businesses in downturns.",
+          phrase: "As customer numbers steadily decline on…, many independent businesses are forced to…",
+          functionDesc: "Natural cause-and-effect sentence connecting mall growth to local decline.",
           example:
-            "When ultimate responsibility rests with a small leadership team, companies can pivot rapidly during market downturns or crises."
+            "As customer numbers steadily decline on traditional high streets, many independent businesses are forced to close, which reduces local employment diversity and causes towns to lose their distinctive character."
         }
       ]
     },
     {
-      zone: "Zone 3: Body 2 — Discuss 2nd View Fairly (Include All Employees)",
-      badge: "2nd View Pillar",
+      zone: "Zone 3: Body 2 — Opinion Reason 2 (Environment & Unplanned Spending)",
+      badge: "Opinion Pillar 2",
       placementRule:
-        "Keep Body 2 objectively attributed ('proponents of participatory workplaces contend that...') before dedicating Body 3 solely to your personal opinion.",
+        "Use a smooth retrospective transition ('In addition to these economic effects,') to link Body 1 to Body 2, then develop transport emissions and unplanned consumption.",
       items: [
         {
-          phrase: "On the other hand, proponents of participatory workplaces contend that involving employees…",
-          functionDesc: "Objective attribution framing why supporters favour inclusive employee participation.",
+          phrase: "In addition to these economic effects, the growing preference for… creates significant…",
+          functionDesc: "Band 9 cohesive bridge connecting Body 1's economic point to Body 2's environmental & behavioural point.",
           example:
-            "On the other hand, proponents of participatory workplaces contend that involving employees across all levels builds smarter, more resilient companies."
+            "In addition to these economic effects, the growing preference for large shopping centres creates significant environmental and behavioural problems."
         },
         {
-          phrase: "Global manufacturers such as Toyota, for instance, achieved world-leading efficiency through…",
-          functionDesc: "Gold-standard real-world evidence proving front-line employee input drives operational excellence.",
+          phrase: "Furthermore, the carefully planned commercial environment of modern malls often encourages…",
+          functionDesc: "Clean formal addition moving from transport emissions to consumer spending habits.",
           example:
-            "Global manufacturers such as Toyota, for instance, achieved world-leading efficiency through participatory systems empowering factory workers to propose workflow fixes and halt lines whenever quality issues arise."
+            "Furthermore, the carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items."
         }
       ]
     },
     {
-      zone: "Zone 4: Body 3 — Dedicated Opinion Paragraph (Solely Your Stance)",
-      badge: "Body 3 • Opinion",
+      zone: "Zone 4: Concrete Academic Examples (Bodies 1 & 2)",
+      badge: "Natural Evidence",
       placementRule:
-        "Open Body 3 unmistakably with your own voice ('In my view...') and explain why structured employee participation paired with executive oversight outperforms extreme top-down control.",
+        "Keep examples realistic, specific, and understated—avoid exaggerated claims or informal language.",
       items: [
         {
-          phrase: "In my view, while executives must inevitably…, excluding employees from everyday decisions is…",
-          functionDesc: "Crisp, mature opinion opener separating Body 3 cleanly from the two objective views.",
+          phrase: "In many parts of the United Kingdom, for example, the growth of… has contributed directly to…",
+          functionDesc: "Authentic, formal real-world example illustrating Body 1.",
           example:
-            "In my view, while executives must inevitably make urgent, confidential strategic calls, excluding employees from everyday decisions is short-sighted."
+            "In many parts of the United Kingdom, for example, the growth of large out-of-town retail parks has contributed directly to widespread shop closures in historic town centres."
         },
         {
-          phrase: "Giving workers a genuine voice fosters…, turning passive rule-followers into…",
-          functionDesc: "High-impact closing justification linking employee voice to retention and competitive success.",
+          phrase: "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with…",
+          functionDesc: "Clear everyday illustration supporting Body 2's consumption point.",
           example:
-            "Giving workers a genuine voice fosters a deep sense of ownership and strengthens talent retention—turning passive rule-followers into committed problem-solvers who sustain lasting competitive success."
+            "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with additional clothing or household products, generating avoidable financial strain and packaging waste."
         }
       ]
     },
     {
-      zone: "Zone 5: Conclusion — Sum-Up Both Views + Restate Opinion",
+      zone: "Zone 5: Conclusion — Sum-Up All Main Points + Restate Opinion",
       badge: "Final Verdict",
       placementRule:
-        "Acknowledge View 1 concisely in a concessive clause, reaffirm your support for inclusive decision-making, and synthesize the hybrid executive + employee payoff.",
+        "Keep the conclusion concise and formal: briefly note practical convenience, restate your negative verdict, and sum up both main points cleanly.",
       items: [
         {
-          phrase: "In conclusion, while centralised management offers…, I firmly believe that inclusive decision-making…",
-          functionDesc: "Mirrors your Introduction stance 100% in fresh, elevated vocabulary.",
+          phrase: "In conclusion, although large shopping centres may offer…, I believe that…",
+          functionDesc: "Measured academic closing sentence reaffirming your opinion.",
           example:
-            "In conclusion, while centralised management offers speed and clear accountability during high-stakes strategic decisions, I firmly believe that inclusive decision-making brings greater overall benefits."
+            "In conclusion, although large shopping centres may offer practical convenience, I believe that the growing reliance on them is a negative development overall."
         },
         {
-          phrase: "By combining executive oversight with front-line employee input, companies unlock…",
-          functionDesc: "Memorable Band 9 closing sentence uniting innovation, morale, and competitive success.",
+          phrase: "Their tendency to undermine… while increasing… causes lasting economic and environmental harm.",
+          functionDesc: "Clean final summary uniting Body 1 and Body 2 without repeating exact wording.",
           example:
-            "By combining executive oversight with front-line employee input, companies unlock practical innovation, stronger workplace morale, and lasting competitive success."
+            "Their tendency to undermine independent local businesses while increasing car use and unnecessary consumption causes lasting economic and environmental harm."
         }
       ]
     }
   ],
 
-  // 14 High-Utility Academic Collocations
+  // 14 Natural Formal Academic Collocations
   powerExpressions: [
     {
-      expression: "Top-down management",
-      meaning: "Leadership approach where senior bosses take decisions unilaterally.",
-      example: "Advocates of top-down management emphasise speed and clear accountability."
+      expression: "Make their purchases at",
+      meaning: "Formal academic alternative to 'buy things from' or 'shop at'.",
+      example: "More consumers now choose to make their purchases at large shopping centres."
     },
     {
-      expression: "Decisive action",
-      meaning: "Prompt, confident choices made without delay during urgent situations.",
-      example: "Centralised leadership enables decisive action during sudden market shocks."
+      expression: "Damaging impact on",
+      meaning: "Clear, formal way to introduce a serious negative consequence.",
+      example: "The primary concern is its damaging impact on small, independent retailers."
     },
     {
-      expression: "Bird's-eye understanding",
-      meaning: "High-level strategic perspective across all departments and budgets.",
-      example: "Senior leaders bring a bird's-eye understanding of long-term corporate priorities."
+      expression: "Buy stock in bulk",
+      meaning: "Purchase inventory in large quantities to lower unit costs.",
+      example: "Multinational chains can buy stock in bulk and undercut smaller shops."
     },
     {
-      expression: "Prevent costly paralysis",
-      meaning: "Avoid expensive inaction caused by endless internal disagreements.",
-      example: "Swift executive choices during supply-chain crises prevent costly paralysis."
+      expression: "Traditional high streets",
+      meaning: "Historic central streets lined with neighbourhood retail shops.",
+      example: "Customer numbers steadily decline on traditional high streets."
     },
     {
-      expression: "Operational bottlenecks",
-      meaning: "Everyday friction points slowing down workflows or hurting customer service.",
-      example: "Front-line workers quickly recognise operational bottlenecks that boardrooms miss."
+      expression: "Local employment diversity",
+      meaning: "A varied mix of local employers and independent business owners.",
+      example: "Shop closures reduce local employment diversity across smaller towns."
     },
     {
-      expression: "Distant boardrooms",
-      meaning: "Executive offices removed from real day-to-day shop-floor experience.",
-      example: "Involving staff surfaces practical ideas that distant boardrooms overlook."
+      expression: "Distinctive character",
+      meaning: "The authentic local identity and variety of a town or district.",
+      example: "Standardised chains can cause historic towns to lose their distinctive character."
     },
     {
-      expression: "Genuine voice",
-      meaning: "Real, respected influence over workplace choices rather than token surveys.",
-      example: "Giving employees a genuine voice lifts commitment across the company."
+      expression: "Out-of-town retail parks",
+      meaning: "Large shopping developments constructed outside central urban zones.",
+      example: "Out-of-town retail parks have contributed to closures in historic town centres."
     },
     {
-      expression: "Sense of ownership",
-      meaning: "Personal pride and accountability for outcomes workers helped design.",
-      example: "Collaborative planning creates a deep sense of ownership among team members."
+      expression: "Situated on the outskirts of cities",
+      meaning: "Located along the outer boundary of a city rather than in walkable centres.",
+      example: "Because such complexes are situated on the outskirts of cities, more people drive."
     },
     {
-      expression: "Talent retention",
-      meaning: "Keeping skilled, high-performing staff loyal over the long term.",
-      example: "Participatory cultures strengthen job satisfaction and long-term talent retention."
+      expression: "Extensive parking facilities",
+      meaning: "Large car parks designed to accommodate thousands of private vehicles.",
+      example: "Extensive parking facilities encourage shoppers to rely on private cars."
     },
     {
-      expression: "Passive rule-followers",
-      meaning: "Disengaged employees who simply obey instructions without initiative.",
-      example: "Inclusion turns passive rule-followers into committed problem-solvers."
+      expression: "Reliance on private vehicles",
+      meaning: "Dependence on personal cars instead of walking or public transport.",
+      example: "Out-of-town malls increase reliance on private vehicles and raise emissions."
     },
     {
-      expression: "Participatory systems",
-      meaning: "Structured mechanisms inviting employees to suggest and enact improvements.",
-      example: "Toyota achieved world-class quality through participatory systems on its factory floor."
+      expression: "Carefully planned commercial environment",
+      meaning: "An interior retail layout structured to encourage longer browsing and higher spending.",
+      example: "The carefully planned commercial environment of modern malls encourages unplanned spending."
     },
     {
-      expression: "Executive oversight",
-      meaning: "Senior strategic guidance balanced alongside broader staff consultation.",
-      example: "Pairing executive oversight with employee input yields resilient companies."
+      expression: "Unplanned spending",
+      meaning: "Buying extra goods that were not part of a shopper's original intention.",
+      example: "Promotional displays inside shopping centres frequently lead to unplanned spending."
     },
     {
-      expression: "High-stakes strategic decisions",
-      meaning: "Major corporate choices involving heavy financial or legal risk.",
-      example: "Executives must inevitably lead urgent, high-stakes strategic decisions."
+      expression: "Avoidable financial strain",
+      meaning: "Unnecessary pressure on household budgets caused by buying extra items.",
+      example: "Repeated impulse shopping creates avoidable financial strain and packaging waste."
     },
     {
-      expression: "Lasting competitive success",
-      meaning: "Enduring market advantage powered by innovation and engaged staff.",
-      example: "Inclusive companies unlock stronger morale and lasting competitive success."
+      expression: "Practical convenience",
+      meaning: "The everyday ease of accessing several stores in one location.",
+      example: "Although shopping centres offer practical convenience, their wider effects are negative."
     }
   ],
 
-  // 4 Guided Brainstorm Cards
+  // 4 Guided Brainstorm Cards (Aligned with 4-Paragraph Opinion Format)
   brainstormCards: [
     {
       id: "card-1",
       stepNum: 1,
-      badge: "View 1 • Managers Only (Speed & Strategy)",
-      title: "Why Do Some People Think Only Managers Should Decide?",
+      badge: "Body 1 • Opinion Reason 1 (Local Economy)",
+      title: "How Do Large Shopping Centres Affect Small Local Businesses?",
       question:
-        "What real advantages does a company gain when senior managers hold exclusive decision-making authority?",
+        "Why do small, independent shops struggle to survive when most consumers shift to large shopping centres?",
       thinkingLens:
-        "Think about speed during a crisis, big-picture financial data, confidentiality, and clear accountability.",
+        "Trace the formal chain: national chains buy stock in bulk → lower prices → falling high-street footfall → shop closures & loss of local character.",
       selfCheck:
-        "Did you mention decisive speed, strategic/financial visibility, confidentiality, or preventing committee paralysis?",
+        "Did you use formal phrases like 'independent retailers', 'buy stock in bulk', 'employment diversity', and 'distinctive character'?",
       idea:
-        "Senior managers hold broader financial visibility and strategic expertise, allowing companies to act swiftly with clear accountability during crises without committee paralysis or leaks.",
+        "National and multinational chains inside shopping centres buy stock in bulk at prices family-owned shops cannot match, forcing independent businesses to close and reducing local employment diversity.",
       promptInsight:
-        "Forms a fair, balanced Body Paragraph 1 representing View 1 objectively before you present your preferred stance in Body 2.",
-      collocations: ["top-down management", "decisive action", "costly paralysis"],
+        "Forms Body Paragraph 1 (Opinion Reason 1) in clean, formal IELTS academic English.",
+      collocations: ["independent retailers", "buy stock in bulk", "widespread shop closures"],
       example:
-        "Swift executive decisions during sudden supply-chain disruptions or urgent corporate restructurings."
+        "The growth of out-of-town retail parks in the United Kingdom contributing to shop closures in historic town centres."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "View 2 • Include Employees (Innovation)",
-      title: "What Do Regular Employees Know That Executives Often Miss?",
+      badge: "Body 2a • Opinion Reason 2 (Transport & Emissions)",
+      title: "Why Do Large Shopping Centres Increase Environmental Harm?",
       question:
-        "Why can front-line workers actually help companies make smarter, more practical decisions than boardrooms alone?",
+        "How does the location of modern shopping complexes influence how consumers travel?",
       thinkingLens:
-        "Think about who talks to customers every day, uses the software, and runs the machines—and how Toyota empowers factory workers.",
+        "Focus on urban location: built on the outskirts of cities + extensive parking facilities → driving instead of walking or public transport → traffic congestion & carbon emissions.",
       selfCheck:
-        "Did you link daily front-line experience → spotting operational bottlenecks → practical innovation?",
+        "Did you connect 'outskirts of cities' → 'reliance on private vehicles' → 'traffic congestion and carbon emissions'?",
       idea:
-        "Front-line staff interact daily with customers and workflows, enabling them to spot operational bottlenecks and practical improvements that distant boardrooms routinely overlook.",
+        "Because large shopping complexes are frequently situated on the outskirts of cities with extensive parking facilities, shoppers drive rather than walk or use public transport, increasing traffic congestion and carbon emissions.",
       promptInsight:
-        "Opens Body Paragraph 2 (2nd View — Include All Employees) objectively with concrete business logic—not just 'it feels nicer'.",
-      collocations: ["front-line staff", "operational bottlenecks", "distant boardrooms"],
+        "Opens Body Paragraph 2 (Opinion Reason 2) with clear, formal environmental reasoning.",
+      collocations: ["outskirts of cities", "reliance on private vehicles", "carbon emissions"],
       example:
-        "Toyota empowering factory workers to propose workflow fixes and stop production lines when defects appear."
+        "Heavy weekend vehicle flows around suburban shopping centres worsening local air quality."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "View 2 • Include Employees (Morale & Loyalty)",
-      title: "How Does Inclusion Change Employee Motivation & Turnover?",
+      badge: "Body 2b • Opinion Reason 2 (Consumer Behaviour)",
+      title: "How Does the Mall Environment Affect Consumer Spending Habits?",
       question:
-        "What happens to staff morale, effort, and loyalty when employees have a genuine voice versus zero say?",
+        "Why do people often buy more than they need when visiting a large shopping centre?",
       thinkingLens:
-        "Compare passive rule-followers carrying out top-down orders against engaged employees who feel genuine ownership.",
+        "Connect the commercial environment → unplanned spending on unnecessary goods → avoidable financial strain + packaging waste.",
       selfCheck:
-        "Did you connect genuine voice → sense of ownership → higher job satisfaction & stronger talent retention?",
+        "Did you avoid informal slang and use formal phrases like 'commercial environment', 'unplanned spending', and 'packaging waste'?",
       idea:
-        "Giving workers a genuine voice fosters a deep sense of ownership, raises job satisfaction, and boosts talent retention—turning passive rule-followers into committed problem-solvers.",
+        "The carefully planned commercial environment of modern malls encourages unplanned spending on unnecessary items, generating avoidable financial strain for households and additional packaging waste.",
       promptInsight:
-        "Powers Body Paragraph 3 (Dedicated Opinion) by showing why employee voice directly boosts retention and long-term performance.",
-      collocations: ["sense of ownership", "talent retention", "passive rule-followers"],
+        "Completes Body Paragraph 2 cleanly with a natural everyday example.",
+      collocations: ["commercial environment", "unplanned spending", "financial strain"],
       example:
-        "Consultative tech and manufacturing firms achieving far lower staff turnover than rigid authoritarian rivals."
+        "Shoppers visiting for a few essential goods leaving with extra clothing or household products."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Exam Strategy • 'All Decisions Only' Nuance",
-      title: "How Do We Give a Mature Band 9 Opinion on Both Views?",
+      badge: "Tone & Format • Formal 4-Paragraph Precision",
+      title: "How Do We Keep the Essay Natural, Formal, and Clear in 4 Paragraphs?",
       question:
-        "Does supporting employee inclusion mean staff must vote on every single confidential merger or emergency?",
+        "What makes an IELTS opinion essay sound authentically Band 9 rather than mechanical or informal?",
       thinkingLens:
-        "Spot the extreme word 'ALL decisions... managers ONLY': combine executive oversight on urgent high-stakes calls with active employee input everywhere else.",
+        "Use natural formal phrasing (avoid journalistic buzzwords), state your opinion clearly in Intro, keep BOTH Body 1 and Body 2 on your opinion side, and sum up cleanly in Conclusion.",
       selfCheck:
-        "Did you confirm your opinion is unmistakably clear in Intro, dedicated Body 3 (Opinion), AND Conclusion while discussing both views fairly in Body 1 and Body 2?",
+        "Did you check that Intro has Paraphrase + Opinion, Body 1 & Body 2 both support your opinion, and Conclusion sums up + restates?",
       idea:
-        "While executives must still lead urgent high-stakes strategic calls, inclusive decision-making brings far greater overall benefits by uniting executive oversight with front-line input.",
+        "Use understated, accurate formal English across 4 well-balanced paragraphs: Intro (paraphrase + opinion), Body 1 (local economy), Body 2 (environment & spending), and Conclusion (summary + restatement).",
       promptInsight:
-        "This realistic hybrid nuance anchors Body Paragraph 3 (Opinion) and keeps your stance 100% consistent across all 5 paragraphs.",
-      collocations: ["executive oversight", "high-stakes strategic decisions", "lasting competitive success"],
+        "Matches the exact 4-paragraph mandatory format with natural, examiner-ready academic style.",
+      collocations: ["largely negative development", "damaging impact", "practical convenience"],
       example:
-        "Executives guiding capital strategy while empowering teams to shape workflows, customer care, and quality."
+        "Replacing journalistic buzzwords like 'mega-malls' or 'clone towns' with 'large shopping centres' and 'loss of distinctive character'."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Top-down management",
+      word: "Independent retailers",
       pos: "noun phrase",
-      meaning: "A hierarchical leadership model where senior executives make decisions unilaterally.",
-      naturalCollocation: "advocates of top-down management",
+      meaning: "Small, locally owned businesses operating independently of major corporate chains.",
+      naturalCollocation: "damaging impact on small, independent retailers",
       organicExample:
-        "On the one hand, advocates of top-down management argue that restricting authority to executives ensures decisive action and strategic consistency.",
+        "The primary concern with this trend is its damaging impact on small, independent retailers and local economies.",
       mechanicalPitfall:
-        "Avoid clunky phrasing like 'bosses only deciding from the top'; 'top-down management' is crisp, natural Band 9.",
-      examinerInsight: "Clean academic opener for Body Paragraph 1 (View 1)."
+        "Avoid informal or exaggerated wording like 'big malls crush little mom-and-pop shops'; 'small, independent retailers' is calm and strictly formal.",
+      examinerInsight: "Natural, precise academic phrasing that fits seamlessly into Body 1."
     },
     {
-      word: "Operational bottlenecks",
+      word: "Distinctive character",
       pos: "noun phrase",
-      meaning: "Everyday friction points in processes or workflows that delay output or degrade quality.",
-      naturalCollocation: "spot operational bottlenecks",
+      meaning: "The authentic local identity, heritage, and commercial variety of a town or neighbourhood.",
+      naturalCollocation: "cause towns to lose their distinctive character",
       organicExample:
-        "Front-line staff interact daily with technical workflows and operational bottlenecks that distant boardrooms overlook.",
+        "Widespread shop closures reduce local employment diversity and cause towns to lose their distinctive character.",
       mechanicalPitfall:
-        "Avoid vague phrasing like 'small daily problems in working'; 'operational bottlenecks' sounds genuinely executive.",
-      examinerInsight: "Elevates Body Paragraph 2 immediately with authentic business precision."
+        "Avoid journalistic slang such as 'clone towns'; 'lose their distinctive character' maintains genuine IELTS academic register.",
+      examinerInsight: "Elevates Body 1 without sounding forced or memorised."
     },
     {
-      word: "Sense of ownership",
+      word: "Reliance on private vehicles",
       pos: "noun phrase",
-      meaning: "Deep personal pride and responsibility for workplace goals a person helped shape.",
-      naturalCollocation: "foster a deep sense of ownership",
+      meaning: "Dependence on personal cars rather than walking or public transport for regular errands.",
+      naturalCollocation: "greater reliance on private vehicles",
       organicExample:
-        "Giving workers a genuine voice fosters a deep sense of ownership and strengthens long-term talent retention.",
+        "This shift harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.",
       mechanicalPitfall:
-        "Avoid flat phrasing like 'workers feel the company is theirs'; 'a deep sense of ownership' is idiomatic Band 9.",
-      examinerInsight: "Connects inclusion directly to measurable business performance."
+        "Avoid awkward hyphenated chains like 'car-dependent overconsumption'; natural noun phrases read far more fluently.",
+      examinerInsight: "Clear, formal phrasing ideal for both the Introduction and Body 2."
     },
     {
-      word: "Participatory systems",
+      word: "Unplanned spending",
       pos: "noun phrase",
-      meaning: "Organisational structures that actively invite employee suggestions and shared decision-making.",
-      naturalCollocation: "build efficiency through participatory systems",
+      meaning: "Purchasing additional items beyond what a consumer originally intended to buy.",
+      naturalCollocation: "encourage unplanned spending on unnecessary items",
       organicExample:
-        "Global manufacturers such as Toyota built world-leading efficiency through participatory systems empowering factory staff.",
+        "Furthermore, the carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items.",
       mechanicalPitfall:
-        "Avoid repetitive 'letting workers join decisions' throughout Body 2; alternate with 'participatory systems' and 'inclusive decision-making'.",
-      examinerInsight: "High-precision lexical variation for Body 2 and Conclusion."
+        "Avoid dramatic exaggerations like 'mountains of useless junk'; 'unplanned spending on unnecessary items' is measured and formal.",
+      examinerInsight: "Demonstrates controlled, natural lexical precision in Body 2."
     }
   ],
 
   consequences: [
     {
-      type: "positive",
-      title: "View 1 Pillar 1: Speed & Crisis Decisiveness",
+      type: "negative",
+      title: "Body 1 (Opinion Reason 1): Decline of Independent Retailers",
       category: "standard",
-      desc: "Small leadership teams act rapidly without committee delays or confidential leaks during market shocks.",
-      example: "Swift executive calls during sudden supply-chain disruptions or corporate restructurings.",
-      level: "Body 1 (View 1 — Managers Only)",
-      simpleTakeaway: "Centralised command prevents costly paralysis in urgent, high-stakes crises.",
-      collocation: "decisive action"
-    },
-    {
-      type: "positive",
-      title: "View 1 Pillar 2: Strategic Visibility & Accountability",
-      category: "standard",
-      desc: "Senior executives bring financial visibility, industry expertise, and unambiguous accountability.",
-      example: "Executives weighing company-wide budgets and acquisition risks objectively.",
-      level: "Body 1 (View 1 — Managers Only)",
-      simpleTakeaway: "Managers hold the big-picture data and clear responsibility for macro strategy.",
-      collocation: "clear accountability"
+      desc: "National chains buy stock in bulk and undercut family-owned shops, leading to shop closures and reduced local employment diversity.",
+      example: "The growth of out-of-town retail parks in the United Kingdom contributing to closures in historic town centres.",
+      level: "Body 1 (On Your Opinion Side)",
+      simpleTakeaway: "Large shopping centres weaken local economies and cause towns to lose their distinctive character.",
+      collocation: "independent retailers"
     },
     {
       type: "negative",
-      title: "View 2 Pillar 1: Front-Line Insight & Practical Innovation",
+      title: "Body 2a (Opinion Reason 2): Greater Reliance on Private Vehicles",
       category: "standard",
-      desc: "Employees working daily with customers and workflows uncover fixes distant boardrooms overlook.",
-      example: "Toyota empowering factory workers to propose workflow fixes and halt lines for defects.",
-      level: "Body 2 (2nd View — Include Employees)",
-      simpleTakeaway: "Front-line input produces smarter, more practical improvements than isolated boardrooms.",
-      collocation: "operational bottlenecks"
+      desc: "Shopping centres situated on city outskirts with extensive parking encourage driving over walking or public transit.",
+      example: "Increased traffic congestion and carbon emissions around major suburban retail centres.",
+      level: "Body 2 (On Your Opinion Side)",
+      simpleTakeaway: "Out-of-town shopping patterns raise emissions and traffic congestion.",
+      collocation: "reliance on private vehicles"
     },
     {
       type: "negative",
-      title: "Opinion Pillar (Body 3): Ownership, Morale & Talent Retention",
+      title: "Body 2b (Opinion Reason 2): Unplanned Spending & Waste",
       category: "standard",
-      desc: "Having a genuine voice prevents boardroom groupthink, builds ownership, and keeps skilled workers loyal.",
-      example: "Consultative firms turning passive rule-followers into committed problem-solvers.",
-      level: "Body 3 (Dedicated Opinion)",
-      simpleTakeaway: "Inclusive workplaces enjoy higher morale, stronger retention, and lasting competitiveness.",
-      collocation: "sense of ownership"
+      desc: "Carefully planned commercial environments encourage consumers to purchase extra non-essential items.",
+      example: "Shoppers visiting for essential goods leaving with extra clothing or household products, adding financial strain and packaging waste.",
+      level: "Body 2 (On Your Opinion Side)",
+      simpleTakeaway: "Modern retail complexes encourage excessive consumption and avoidable waste.",
+      collocation: "unplanned spending"
     }
   ],
 
   evaluationArguments: [
     {
       type: "argument",
-      title: "Executive Speed, Financial Visibility & Clear Accountability",
-      reason: "Senior leaders possess company-wide financial insight and can pivot swiftly without committee paralysis.",
+      title: "Economic Impact on Small Businesses and Town Centres",
+      reason: "Multinational chains buy stock in bulk and charge prices that small family-owned businesses cannot match.",
       development:
-        "During sudden supply-chain shocks, confidential mergers, or restructurings, centralised authority ensures rapid, accountable decisions.",
-      example: "Swift executive action during sudden supply-chain disruptions or corporate restructurings.",
-      level: "Body 1 (View 1 — Fairly Discussed)",
-      simpleTakeaway: "Managers must retain clear authority over urgent, high-stakes macro strategy.",
-      collocation: "top-down management"
+        "As customer numbers fall on traditional high streets, independent shops close, reducing employment diversity and local character.",
+      example: "Out-of-town retail parks contributing to widespread shop closures in historic British town centres.",
+      level: "Body 1 (On Your Opinion Side)",
+      simpleTakeaway: "A clear, formal economic argument anchoring Body Paragraph 1.",
+      collocation: "widespread shop closures"
     },
     {
       type: "argument",
-      title: "Front-Line Operational Innovation & Participatory Excellence",
-      reason: "Daily contact with customers and technical workflows gives employees insights boardrooms miss.",
+      title: "Environmental Impact of Out-of-Town Car Travel",
+      reason: "Complexes situated on the outskirts of cities with extensive parking encourage private car journeys.",
       development:
-        "Empowering workers to surface bottlenecks and propose improvements drives real-world efficiency and prevents blind spots.",
-      example: "Toyota's participatory systems letting factory staff suggest fixes and halt lines for quality.",
-      level: "Body 2 (2nd View — Fairly Discussed)",
-      simpleTakeaway: "Front-line participation produces sharper, more resilient decisions.",
-      collocation: "participatory systems"
+        "Replacing walkable local errands with car travel increases traffic congestion and carbon emissions.",
+      example: "Concentrated private vehicle traffic around suburban retail centres during peak periods.",
+      level: "Body 2 (On Your Opinion Side)",
+      simpleTakeaway: "Connects retail geography directly to measurable environmental harm.",
+      collocation: "traffic congestion"
     },
     {
-      type: "counterpoint",
-      title: "Dedicated Opinion: Executive Oversight + Employee Input",
-      reason: "Workers who help shape plans invest far greater commitment than passive rule-followers.",
+      type: "argument",
+      title: "Behavioural Impact: Unplanned Spending and Waste",
+      reason: "Carefully planned commercial environments encourage shoppers to browse longer and buy unnecessary items.",
       development:
-        "Giving staff a genuine voice prevents boardroom groupthink, strengthens job satisfaction, and reduces costly turnover.",
-      example: "Collaborative organisations retaining top talent and smoothly adopting workplace changes.",
-      level: "Body 3 (Opinion) & Conclusion",
-      simpleTakeaway: "Combining executive oversight with employee input delivers the strongest results.",
-      collocation: "sense of ownership"
+        "Purchasing extra non-essential goods creates avoidable financial strain for households and additional packaging waste.",
+      example: "Shoppers visiting for essential goods leaving with extra clothing or household items.",
+      level: "Body 2 (On Your Opinion Side)",
+      simpleTakeaway: "Pairs naturally with transport emissions to give Body 2 rich academic depth.",
+      collocation: "avoidable financial strain"
     }
   ],
 
   facultyAngles: [
     {
       type: "positive",
-      title: "5-Paragraph Discussion + Opinion Golden Rule: Dedicated Opinion in Body 3!",
+      title: "Keep Vocabulary Natural, Formal, and Unforced",
       development:
-        "State your stance clearly in Intro, keep Body 1 objective for View 1 ('advocates argue...'), keep Body 2 objective for View 2 ('proponents contend...'), dedicate Body 3 solely to your Opinion ('In my view...'), and restate cleanly in Conclusion."
+        "IELTS examiners penalise mechanical, memorised buzzwords and informal journalistic clichés ('mega-malls', 'clone towns', 'mountains of waste'). Clear, natural formal collocations ('independent retailers', 'widespread shop closures', 'unplanned spending') consistently achieve Band 8–9."
     },
     {
       type: "negative",
-      title: "Attack the Extreme Qualifier: 'ALL Decisions... Managers ONLY'",
+      title: "4-Paragraph Opinion Discipline: Stay Firmly on Your Side",
       development:
-        "Band 9 writers avoid naive extremes. Show why managers MUST lead urgent, confidential macro calls—yet prove why shutting employees out of ALL decisions sacrifices innovation, morale, and retention."
+        "With Body 1 and Body 2 both supporting your opinion, your position remains crystal clear throughout. A brief clause in the Conclusion ('although large shopping centres may offer practical convenience') shows measured judgement without needing a separate counter-argument paragraph."
     }
   ],
 
@@ -1151,46 +1126,46 @@ export const TASK2_DATA: Task2Data = {
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
 
   smartboardBrainstormMap: {
-    title: "Corporate Decision-Making: Managers Only vs Including All Employees",
+    title: "Large Shopping Centres: Positive (+ve) vs Negative (-ve) Points",
     problems: [
-      "Faster decisive action without committee paralysis",
-      "Broader financial visibility & strategic expertise",
-      "Clear accountability when tough calls succeed or fail",
-      "Protects confidential mergers, pricing & prototypes",
-      "Objective handling of painful restructurings",
-      "Unified brand & mission across large firms"
+      "Practical convenience of buying multiple goods in one place",
+      "Comfortable, temperature-controlled indoor environment",
+      "Wider selection of brands and competitive bulk pricing",
+      "Large-scale retail, food-service, and entry-level jobs",
+      "Integrated dining, cinema, and family leisure spaces",
+      "Dedicated parking and organised transport access"
     ],
     solutions: [
-      "Front-line staff spot operational bottlenecks",
-      "Prevents blind spots & boardroom groupthink",
-      "Genuine voice builds deep sense of ownership",
-      "Lifts workplace morale & cuts staff turnover",
-      "Smoother adoption of new company policies",
-      "Develops future managers (e.g., Toyota model)"
+      "Small independent retailers struggle against bulk pricing",
+      "Widespread shop closures and loss of town character",
+      "Complexes on city outskirts increase private car use & emissions",
+      "Commercial environments encourage unplanned spending",
+      "Higher packaging waste and heavy building electricity use",
+      "Reduced walkable access for elderly & non-driving residents"
     ],
     centralMessage:
-      "Band 9 Stance: While executives must lead urgent high-stakes strategy, including employees in decision-making unlocks front-line innovation, higher morale, and lasting competitive success."
+      "Choose ONE clear stance (+ve OR -ve) and use TWO strong points from that side for Body 1 and Body 2. (Our model essay argues the Negative side: local business decline + car use & unplanned consumption.)"
   },
 
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Notice this is a 'Discuss both views AND give your opinion' prompt—where must your own opinion appear?",
-      "Name one urgent business decision that should stay with senior managers—and explain why.",
-      "What practical workplace problems do front-line employees see every day that top executives often miss?",
-      "How does Toyota's participatory factory model prove that including employees improves company performance?"
+      "Why do small, independent retailers struggle to compete with multinational chains inside large shopping centres?",
+      "What happens to traditional high streets and local employment diversity when neighbourhood shops close?",
+      "How does building large shopping centres on the outskirts of cities affect transport choices and emissions?",
+      "Why do shoppers frequently spend more on unnecessary items inside modern malls, and what problems does this cause?"
     ],
     discussionQuestion:
-      "Should managers decide EVERYTHING alone, or do the world's strongest companies combine executive oversight with active front-line employee input?",
+      "Although large shopping centres offer practical convenience, do their economic and environmental consequences make this trend largely negative overall?",
     discussionContext:
-      "Trains students to discuss View 1 objectively in Body 1, View 2 objectively in Body 2, dedicate Body 3 solely to their Opinion, and close with a crisp Band 9 synthesis."
+      "Trains students to write a natural, formal 4-paragraph opinion essay: Intro (paraphrase + opinion), Body 1 (opinion reason 1), Body 2 (opinion reason 2), and Conclusion (summary + restatement)."
   },
 
   teachingRecommendation: {
     bestProblems:
-      "Body 1 (1st View — Managers Only): Decisive crisis action, financial visibility, confidentiality & clear accountability (supply-chain disruptions / restructurings)",
+      "Body 1 (On Your Opinion — Reason 1): Multinational chains buy stock in bulk, undercutting family-owned shops and causing shop closures, lower employment diversity, and loss of local character (UK out-of-town retail parks example)",
     bestSolutions:
-      "Body 2 (2nd View — Include Employees): Front-line operational insights, workplace morale & Toyota's participatory model → Body 3 (Opinion): Balanced executive oversight + structured staff input",
+      "Body 2 (On Your Opinion — Reason 2): Complexes on city outskirts increase private vehicle reliance, traffic congestion, and emissions, while planned commercial environments encourage unplanned spending, financial strain, and packaging waste",
     recyclingVsReducingDistinction:
-      "Keep Body 1 and Body 2 strictly objective for the two views, then dedicate Body 3 solely to your own clear Opinion ('In my view...')."
+      "Use natural, formal IELTS academic English throughout—avoid journalistic slang or mechanically stuffed idioms, and keep both Body 1 and Body 2 focused squarely on your opinion."
   }
 };

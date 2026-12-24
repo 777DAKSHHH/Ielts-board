@@ -30,13 +30,13 @@ export const Step6ConsequencesT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#eff6ff", color: "#1e40af" }}
         >
-          Step 06 / 09 • 1st View Idea Bank (Managers Only — Body 1)
+          Step 06 / 09 • Positive Points (+ve) Idea Bank
         </span>
         <h2 className="stage-title">
-          1st View (Body 1): Why Some Believe Only Managers Should Decide
+          Positive Points (+ve): Why Shopping at Large Centres Can Be Seen as Positive
         </h2>
         <p className="stage-subtitle">
-          Explore 6 core arguments and 6 deeper faculty perspectives to present the 1st view fairly and objectively in Body Paragraph 1.
+          Explore 6 formal Positive (+ve) points and 6 deeper faculty perspectives for students choosing the positive side of the question.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({benefitIdeas.length} View 1 Points)
+          Student Idea Bank ({benefitIdeas.length} Positive / +ve Points)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Executive-Authority Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_PROBLEMS.length} Positive Perspectives)
         </button>
       </div>
 
@@ -179,7 +179,7 @@ export const Step6ConsequencesT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {benefitIdeas.length} View 1 Points
+                All {benefitIdeas.length} Positive (+ve) Points
               </button>
               {benefitIdeas.map((c, idx) => (
                 <button
@@ -251,7 +251,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             <SpotlightDeck
               items={filteredIdeas}
               accentColor="#2563eb"
-              deckLabel="View 1: Managers Only — 1-Card Smartboard Spotlight"
+              deckLabel="Positive Points (+ve) — 1-Card Smartboard Spotlight"
               renderCard={(c) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step6ConsequencesT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#eff6ff", color: "#1e40af", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #bfdbfe" }}>
-                  Faculty Angle 0{idx + 1} • View 1 (Managers Only)
+                  Faculty Angle 0{idx + 1} • Positive (+ve) Perspective
                 </span>
                 <button
                   onClick={() => handleCopy(`agree-faculty-${idx}`, `${fp.name}: ${fp.development}`)}
