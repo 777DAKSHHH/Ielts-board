@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Positive or Negative Development: Answer aloud first, check the lens, then reveal the one-liner IELTS idea.
+            Simple brainstorm cards for Agree / Disagree (5-Paragraph Opinion): Answer aloud first, check the lens, then reveal the IELTS idea.
           </p>
         </div>
 
@@ -616,15 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isView1Card = index === 0;
+              const isView1Card = index === 2;
               const pillLabel =
                 index === 0
-                  ? "BODY 1 · LOCAL"
+                  ? "BODY 1 · LIVE"
                   : index === 1
-                    ? "BODY 2 · CARS"
+                    ? "BODY 2 · ARTS"
                     : index === 2
-                      ? "BODY 2 · SPEND"
-                      : "FORMAL TONE";
+                      ? "BODY 3 · SCREENS"
+                      : "EXTENT NUANCE";
 
               return (
                 <button
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Why do small, independent retailers struggle to compete with multinational chains?",
-                "What happens to traditional high streets and employment diversity when local shops close?",
-                "How does building shopping centres on city outskirts affect private car use and emissions?",
-                "Why do shoppers frequently spend more on unnecessary items inside modern malls?"
+                "Why does 'no longer any need' make 'I largely disagree' a strong Band 9 stance?",
+                "What qualities of a live concert or show can never be replicated by a screen?",
+                "How would musicians and local venues be affected if audiences only watched online?",
+                "Which audiences genuinely benefit from televised or livestreamed performances (Body 3)?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“Although large shopping centres offer practical convenience, do their economic and environmental consequences make this trend largely negative overall?”"}
+                "“Although television and computer screens make performances more affordable and accessible, can they ever truly replace attending live shows in person?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Local Retailers</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Private Vehicles</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Unplanned Spending</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Formal Register</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Live Atmosphere</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Sustaining Artists</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Screen Access</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• 5-Para Balance</span>
               </div>
             </div>
           </div>

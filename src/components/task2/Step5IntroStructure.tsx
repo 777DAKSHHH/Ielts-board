@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "In recent years, an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores.";
+    "Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience.";
   const sentence2 =
-    "In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.";
+    "Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -27,9 +27,9 @@ export const Step5IntroStructureT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 05 / 09 • Sample Introduction &amp; Clear Opinion
         </span>
-        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Opinion</h2>
+        <h2 className="stage-title">Sample Introduction: Rephrase the Question + Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question naturally + Sentence 2: State your clear opinion in formal IELTS English</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Rephrase the question naturally + Sentence 2: State your clear extent of agreement/disagreement in formal IELTS English</strong>.
         </p>
       </div>
 
@@ -99,7 +99,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Paraphrases the question naturally in calm, formal English (“chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores”).
+                Rephrases the refined prompt naturally in formal IELTS English (“attending live performances, such as concerts or theatre shows, is no longer necessary... offers a superior experience”).
               </span>
             </div>
 
@@ -117,7 +117,7 @@ export const Step5IntroStructureT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Clear Opinion + 2-Reason Preview
+                  Sentence 2 • Clear Extent Opinion + 2-Reason Preview
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “positive or negative?” directly (“In my view, this is a largely negative development”) and previews Body 1 (local businesses) and Body 2 (consumption &amp; private vehicles).
+                Answers “To what extent do you agree or disagree?” directly (“I largely disagree with this view”) while conceding convenience (Body 3) and previewing Bodies 1 &amp; 2.
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Paraphrase Naturally Without Forced Synonyms",
-                desc: "Use clean, authentic formal English ('chosen to make their purchases at large shopping centres') rather than mechanical or journalistic expressions."
+                rule: "1. Rephrase the Prompt Naturally Without Copying",
+                desc: "Upgrade 'better to see them on television or computer screen' to 'watching them on television or a computer screen offers a superior experience'."
               },
               {
-                rule: "2. State Your Opinion Clearly in Sentence 2",
-                desc: "Answer the prompt directly ('In my view, this is a largely negative development') so your stance is unmistakable from the start."
+                rule: "2. State Your Exact Extent Immediately",
+                desc: "Answer 'To what extent?' clearly right in Sentence 2 ('I largely disagree with this view') instead of leaving your position vague."
               },
               {
-                rule: "3. Preview Both Opinion Body Paragraphs",
-                desc: "Outline Body 1 ('harms independent local businesses') and Body 2 ('encourages excessive consumption alongside greater reliance on private vehicles')."
+                rule: "3. Preview Both Opinion Body Paragraphs + Body 3 Concession",
+                desc: "Concede 'practical convenience' briefly (Body 3) and preview 'irreplaceable atmosphere' (Body 1) and 'social and financial support for the performing arts' (Body 2)."
               },
               {
-                rule: "4. Maintain Measured Academic Register",
-                desc: "Keep tone objective and formal—avoid colloquial phrases, dramatic exaggerations, or memorised template openers."
+                rule: "4. Keep Language Calm, Natural, and Strictly Formal",
+                desc: "Use authentic academic English—avoid informal phrasing or mechanically stuffed memorised templates."
               }
             ].map((item, idx) => (
               <div

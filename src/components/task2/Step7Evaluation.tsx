@@ -30,13 +30,13 @@ export const Step7EvaluationT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#fef2f2", color: "#991b1b" }}
         >
-          Step 07 / 09 • Negative Points (-ve) Idea Bank
+          Step 07 / 09 • Disagree Points Idea Bank (Attending Live)
         </span>
         <h2 className="stage-title">
-          Negative Points (-ve): Why Shopping at Large Centres Can Be Seen as Negative
+          Disagree Points: Why Attending Live Performances Remains Irreplaceable
         </h2>
         <p className="stage-subtitle">
-          Explore 6 formal Negative (-ve) points and 6 deeper faculty perspectives covering independent retailers, town centres, private vehicle use, and unplanned spending.
+          Explore 6 formal Disagree points and 6 deeper faculty perspectives covering live atmosphere, natural acoustics, shared social outings, and sustaining artists &amp; venues.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({drawbackPoints.length} Negative / -ve Points)
+          Student Idea Bank ({drawbackPoints.length} Disagree Points)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Negative Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Disagree Perspectives)
         </button>
       </div>
 
@@ -179,7 +179,7 @@ export const Step7EvaluationT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {drawbackPoints.length} Negative (-ve) Points
+                All {drawbackPoints.length} Disagree Points
               </button>
               {drawbackPoints.map((s, idx) => (
                 <button
@@ -251,7 +251,7 @@ export const Step7EvaluationT2: React.FC = () => {
             <SpotlightDeck
               items={filteredPoints}
               accentColor="#dc2626"
-              deckLabel="Negative Points (-ve) — 1-Card Smartboard Spotlight"
+              deckLabel="Disagree Points (Attend Live) — 1-Card Smartboard Spotlight"
               renderCard={(s) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step7EvaluationT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
-                  Faculty Angle 0{idx + 1} • Negative (-ve) Perspective
+                  Faculty Angle 0{idx + 1} • Disagree Perspective
                 </span>
                 <button
                   onClick={() => handleCopy(`faculty-${idx}`, `${fs.name}: ${fs.development}`)}

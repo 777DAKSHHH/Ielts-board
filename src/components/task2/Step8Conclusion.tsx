@@ -10,25 +10,25 @@ const CONCLUSION_VARIATIONS = [
     id: "standard",
     title: "Style 1: Official Curriculum Model",
     badge: "Band 9 • Natural Formal Model",
-    summary: "Briefly notes practical convenience, clearly restates the negative opinion, and sums up both Body 1 (independent local businesses) and Body 2 (car use & unnecessary consumption) in natural formal English.",
+    summary: "Acknowledges Body 3's affordability & home access briefly, clearly restates 'I largely disagree', and sums up Body 1 (irreplaceable atmosphere) and Body 2 (vital social & financial support).",
     text: TASK2_DATA.sampleConclusion,
-    breakdown: "Sentence 1 — Restate Clear Opinion | Sentence 2 — Sum Up Body 1 (Local Businesses) + Body 2 (Car Use & Unnecessary Consumption)."
+    breakdown: "Sentence 1 — Concede Body 3 + Restate Opinion | Sentence 2 — Sum Up Body 1 (Atmosphere) + Body 2 (Social & Financial Support)."
   },
   {
     id: "academic",
     title: "Style 2: Formal Academic Synthesis",
     badge: "Band 9 • Measured Register",
-    summary: "Calm, formal academic tone summarising both main body arguments cleanly without exaggerated wording.",
-    text: "To conclude, while large shopping complexes can be convenient for everyday errands, I consider the shift towards them to be a negative development overall. Weakening small local retailers while increasing private vehicle travel and unnecessary spending creates long-term economic and environmental problems.",
-    breakdown: "Sentence 1 — Measured restatement of opinion | Sentence 2 — Clean formal summary of Body 1 and Body 2."
+    summary: "Calm, formal academic closing distinguishing digital convenience as a supplement from the irreplaceable value of live attendance.",
+    text: "To conclude, while television and online platforms undeniably widen access to concerts and stage productions at lower cost, I disagree that live attendance has become unnecessary. Experiencing live acoustics together with other spectators and supporting performers through ticket sales remain vital cultural benefits that screens cannot fully replicate.",
+    breakdown: "Sentence 1 — Measured restatement of disagreement | Sentence 2 — Formal synthesis of live acoustics, crowd energy & artist support."
   },
   {
     id: "rapid-exam",
     title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
-    summary: "Simple, natural, strictly formal 2-sentence conclusion ideal when only 3 minutes remain.",
-    text: "In summary, despite the convenience of shopping in one place, I believe that the growing preference for large malls is largely negative. It harms small neighbourhood businesses and leads to greater car use and wasteful spending.",
-    breakdown: "Sentence 1 — Clear opinion restatement | Sentence 2 — Direct recap of Body 1 and Body 2 main points."
+    summary: "Clean, strictly formal 2-sentence conclusion ideal when only 3 minutes remain in the official exam.",
+    text: "In summary, even though watching performances on television or a computer is cheaper and more convenient, I largely disagree that attending live events is no longer needed. The unique atmosphere of a live venue and the vital income ticket sales provide to performers make attending in person far more rewarding.",
+    breakdown: "Sentence 1 — Brief Body 3 nod + clear opinion restatement | Sentence 2 — Direct recap of Body 1 and Body 2 main reasons."
   }
 ];
 
@@ -49,9 +49,9 @@ export const Step8ConclusionT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
           Step 08 / 09 • Sample Conclusion &amp; Synthesis
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up All Main Points + Restate Opinion</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up All the Main Reasons + Restate Opinion</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Sum up the main points from Body 1 and Body 2 and restate your opinion clearly in natural formal English</strong> without introducing new arguments.
+          Mandatory Conclusion Format: <strong>Sum up all main reasons (Bodies 1, 2 &amp; 3) and restate your opinion clearly in natural formal English</strong> without introducing new arguments.
         </p>
       </div>
 
@@ -188,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Restate Your Opinion Clearly",
-                  desc: "Ensure your closing statement matches your Introduction and Bodies 1–2 cleanly—reaffirm that the growing reliance on large shopping centres is a negative development overall."
+                  title: "1. Restate Your Exact Extent Clearly",
+                  desc: "Ensure your closing statement matches your Introduction cleanly—reaffirm clearly that you largely disagree that live attendance is no longer necessary."
                 },
                 {
-                  title: "2. Sum Up Both Main Points Naturally",
-                  desc: "Bring together Body 1 (undermining independent local businesses) and Body 2 (increasing car use and unnecessary consumption) in one concise sentence."
+                  title: "2. Sum Up All Three Body Reasons Smoothly",
+                  desc: "Acknowledge Body 3 (affordability & home access) in a brief 'although...' clause, then unite Body 1 (irreplaceable atmosphere) and Body 2 (vital social & financial support)."
                 },
                 {
                   title: "3. Never Introduce Brand-New Ideas",
-                  desc: "Do not introduce unrelated topics (such as online retail regulation or tax policy) in the final paragraph."
+                  desc: "Do not introduce unrelated new topics (such as virtual reality headsets or government ticket subsidies) in the final paragraph."
                 },
                 {
-                  title: "4. Keep Language Formal and Unforced",
-                  desc: "Paraphrase smoothly using natural academic wording ('practical convenience', 'undermine independent local businesses', 'lasting economic and environmental harm')."
+                  title: "4. Keep Language Natural and Strictly Formal",
+                  desc: "Paraphrase smoothly using calm academic English ('more affordable and accessible from home', 'irreplaceable atmosphere', 'remains deeply valuable')."
                 }
               ].map((item, idx) => (
                 <div

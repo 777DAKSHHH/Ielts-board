@@ -35,233 +35,234 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: POSITIVE POINTS (+ve) — LARGE SHOPPING CENTRES
+   STUDENT IDEA BANK: AGREE POINTS — WATCHING ON TV OR COMPUTER SCREEN
    ========================================================================== */
 export const ADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "pos-1",
-    badge: "+ve Point • 01 · Practical Convenience",
-    title: "Purchasing Multiple Goods in a Single Location",
+    id: "agree-1",
+    badge: "Agree • 01 · Comfort and Practical Convenience",
+    title: "Enjoying Performances From Home Without Travel or Crowds",
     mainIdea:
-      "Large shopping centres allow consumers to buy groceries, clothing, electronics, and household supplies in one place, saving considerable time.",
+      "Watching concerts or theatre shows on television or a computer screen allows viewers to enjoy performances comfortably at home without travelling long distances or dealing with large crowds.",
     supportingReason:
-      "Working households with demanding schedules often find it far more efficient to complete several errands during a single visit rather than travelling between scattered street shops.",
+      "Audiences avoid traffic delays, long queues, and unpredictable weather while retaining complete control over their seating, refreshments, and viewing environment.",
     example:
-      "A busy parent can purchase weekly groceries, visit a pharmacy, and buy school clothing during one brief trip to a local shopping centre.",
-    collocations: ["practical convenience", "single location", "complete several errands"]
+      "Working adults with busy schedules can watch an evening symphony broadcast online immediately after dinner without spending two hours commuting to a city-centre venue.",
+    collocations: ["practical convenience", "viewing environment", "avoid traffic delays"]
   },
   {
-    id: "pos-2",
-    badge: "+ve Point • 02 · Weather-Protected Comfort",
-    title: "Comfortable Indoor Environment in Extreme Climates",
+    id: "agree-2",
+    badge: "Agree • 02 · Lower Financial Cost",
+    title: "Significant Savings on Tickets, Travel, and Refreshments",
     mainIdea:
-      "Enclosed, temperature-controlled shopping centres enable residents to shop safely and comfortably regardless of heavy rain, intense heat, or severe winter cold.",
+      "Digital broadcasts and televised performances are far more affordable than attending major live events in person.",
     supportingReason:
-      "Level walkways, escalators, and clean indoor facilities also make shopping more accessible for elderly residents and families with young children.",
+      "High ticket prices, booking fees, transport fares, and overpriced venue refreshments often place live concerts beyond the budget of students and lower-income families.",
     example:
-      "In regions that experience extreme summer heat or freezing winters, indoor shopping centres provide practical year-round access to essential shops and services.",
-    collocations: ["temperature-controlled", "accessible facilities", "extreme climates"]
+      "A family can watch a major international music festival through an inexpensive streaming subscription rather than spending hundreds of pounds on stadium tickets.",
+    collocations: ["high ticket prices", "modest cost", "streaming subscription"]
   },
   {
-    id: "pos-3",
-    badge: "+ve Point • 03 · Choice and Competitive Pricing",
-    title: "Wider Selection of Goods and Lower Retail Prices",
+    id: "agree-3",
+    badge: "Agree • 03 · Clear Visual Angles and Sound Quality",
+    title: "High-Definition Close-Ups and Balanced Audio",
     mainIdea:
-      "Having numerous competing brands under one roof allows shoppers to compare quality, features, and prices directly before making a purchase.",
+      "Modern television broadcasts and online streams use multiple high-definition cameras and engineered audio feeds to deliver an unobstructed view of performers.",
     supportingReason:
-      "Large retail chains purchase stock in bulk, which often enables them to offer lower prices and regular discounts to budget-conscious consumers.",
+      "In large stadiums or upper theatre balconies, live spectators frequently sit far from the stage and end up watching giant venue screens anyway.",
     example:
-      "Consumers buying winter coats or electronic appliances can easily compare warranties and prices across several neighbouring retailers within minutes.",
-    collocations: ["competitive pricing", "buy stock in bulk", "budget-conscious consumers"]
+      "During a televised opera or classical recital, close-up camera shots reveal subtle facial expressions and instrumental techniques that distant seat-holders cannot see.",
+    collocations: ["high-definition broadcasts", "unobstructed view", "close-up camera shots"]
   },
   {
-    id: "pos-4",
-    badge: "+ve Point • 04 · Local Employment Opportunities",
-    title: "Generating Large-Scale Retail and Service Jobs",
+    id: "agree-4",
+    badge: "Agree • 04 · Global Accessibility and Inclusion",
+    title: "Opening Cultural Events to Distant or Mobility-Limited Viewers",
     mainIdea:
-      "Major shopping centres provide substantial employment across retail sales, food services, administration, security, and building maintenance.",
+      "Television and online platforms make world-class performances accessible to people who live far from major cultural centres or face physical mobility barriers.",
     supportingReason:
-      "Flexible part-time shifts offer valuable entry-level income for university students, recent graduates, and local residents seeking steady work.",
+      "Geographic isolation, age, illness, or disability no longer prevent enthusiastic audiences from experiencing international concerts, ballets, and stage plays.",
     example:
-      "A single regional shopping centre typically supports thousands of direct retail positions alongside transport and supply roles in surrounding districts.",
-    collocations: ["employment opportunities", "entry-level roles", "retail and service sectors"]
+      "Elderly residents or fans living in rural towns can watch live streams from London or Vienna that would otherwise be impossible to attend in person.",
+    collocations: ["broader accessibility", "mobility limitations", "major cultural centres"]
   },
   {
-    id: "pos-5",
-    badge: "+ve Point • 05 · Integrated Leisure Facilities",
-    title: "Combining Everyday Shopping with Dining and Entertainment",
+    id: "agree-5",
+    badge: "Agree • 05 · Flexible Timing and Replay Options",
+    title: "Pausing, Rewinding, and Watching on Demand",
     mainIdea:
-      "Modern shopping centres often include cinemas, restaurants, and family play areas alongside retail stores, creating convenient leisure destinations.",
+      "Watching performances on a computer or smart television allows viewers to pause, replay favourite segments, or watch at a convenient hour.",
     supportingReason:
-      "Families and friends can combine shopping with a meal or film without needing to arrange separate transport between different parts of the city.",
+      "Unlike live shows locked to a fixed evening schedule, recorded and streamed performances fit easily around shift work, childcare, and family commitments.",
     example:
-      "Many families spend weekend afternoons at a shopping centre where children can dine, attend a cinema screening, and shop in a single supervised space.",
-    collocations: ["leisure destinations", "dining and entertainment", "supervised space"]
+      "Music students frequently replay recorded concert performances online to study complex solo passages and staging details closely.",
+    collocations: ["convenient replay options", "fixed schedule", "watch on demand"]
   },
   {
-    id: "pos-6",
-    badge: "+ve Point • 06 · Dedicated Parking and Transport Links",
-    title: "Convenient Parking and Organised Accessibility",
+    id: "agree-6",
+    badge: "Agree • 06 · Personal Safety and Comfort",
+    title: "Avoiding Overcrowding and Noise Fatigue",
     mainIdea:
-      "Purpose-built shopping centres usually provide ample parking spaces and organised public transport stops, avoiding the congestion of narrow historic streets.",
+      "Viewing performances at home eliminates concerns about venue overcrowding, late-night travel safety, and excessive volume levels.",
     supportingReason:
-      "Carrying bulky household purchases or weekly food shopping is significantly easier when parking or bus interchanges are located directly beside the stores.",
+      "Some audiences—particularly parents with young children or individuals sensitive to loud environments—feel much more relaxed controlling volume in a private space.",
     example:
-      "Major urban shopping complexes connected directly to metro or bus stations make transporting heavy household items straightforward for residents.",
-    collocations: ["extensive parking facilities", "public transport links", "bulky household items"]
+      "Listeners with hearing sensitivity can adjust headphone or speaker levels at home rather than enduring damaging sound levels inside crowded arenas.",
+    collocations: ["venue overcrowding", "late-night travel", "private space"]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: NEGATIVE POINTS (-ve) — LARGE SHOPPING CENTRES
+   STUDENT IDEA BANK: DISAGREE POINTS — WHY LIVE ATTENDANCE IS IRREPLACEABLE
    ========================================================================== */
-export const DISADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
+export const DISAGREE_POINTS_BANK: IdeaBankItem[] = [
   {
-    id: "neg-1",
-    badge: "-ve Point • 01 · Decline of Independent Retailers",
-    title: "Harming Small, Family-Owned Businesses",
+    id: "disagree-1",
+    badge: "Disagree • 01 · Irreplaceable Live Atmosphere",
+    title: "Shared Emotional Energy and Sensory Immersion",
     mainIdea:
-      "The shift towards large shopping centres reduces customer numbers on neighbourhood streets, making it difficult for small, independent retailers to survive.",
+      "Attending a live performance offers a shared emotional atmosphere and acoustic richness that no television or computer screen can replicate.",
     supportingReason:
-      "National and multinational chains inside shopping centres can buy stock in bulk and offer lower prices than family-owned shops can afford to match.",
+      "Being physically present allows audiences to feel the natural resonance of live instruments and the immediate exchange of energy between performers and spectators.",
     example:
-      "In many parts of the United Kingdom, the growth of large out-of-town retail parks has contributed directly to widespread shop closures in historic town centres.",
-    collocations: ["independent retailers", "buy stock in bulk", "widespread shop closures"]
+      "At a live orchestra performance or music concert, the collective reaction of the audience and the physical sound of the instruments create lasting memories that home broadcasts rarely match.",
+    collocations: ["shared emotional atmosphere", "natural resonance", "collective reaction"]
   },
   {
-    id: "neg-2",
-    badge: "-ve Point • 02 · Loss of Local Character",
-    title: "Commercial Uniformity and Reduced Employment Diversity",
+    id: "disagree-2",
+    badge: "Disagree • 02 · Sustaining Artists and Local Venues",
+    title: "Vital Financial Support for Performers and Cultural Spaces",
     mainIdea:
-      "When identical chain stores replace local bakeries, bookshops, and specialist outlets, towns lose their distinctive character and local employment diversity.",
+      "In-person attendance provides essential income that sustains musicians, actors, stage technicians, and independent cultural venues.",
     supportingReason:
-      "Profits earned by multinational retail chains frequently leave the local area, whereas independent businesses tend to rely on nearby suppliers and services.",
+      "Online streaming platforms typically pay minimal royalties to performers, meaning ticket sales remain the primary revenue stream funding live tours and new productions.",
     example:
-      "Traditional high streets that once featured third-generation family shops increasingly struggle to survive alongside standardised retail complexes.",
-    collocations: ["distinctive character", "employment diversity", "traditional high streets"]
+      "Independent music venues and regional theatres rely primarily on ticket-buying audiences to keep their doors open and nurture emerging talent.",
+    collocations: ["ticket sales", "emerging talent", "independent music venues"]
   },
   {
-    id: "neg-3",
-    badge: "-ve Point • 03 · Greater Reliance on Private Vehicles",
-    title: "Increased Traffic Congestion and Carbon Emissions",
+    id: "disagree-3",
+    badge: "Disagree • 03 · Genuine Social Connection",
+    title: "Bringing Communities, Friends, and Families Together",
     mainIdea:
-      "Because large shopping centres are frequently situated on the outskirts of cities with extensive parking facilities, shoppers are far more likely to drive than walk or use public transport.",
+      "Going out to live events encourages meaningful social interaction and turns entertainment into a memorable shared outing rather than a solitary screen habit.",
     supportingReason:
-      "Higher volumes of private car journeys worsen traffic congestion on surrounding roads and steadily increase urban carbon emissions.",
+      "Meeting friends before a show, applauding together, and discussing the performance afterwards strengthens friendships and local community life.",
     example:
-      "During weekends and holiday periods, large suburban retail complexes routinely cause long traffic delays on nearby highways and reduce local air quality.",
-    collocations: ["outskirts of cities", "reliance on private vehicles", "carbon emissions"]
+      "Attending an outdoor summer concert or local theatre evening with friends creates shared cultural memories far richer than watching alone on a laptop.",
+    collocations: ["shared cultural experiences", "meaningful social interaction", "solitary viewing"]
   },
   {
-    id: "neg-4",
-    badge: "-ve Point • 04 · Unplanned Spending & Financial Strain",
-    title: "Commercial Environments Encouraging Excessive Consumption",
+    id: "disagree-4",
+    badge: "Disagree • 04 · Live Spontaneity and Uniqueness",
+    title: "Unscripted Moments That Only Happen Once",
     mainIdea:
-      "The carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items.",
+      "Every live performance is a unique, unrepeatable event shaped by real-time interaction between artists and the audience in the room.",
     supportingReason:
-      "Promotional displays and extended browsing times lead households to spend beyond their original budget, creating avoidable financial strain.",
+      "Improvised solos, direct remarks to the crowd, and unexpected encores make attending in person feel vivid and authentic in a way edited broadcasts lose.",
     example:
-      "Shoppers who visit a retail centre for a few essential goods frequently leave with additional clothing or household products they did not originally intend to buy.",
-    collocations: ["commercial environment", "unplanned spending", "avoidable financial strain"]
+      "Jazz musicians and stand-up performers regularly adapt their timing and material directly in response to audience laughter and applause.",
+    collocations: ["unrepeatable event", "real-time interaction", "authentic performance"]
   },
   {
-    id: "neg-5",
-    badge: "-ve Point • 05 · Packaging Waste & Energy Demand",
-    title: "Higher Retail Waste and Heavy Electricity Consumption",
+    id: "disagree-5",
+    badge: "Disagree • 05 · Undivided Attention Free From Distractions",
+    title: "Full Focus Away From Household Interruptions and Notifications",
     mainIdea:
-      "Excessive shopping at large enclosed centres generates considerable packaging waste while huge buildings consume substantial electricity for continuous lighting and climate control.",
+      "Stepping into a darkened theatre or concert hall encourages deep, uninterrupted concentration on the art itself.",
     supportingReason:
-      "Compared with smaller street-level stores that use more natural light and generate less impulse turnover, large retail complexes carry a heavier environmental footprint.",
+      "At home, viewers are constantly tempted to check messages, browse other tabs, or attend to household chores, fragmenting their appreciation of the performance.",
     example:
-      "Seasonal sales inside major shopping centres produce sharp increases in discarded packaging, disposable bags, and short-lived consumer goods.",
-    collocations: ["packaging waste", "energy consumption", "environmental footprint"]
+      "Audiences inside a quiet concert hall typically listen attentively from start to finish, whereas online viewers frequently pause or lose focus midway through a broadcast.",
+    collocations: ["undivided attention", "household interruptions", "deep appreciation"]
   },
   {
-    id: "neg-6",
-    badge: "-ve Point • 06 · Reduced Access for Non-Drivers",
-    title: "Greater Difficulty for Elderly and Lower-Income Residents",
+    id: "disagree-6",
+    badge: "Disagree • 06 · Supporting Local Hospitality Economies",
+    title: "Generating Wider Economic Activity Around Cultural Districts",
     mainIdea:
-      "As local neighbourhood shops close down, residents without access to a private vehicle lose convenient walking access to everyday necessities.",
+      "Live events stimulate local restaurants, cafés, public transport, and hospitality businesses situated around theatres and concert halls.",
     supportingReason:
-      "Travelling to out-of-town complexes requires additional bus fares, travel time, and physical effort when carrying heavy groceries home.",
+      "When residents go out for an evening show, spending extends beyond tickets into nearby dining and local services, keeping city centres lively at night.",
     example:
-      "In residential areas where corner shops have disappeared, elderly residents often depend on relatives or infrequent bus routes to reach suburban retail centres.",
-    collocations: ["within walking distance", "essential goods", "private vehicles"]
+      "Theatre districts in major cities depend heavily on pre-show diners and concertgoers to sustain hundreds of nearby family-owned cafés and restaurants.",
+    collocations: ["local hospitality", "cultural districts", "evening economy"]
   }
 ];
 
-/* Backward-compatible aliases so existing imports never break */
+/* Export under canonical names + backward-compatible aliases */
+export const DISADVANTAGES_IDEA_BANK = DISAGREE_POINTS_BANK;
 export const AGREE_IDEA_BANK = ADVANTAGES_IDEA_BANK;
-export const DISAGREE_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
+export const DISAGREE_IDEA_BANK = DISAGREE_POINTS_BANK;
 export const CAUSES_IDEA_BANK = ADVANTAGES_IDEA_BANK;
-export const EFFECTS_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
+export const EFFECTS_IDEA_BANK = DISAGREE_POINTS_BANK;
 
 /* ==========================================================================
-   FACULTY DEEPER PERSPECTIVES — POSITIVE (+ve) & NEGATIVE (-ve)
+   FACULTY DEEPER PERSPECTIVES — AGREE VS DISAGREE
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Time Efficiency for Working Households",
+    name: "Democratising Elite Cultural Institutions",
     development:
-      "With dual-income families having less spare time for separate errands, grouping essential retail services under one roof addresses a genuine modern need."
+      "Live cinema and online broadcasts from major opera houses and national theatres remove geographic and financial barriers that historically excluded working-class audiences."
   },
   {
-    name: "Practical Role in Harsh Climates",
+    name: "Visual Precision vs Physical Distance",
     development:
-      "In cities facing extreme summer heat or severe winters, climate-controlled shopping centres provide safe, accessible spaces that open streets cannot easily offer."
+      "In vast modern arenas, multi-camera television direction often provides a clearer visual perspective of performers than affordable rear-tier seats."
   },
   {
-    name: "Consumer Protection and Standardised Facilities",
+    name: "Inclusive Access for Disabled and Elderly Audiences",
     development:
-      "Established retail centres typically provide reliable refund policies, regulated food hygiene, wheelchair access, and organised security."
+      "Subtitles, adjustable audio, and comfortable home access allow elderly or mobility-impaired citizens to participate in major cultural moments."
   },
   {
-    name: "Scale of Entry-Level Employment",
+    name: "Reducing Travel Emissions for Distant Fans",
     development:
-      "Large complexes provide predictable shifts and structured training opportunities for students and first-time employees entering the workforce."
+      "Streaming international events eliminates the carbon footprint associated with long-distance flights or heavy car congestion around major venues."
   },
   {
-    name: "Transit-Integrated Urban Complexes",
+    name: "Educational Value of Recorded Broadcasts",
     development:
-      "In densely populated cities such as Singapore or Tokyo, shopping centres built directly above train stations can actually encourage public transit use."
+      "Music and drama students benefit greatly from replaying high-resolution performances to study staging, acoustics, and technique."
   },
   {
-    name: "Classroom Note on +ve Points",
+    name: "Concession Role in Body 3",
     development:
-      "Students who choose the POSITIVE opinion can build Body 1 around practical convenience and choice, and Body 2 around employment and indoor leisure facilities."
+      "In our 5-paragraph model essay, acknowledging affordability and global accessibility cleanly in Body 3 demonstrates balanced Band 9 judgement without contradicting our disagreement."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "Local Economic Multiplier Effect",
+    name: "Collective Effervescence and Shared Emotion",
     development:
-      "Independent retailers tend to spend a higher share of their earnings with local suppliers and service providers, whereas national chains centralise profits elsewhere."
+      "Sociologists note that sharing live music or theatre in a crowd produces a collective emotional intensity that solitary screen viewing cannot recreate."
   },
   {
-    name: "Decline of Traditional Public Centres",
+    name: "The Economics of the Performing Arts",
     development:
-      "Historic high streets serve civic and social roles beyond retail; when shops close, town centres often suffer from falling investment and reduced vitality."
+      "Because digital streaming generates tiny per-play payouts, live ticket sales remain the economic backbone enabling touring bands, orchestras, and local theatres to survive."
   },
   {
-    name: "Transport Patterns and Urban Planning",
+    name: "Acoustic Depth and Full Sensory Presence",
     development:
-      "Out-of-town retail complexes reinforce car-centred urban design, making it much harder for municipal authorities to encourage walking or public transit."
+      "Compressed digital audio played through laptop or television speakers flattens the natural dynamic range and physical resonance experienced inside a live hall."
   },
   {
-    name: "Behavioural Design and Unplanned Spending",
+    name: "Spontaneous Artist–Audience Feedback Loop",
     development:
-      "Store layouts, promotional displays, and extended browsing times are structured to turn focused errands into unplanned consumer purchases."
+      "Performers feed directly off live applause, silence, and audience energy—making each concert a genuinely living artistic exchange rather than passive consumption."
   },
   {
-    name: "Energy Intensity and Retail Waste",
+    name: "Countering Screen Fatigue and Social Isolation",
     development:
-      "Maintaining uniform lighting and artificial climate control across vast interior spaces consumes significantly more energy while encouraging higher packaging waste."
+      "With modern work and communication already dominated by screens, attending live cultural events offers vital real-world social connection."
   },
   {
-    name: "Classroom Note on -ve Points",
+    name: "Formal Framing Note (Bodies 1 & 2)",
     development:
-      "Our 4-paragraph model essay takes the NEGATIVE opinion—using Local Economy & Independent Retailers for Body 1 and Private Vehicles & Unplanned Consumption for Body 2."
+      "Keep the essay calm, natural, and strictly formal: avoid exaggerated phrases like 'screens kill art'—use measured academic phrasing such as 'no screen can replicate' and 'rely primarily on in-person attendance'."
   }
 ];
 
@@ -271,565 +272,580 @@ export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Body 1 Chain (Opinion Reason 1): Large Shopping Centres → Harm to Independent Retailers & Town Centres",
-    subtitle: "Body 1 • Local Economy & Community",
+    title: "Body 1 Chain (Opinion — Disagree #1): Physical Presence → Live Atmosphere, Acoustics & Lasting Memories",
+    subtitle: "Body 1 • Experiential Value",
     steps: [
-      "Consumers shift regular shopping from neighbourhood streets to large retail centres",
-      "Large chains buy in bulk and offer prices small family businesses cannot match",
-      "Customer numbers decline on traditional high streets and independent shops close",
-      "Local employment diversity falls and towns lose their distinctive character"
+      "Audiences attend a concert hall or theatre in person rather than viewing on a screen",
+      "Spectators experience live acoustics, unscripted moments & genuine artist–audience energy",
+      "Collective reactions among the crowd create an emotional intensity screens cannot replicate",
+      "Live attendance produces memorable cultural experiences far richer than home broadcasts"
     ]
   },
   {
     id: "chain-b",
-    title: "Body 2 Chain (Opinion Reason 2): Out-of-Town Centres → Private Car Use & Unnecessary Consumption",
-    subtitle: "Body 2 • Environment & Consumer Behaviour",
+    title: "Body 2 Chain (Opinion — Disagree #2): In-Person Attendance → Social Connection & Sustaining the Arts",
+    subtitle: "Body 2 • Social & Economic Value",
     steps: [
-      "Large complexes are situated on city outskirts with extensive parking facilities",
-      "Shoppers rely on private cars rather than walking, raising traffic and emissions",
-      "Carefully planned commercial environments encourage unplanned spending",
-      "Households face avoidable financial strain and higher packaging waste"
+      "Attending live shows encourages people to share cultural outings with friends and communities",
+      "Ticket sales generate essential revenue that online streaming royalties rarely replace",
+      "Musicians, stage technicians & independent venues remain financially viable",
+      "Regional theatres and music halls continue funding new productions & emerging talent"
     ]
   }
 ];
 
 /* ==========================================================================
-   FUNCTIONAL DISCOURSE LINKERS (FORMAL IELTS OPINION ESSAY BANK)
+   FUNCTIONAL DISCOURSE LINKERS (FORMAL AGREE/DISAGREE 5-PARA BANK)
    ========================================================================== */
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Paraphrasing & Stating Your Opinion Clearly (Intro)",
+    purpose: "Rephrasing the Prompt & Stating Your Opinion (Intro)",
     expressions: [
-      "In recent years, an increasing number of consumers have chosen to… rather than…",
-      "In my view, this is a largely negative development, as it… and encourages…",
-      "I believe that this shift has predominantly negative consequences for both local economies and the environment."
+      "Some people argue that attending live performances is no longer necessary because…",
+      "Although watching events on television or a computer screen offers undeniable convenience, I largely disagree with this view.",
+      "I strongly disagree with the claim that digital viewing provides a better overall experience than attending live performances."
     ]
   },
   {
     purpose: "Introducing Body 1 (Opinion — Main Reason 1)",
     expressions: [
-      "The primary concern with this trend is its damaging impact on…",
-      "Firstly, the growing dominance of large shopping centres undermines…",
-      "As customer numbers steadily decline on traditional high streets, many independent businesses are forced to…"
+      "The primary reason why live performances remain irreplaceable is the shared atmosphere and sensory immersion they provide.",
+      "Being physically present in a concert hall or theatre allows audiences to experience…",
+      "At a live orchestra performance or music concert, for example,…"
     ]
   },
   {
     purpose: "Bridging Smoothly to Body 2 (Opinion — Main Reason 2)",
     expressions: [
-      "In addition to these economic effects, the growing preference for… creates significant…",
-      "Furthermore, the carefully planned commercial environment of modern malls often encourages…",
-      "Because such complexes are frequently situated on the outskirts of cities,…"
+      "Beyond the immediate viewing experience, attending live events also plays a vital social and economic role.",
+      "Concerts, plays, and recitals encourage people to… and financially support…",
+      "Independent music venues and regional theatres, for instance, rely primarily on…"
     ]
   },
   {
-    purpose: "Developing Cause and Consequence Formally",
+    purpose: "Introducing Body 3 (Non-Opinion Side — Balanced Concession)",
     expressions: [
-      "…which reduces local employment diversity and causes towns to lose their distinctive character.",
-      "…leading to increased traffic congestion and carbon emissions.",
-      "…generating avoidable financial strain and packaging waste."
+      "Admittedly, watching performances on television or a computer screen offers clear practical advantages in terms of cost and accessibility.",
+      "Viewers can enjoy world-class productions from home without…",
+      "For elderly residents, people with mobility limitations, or fans living far from major cultural centres,…"
     ]
   },
   {
-    purpose: "Introducing Natural Academic Examples",
+    purpose: "Developing Clear Formal Explanations",
     expressions: [
-      "In many parts of the United Kingdom, for example, the growth of… has contributed directly to…",
-      "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with…",
-      "A clear illustration of this can be seen in…"
+      "…that watching a broadcast at home rarely matches.",
+      "…that depend heavily on ticket sales rather than online streaming royalties.",
+      "…while high-definition broadcasts provide clear close-up angles and convenient replay options."
     ]
   },
   {
-    purpose: "Measured Academic Qualification (Without Weakening Stance)",
+    purpose: "Weighing Both Sides Naturally (Band 9 Nuance)",
     expressions: [
-      "In conclusion, although large shopping centres may offer practical convenience, I believe that…",
-      "While shopping complexes certainly provide convenience for some households, their wider consequences remain concerning.",
-      "…causes lasting economic and environmental harm."
+      "Although television and digital screens make performances more affordable and accessible from home, I largely disagree that…",
+      "While digital broadcasts serve as a valuable supplement, they cannot fully substitute for…",
+      "…ensures that attending performances in person remains deeply valuable."
     ]
   },
   {
     purpose: "Concluding & Restating Your Opinion",
     expressions: [
-      "In conclusion, although large shopping centres may offer…, I believe that the growing reliance on them is a negative development overall.",
-      "Their tendency to undermine… while increasing… causes lasting economic and environmental harm.",
-      "Overall, the long-term damage to local communities and the environment outweighs the convenience these centres provide."
+      "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that live attendance is no longer necessary.",
+      "The irreplaceable atmosphere of being present, together with the vital social and financial support live audiences provide to artists, ensures that…",
+      "Ultimately, screens can broaden access to the arts, yet they cannot replace the value of experiencing live performances in person."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATA OBJECT — LARGE SHOPPING CENTRES (FORMAL 4-PARA OPINION)
+   MASTER TASK 2 DATA OBJECT — LIVE PERFORMANCES VS TV/COMPUTER SCREENS
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "large-shopping-centres-malls-positive-or-negative",
-  taskType: "Opinion Essay (Positive or Negative Development?)",
-  title: "Large Shopping Centres and Malls: Positive or Negative Development?",
+  id: "live-performances-vs-television-computer-screen-agree-disagree",
+  taskType: "Opinion Essay (To What Extent Do You Agree or Disagree?)",
+  title: "Live Performances vs Watching on Television or Computer Screens",
   questionText:
-    "In recent years, the majority of consumers prefer to shop from large shopping centres or malls.\n\nIs this a positive or a negative development?",
+    "There is no longer any need to attend live performances, such as concerts or shows, as watching them on television or a computer screen offers a better experience.\n\nTo what extent do you agree or disagree?",
   audioUrl: "",
   timingSeconds: 180,
 
   sampleIntro:
-    "In recent years, an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores. In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.",
+    "Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience. Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts.",
 
   sampleConclusion:
-    "In conclusion, although large shopping centres may offer practical convenience, I believe that the growing reliance on them is a negative development overall. Their tendency to undermine independent local businesses while increasing car use and unnecessary consumption causes lasting economic and environmental harm.",
+    "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that live attendance is no longer necessary. The irreplaceable atmosphere of being present, together with the vital social and financial support live audiences provide to artists, ensures that attending performances in person remains deeply valuable.",
 
   recommendedPosition:
-    "Follow the clear 4-Paragraph Opinion Structure: state your negative stance clearly in the Introduction, devote Body 1 to harm to independent local businesses and town centres, devote Body 2 to private car reliance, emissions, and unplanned consumption, and summarise both main points in the Conclusion.",
+    "Follow the 5-Paragraph Opinion Architecture clearly: state that you largely disagree in the Introduction, devote Body 1 to irreplaceable live atmosphere & acoustics, devote Body 2 to social connection & financial support for artists/venues, concede cost & accessibility cleanly in Body 3 (Non-Opinion), and summarise all three pillars in the Conclusion.",
 
   strongestArgument:
-    "Body 1 (Opinion — Main Reason 1): Large retail chains undercut family-owned businesses and weaken traditional town centres; Body 2 (Opinion — Main Reason 2): Out-of-town complexes increase car use, traffic emissions, unplanned spending, and packaging waste.",
+    "Body 1 (Opinion — Disagree #1): Irreplaceable shared atmosphere, live acoustics & audience energy; Body 2 (Opinion — Disagree #2): Social bonding & vital ticket revenue sustaining performers and local venues; Body 3 (Non-Opinion — Agree): Clear convenience, affordability & global accessibility via screens.",
 
   introPlanningPoints: [
-    "Sentence 1: Paraphrase the prompt naturally and formally ('an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores').",
-    "Sentence 2: State your clear opinion directly and preview both body reasons ('In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.')."
+    "Sentence 1: Rephrase the refined prompt naturally in formal English ('Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience.').",
+    "Sentence 2: Declare your exact extent clearly ('Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts.')."
   ],
 
   conclusionPlanningPoints: [
-    "Sentence 1: Briefly acknowledge practical convenience in a short clause ('although large shopping centres may offer practical convenience') and restate your opinion clearly ('I believe that the growing reliance on them is a negative development overall.').",
-    "Sentence 2: Sum up BOTH Body 1 and Body 2 reasons in fresh formal wording ('undermine independent local businesses while increasing car use and unnecessary consumption')."
+    "Sentence 1: Acknowledge Body 3's non-opinion point concisely ('although television and digital screens make performances more affordable and accessible from home') and restate your opinion clearly ('I largely disagree that live attendance is no longer necessary.').",
+    "Sentence 2: Sum up Body 1 (irreplaceable atmosphere) and Body 2 (vital social and financial support for artists) cleanly with zero new ideas."
   ],
 
   classroomDiscussion: {
     question:
-      "When most residents stop visiting local neighbourhood shops and buy almost everything at large shopping centres, what happens to the local economy, traffic levels, and spending habits?",
+      "Notice the extreme wording in the prompt ('There is NO LONGER ANY NEED to attend live performances'): why does saying 'I largely disagree'—proving two strong reasons in Bodies 1–2 while conceding accessibility in Body 3—create a far stronger Band 9 essay?",
     followUps: [
-      "Why do small family-owned shops struggle to match the prices offered by large retail chains?",
-      "How does the location of large shopping centres on the outskirts of cities change how people travel?",
-      "Why do shoppers frequently spend more money in a modern mall than they originally planned?"
+      "What happens to the feeling of a concert or theatre show when you watch it alone on a laptop compared to sitting inside a live venue?",
+      "If everyone stopped buying tickets and only watched streams, how would musicians, stage crews, and local theatres survive?",
+      "Who genuinely benefits most from televised or online performances (for example, elderly viewers or rural residents)?"
     ],
     pedagogicalInsight:
-      "In a 4-paragraph Positive or Negative essay, keep BOTH body paragraphs firmly on your opinion side (Body 1 = Economic & Community Harm; Body 2 = Environmental & Consumerism Harm) and maintain calm, natural formal academic language throughout."
+      "In a 5-paragraph 'To what extent do you agree or disagree?' essay, keep Body 1 and Body 2 firmly on your opinion side (Disagree), place a fair, controlled concession in Body 3 (Agree), and sum up all main reasons in the Conclusion."
   },
 
   workbookTopSix: [
-    "Decline of Small, Independent Retailers",
-    "Loss of Distinctive Character in Traditional Town Centres",
-    "Reduced Local Employment Diversity & Economic Circulation",
-    "Greater Reliance on Private Vehicles & Traffic Congestion",
-    "Unplanned Spending & Excessive Consumption",
-    "Avoidable Financial Strain & Packaging Waste"
+    "Shared Emotional Atmosphere & Live Acoustics",
+    "Real-Time Energy Between Performers and Audience",
+    "Shared Cultural Outings & Social Connection",
+    "Ticket Revenue Sustaining Artists & Independent Venues",
+    "Affordability & Practical Convenience of Screens (Non-Opinion)",
+    "Global Accessibility for Elderly & Distant Viewers (Non-Opinion)"
   ],
 
   modelSentences: {
     positive:
-      "The primary concern with this trend is its damaging impact on small, independent retailers and local economies.",
+      "Admittedly, watching performances on television or a computer screen provides clear practical advantages in terms of cost and accessibility.",
     balanced:
-      "In addition to these economic effects, the growing preference for large shopping centres creates significant environmental and behavioural problems."
+      "Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts."
   },
 
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "econ-1",
-        label: "Independent shops forced to close",
-        note: "Large chains buy in bulk and offer prices small traders cannot match."
+        id: "agree-1",
+        label: "Comfort without travel or crowds",
+        note: "Enjoy shows at home with zero commute or queues."
       },
       {
-        id: "econ-2",
-        label: "Loss of local town character",
-        note: "Traditional high streets decline and lose distinctive variety."
+        id: "agree-2",
+        label: "Much lower financial cost",
+        note: "Avoid expensive tickets, booking fees & transport."
       },
       {
-        id: "econ-3",
-        label: "Reduced local employment diversity",
-        note: "Corporate chains replace family-run shops and local suppliers."
+        id: "agree-3",
+        label: "Clear close-ups & replay options",
+        note: "High-definition angles & pause/rewind flexibility."
       },
       {
-        id: "econ-4",
-        label: "Harder access for non-drivers",
-        note: "Elderly and lower-income residents lose walkable local stores."
+        id: "agree-4",
+        label: "Wider global accessibility",
+        note: "Reaches elderly, rural & mobility-limited audiences."
       }
     ],
     solutions: [
       {
-        id: "env-1",
-        label: "Greater reliance on private cars",
-        note: "Out-of-town complexes with large car parks increase driving."
+        id: "disagree-1",
+        label: "Irreplaceable live atmosphere",
+        note: "Live acoustics, collective emotion & real-time energy."
       },
       {
-        id: "env-2",
-        label: "Traffic congestion & emissions",
-        note: "Concentrated car trips worsen air quality on surrounding roads."
+        id: "disagree-2",
+        label: "Sustaining artists & local venues",
+        note: "Ticket sales fund musicians, crews & regional theatres."
       },
       {
-        id: "env-3",
-        label: "Unplanned spending habits",
-        note: "Planned commercial layouts encourage buying unnecessary goods."
+        id: "disagree-3",
+        label: "Shared social & cultural outings",
+        note: "Strengthens friendships & community life beyond screens."
       },
       {
-        id: "env-4",
-        label: "Packaging waste & energy use",
-        note: "Higher retail turnover and huge enclosed spaces raise waste and energy demand."
+        id: "disagree-4",
+        label: "Spontaneity & undivided focus",
+        note: "Unique unscripted moments free from home distractions."
       }
     ],
     teachingRecommendation:
-      "Follow the 4-Paragraph Opinion Format cleanly: INTRO (Paraphrase + Opinion), BODY 1 (On your opinion: 1st main reason + support + example), BODY 2 (On your opinion: 2nd main reason + support + example), CON (Sum-up all main points + restate opinion)."
+      "Follow the exact 5-Paragraph Opinion Format: INTRO (Rephrase + Opinion), BODY 1 (Opinion side: 1 main reason + support + example), BODY 2 (Opinion side: 1 main reason + support + example), BODY 3 (Non-opinion side: 1 main reason + support + example), CON (Sum-up all main reasons + restate opinion)."
   },
 
   causesIdeaBank: ADVANTAGES_IDEA_BANK,
-  solutionsIdeaBank: DISADVANTAGES_IDEA_BANK,
+  solutionsIdeaBank: DISAGREE_POINTS_BANK,
 
   /* ==========================================================================
-     4-PARAGRAPH MANDATORY OPINION ARCHITECTURE:
-     - INTRO: Paraphrase the question + opinion
-     - BODY 1: On your opinion side (1 main reason + supporting reasons + example)
-     - BODY 2: On your opinion side (1 main reason + supporting reasons + example)
-     - CON: Sum-up all main points + restate opinion
+     5-PARAGRAPH MANDATORY OPINION ARCHITECTURE (TO WHAT EXTENT AGREE/DISAGREE):
+     - INTRO: Rephrase the question + opinion
+     - BODY 1: On opinion side (1 main reason + supporting reasons + example)
+     - BODY 2: On opinion side (1 main reason + supporting reasons + example)
+     - BODY 3: Non-opinion side (1 main reason + supporting reasons + example)
+     - CON: Sum-up all the main reasons + restate opinion
      ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
       side: "strong_opinion",
-      title: "Body 1 (Opinion — Main Reason 1): Harm to Independent Retailers & Local Economies",
-      theme: "Small Business Closures, Bulk Purchasing & High-Street Decline",
+      title: "Body 1 (Opinion — Disagree #1): Irreplaceable Atmosphere & Sensory Immersion",
+      theme: "Live Acoustics, Audience Energy & Shared Emotional Experience",
       mainReason:
-        "The primary concern with this trend is its damaging impact on small, independent retailers and local economies.",
+        "The primary reason why attending live performances remains irreplaceable is the shared emotional atmosphere and sensory immersion that no screen can replicate.",
       supportingReasons:
-        "Large shopping centres are typically dominated by national and multinational chains that can buy stock in bulk and offer lower prices than family-owned shops can afford to match. As customer numbers steadily decline on traditional high streets, many independent businesses are forced to close, which reduces local employment diversity and causes towns to lose their distinctive character.",
+        "Being physically present in a concert hall or theatre allows audiences to experience natural acoustics, spontaneous unscripted moments, and the immediate exchange of energy between performers and spectators.",
       example:
-        "In many parts of the United Kingdom, for example, the growth of large out-of-town retail parks has contributed directly to widespread shop closures in historic town centres.",
+        "At a live orchestra performance or music concert, for example, the collective reaction of the audience and the physical resonance of the instruments create lasting memories that watching a broadcast at home rarely matches.",
       band9Snippet:
-        "“As customer numbers steadily decline on traditional high streets, many independent businesses are forced to close, which reduces local employment diversity and causes towns to lose their distinctive character.”"
+        "“Being physically present in a concert hall or theatre allows audiences to experience natural acoustics, spontaneous unscripted moments, and the immediate exchange of energy between performers and spectators.”"
     },
     {
       paraNumber: 2,
       side: "strong_opinion",
-      title: "Body 2 (Opinion — Main Reason 2): Environmental Strain & Unplanned Consumption",
-      theme: "Private Vehicle Reliance, Emissions & Unnecessary Spending",
+      title: "Body 2 (Opinion — Disagree #2): Social Connection & Sustaining the Performing Arts",
+      theme: "Community Outings, Ticket Revenue & Emerging Talent",
       mainReason:
-        "In addition to these economic effects, the growing preference for large shopping centres creates significant environmental and behavioural problems.",
+        "Beyond the experience itself, going out to live events plays an essential social and economic role by bringing communities together and sustaining the performing arts.",
       supportingReasons:
-        "Because such complexes are frequently situated on the outskirts of cities with extensive parking facilities, shoppers are far more likely to drive rather than walk or use public transport, leading to increased traffic congestion and carbon emissions. Furthermore, the carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items.",
+        "Concerts, plays, and recitals encourage people to step away from screens, share cultural outings with friends or family, and financially support musicians, stage technicians, and venues that depend heavily on ticket sales rather than modest streaming royalties.",
       example:
-        "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with additional clothing or household products, generating avoidable financial strain and packaging waste.",
+        "Independent music venues and regional theatres, for instance, rely primarily on in-person attendance to fund new productions and nurture emerging talent.",
       band9Snippet:
-        "“Because such complexes are frequently situated on the outskirts of cities with extensive parking facilities, shoppers are far more likely to drive rather than walk or use public transport, leading to increased traffic congestion and carbon emissions.”"
+        "“Independent music venues and regional theatres, for instance, rely primarily on in-person attendance to fund new productions and nurture emerging talent.”"
+    },
+    {
+      paraNumber: 3,
+      side: "non_opinion",
+      title: "Body 3 (Non-Opinion — Agree Side): Affordability, Convenience & Global Accessibility",
+      theme: "Home Comfort, High-Definition Angles & Inclusive Access",
+      mainReason:
+        "Admittedly, watching performances on television or a computer screen provides clear practical advantages in terms of affordability and accessibility.",
+      supportingReasons:
+        "Viewers can enjoy major productions from home without paying high ticket prices or enduring crowded travel, while high-definition broadcasts offer unobstructed close-up angles and convenient replay options.",
+      example:
+        "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible at a modest cost.",
+      band9Snippet:
+        "“For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible at a modest cost.”"
     }
   ],
 
-  // 18 Natural, Formal Band 9 Vocabulary Items for Shopping Centres & Consumerism
+  // 18 Natural, Formal Band 9 Vocabulary Items for Live Performances & Media
   vocabList: [
     {
-      word: "Independent Retailers",
-      definition: "Small, locally owned businesses that are not controlled by a large corporate chain.",
-      phonetic: "/ˌɪn.dɪˈpen.dənt ˈriː.teɪ.ləz/",
-      term: "Independent Retailers",
-      meaning: "Small neighbourhood shops owned and run by local people rather than big companies.",
-      example: "The shift towards large shopping centres has a damaging impact on small, independent retailers.",
-      sampleSentence: "The shift towards large shopping centres has a damaging impact on small, independent retailers.",
-      collocations: ["small, independent retailers", "family-owned shops", "local businesses"]
+      word: "Live Performances",
+      definition: "Concerts, plays, recitals, or shows presented in person before a physical audience.",
+      phonetic: "/laɪv pəˈfɔː.mən.sɪz/",
+      term: "Live Performances",
+      meaning: "Music concerts, stage plays, or shows performed directly in front of an audience.",
+      example: "Some people argue that attending live performances is no longer necessary.",
+      sampleSentence: "Some people argue that attending live performances is no longer necessary.",
+      collocations: ["attend live performances", "performing arts", "in-person attendance"]
     },
     {
-      word: "Multinational Chains",
-      definition: "Large retail corporations operating identical branches across multiple regions or countries.",
-      phonetic: "/ˌmʌl.tiˈnæʃ.ən.əl tʃeɪnz/",
-      term: "Multinational Chains",
-      meaning: "Very large brand-name companies with stores in many cities and countries.",
-      example: "Large shopping centres are typically dominated by national and multinational chains.",
-      sampleSentence: "Large shopping centres are typically dominated by national and multinational chains.",
-      collocations: ["national and multinational chains", "major retail chains", "corporate retailers"]
+      word: "Superior Experience",
+      definition: "A noticeably higher-quality or more enjoyable encounter than an alternative.",
+      phonetic: "/suːˈpɪə.ri.ər ɪkˈspɪə.ri.əns/",
+      term: "Superior Experience",
+      meaning: "A better overall experience compared with another option.",
+      example: "Critics claim that watching shows on a screen offers a superior experience.",
+      sampleSentence: "Critics claim that watching shows on a screen offers a superior experience.",
+      collocations: ["offer a superior experience", "viewing experience", "cultural experience"]
     },
     {
-      word: "Buy Stock in Bulk",
-      definition: "To purchase goods in very large quantities in order to secure lower unit costs.",
-      phonetic: "/baɪ stɒk ɪn bʌlk/",
-      term: "Buy Stock in Bulk",
-      meaning: "Buy huge quantities of products at once to get cheaper prices from suppliers.",
-      example: "Large chains can buy stock in bulk and offer lower prices than small shops can match.",
-      sampleSentence: "Large chains can buy stock in bulk and offer lower prices than small shops can match.",
-      collocations: ["buy stock in bulk", "lower unit costs", "competitive pricing"]
+      word: "Shared Emotional Atmosphere",
+      definition: "The collective excitement and emotional connection felt by spectators gathered together.",
+      phonetic: "/ʃeəd ɪˈməʊ.ʃən.əl ˈæt.mə.sfɪər/",
+      term: "Shared Emotional Atmosphere",
+      meaning: "The special feeling of excitement shared by a whole crowd in one room.",
+      example: "Live concerts provide a shared emotional atmosphere that no screen can replicate.",
+      sampleSentence: "Live concerts provide a shared emotional atmosphere that no screen can replicate.",
+      collocations: ["shared emotional atmosphere", "collective reaction", "irreplaceable atmosphere"]
     },
     {
-      word: "Traditional High Streets",
-      definition: "Main town-centre shopping roads lined with local shops, cafés, and community services.",
-      phonetic: "/trəˈdɪʃ.ən.əl haɪ striːts/",
-      term: "Traditional High Streets",
-      meaning: "The main local shopping streets in the centre of a town or city.",
-      example: "Customer numbers steadily decline on traditional high streets when large retail parks open nearby.",
-      sampleSentence: "Customer numbers steadily decline on traditional high streets when large retail parks open nearby.",
-      collocations: ["traditional high streets", "historic town centres", "neighbourhood stores"]
+      word: "Sensory Immersion",
+      definition: "Being fully surrounded by the live sights, sounds, and physical presence of a performance.",
+      phonetic: "/ˈsen.sər.i ɪˈmɜː.ʃən/",
+      term: "Sensory Immersion",
+      meaning: "Feeling completely absorbed in the sound, sight, and energy around you.",
+      example: "Live theatre offers a level of sensory immersion that television cannot match.",
+      sampleSentence: "Live theatre offers a level of sensory immersion that television cannot match.",
+      collocations: ["sensory immersion", "physically present", "natural acoustics"]
     },
     {
-      word: "Employment Diversity",
-      definition: "The presence of a healthy variety of job types and independent business owners in an area.",
-      phonetic: "/ɪmˈplɔɪ.mənt daɪˈvɜː.sə.ti/",
-      term: "Employment Diversity",
-      meaning: "Having many different kinds of jobs and small employers rather than only a few big firms.",
-      example: "Widespread shop closures reduce local employment diversity and weaken regional economies.",
-      sampleSentence: "Widespread shop closures reduce local employment diversity and weaken regional economies.",
-      collocations: ["local employment diversity", "regional employment", "economic resilience"]
+      word: "Natural Acoustics",
+      definition: "The authentic, unedited sound quality produced by instruments and voices inside a live venue.",
+      phonetic: "/ˈnætʃ.ər.əl əˈkuː.stɪks/",
+      term: "Natural Acoustics",
+      meaning: "The real, live sound quality of voices and instruments inside a hall.",
+      example: "Concert halls allow audiences to appreciate natural acoustics and subtle instrumental detail.",
+      sampleSentence: "Concert halls allow audiences to appreciate natural acoustics and subtle instrumental detail.",
+      collocations: ["natural acoustics", "physical resonance", "concert hall"]
     },
     {
-      word: "Distinctive Character",
-      definition: "The unique local atmosphere, architecture, and variety of shops that make a town memorable.",
-      phonetic: "/dɪˈstɪŋk.tɪv ˈkær.ək.tər/",
-      term: "Distinctive Character",
-      meaning: "The special local personality that makes one town feel different from another.",
-      example: "Replacing local shops with identical chains causes towns to lose their distinctive character.",
-      sampleSentence: "Replacing local shops with identical chains causes towns to lose their distinctive character.",
-      collocations: ["lose their distinctive character", "local identity", "commercial uniformity"]
+      word: "Spontaneous Unscripted Moments",
+      definition: "Unplanned interactions, improvisations, or reactions that happen naturally during a live show.",
+      phonetic: "/spɒnˈteɪ.ni.əs ʌnˈskrɪp.tɪd ˈməʊ.mənts/",
+      term: "Spontaneous Unscripted Moments",
+      meaning: "Unexpected, genuine moments that happen naturally only during a live event.",
+      example: "Live audiences enjoy spontaneous unscripted moments that edited recordings often lose.",
+      sampleSentence: "Live audiences enjoy spontaneous unscripted moments that edited recordings often lose.",
+      collocations: ["spontaneous unscripted moments", "exchange of energy", "unrepeatable event"]
     },
     {
-      word: "Out-of-Town Retail Parks",
-      definition: "Large commercial shopping developments constructed outside central urban districts.",
-      phonetic: "/aʊt əv taʊn ˈriː.teɪl pɑːks/",
-      term: "Out-of-Town Retail Parks",
-      meaning: "Big shopping developments built outside the main town centre with large car parks.",
-      example: "The growth of out-of-town retail parks has contributed directly to shop closures downtown.",
-      sampleSentence: "The growth of out-of-town retail parks has contributed directly to shop closures downtown.",
-      collocations: ["out-of-town retail parks", "major retail complexes", "suburban developments"]
+      word: "Collective Reaction",
+      definition: "The unified emotional response—such as applause, laughter, or hush—of a live crowd.",
+      phonetic: "/kəˈlek.tɪv riˈæk.ʃən/",
+      term: "Collective Reaction",
+      meaning: "The shared response of everyone in the audience reacting together.",
+      example: "The collective reaction of the audience makes a live concert deeply memorable.",
+      sampleSentence: "The collective reaction of the audience makes a live concert deeply memorable.",
+      collocations: ["collective reaction", "audience engagement", "lasting memories"]
     },
     {
-      word: "Widespread Shop Closures",
-      definition: "The permanent shutting down of numerous businesses across a district or town.",
-      phonetic: "/ˈwaɪd.spred ʃɒp ˈkləʊ.ʒəz/",
-      term: "Widespread Shop Closures",
-      meaning: "Many shops across a street or town closing down permanently.",
-      example: "Rising competition from large malls has led to widespread shop closures in historic centres.",
-      sampleSentence: "Rising competition from large malls has led to widespread shop closures in historic centres.",
-      collocations: ["widespread shop closures", "forced to close", "commercial decline"]
+      word: "Physical Resonance",
+      definition: "The tangible vibration and depth of live sound felt inside a music venue.",
+      phonetic: "/ˈfɪz.ɪ.kəl ˈrez.ə.nəns/",
+      term: "Physical Resonance",
+      meaning: "The deep vibration of live music that you can physically feel in the air.",
+      example: "Home speakers rarely capture the physical resonance of a live orchestra.",
+      sampleSentence: "Home speakers rarely capture the physical resonance of a live orchestra.",
+      collocations: ["physical resonance", "live orchestra", "acoustic richness"]
     },
     {
-      word: "Outskirts of Cities",
-      definition: "The outer residential or commercial edges located far from the central urban core.",
-      phonetic: "/ˈaʊt.skɜːts əv ˈsɪt.iz/",
-      term: "Outskirts of Cities",
-      meaning: "The outer edge of a city, away from the walkable downtown centre.",
-      example: "Large shopping centres are frequently situated on the outskirts of cities.",
-      sampleSentence: "Large shopping centres are frequently situated on the outskirts of cities.",
-      collocations: ["situated on the outskirts of cities", "outer urban areas", "extensive parking facilities"]
+      word: "Sustaining the Performing Arts",
+      definition: "Providing ongoing financial and cultural support so music, theatre, and dance can thrive.",
+      phonetic: "/səˈsteɪ.nɪŋ ðə pəˈfɔː.mɪŋ ɑːts/",
+      term: "Sustaining the Performing Arts",
+      meaning: "Keeping musicians, theatres, and live arts financially alive and active.",
+      example: "Going out to live events plays an essential role in sustaining the performing arts.",
+      sampleSentence: "Going out to live events plays an essential role in sustaining the performing arts.",
+      collocations: ["sustaining the performing arts", "vital financial support", "cultural vitality"]
     },
     {
-      word: "Reliance on Private Vehicles",
-      definition: "Dependence on personal cars rather than walking, cycling, or public transit for daily travel.",
-      phonetic: "/rɪˈlaɪ.əns ɒn ˈpraɪ.vət ˈviː.ə.kəlz/",
-      term: "Reliance on Private Vehicles",
-      meaning: "Depending heavily on driving personal cars instead of walking or taking buses.",
-      example: "Out-of-town shopping centres encourage greater reliance on private vehicles.",
-      sampleSentence: "Out-of-town shopping centres encourage greater reliance on private vehicles.",
-      collocations: ["greater reliance on private vehicles", "public transport", "car use"]
+      word: "Shared Cultural Outings",
+      definition: "Social trips taken with friends or family to attend artistic or musical events.",
+      phonetic: "/ʃeəd ˈkʌl.tʃər.əl ˈaʊ.tɪŋz/",
+      term: "Shared Cultural Outings",
+      meaning: "Going out together with friends or family to enjoy concerts or theatre.",
+      example: "Concerts and plays encourage people to enjoy shared cultural outings away from screens.",
+      sampleSentence: "Concerts and plays encourage people to enjoy shared cultural outings away from screens.",
+      collocations: ["shared cultural outings", "step away from screens", "social connection"]
     },
     {
-      word: "Traffic Congestion",
-      definition: "Heavy road crowding that slows vehicles down and increases fuel use and exhaust emissions.",
-      phonetic: "/ˈtræf.ɪk kənˈdʒes.tʃən/",
-      term: "Traffic Congestion",
-      meaning: "Busy, slow-moving road traffic caused by too many vehicles travelling to the same place.",
-      example: "Driving to large shopping complexes leads to increased traffic congestion and carbon emissions.",
-      sampleSentence: "Driving to large shopping complexes leads to increased traffic congestion and carbon emissions.",
-      collocations: ["increased traffic congestion", "carbon emissions", "urban air quality"]
+      word: "Streaming Royalties",
+      definition: "Small financial payments artists receive when their work is played on digital platforms.",
+      phonetic: "/ˈstriː.mɪŋ ˈrɔɪ.əl.tiz/",
+      term: "Streaming Royalties",
+      meaning: "The modest money performers earn from online views or digital streams.",
+      example: "Many musicians depend heavily on ticket sales rather than modest streaming royalties.",
+      sampleSentence: "Many musicians depend heavily on ticket sales rather than modest streaming royalties.",
+      collocations: ["modest streaming royalties", "depend heavily on ticket sales", "primary revenue"]
     },
     {
-      word: "Commercial Environment",
-      definition: "A space intentionally organised around retail displays, promotions, and consumer spending.",
-      phonetic: "/kəˈmɜː.ʃəl ɪnˈvaɪ.rən.mənt/",
-      term: "Commercial Environment",
-      meaning: "An indoor space designed specifically to attract attention and encourage shopping.",
-      example: "The carefully planned commercial environment of modern malls encourages unplanned spending.",
-      sampleSentence: "The carefully planned commercial environment of modern malls encourages unplanned spending.",
-      collocations: ["carefully planned commercial environment", "retail setting", "promotional displays"]
+      word: "Independent Music Venues",
+      definition: "Locally operated concert halls and clubs not owned by multinational entertainment groups.",
+      phonetic: "/ˌɪn.dɪˈpen.dənt ˈmjuː.zɪk ˈven.juːz/",
+      term: "Independent Music Venues",
+      meaning: "Smaller local music halls and theatres run independently in a community.",
+      example: "Independent music venues rely primarily on in-person attendance to stay open.",
+      sampleSentence: "Independent music venues rely primarily on in-person attendance to stay open.",
+      collocations: ["independent music venues", "regional theatres", "in-person attendance"]
     },
     {
-      word: "Unplanned Spending",
-      definition: "Purchasing extra items that a consumer had not intended to buy before entering a store.",
-      phonetic: "/ʌnˈplænd ˈspen.dɪŋ/",
-      term: "Unplanned Spending",
-      meaning: "Buying extra things on the spot that you did not actually plan to buy.",
-      example: "Modern malls often encourage unplanned spending on unnecessary items.",
-      sampleSentence: "Modern malls often encourage unplanned spending on unnecessary items.",
-      collocations: ["encourage unplanned spending", "unnecessary items", "excessive consumption"]
+      word: "Nurture Emerging Talent",
+      definition: "To provide new artists with the stage experience and income needed to develop their careers.",
+      phonetic: "/ˈnɜː.tʃər ɪˈmɜː.dʒɪŋ ˈtæl.ənt/",
+      term: "Nurture Emerging Talent",
+      meaning: "Support young or newly starting musicians and actors as they grow.",
+      example: "Regional theatres rely on ticket buyers to fund new productions and nurture emerging talent.",
+      sampleSentence: "Regional theatres rely on ticket buyers to fund new productions and nurture emerging talent.",
+      collocations: ["nurture emerging talent", "fund new productions", "live performers"]
     },
     {
-      word: "Essential Goods",
-      definition: "Basic everyday necessities such as food, medicine, and core household supplies.",
-      phonetic: "/ɪˈsen.ʃəl ɡʊdz/",
-      term: "Essential Goods",
-      meaning: "Everyday items people genuinely need to buy, such as groceries or basic supplies.",
-      example: "Shoppers visiting a mall for a few essential goods often leave with extra products.",
-      sampleSentence: "Shoppers visiting a mall for a few essential goods often leave with extra products.",
-      collocations: ["essential goods", "daily essentials", "non-essential purchases"]
+      word: "High-Definition Broadcasts",
+      definition: "Sharp, detailed television or internet transmissions filmed with multiple professional cameras.",
+      phonetic: "/haɪ ˌdef.ɪˈnɪʃ.ən ˈbrɔːd.kɑːsts/",
+      term: "High-Definition Broadcasts",
+      meaning: "Very clear, detailed TV or online video streams of live shows.",
+      example: "High-definition broadcasts offer unobstructed close-up angles of performers on stage.",
+      sampleSentence: "High-definition broadcasts offer unobstructed close-up angles of performers on stage.",
+      collocations: ["high-definition broadcasts", "unobstructed close-up angles", "online livestreams"]
     },
     {
-      word: "Financial Strain",
-      definition: "Budgetary pressure or difficulty caused by spending beyond comfortable household limits.",
-      phonetic: "/faɪˈnæn.ʃəl streɪn/",
-      term: "Financial Strain",
-      meaning: "Money stress caused by buying too many extra items.",
-      example: "Frequent unplanned purchases can generate avoidable financial strain for families.",
-      sampleSentence: "Frequent unplanned purchases can generate avoidable financial strain for families.",
-      collocations: ["avoidable financial strain", "household budgets", "unnecessary expenditure"]
+      word: "Unobstructed Close-Up Angles",
+      definition: "Clear, zoomed-in camera views of performers without anyone blocking the line of sight.",
+      phonetic: "/ˌʌn.əbˈstrʌk.tɪd ˈkləʊs ʌp ˈæŋ.ɡəlz/",
+      term: "Unobstructed Close-Up Angles",
+      meaning: "Clear, close camera views of artists on stage with nothing in the way.",
+      example: "Digital broadcasts provide unobstructed close-up angles and convenient replay options.",
+      sampleSentence: "Digital broadcasts provide unobstructed close-up angles and convenient replay options.",
+      collocations: ["unobstructed close-up angles", "convenient replay options", "camera perspective"]
     },
     {
-      word: "Packaging Waste",
-      definition: "Discarded plastic wrapping, boxes, and retail bags resulting from high-volume purchases.",
-      phonetic: "/ˈpæk.ɪ.dʒɪŋ weɪst/",
-      term: "Packaging Waste",
-      meaning: "Throwaway bags, boxes, and plastic wrappers produced by frequent shopping.",
-      example: "Excessive retail consumption generates avoidable financial strain and packaging waste.",
-      sampleSentence: "Excessive retail consumption generates avoidable financial strain and packaging waste.",
-      collocations: ["packaging waste", "environmental harm", "municipal waste"]
+      word: "Mobility Limitations",
+      definition: "Physical health or age-related difficulties that make travelling to venues challenging.",
+      phonetic: "/məʊˈbɪl.ə.ti ˌlɪm.ɪˈteɪ.ʃənz/",
+      term: "Mobility Limitations",
+      meaning: "Physical difficulties that make it hard for someone to travel or sit in crowded venues.",
+      example: "Online streams help people with mobility limitations enjoy international concerts from home.",
+      sampleSentence: "Online streams help people with mobility limitations enjoy international concerts from home.",
+      collocations: ["people with mobility limitations", "elderly residents", "accessible from home"]
     },
     {
-      word: "Practical Convenience",
-      definition: "The straightforward everyday ease of completing several tasks efficiently in one place.",
-      phonetic: "/ˈpræk.tɪ.kəl kənˈviː.ni.əns/",
-      term: "Practical Convenience",
-      meaning: "The real everyday usefulness of finding many different shops in one building.",
-      example: "Although large shopping centres offer practical convenience, their wider effects are negative.",
-      sampleSentence: "Although large shopping centres offer practical convenience, their wider effects are negative.",
-      collocations: ["practical convenience", "single location", "overall impact"]
+      word: "Major Cultural Centres",
+      definition: "Large cities hosting prominent symphony halls, theatres, and international concert tours.",
+      phonetic: "/ˈmeɪ.dʒər ˈkʌl.tʃər.əl ˈsen.təz/",
+      term: "Major Cultural Centres",
+      meaning: "Big cities where major concerts, operas, and stage shows usually take place.",
+      example: "Fans living far from major cultural centres benefit greatly from online livestreams.",
+      sampleSentence: "Fans living far from major cultural centres benefit greatly from online livestreams.",
+      collocations: ["far from major cultural centres", "international concerts", "broader accessibility"]
     },
     {
-      word: "Undermine Local Businesses",
-      definition: "To gradually weaken the competitiveness and long-term survival of neighbourhood shops.",
-      phonetic: "/ˌʌn.dəˈmaɪn ˈləʊ.kəl ˈbɪz.nə.sɪz/",
-      term: "Undermine Local Businesses",
-      meaning: "Slowly weaken small local shops so it becomes very hard for them to survive.",
-      example: "Large retail complexes tend to undermine independent local businesses over time.",
-      sampleSentence: "Large retail complexes tend to undermine independent local businesses over time.",
-      collocations: ["undermine independent local businesses", "damaging impact", "economic harm"]
+      word: "Modest Cost",
+      definition: "A reasonable, affordable price accessible to ordinary households.",
+      phonetic: "/ˈmɒd.ɪst kɒst/",
+      term: "Modest Cost",
+      meaning: "A low, affordable price that most people can comfortably pay.",
+      example: "Online livestreams make international performances accessible at a modest cost.",
+      sampleSentence: "Online livestreams make international performances accessible at a modest cost.",
+      collocations: ["at a modest cost", "high ticket prices", "affordable access"]
     }
   ],
 
   vocabHunt: [
-    "independent retailers",
-    "multinational chains",
-    "buy stock in bulk",
-    "traditional high streets",
-    "employment diversity",
-    "distinctive character",
-    "out-of-town retail parks",
-    "widespread shop closures",
-    "outskirts of cities",
-    "reliance on private vehicles",
-    "traffic congestion",
-    "commercial environment",
-    "unplanned spending",
-    "essential goods",
-    "financial strain",
-    "packaging waste",
-    "practical convenience",
-    "undermine local businesses"
+    "live performances",
+    "superior experience",
+    "shared emotional atmosphere",
+    "sensory immersion",
+    "natural acoustics",
+    "spontaneous unscripted moments",
+    "collective reaction",
+    "physical resonance",
+    "sustaining the performing arts",
+    "shared cultural outings",
+    "streaming royalties",
+    "independent music venues",
+    "nurture emerging talent",
+    "high-definition broadcasts",
+    "unobstructed close-up angles",
+    "mobility limitations",
+    "major cultural centres",
+    "modest cost"
   ],
 
   connectorsTier: {
     sTier: [
-      "In my view, this is a largely negative development, as it…",
-      "The primary concern with this trend is its damaging impact on…",
-      "In addition to these economic effects, the growing preference for… creates…",
-      "In conclusion, although large shopping centres may offer practical convenience, I believe…"
+      "Although digital viewing provides clear practical convenience, I largely disagree with this view, as…",
+      "The primary reason why attending live performances remains irreplaceable is…",
+      "Beyond the experience itself, going out to live events plays an essential social and economic role…",
+      "Admittedly, watching performances on television or a computer screen provides clear practical advantages…"
     ],
     aTier: [
-      "As customer numbers steadily decline on traditional high streets,…",
-      "Because such complexes are frequently situated on the outskirts of cities,…",
-      "Furthermore, the carefully planned commercial environment of modern malls often encourages…",
-      "…which reduces local employment diversity and causes towns to lose their distinctive character."
+      "Being physically present in a concert hall or theatre allows audiences to experience…",
+      "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that…",
+      "The irreplaceable atmosphere of being present, together with the vital social and financial support…",
+      "…create lasting memories that watching a broadcast at home rarely matches."
     ],
     bTier: [
-      "In many parts of the United Kingdom, for example, the growth of…",
-      "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with…",
-      "…leading to increased traffic congestion and carbon emissions."
+      "At a live orchestra performance or music concert, for example,…",
+      "Independent music venues and regional theatres, for instance, rely primarily on…",
+      "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres,…"
     ]
   },
 
   strategicLinkers: [
     {
-      zone: "Zone 1: Introduction — Formal Paraphrase + Clear Opinion",
+      zone: "Zone 1: Introduction — Rephrase Question + Clear Opinion",
       badge: "Opening Stance",
       placementRule:
-        "Paraphrase the consumer trend in clean formal English in Sentence 1, then state your clear opinion and preview BOTH Body 1 & Body 2 reasons in Sentence 2.",
+        "Rephrase the prompt naturally in Sentence 1, then state your exact extent ('I largely disagree') and preview BOTH opinion reasons in Sentence 2.",
       items: [
         {
-          phrase: "In recent years, an increasing number of consumers have chosen to… rather than…",
-          functionDesc: "Natural, formal IELTS paraphrase avoiding clumsy or forced vocabulary.",
+          phrase: "Some people argue that attending live performances… is no longer necessary because…",
+          functionDesc: "Clean, formal paraphrase establishing the claim without copying prompt wording.",
           example:
-            "In recent years, an increasing number of consumers have chosen to make their purchases at large shopping centres rather than smaller neighbourhood stores."
+            "Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience."
         },
         {
-          phrase: "In my view, this is a largely negative development, as it… and encourages…",
-          functionDesc: "Direct, authoritative academic thesis stating your exact opinion and two main reasons.",
+          phrase: "Although digital viewing provides…, I largely disagree with this view, as…",
+          functionDesc: "Clear Band 9 opinion statement answering 'To what extent?' with measured balance.",
           example:
-            "In my view, this is a largely negative development, as it harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles."
+            "Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts."
         }
       ]
     },
     {
-      zone: "Zone 2: Body 1 — Opinion Reason 1 (Local Businesses & Town Centres)",
+      zone: "Zone 2: Body 1 — Opinion Side (#1: Irreplaceable Atmosphere)",
       badge: "Opinion Pillar 1",
       placementRule:
-        "Open with a clear formal topic sentence, explain the economic mechanism (bulk purchasing → lower prices → shop closures), and anchor with a realistic example.",
+        "Focus Body 1 strictly on the experiential advantage of being physically present—live acoustics, unscripted moments, and shared audience energy.",
       items: [
         {
-          phrase: "The primary concern with this trend is its damaging impact on…",
-          functionDesc: "Measured, formal academic topic sentence for Body Paragraph 1.",
+          phrase: "The primary reason why attending live performances remains irreplaceable is…",
+          functionDesc: "Direct, authoritative topic sentence opening Body Paragraph 1.",
           example:
-            "The primary concern with this trend is its damaging impact on small, independent retailers and local economies."
+            "The primary reason why attending live performances remains irreplaceable is the shared emotional atmosphere and sensory immersion that no screen can replicate."
         },
         {
-          phrase: "As customer numbers steadily decline on…, many independent businesses are forced to…",
-          functionDesc: "Natural cause-and-effect sentence connecting mall growth to local decline.",
+          phrase: "At a live orchestra performance or music concert, for example,…",
+          functionDesc: "Natural, formal real-world example illustrating acoustic resonance and collective emotion.",
           example:
-            "As customer numbers steadily decline on traditional high streets, many independent businesses are forced to close, which reduces local employment diversity and causes towns to lose their distinctive character."
+            "At a live orchestra performance or music concert, for example, the collective reaction of the audience and the physical resonance of the instruments create lasting memories that watching a broadcast at home rarely matches."
         }
       ]
     },
     {
-      zone: "Zone 3: Body 2 — Opinion Reason 2 (Environment & Unplanned Spending)",
+      zone: "Zone 3: Body 2 — Opinion Side (#2: Social & Economic Role)",
       badge: "Opinion Pillar 2",
       placementRule:
-        "Use a smooth retrospective transition ('In addition to these economic effects,') to link Body 1 to Body 2, then develop transport emissions and unplanned consumption.",
+        "Bridge cleanly from Body 1 ('Beyond the experience itself,') into social outings and the financial survival of performers and local venues.",
       items: [
         {
-          phrase: "In addition to these economic effects, the growing preference for… creates significant…",
-          functionDesc: "Band 9 cohesive bridge connecting Body 1's economic point to Body 2's environmental & behavioural point.",
+          phrase: "Beyond the experience itself, going out to live events plays an essential social and economic role…",
+          functionDesc: "Cohesive transition moving from audience emotion to community & artistic sustainability.",
           example:
-            "In addition to these economic effects, the growing preference for large shopping centres creates significant environmental and behavioural problems."
+            "Beyond the experience itself, going out to live events plays an essential social and economic role by bringing communities together and sustaining the performing arts."
         },
         {
-          phrase: "Furthermore, the carefully planned commercial environment of modern malls often encourages…",
-          functionDesc: "Clean formal addition moving from transport emissions to consumer spending habits.",
+          phrase: "Independent music venues and regional theatres, for instance, rely primarily on…",
+          functionDesc: "Concrete institutional example showing why ticket buyers matter.",
           example:
-            "Furthermore, the carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items."
+            "Independent music venues and regional theatres, for instance, rely primarily on in-person attendance to fund new productions and nurture emerging talent."
         }
       ]
     },
     {
-      zone: "Zone 4: Concrete Academic Examples (Bodies 1 & 2)",
-      badge: "Natural Evidence",
+      zone: "Zone 4: Body 3 — Non-Opinion Side (Balanced Concession)",
+      badge: "Non-Opinion Concession",
       placementRule:
-        "Keep examples realistic, specific, and understated—avoid exaggerated claims or informal language.",
+        "Open Body 3 with 'Admittedly,' to present the opposing view fairly (cost, comfort, close-up angles, accessibility) without undermining your main stance.",
       items: [
         {
-          phrase: "In many parts of the United Kingdom, for example, the growth of… has contributed directly to…",
-          functionDesc: "Authentic, formal real-world example illustrating Body 1.",
+          phrase: "Admittedly, watching performances on television or a computer screen provides clear practical advantages…",
+          functionDesc: "Textbook formal concession marker signalling Body 3 cleanly.",
           example:
-            "In many parts of the United Kingdom, for example, the growth of large out-of-town retail parks has contributed directly to widespread shop closures in historic town centres."
+            "Admittedly, watching performances on television or a computer screen provides clear practical advantages in terms of affordability and accessibility."
         },
         {
-          phrase: "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with…",
-          functionDesc: "Clear everyday illustration supporting Body 2's consumption point.",
+          phrase: "For elderly residents, people with mobility limitations, or enthusiasts living far from…",
+          functionDesc: "Inclusive, realistic example proving genuine understanding of the opposing view.",
           example:
-            "For instance, shoppers who visit a retail centre for a few essential goods frequently leave with additional clothing or household products, generating avoidable financial strain and packaging waste."
+            "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible at a modest cost."
         }
       ]
     },
     {
-      zone: "Zone 5: Conclusion — Sum-Up All Main Points + Restate Opinion",
+      zone: "Zone 5: Conclusion — Sum-Up All Main Reasons + Restate Opinion",
       badge: "Final Verdict",
       placementRule:
-        "Keep the conclusion concise and formal: briefly note practical convenience, restate your negative verdict, and sum up both main points cleanly.",
+        "Summarise Body 3's accessibility briefly, restate 'I largely disagree', and unite Body 1 and Body 2 in one polished closing sentence.",
       items: [
         {
-          phrase: "In conclusion, although large shopping centres may offer…, I believe that…",
-          functionDesc: "Measured academic closing sentence reaffirming your opinion.",
+          phrase: "In conclusion, although television and digital screens make…, I largely disagree that…",
+          functionDesc: "Mirrors your Introduction stance smoothly in fresh formal phrasing.",
           example:
-            "In conclusion, although large shopping centres may offer practical convenience, I believe that the growing reliance on them is a negative development overall."
+            "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that live attendance is no longer necessary."
         },
         {
-          phrase: "Their tendency to undermine… while increasing… causes lasting economic and environmental harm.",
-          functionDesc: "Clean final summary uniting Body 1 and Body 2 without repeating exact wording.",
+          phrase: "The irreplaceable atmosphere of being present, together with…, ensures that…",
+          functionDesc: "Crisp final synthesis uniting all main reasons cleanly without new ideas.",
           example:
-            "Their tendency to undermine independent local businesses while increasing car use and unnecessary consumption causes lasting economic and environmental harm."
+            "The irreplaceable atmosphere of being present, together with the vital social and financial support live audiences provide to artists, ensures that attending performances in person remains deeply valuable."
         }
       ]
     }
@@ -838,285 +854,285 @@ export const TASK2_DATA: Task2Data = {
   // 14 Natural Formal Academic Collocations
   powerExpressions: [
     {
-      expression: "Make their purchases at",
-      meaning: "Formal academic alternative to 'buy things from' or 'shop at'.",
-      example: "More consumers now choose to make their purchases at large shopping centres."
+      expression: "Offers a superior experience",
+      meaning: "Formal academic paraphrase of 'is better to see'.",
+      example: "Some contend that digital viewing offers a superior experience to attending in person."
     },
     {
-      expression: "Damaging impact on",
-      meaning: "Clear, formal way to introduce a serious negative consequence.",
-      example: "The primary concern is its damaging impact on small, independent retailers."
+      expression: "Shared emotional atmosphere",
+      meaning: "The collective feeling and energy shared by people present at a live venue.",
+      example: "Live concerts offer a shared emotional atmosphere that no screen can replicate."
     },
     {
-      expression: "Buy stock in bulk",
-      meaning: "Purchase inventory in large quantities to lower unit costs.",
-      example: "Multinational chains can buy stock in bulk and undercut smaller shops."
+      expression: "Natural acoustics",
+      meaning: "Authentic live sound produced by voices and instruments inside a hall.",
+      example: "Concert halls allow listeners to experience natural acoustics first-hand."
     },
     {
-      expression: "Traditional high streets",
-      meaning: "Historic central streets lined with neighbourhood retail shops.",
-      example: "Customer numbers steadily decline on traditional high streets."
+      expression: "Exchange of energy",
+      meaning: "Two-way live responsiveness between stage performers and their audience.",
+      example: "Live shows thrive on the immediate exchange of energy between performers and spectators."
     },
     {
-      expression: "Local employment diversity",
-      meaning: "A varied mix of local employers and independent business owners.",
-      example: "Shop closures reduce local employment diversity across smaller towns."
+      expression: "Collective reaction",
+      meaning: "Unified emotional response of a crowd applauding or reacting together.",
+      example: "The collective reaction of the audience makes live attendance uniquely memorable."
     },
     {
-      expression: "Distinctive character",
-      meaning: "The authentic local identity and variety of a town or district.",
-      example: "Standardised chains can cause historic towns to lose their distinctive character."
+      expression: "Physical resonance",
+      meaning: "Tangible acoustic depth felt directly from live musical instruments.",
+      example: "Broadcast speakers rarely capture the physical resonance of a live orchestra."
     },
     {
-      expression: "Out-of-town retail parks",
-      meaning: "Large shopping developments constructed outside central urban zones.",
-      example: "Out-of-town retail parks have contributed to closures in historic town centres."
+      expression: "Sustaining the performing arts",
+      meaning: "Keeping live music, theatre, and cultural institutions financially viable.",
+      example: "Ticket-buying audiences play a vital role in sustaining the performing arts."
     },
     {
-      expression: "Situated on the outskirts of cities",
-      meaning: "Located along the outer boundary of a city rather than in walkable centres.",
-      example: "Because such complexes are situated on the outskirts of cities, more people drive."
+      expression: "Shared cultural outings",
+      meaning: "Social visits to concerts or theatres enjoyed with friends or family.",
+      example: "Live events encourage people to step away from screens for shared cultural outings."
     },
     {
-      expression: "Extensive parking facilities",
-      meaning: "Large car parks designed to accommodate thousands of private vehicles.",
-      example: "Extensive parking facilities encourage shoppers to rely on private cars."
+      expression: "Modest streaming royalties",
+      meaning: "Small per-view revenues generated from online broadcasts or streaming services.",
+      example: "Many performers rely on live ticket sales rather than modest streaming royalties."
     },
     {
-      expression: "Reliance on private vehicles",
-      meaning: "Dependence on personal cars instead of walking or public transport.",
-      example: "Out-of-town malls increase reliance on private vehicles and raise emissions."
+      expression: "Nurture emerging talent",
+      meaning: "Help new artists gain stage experience and grow their careers.",
+      example: "Regional theatres rely on live audiences to nurture emerging talent."
     },
     {
-      expression: "Carefully planned commercial environment",
-      meaning: "An interior retail layout structured to encourage longer browsing and higher spending.",
-      example: "The carefully planned commercial environment of modern malls encourages unplanned spending."
+      expression: "High-definition broadcasts",
+      meaning: "Sharp multi-camera television or online transmissions of performances.",
+      example: "High-definition broadcasts offer unobstructed close-up angles of performers."
     },
     {
-      expression: "Unplanned spending",
-      meaning: "Buying extra goods that were not part of a shopper's original intention.",
-      example: "Promotional displays inside shopping centres frequently lead to unplanned spending."
+      expression: "Convenient replay options",
+      meaning: "Ability to pause, rewind, or re-watch a performance on demand.",
+      example: "Digital platforms provide clear audio and convenient replay options."
     },
     {
-      expression: "Avoidable financial strain",
-      meaning: "Unnecessary pressure on household budgets caused by buying extra items.",
-      example: "Repeated impulse shopping creates avoidable financial strain and packaging waste."
+      expression: "Mobility limitations",
+      meaning: "Physical conditions making travel to crowded venues difficult.",
+      example: "Livestreams widen access for elderly viewers and people with mobility limitations."
     },
     {
-      expression: "Practical convenience",
-      meaning: "The everyday ease of accessing several stores in one location.",
-      example: "Although shopping centres offer practical convenience, their wider effects are negative."
+      expression: "At a modest cost",
+      meaning: "For an affordable, reasonable fee accessible to most households.",
+      example: "Online streams bring international concerts into homes at a modest cost."
     }
   ],
 
-  // 4 Guided Brainstorm Cards (Aligned with 4-Paragraph Opinion Format)
+  // 4 Guided Brainstorm Cards
   brainstormCards: [
     {
       id: "card-1",
       stepNum: 1,
-      badge: "Body 1 • Opinion Reason 1 (Local Economy)",
-      title: "How Do Large Shopping Centres Affect Small Local Businesses?",
+      badge: "Body 1 • Opinion Side (Disagree #1)",
+      title: "What Does a Live Concert or Show Offer That a Screen Cannot Match?",
       question:
-        "Why do small, independent shops struggle to survive when most consumers shift to large shopping centres?",
+        "Why do audiences still pay to sit in a concert hall or theatre even when high-definition videos are available at home?",
       thinkingLens:
-        "Trace the formal chain: national chains buy stock in bulk → lower prices → falling high-street footfall → shop closures & loss of local character.",
+        "Think about sensory and emotional factors: natural acoustics, physical resonance of instruments, unscripted moments, and the shared reaction of a live crowd.",
       selfCheck:
-        "Did you use formal phrases like 'independent retailers', 'buy stock in bulk', 'employment diversity', and 'distinctive character'?",
+        "Did you use natural formal phrases such as 'shared emotional atmosphere', 'natural acoustics', and 'collective reaction'?",
       idea:
-        "National and multinational chains inside shopping centres buy stock in bulk at prices family-owned shops cannot match, forcing independent businesses to close and reducing local employment diversity.",
+        "Being physically present in a concert hall or theatre offers natural acoustics, spontaneous unscripted moments, and a shared emotional atmosphere between performers and spectators that home broadcasts rarely match.",
       promptInsight:
-        "Forms Body Paragraph 1 (Opinion Reason 1) in clean, formal IELTS academic English.",
-      collocations: ["independent retailers", "buy stock in bulk", "widespread shop closures"],
+        "Powers Body Paragraph 1 (Opinion — Main Reason 1) cleanly in formal IELTS English.",
+      collocations: ["shared emotional atmosphere", "natural acoustics", "physical resonance"],
       example:
-        "The growth of out-of-town retail parks in the United Kingdom contributing to shop closures in historic town centres."
+        "A live orchestra performance or concert where crowd energy and acoustic depth create lasting memories."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "Body 2a • Opinion Reason 2 (Transport & Emissions)",
-      title: "Why Do Large Shopping Centres Increase Environmental Harm?",
+      badge: "Body 2 • Opinion Side (Disagree #2)",
+      title: "How Does Attending Live Events Support Communities and Performers?",
       question:
-        "How does the location of modern shopping complexes influence how consumers travel?",
+        "Beyond personal enjoyment, what social and economic value would be lost if everyone watched shows only on screens?",
       thinkingLens:
-        "Focus on urban location: built on the outskirts of cities + extensive parking facilities → driving instead of walking or public transport → traffic congestion & carbon emissions.",
+        "Connect TWO linked effects: (1) shared social outings away from screens; (2) ticket sales sustaining musicians, stage technicians, and independent venues.",
       selfCheck:
-        "Did you connect 'outskirts of cities' → 'reliance on private vehicles' → 'traffic congestion and carbon emissions'?",
+        "Did you contrast live ticket sales with modest streaming royalties and mention local venues nurturing emerging talent?",
       idea:
-        "Because large shopping complexes are frequently situated on the outskirts of cities with extensive parking facilities, shoppers drive rather than walk or use public transport, increasing traffic congestion and carbon emissions.",
+        "Going out to live shows encourages shared cultural outings and provides essential ticket revenue that independent music venues and regional theatres need to fund productions and nurture emerging talent.",
       promptInsight:
-        "Opens Body Paragraph 2 (Opinion Reason 2) with clear, formal environmental reasoning.",
-      collocations: ["outskirts of cities", "reliance on private vehicles", "carbon emissions"],
+        "Powers Body Paragraph 2 (Opinion — Main Reason 2), lifting your argument beyond purely personal preference.",
+      collocations: ["sustaining the performing arts", "streaming royalties", "nurture emerging talent"],
       example:
-        "Heavy weekend vehicle flows around suburban shopping centres worsening local air quality."
+        "Independent music venues and regional theatres relying primarily on in-person attendance to survive."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "Body 2b • Opinion Reason 2 (Consumer Behaviour)",
-      title: "How Does the Mall Environment Affect Consumer Spending Habits?",
+      badge: "Body 3 • Non-Opinion Side (Agree Concession)",
+      title: "When Is Watching on Television or a Computer Screen Genuinely Better?",
       question:
-        "Why do people often buy more than they need when visiting a large shopping centre?",
+        "What valid practical reasons explain why many viewers prefer watching performances on television or online?",
       thinkingLens:
-        "Connect the commercial environment → unplanned spending on unnecessary goods → avoidable financial strain + packaging waste.",
+        "Think about affordability (avoiding high ticket prices & travel), high-definition close-up angles, replay options, and accessibility for elderly, rural, or mobility-limited audiences.",
       selfCheck:
-        "Did you avoid informal slang and use formal phrases like 'commercial environment', 'unplanned spending', and 'packaging waste'?",
+        "Did you introduce this paragraph clearly with 'Admittedly,' so it stays a controlled concession rather than contradicting your stance?",
       idea:
-        "The carefully planned commercial environment of modern malls encourages unplanned spending on unnecessary items, generating avoidable financial strain for households and additional packaging waste.",
+        "Watching on television or a computer screen saves money and travel effort, provides clear close-up camera angles and replay options, and makes international concerts accessible to elderly, rural, or mobility-limited viewers.",
       promptInsight:
-        "Completes Body Paragraph 2 cleanly with a natural everyday example.",
-      collocations: ["commercial environment", "unplanned spending", "financial strain"],
+        "Forms Body Paragraph 3 (Non-Opinion Side) for mature Band 9 balance.",
+      collocations: ["high-definition broadcasts", "mobility limitations", "modest cost"],
       example:
-        "Shoppers visiting for a few essential goods leaving with extra clothing or household products."
+        "Online livestreams allowing fans far from major cultural centres to watch international concerts affordably."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Tone & Format • Formal 4-Paragraph Precision",
-      title: "How Do We Keep the Essay Natural, Formal, and Clear in 4 Paragraphs?",
+      badge: "Exam Strategy • 'To What Extent' Nuance",
+      title: "Why Does 'I Largely Disagree' Beat 'I Completely Disagree' Here?",
       question:
-        "What makes an IELTS opinion essay sound authentically Band 9 rather than mechanical or informal?",
+        "How does our 5-paragraph structure answer 'To what extent do you agree or disagree?' cleanly and persuasively?",
       thinkingLens:
-        "Use natural formal phrasing (avoid journalistic buzzwords), state your opinion clearly in Intro, keep BOTH Body 1 and Body 2 on your opinion side, and sum up cleanly in Conclusion.",
+        "Notice the prompt claims there is 'no longer any need' to go out—an absolute claim. Saying 'I largely disagree' lets you prove 2 strong reasons for live attendance (Bodies 1–2) while fairly conceding screen accessibility (Body 3).",
       selfCheck:
-        "Did you check that Intro has Paraphrase + Opinion, Body 1 & Body 2 both support your opinion, and Conclusion sums up + restates?",
+        "Did you verify Intro + Body 1 + Body 2 + Body 3 + Conclusion all align 100% with 'I largely disagree'?",
       idea:
-        "Use understated, accurate formal English across 4 well-balanced paragraphs: Intro (paraphrase + opinion), Body 1 (local economy), Body 2 (environment & spending), and Conclusion (summary + restatement).",
+        "State 'I largely disagree' in the Introduction, devote Body 1 and Body 2 to why live attendance remains irreplaceable, concede affordability and access fairly in Body 3, and restate your view cleanly in the Conclusion.",
       promptInsight:
-        "Matches the exact 4-paragraph mandatory format with natural, examiner-ready academic style.",
-      collocations: ["largely negative development", "damaging impact", "practical convenience"],
+        "Matches the exact 5-paragraph mandatory essay structure with Band 9 consistency.",
+      collocations: ["I largely disagree", "admittedly", "remains deeply valuable"],
       example:
-        "Replacing journalistic buzzwords like 'mega-malls' or 'clone towns' with 'large shopping centres' and 'loss of distinctive character'."
+        "Screens broaden access to the arts, yet they cannot replace the atmosphere or economic support of live audiences."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Independent retailers",
+      word: "Shared emotional atmosphere",
       pos: "noun phrase",
-      meaning: "Small, locally owned businesses operating independently of major corporate chains.",
-      naturalCollocation: "damaging impact on small, independent retailers",
+      meaning: "The collective sense of excitement and connection felt among people attending a live event together.",
+      naturalCollocation: "the shared emotional atmosphere that no screen can replicate",
       organicExample:
-        "The primary concern with this trend is its damaging impact on small, independent retailers and local economies.",
+        "The primary reason why attending live performances remains irreplaceable is the shared emotional atmosphere and sensory immersion that no screen can replicate.",
       mechanicalPitfall:
-        "Avoid informal or exaggerated wording like 'big malls crush little mom-and-pop shops'; 'small, independent retailers' is calm and strictly formal.",
-      examinerInsight: "Natural, precise academic phrasing that fits seamlessly into Body 1."
+        "Avoid informal expressions like 'amazing vibes in the room'; 'shared emotional atmosphere' is completely natural and formal.",
+      examinerInsight: "Establishes Band 9 academic tone right from the first sentence of Body 1."
     },
     {
-      word: "Distinctive character",
+      word: "Physical resonance",
       pos: "noun phrase",
-      meaning: "The authentic local identity, heritage, and commercial variety of a town or neighbourhood.",
-      naturalCollocation: "cause towns to lose their distinctive character",
+      meaning: "The full, tangible vibration and acoustic richness of live musical instruments inside a hall.",
+      naturalCollocation: "the physical resonance of the instruments",
       organicExample:
-        "Widespread shop closures reduce local employment diversity and cause towns to lose their distinctive character.",
+        "At a live orchestra performance, the collective reaction of the audience and the physical resonance of the instruments create lasting memories.",
       mechanicalPitfall:
-        "Avoid journalistic slang such as 'clone towns'; 'lose their distinctive character' maintains genuine IELTS academic register.",
-      examinerInsight: "Elevates Body 1 without sounding forced or memorised."
+        "Avoid casual wording like 'loud booming sound you feel in your chest'; 'physical resonance' is crisp and precise.",
+      examinerInsight: "Gives Body 1 concrete sensory precision without sounding forced."
     },
     {
-      word: "Reliance on private vehicles",
-      pos: "noun phrase",
-      meaning: "Dependence on personal cars rather than walking or public transport for regular errands.",
-      naturalCollocation: "greater reliance on private vehicles",
+      word: "Sustaining the performing arts",
+      pos: "gerund phrase",
+      meaning: "Providing the steady audience support and ticket income required for live arts to survive and grow.",
+      naturalCollocation: "plays an essential social and economic role by sustaining the performing arts",
       organicExample:
-        "This shift harms independent local businesses and encourages excessive consumption alongside greater reliance on private vehicles.",
+        "Going out to live events plays an essential social and economic role by bringing communities together and sustaining the performing arts.",
       mechanicalPitfall:
-        "Avoid awkward hyphenated chains like 'car-dependent overconsumption'; natural noun phrases read far more fluently.",
-      examinerInsight: "Clear, formal phrasing ideal for both the Introduction and Body 2."
+        "Avoid exaggerated phrases like 'saving musicians from going broke'; 'sustaining the performing arts' is calm and authoritative.",
+      examinerInsight: "Broadens Body 2 smoothly from personal enjoyment to cultural economics."
     },
     {
-      word: "Unplanned spending",
+      word: "Mobility limitations",
       pos: "noun phrase",
-      meaning: "Purchasing additional items beyond what a consumer originally intended to buy.",
-      naturalCollocation: "encourage unplanned spending on unnecessary items",
+      meaning: "Age-related or physical conditions that make travelling to or navigating crowded venues difficult.",
+      naturalCollocation: "people with mobility limitations",
       organicExample:
-        "Furthermore, the carefully planned commercial environment of modern malls often encourages unplanned spending on unnecessary items.",
+        "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible.",
       mechanicalPitfall:
-        "Avoid dramatic exaggerations like 'mountains of useless junk'; 'unplanned spending on unnecessary items' is measured and formal.",
-      examinerInsight: "Demonstrates controlled, natural lexical precision in Body 2."
+        "Avoid blunt or clumsy phrasing like 'people who cannot walk easily'; 'people with mobility limitations' is respectful formal IELTS English.",
+      examinerInsight: "Elevates Body 3's concession with authentic academic register."
     }
   ],
 
   consequences: [
     {
-      type: "negative",
-      title: "Body 1 (Opinion Reason 1): Decline of Independent Retailers",
+      type: "positive",
+      title: "Body 1 (Opinion — Disagree #1): Irreplaceable Live Atmosphere",
       category: "standard",
-      desc: "National chains buy stock in bulk and undercut family-owned shops, leading to shop closures and reduced local employment diversity.",
-      example: "The growth of out-of-town retail parks in the United Kingdom contributing to closures in historic town centres.",
-      level: "Body 1 (On Your Opinion Side)",
-      simpleTakeaway: "Large shopping centres weaken local economies and cause towns to lose their distinctive character.",
-      collocation: "independent retailers"
+      desc: "Being physically present offers natural acoustics, unscripted moments, and live artist–audience energy no screen can replicate.",
+      example: "Collective audience reactions and instrument resonance at a live orchestra performance or concert.",
+      level: "Body 1 (On Opinion Side)",
+      simpleTakeaway: "Screens transmit images and sound, but cannot recreate shared live presence.",
+      collocation: "shared emotional atmosphere"
+    },
+    {
+      type: "positive",
+      title: "Body 2 (Opinion — Disagree #2): Social & Financial Support for the Arts",
+      category: "standard",
+      desc: "Live attendance builds real-world social connection and supplies vital ticket revenue sustaining performers and venues.",
+      example: "Independent music venues and regional theatres relying on ticket buyers to nurture emerging talent.",
+      level: "Body 2 (On Opinion Side)",
+      simpleTakeaway: "In-person audiences keep cultural venues open and emerging artists funded.",
+      collocation: "sustaining the performing arts"
     },
     {
       type: "negative",
-      title: "Body 2a (Opinion Reason 2): Greater Reliance on Private Vehicles",
+      title: "Body 3 (Non-Opinion — Agree): Affordability, Comfort & Accessibility",
       category: "standard",
-      desc: "Shopping centres situated on city outskirts with extensive parking encourage driving over walking or public transit.",
-      example: "Increased traffic congestion and carbon emissions around major suburban retail centres.",
-      level: "Body 2 (On Your Opinion Side)",
-      simpleTakeaway: "Out-of-town shopping patterns raise emissions and traffic congestion.",
-      collocation: "reliance on private vehicles"
-    },
-    {
-      type: "negative",
-      title: "Body 2b (Opinion Reason 2): Unplanned Spending & Waste",
-      category: "standard",
-      desc: "Carefully planned commercial environments encourage consumers to purchase extra non-essential items.",
-      example: "Shoppers visiting for essential goods leaving with extra clothing or household products, adding financial strain and packaging waste.",
-      level: "Body 2 (On Your Opinion Side)",
-      simpleTakeaway: "Modern retail complexes encourage excessive consumption and avoidable waste.",
-      collocation: "unplanned spending"
+      desc: "Television and computer screens save money and travel while offering close-up camera angles and global home access.",
+      example: "Online livestreams enabling elderly, rural, or mobility-limited fans to watch international shows affordably.",
+      level: "Body 3 (Non-Opinion Side)",
+      simpleTakeaway: "Digital viewing is a valuable supplement, though it does not replace live attendance.",
+      collocation: "mobility limitations"
     }
   ],
 
   evaluationArguments: [
     {
       type: "argument",
-      title: "Economic Impact on Small Businesses and Town Centres",
-      reason: "Multinational chains buy stock in bulk and charge prices that small family-owned businesses cannot match.",
+      title: "Shared Emotional Atmosphere and Live Acoustics",
+      reason: "Physical attendance immerses spectators in live sound, spontaneity, and crowd energy.",
       development:
-        "As customer numbers fall on traditional high streets, independent shops close, reducing employment diversity and local character.",
-      example: "Out-of-town retail parks contributing to widespread shop closures in historic British town centres.",
-      level: "Body 1 (On Your Opinion Side)",
-      simpleTakeaway: "A clear, formal economic argument anchoring Body Paragraph 1.",
-      collocation: "widespread shop closures"
+        "Even sharp television broadcasts flatten live resonance and separate viewers from the collective excitement inside a venue.",
+      example: "Live orchestra performances and music concerts creating lasting shared memories.",
+      level: "Body 1 (On Opinion Side)",
+      simpleTakeaway: "Live presence delivers an emotional depth that screens rarely match.",
+      collocation: "natural acoustics"
     },
     {
       type: "argument",
-      title: "Environmental Impact of Out-of-Town Car Travel",
-      reason: "Complexes situated on the outskirts of cities with extensive parking encourage private car journeys.",
+      title: "Community Life and Financial Survival of Live Venues",
+      reason: "Performers, stage crews, and independent venues rely primarily on ticket sales rather than modest streaming royalties.",
       development:
-        "Replacing walkable local errands with car travel increases traffic congestion and carbon emissions.",
-      example: "Concentrated private vehicle traffic around suburban retail centres during peak periods.",
-      level: "Body 2 (On Your Opinion Side)",
-      simpleTakeaway: "Connects retail geography directly to measurable environmental harm.",
-      collocation: "traffic congestion"
+        "Going out for live shows also encourages genuine social outings with friends and family away from daily screens.",
+      example: "Independent music venues and regional theatres funding new productions through ticket buyers.",
+      level: "Body 2 (On Opinion Side)",
+      simpleTakeaway: "Live attendance keeps both communities connected and the arts financially viable.",
+      collocation: "nurture emerging talent"
     },
     {
-      type: "argument",
-      title: "Behavioural Impact: Unplanned Spending and Waste",
-      reason: "Carefully planned commercial environments encourage shoppers to browse longer and buy unnecessary items.",
+      type: "counterpoint",
+      title: "Concession: Cost Savings, Close-Ups & Inclusive Accessibility",
+      reason: "Home viewing removes high ticket costs, long travel, and physical or geographic barriers.",
       development:
-        "Purchasing extra non-essential goods creates avoidable financial strain for households and additional packaging waste.",
-      example: "Shoppers visiting for essential goods leaving with extra clothing or household items.",
-      level: "Body 2 (On Your Opinion Side)",
-      simpleTakeaway: "Pairs naturally with transport emissions to give Body 2 rich academic depth.",
-      collocation: "avoidable financial strain"
+        "High-definition broadcasts also offer unobstructed camera views and flexible replay options for viewers worldwide.",
+      example: "Elderly, mobility-limited, or rural enthusiasts watching international livestreams at a modest cost.",
+      level: "Body 3 (Non-Opinion Side)",
+      simpleTakeaway: "A fair concession that proves balanced judgement while preserving a clear disagreement.",
+      collocation: "high-definition broadcasts"
     }
   ],
 
   facultyAngles: [
     {
       type: "positive",
-      title: "Keep Vocabulary Natural, Formal, and Unforced",
+      title: "Refining the Prompt's Tone Without Changing Its Meaning",
       development:
-        "IELTS examiners penalise mechanical, memorised buzzwords and informal journalistic clichés ('mega-malls', 'clone towns', 'mountains of waste'). Clear, natural formal collocations ('independent retailers', 'widespread shop closures', 'unplanned spending') consistently achieve Band 8–9."
+        "Notice how polishing 'no need to go out to see live performance(concert)' to 'There is no longer any need to attend live performances, such as concerts or shows, as watching them on television or a computer screen offers a better experience' preserves 100% of the exam meaning in authentic Cambridge phrasing."
     },
     {
       type: "negative",
-      title: "4-Paragraph Opinion Discipline: Stay Firmly on Your Side",
+      title: "5-Paragraph Balance: Two Opinion Bodies + One Fair Concession",
       development:
-        "With Body 1 and Body 2 both supporting your opinion, your position remains crystal clear throughout. A brief clause in the Conclusion ('although large shopping centres may offer practical convenience') shows measured judgement without needing a separate counter-argument paragraph."
+        "Devoting Body 1 and Body 2 to your main stance ('largely disagree') while giving Body 3 ('Admittedly,...') to the opposing side shows examiners both a clear position and nuanced critical evaluation."
     }
   ],
 
@@ -1126,46 +1142,46 @@ export const TASK2_DATA: Task2Data = {
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
 
   smartboardBrainstormMap: {
-    title: "Large Shopping Centres: Positive (+ve) vs Negative (-ve) Points",
+    title: "Live Performances vs TV / Computer Screens: Agree vs Disagree Points",
     problems: [
-      "Practical convenience of buying multiple goods in one place",
-      "Comfortable, temperature-controlled indoor environment",
-      "Wider selection of brands and competitive bulk pricing",
-      "Large-scale retail, food-service, and entry-level jobs",
-      "Integrated dining, cinema, and family leisure spaces",
-      "Dedicated parking and organised transport access"
+      "Comfort of watching from home without travel or crowds",
+      "Lower cost — avoids high ticket prices & venue fees",
+      "High-definition close-ups & unobstructed camera angles",
+      "Broader access for elderly, rural & mobility-limited viewers",
+      "Flexible timing with pause, rewind & replay options",
+      "Personal safety & volume control in a private space"
     ],
     solutions: [
-      "Small independent retailers struggle against bulk pricing",
-      "Widespread shop closures and loss of town character",
-      "Complexes on city outskirts increase private car use & emissions",
-      "Commercial environments encourage unplanned spending",
-      "Higher packaging waste and heavy building electricity use",
-      "Reduced walkable access for elderly & non-driving residents"
+      "Irreplaceable shared atmosphere & live crowd energy",
+      "Natural acoustics, physical resonance & spontaneity",
+      "Vital ticket revenue sustaining artists & local venues",
+      "Encourages shared cultural outings away from screens",
+      "Undivided attention free from home interruptions",
+      "Supports cafés, restaurants & local cultural districts"
     ],
     centralMessage:
-      "Choose ONE clear stance (+ve OR -ve) and use TWO strong points from that side for Body 1 and Body 2. (Our model essay argues the Negative side: local business decline + car use & unplanned consumption.)"
+      "5-Paragraph Plan: Choose your stance (Model Essay: Largely Disagree) → Body 1 & Body 2 on Opinion side (Atmosphere + Supporting Arts/Communities) → Body 3 on Non-Opinion side (Cost & Accessibility) → Conclusion."
   },
 
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Why do small, independent retailers struggle to compete with multinational chains inside large shopping centres?",
-      "What happens to traditional high streets and local employment diversity when neighbourhood shops close?",
-      "How does building large shopping centres on the outskirts of cities affect transport choices and emissions?",
-      "Why do shoppers frequently spend more on unnecessary items inside modern malls, and what problems does this cause?"
+      "Why does the prompt's extreme phrase 'no longer any need' make 'I largely disagree' a very effective Band 9 position?",
+      "What specific qualities of a live concert or theatre show cannot be replicated by a television or computer screen?",
+      "How would musicians, stage technicians, and independent venues be affected if audiences only watched online streams?",
+      "Which groups of people genuinely benefit from televised or livestreamed performances—ideal for our Body 3 non-opinion paragraph?"
     ],
     discussionQuestion:
-      "Although large shopping centres offer practical convenience, do their economic and environmental consequences make this trend largely negative overall?",
+      "Although television and computer screens make performances more affordable and accessible, can they ever truly replace the experience and cultural role of attending live shows in person?",
     discussionContext:
-      "Trains students to write a natural, formal 4-paragraph opinion essay: Intro (paraphrase + opinion), Body 1 (opinion reason 1), Body 2 (opinion reason 2), and Conclusion (summary + restatement)."
+      "Trains students to execute the exact 5-paragraph opinion structure in natural, formal IELTS academic English."
   },
 
   teachingRecommendation: {
     bestProblems:
-      "Body 1 (On Your Opinion — Reason 1): Multinational chains buy stock in bulk, undercutting family-owned shops and causing shop closures, lower employment diversity, and loss of local character (UK out-of-town retail parks example)",
+      "Agree Points (Body 3 Non-Opinion Concession): Affordability, home comfort, high-definition close-up angles, and accessibility for elderly, rural, or mobility-limited audiences",
     bestSolutions:
-      "Body 2 (On Your Opinion — Reason 2): Complexes on city outskirts increase private vehicle reliance, traffic congestion, and emissions, while planned commercial environments encourage unplanned spending, financial strain, and packaging waste",
+      "Disagree Points (Body 1 & Body 2 — Opinion Side): Body 1 = Irreplaceable shared atmosphere, natural acoustics & live energy; Body 2 = Shared cultural outings & vital ticket revenue sustaining performers and regional venues",
     recyclingVsReducingDistinction:
-      "Use natural, formal IELTS academic English throughout—avoid journalistic slang or mechanically stuffed idioms, and keep both Body 1 and Body 2 focused squarely on your opinion."
+      "Keep vocabulary natural, calm, and strictly formal across all 5 paragraphs—state your opinion clearly in Intro, prove it in Bodies 1–2, concede fairly in Body 3, and sum up cleanly in Conclusion."
   }
 };

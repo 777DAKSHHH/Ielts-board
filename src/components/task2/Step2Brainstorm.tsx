@@ -27,28 +27,35 @@ const ESSAY_FORMAT_STEPS = [
     label: "INTRO",
     badgeBg: "rgba(147, 51, 234, 0.12)",
     badgeColor: "#7e22ce",
-    formatRule: "Paraphrase the question + opinion"
+    formatRule: "Rephrase the question + opinion"
   },
   {
     stepNum: "2",
     label: "BODY 1",
-    badgeBg: "rgba(37, 99, 235, 0.12)",
-    badgeColor: "#2563eb",
-    formatRule: "On your opinion side: 1 main reason + supporting reasons + example"
+    badgeBg: "rgba(220, 38, 38, 0.12)",
+    badgeColor: "#dc2626",
+    formatRule: "On opinion side: 1 main reason + supporting reasons + example"
   },
   {
     stepNum: "3",
     label: "BODY 2",
-    badgeBg: "rgba(220, 38, 38, 0.12)",
-    badgeColor: "#dc2626",
-    formatRule: "On your opinion side: 1 main reason + supporting reasons + example"
+    badgeBg: "rgba(217, 119, 6, 0.14)",
+    badgeColor: "#b45309",
+    formatRule: "On opinion side: 1 main reason + supporting reasons + example"
   },
   {
     stepNum: "4",
+    label: "BODY 3",
+    badgeBg: "rgba(22, 163, 74, 0.12)",
+    badgeColor: "#15803d",
+    formatRule: "Non-opinion side: 1 main reason + supporting reasons + example"
+  },
+  {
+    stepNum: "5",
     label: "CON",
     badgeBg: "rgba(15, 23, 42, 0.12)",
     badgeColor: "#0f172a",
-    formatRule: "Sum-up all the main points + restate opinion"
+    formatRule: "Sum-up all the main reasons + restate opinion"
   }
 ];
 
@@ -107,9 +114,9 @@ export const Step2BrainstormT2: React.FC = () => {
         <span className="apple-badge accent" style={{ marginBottom: "6px" }}>
           Step 02 / 09 • Task Question, Essay Format &amp; Student Idea Bank
         </span>
-        <h2 className="stage-title">Deconstruct Task 2: Large Shopping Centres &amp; Malls</h2>
+        <h2 className="stage-title">Deconstruct Task 2: Live Performances vs Television &amp; Computer Screens</h2>
         <p className="stage-subtitle">
-          Examine the prompt, review the 4-paragraph Opinion format (Intro · Body 1 · Body 2 · Con), and explore the formal Student Idea Bank.
+          Examine the refined prompt, review the 5-paragraph Agree/Disagree format (Intro · Body 1 · Body 2 · Body 3 Non-Opinion · Con), and explore the Agree &amp; Disagree Student Idea Bank.
         </p>
       </div>
 
@@ -178,7 +185,7 @@ export const Step2BrainstormT2: React.FC = () => {
           </div>
         </div>
 
-        {/* Right Column: Standard 4-Paragraph Opinion Format Card */}
+        {/* Right Column: Standard 5-Paragraph Opinion Format Card */}
         <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
           <div
             style={{
@@ -255,7 +262,7 @@ export const Step2BrainstormT2: React.FC = () => {
                   color: "#1d4ed8"
                 }}
               >
-                ⚡ Essay Format: <strong>4-Paragraph Opinion Architecture</strong>
+                ⚡ Essay Format: <strong>5-Paragraph Opinion Architecture</strong>
               </div>
 
               <div
@@ -362,7 +369,7 @@ export const Step2BrainstormT2: React.FC = () => {
                       Format Hidden
                     </h4>
                     <p style={{ fontSize: "0.86rem", color: "var(--slate-500)", margin: "4px 0 0", lineHeight: 1.45 }}>
-                      Ask students to recall the 4-paragraph Opinion format (Intro · Body 1 · Body 2 · Con), then click to reveal.
+                      Ask students to recall the 5-paragraph Opinion format (Intro · Body 1 · Body 2 · Body 3 Non-Opinion · Con), then click to reveal.
                     </p>
                   </div>
 
@@ -475,7 +482,7 @@ export const Step2BrainstormT2: React.FC = () => {
                 transition: "all 0.15s ease"
               }}
             >
-              🟢 Positive Points (+ve) ({ADVANTAGES_IDEA_BANK.length})
+              🟢 Agree Points ({ADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("drawbacks")}
@@ -492,7 +499,7 @@ export const Step2BrainstormT2: React.FC = () => {
                 transition: "all 0.15s ease"
               }}
             >
-              🔴 Negative Points (-ve) ({DISADVANTAGES_IDEA_BANK.length})
+              🔴 Disagree Points ({DISADVANTAGES_IDEA_BANK.length})
             </button>
             <button
               onClick={() => setActiveTab("chains")}
@@ -590,8 +597,8 @@ export const Step2BrainstormT2: React.FC = () => {
               const badgeBg = isBenefit ? "rgba(22, 163, 74, 0.12)" : "rgba(220, 38, 38, 0.12)";
               const badgeColor = isBenefit ? "#15803d" : "#dc2626";
               const badgeLabel = isBenefit
-                ? "+ve Point • Positive Development"
-                : "-ve Point • Negative Development";
+                ? "Agree Point • Watch on TV / Screen"
+                : "Disagree Point • Attend Live";
 
               return (
                 <div
@@ -771,28 +778,28 @@ export const Step2BrainstormT2: React.FC = () => {
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "20px" }}>
-              {/* Positive (+ve) Column */}
+              {/* Agree Column */}
               <div style={{ background: "rgba(22, 163, 74, 0.14)", border: "1.5px solid rgba(34, 197, 94, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(34, 197, 94, 0.3)", paddingBottom: "8px" }}>
                   <ShieldCheck size={18} color="#4ade80" />
-                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>Positive Points (+ve)</strong>
+                  <strong style={{ fontSize: "1rem", color: "#86efac" }}>Agree Points (TV / Computer Screen)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.problems.map((p) => (
                   <div key={p} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ color: "#4ade80", fontWeight: 800 }}>+</span> {p}
+                    <span style={{ color: "#4ade80", fontWeight: 800 }}>✓</span> {p}
                   </div>
                 ))}
               </div>
 
-              {/* Negative (-ve) Column */}
+              {/* Disagree Column */}
               <div style={{ background: "rgba(220, 38, 38, 0.14)", border: "1.5px solid rgba(248, 113, 113, 0.38)", borderRadius: "14px", padding: "18px", display: "flex", flexDirection: "column", gap: "10px" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid rgba(248, 113, 113, 0.3)", paddingBottom: "8px" }}>
                   <Scale size={18} color="#f87171" />
-                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Negative Points (-ve)</strong>
+                  <strong style={{ fontSize: "1rem", color: "#fca5a5" }}>Disagree Points (Attend Live)</strong>
                 </div>
                 {TASK2_DATA.smartboardBrainstormMap?.solutions.map((s) => (
                   <div key={s} style={{ background: "rgba(0,0,0,0.25)", padding: "8px 12px", borderRadius: "8px", fontSize: "0.86rem", display: "flex", alignItems: "center", gap: "8px" }}>
-                    <span style={{ color: "#f87171", fontWeight: 800 }}>−</span> {s}
+                    <span style={{ color: "#f87171", fontWeight: 800 }}>✕</span> {s}
                   </div>
                 ))}
               </div>
