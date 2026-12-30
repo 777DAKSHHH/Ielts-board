@@ -69,90 +69,90 @@ export interface GeneralTask1Data {
 }
 
 export const GENERAL_TASK1_DATA: GeneralTask1Data = {
-  id: "general-task1-late-rent-request-semiformal",
+  id: "general-task1-neighbour-noise-apology-semiformal",
   taskType: "IELTS General Training • Writing Task 1",
   letterType: "Semi-Formal",
-  title: "Semi-Formal Letter: Requesting a Short Extension to Pay Rent Late",
+  title: "Semi-Formal Letter: Apologising to a Neighbour for Noise from Your Flat",
   questionText:
-    "(Semi Formal)\n\nYou are experiencing a financial problem and want to ask your landlord if you can pay your rent late. Write a letter to your landlord. In your letter,\n\n- Why are you writing to him?\n- Why can't you pay the rent?\n- By when and how do you plan to pay the rent?",
-  salutation: "Dear Mr. Brooks,",
+    "WEDNESDAY (Semi-Formal)\n\nYour neighbour has recently written to you to complain about the noise from your flat. Write a letter to your neighbour. In your letter,\n\n1. Explain the reasons for the noise\n2. Apologize\n3. Describe what action you will take",
+  salutation: "Dear Mr. Carter,",
   signoff: "Kind regards,",
   senderName: "Arpit Patel",
-  wordCount: 232,
+  wordCount: 218,
 
   architectureRevision: [
     {
-      step: "1. Salutation & Opening (Bullet 1)",
-      stage: "Polite Greeting + Clear Purpose",
-      badgeColor: "#1d4ed8",
-      bgColor: "#eff6ff",
-      borderColor: "#bfdbfe",
-      textColor: "#1e40af",
+      step: "1. Salutation & Opening (Bullet 2)",
+      stage: "Acknowledge Note + Sincere Apology",
+      badgeColor: "#d97706",
+      bgColor: "#fffbeb",
+      borderColor: "#fde68a",
+      textColor: "#b45309",
       summary:
-        "Greet landlord respectfully by surname ('Dear Mr. Brooks,') → Reference Flat 4B, Oakwood Court & your reliable payment record → Politely request a short delay for this month's rent."
+        "Greet neighbour politely by surname ('Dear Mr. Carter,') → Thank him for bringing the issue to your attention → Offer a clear, sincere apology for disturbing him and his family."
     },
     {
-      step: "2. Body Para 1 (Bullet 2)",
-      stage: "Honest Explanation of Financial Difficulty",
+      step: "2. Body Para 1 (Bullet 1)",
+      stage: "Explain the Reasons Honestly",
       badgeColor: "#dc2626",
       bgColor: "#fef2f2",
       borderColor: "#fecaca",
       textColor: "#b91c1c",
       summary:
-        "Give a realistic, temporary reason: an unexpected urgent medical expense for your mother combined with a brief payroll delay from your employer—reassuring him it is a one-off issue."
+        "Give realistic, non-defensive reasons: assembling new flat-pack furniture after moving in + hosting a small birthday dinner for your visiting brother without realising how easily sound carries through the floorboards."
     },
     {
       step: "3. Body Para 2 (Bullet 3)",
-      stage: "Exact Repayment Date & Payment Method",
+      stage: "Concrete Preventive Actions",
       badgeColor: "#047857",
       bgColor: "#ecfdf5",
       borderColor: "#a7f3d0",
       textColor: "#047857",
       summary:
-        "Give a concrete date & method: full rent (£950) via direct online bank transfer no later than Friday, 15th May once salary clears on the 13th—plus offer £300 upfront now if helpful."
+        "Commit to practical fixes: laying thick rugs with underlay in the living room, adding felt pads beneath chairs, using headphones after 9:30 p.m., and giving advance notice before occasional visits."
     },
     {
       step: "4. Closing & Sign-off",
-      stage: "Sincere Apology & Semi-Formal Sign-off",
+      stage: "Re-Apology, Open Contact & Semi-Formal Sign-off",
       badgeColor: "#0f172a",
       bgColor: "#f8fafc",
       borderColor: "#cbd5e1",
       textColor: "#0f172a",
       summary:
-        "Apologise politely for the inconvenience, invite him to call or reply if he wants to discuss it, and pair 'Dear Mr. Brooks,' with 'Kind regards,' + full name ('Arpit Patel')."
+        "Apologise once more, share your mobile number so he can message you right away if needed, and pair 'Dear Mr. Carter,' cleanly with 'Kind regards, Arpit Patel'."
     }
   ],
 
   pptFormatRules: [
     {
       stage: "1. Salutation",
-      description: "Respectful semi-formal greeting with your landlord's surname ('Dear Mr. Brooks,').",
+      description: "Polite semi-formal greeting with your neighbour's surname ('Dear Mr. Carter,').",
       specificRule:
-        "A landlord is someone you know in a business capacity—use 'Dear Mr. [Surname],' (never 'Dear Sir or Madam' or first name alone)."
+        "A neighbour you are not close friends with takes a respectful semi-formal greeting ('Dear Mr. [Surname],')."
     },
     {
-      stage: "2. Opening (Bullet 1 — Why Writing)",
-      description: "Polite opening stating your tenancy and requesting a short rent extension.",
+      stage: "2. Opening (Bullet 2 — Apology First)",
+      description: "Acknowledge his note graciously and apologise straight away without making excuses.",
       specificRule:
-        "Remind him gently of your two-year track record of on-time payments so your request immediately sounds responsible and trustworthy."
+        "Apologising in the opening paragraph immediately lowers tension and sounds polite, mature, and considerate."
     },
     {
-      stage: "3. Body Para 1 (Bullet 2 — Why You Cannot Pay)",
-      description: "Give a clear, honest, temporary explanation without oversharing.",
+      stage: "3. Body Para 1 (Bullet 1 — Reasons for the Noise)",
+      description: "Explain the cause honestly while taking full responsibility.",
       specificRule:
-        "Explain two realistic, short-term factors (unexpected family medical costs + a temporary payroll processing delay) and clarify that your employment remains secure."
+        "Describe two realistic causes (assembling new bedroom furniture on Thursday evening + a small family dinner on Saturday) and admit you underestimated how easily sound travels through wooden floors."
     },
     {
-      stage: "4. Body Para 2 (Bullet 3 — By When & How)",
-      description: "Commit to an exact calendar date and specific payment method.",
+      stage: "4. Body Para 2 (Bullet 3 — Action You Will Take)",
+      description: "Outline clear, practical steps to prevent the disturbance from recurring.",
       specificRule:
-        "Answer BOTH parts of Bullet 3: BY WHEN ('no later than Friday, 15th May') and HOW ('direct online bank transfer into your usual account'), plus offer a partial payment immediately."
+        "Give concrete actions rather than vague promises: thick rugs with underlay, felt pads under furniture, headphones after 9:30 p.m., and advance notice before future gatherings."
     },
     {
       stage: "5. Closing & Sign-off",
-      description: "Sincere apology, invitation to talk, and polite semi-formal sign-off.",
+      description: "Courteous neighbourly close + open communication + semi-formal sign-off.",
       specificRule:
-        "Close with 'Kind regards,' (or 'Yours sincerely,') and your full name ('Arpit Patel')."
+        "Offer your mobile number for quick communication and close with 'Kind regards,' + full name ('Arpit Patel')."
     }
   ],
 
@@ -160,52 +160,52 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
     {
       id: "bullet-1",
       bulletNumber: 1,
-      promptText: "Why are you writing to him?",
-      targetParagraph: "Opening Paragraph",
-      linkerRule: "Respectful opener + clear request ('I hope you are keeping well. I am writing regarding... to kindly ask whether...')",
+      promptText: "Explain the reasons for the noise",
+      targetParagraph: "Body Paragraph 1",
+      linkerRule: "Honest, non-defensive explanation ('By way of explanation, the noise came mainly from two things... I had not realised how clearly...')",
       explanation:
-        "State immediately that you are writing about this month's rent for Flat 4B, Oakwood Court to ask politely for a brief extension, noting your consistent record of paying on time.",
+        "Explain both temporary causes clearly: assembling new furniture after settling into the flat and hosting a small birthday dinner for your visiting brother, acknowledging that sound travels easily through wooden floorboards.",
       modelExcerpt:
-        "I hope you are keeping well. I am writing regarding this month's rent for Flat 4B, Oakwood Court, to kindly ask whether you would allow me to make my payment slightly later than the usual due date of 1st May. As you know, I have paid my rent on time every month over the past two years, so I genuinely regret having to ask for this favour.",
+        "By way of explanation, the disturbance came mainly from two things over the past few days. On Thursday evening, I was assembling new bedroom furniture after returning late from work, and on Saturday night I hosted a small birthday dinner for my brother who was visiting from abroad. I had not realised how clearly footsteps and background music carry through the wooden flooring between our flats.",
       keyCollocations: [
-        "keeping well",
-        "usual due date",
-        "paid my rent on time",
-        "genuinely regret"
+        "by way of explanation",
+        "assembling new furniture",
+        "small birthday dinner",
+        "carry through the wooden flooring"
       ]
     },
     {
       id: "bullet-2",
       bulletNumber: 2,
-      promptText: "Why can't you pay the rent?",
-      targetParagraph: "Body Paragraph 1",
-      linkerRule: "Clear, transparent explanation ('Unfortunately, I have encountered a temporary financial difficulty... This situation has been compounded by...')",
+      promptText: "Apologize",
+      targetParagraph: "Opening Paragraph",
+      linkerRule: "Prompt, sincere apology ('Thank you for your note... I am writing to apologise sincerely for the noise...')",
       explanation:
-        "Explain the temporary setback honestly and calmly: covering an unexpected hospital bill for your mother last week, combined with a short administrative delay in your company's monthly payroll.",
+        "Open by thanking Mr. Carter for letting you know and apologising sincerely for disturbing his peace and quiet over the past week.",
       modelExcerpt:
-        "Unfortunately, I have encountered a temporary financial difficulty this week. My mother required unexpected medical treatment a few days ago, and I used most of my immediate savings to cover her hospital bill. This situation has been compounded by a short administrative delay in my employer's payroll system, which means my April salary will be credited later than usual.",
+        "Thank you for your note regarding the noise coming from my flat over the past few evenings. I am writing to apologise sincerely for disturbing you and your family, and I completely understand how frustrating it is to have your peace and quiet interrupted at home.",
       keyCollocations: [
-        "temporary financial difficulty",
-        "unexpected medical treatment",
-        "immediate savings",
-        "administrative delay"
+        "apologise sincerely",
+        "disturbing you and your family",
+        "peace and quiet",
+        "completely understand"
       ]
     },
     {
       id: "bullet-3",
       bulletNumber: 3,
-      promptText: "By when and how do you plan to pay the rent?",
+      promptText: "Describe what action you will take",
       targetParagraph: "Body Paragraph 2",
-      linkerRule: "Concrete commitment + exact date & method ('Our finance department has confirmed... I will transfer the full rent of £950 directly...')",
+      linkerRule: "Practical preventive commitments ('To ensure this does not happen again, I am taking several practical steps... Going forward, I will also...')",
       explanation:
-        "Commit clearly to both the exact deadline (no later than Friday, 15th May) and the payment method (direct online bank transfer into his account), while offering a partial £300 payment on 1st May as a gesture of good faith.",
+        "Commit to concrete, lasting fixes: buying thick rugs with sound-absorbing underlay, placing felt pads under chairs, switching to headphones after 9:30 p.m., and giving advance notice before occasional gatherings.",
       modelExcerpt:
-        "Our finance department has confirmed that my salary will clear on Wednesday, 13th May. I will therefore transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May. If it would be helpful, I can also transfer £300 on 1st May and settle the remaining £650 as soon as my wages arrive.",
+        "To ensure this does not happen again, I am taking several practical steps this week. I have ordered thick rugs with sound-absorbing underlay for the living room and fitted protective felt pads beneath all chairs and tables. Going forward, I will also use headphones for music and television after 9:30 p.m. and let you know in advance whenever I plan to have guests over.",
       keyCollocations: [
-        "finance department has confirmed",
-        "transfer the full rent",
-        "online transfer",
-        "settle the remaining balance"
+        "practical steps",
+        "sound-absorbing underlay",
+        "protective felt pads",
+        "let you know in advance"
       ]
     }
   ],
@@ -213,149 +213,149 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
   paragraphs: [
     {
       id: "opening",
-      title: "Opening Paragraph: Polite Greeting & Purpose (Bullet 1)",
-      purpose: "Identify the flat, note your reliable two-year history, and politely request a short delay",
-      bulletRef: 1,
-      text: "I hope you are keeping well. I am writing regarding this month's rent for Flat 4B, Oakwood Court, to kindly ask whether you would allow me to make my payment slightly later than the usual due date of 1st May. As you know, I have paid my rent on time every month over the past two years, so I genuinely regret having to ask for this favour.",
-      wordCount: 67,
-      ruleHighlight: "Bullet 1 mastered: respectful semi-formal tone that builds trust by referencing a clean payment history."
+      title: "Opening Paragraph: Gracious Acknowledgement & Sincere Apology (Bullet 2)",
+      purpose: "Thank your neighbour for reaching out and apologise sincerely right away",
+      bulletRef: 2,
+      text: "Thank you for your note regarding the noise coming from my flat over the past few evenings. I am writing to apologise sincerely for disturbing you and your family, and I completely understand how frustrating it is to have your peace and quiet interrupted at home.",
+      wordCount: 46,
+      ruleHighlight: "Bullet 2 mastered immediately: warm, respectful semi-formal apology with zero defensiveness."
     },
     {
       id: "body1",
-      title: "Body Paragraph 1: Temporary Financial Setback (Bullet 2)",
-      purpose: "Explain the unexpected medical expense and brief payroll delay honestly and calmly",
-      bulletRef: 2,
-      text: "Unfortunately, I have encountered a temporary financial difficulty this week. My mother required unexpected medical treatment a few days ago, and I used most of my immediate savings to cover her hospital bill. This situation has been compounded by a short administrative delay in my employer's payroll system, which means my April salary will be credited later than usual.",
-      wordCount: 59,
-      ruleHighlight: "Bullet 2 mastered: realistic, temporary explanation reassuring the landlord that income is stable."
+      title: "Body Paragraph 1: Honest Reasons for the Noise (Bullet 1)",
+      purpose: "Explain assembling furniture and hosting a small birthday dinner without making excuses",
+      bulletRef: 1,
+      text: "By way of explanation, the disturbance came mainly from two things over the past few days. On Thursday evening, I was assembling new bedroom furniture after returning late from work, and on Saturday night I hosted a small birthday dinner for my brother who was visiting from abroad. I had not realised how clearly footsteps and background music carry through the wooden flooring between our flats.",
+      wordCount: 66,
+      ruleHighlight: "Bullet 1 mastered: clear, realistic reasons paired with genuine awareness of building acoustics."
     },
     {
       id: "body2",
-      title: "Body Paragraph 2: Repayment Date & Method (Bullet 3)",
-      purpose: "State the exact deadline (15th May) and exact method (direct online bank transfer) plus partial upfront offer",
+      title: "Body Paragraph 2: Concrete Preventive Actions (Bullet 3)",
+      purpose: "Detail specific noise-reduction measures and polite quiet-hour habits",
       bulletRef: 3,
-      text: "Our finance department has confirmed that my salary will clear on Wednesday, 13th May. I will therefore transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May. If it would be helpful, I can also transfer £300 on 1st May and settle the remaining £650 as soon as my wages arrive.",
-      wordCount: 62,
-      ruleHighlight: "Bullet 3 mastered: answers BOTH 'by when' (15th May) and 'how' (direct online bank transfer) responsibly."
+      text: "To ensure this does not happen again, I am taking several practical steps this week. I have ordered thick rugs with sound-absorbing underlay for the living room and fitted protective felt pads beneath all chairs and tables. Going forward, I will also use headphones for music and television after 9:30 p.m. and let you know in advance whenever I plan to have guests over.",
+      wordCount: 64,
+      ruleHighlight: "Bullet 3 mastered: concrete, verifiable actions (rugs, underlay, felt pads, 9:30 p.m. headphones, advance notice)."
     },
     {
       id: "closing",
-      title: "Closing Paragraph: Apology & Polite Follow-Up",
-      purpose: "Apologise sincerely for any inconvenience and invite a quick reply or call",
-      text: "I sincerely apologise for any inconvenience this may cause and greatly appreciate your understanding. Please let me know if this arrangement is acceptable, or feel free to call me if you would like to discuss it further.",
-      wordCount: 37,
-      ruleHighlight: "Natural semi-formal close paired strictly with 'Kind regards, Arpit Patel'."
+      title: "Closing Paragraph: Friendly Re-Apology & Direct Contact",
+      purpose: "Reiterate apology and offer an easy way to reach you if any issue arises",
+      text: "Once again, please accept my sincere apologies for the inconvenience. My mobile number is 07742 819 305—please feel free to send me a quick message at any time if there is ever any further disturbance.",
+      wordCount: 35,
+      ruleHighlight: "Courteous neighbourly close paired cleanly with 'Kind regards, Arpit Patel'."
     }
   ],
 
-  modelLetter: `Dear Mr. Brooks,
+  modelLetter: `Dear Mr. Carter,
 
-I hope you are keeping well. I am writing regarding this month's rent for Flat 4B, Oakwood Court, to kindly ask whether you would allow me to make my payment slightly later than the usual due date of 1st May. As you know, I have paid my rent on time every month over the past two years, so I genuinely regret having to ask for this favour.
+Thank you for your note regarding the noise coming from my flat over the past few evenings. I am writing to apologise sincerely for disturbing you and your family, and I completely understand how frustrating it is to have your peace and quiet interrupted at home.
 
-Unfortunately, I have encountered a temporary financial difficulty this week. My mother required unexpected medical treatment a few days ago, and I used most of my immediate savings to cover her hospital bill. This situation has been compounded by a short administrative delay in my employer's payroll system, which means my April salary will be credited later than usual.
+By way of explanation, the disturbance came mainly from two things over the past few days. On Thursday evening, I was assembling new bedroom furniture after returning late from work, and on Saturday night I hosted a small birthday dinner for my brother who was visiting from abroad. I had not realised how clearly footsteps and background music carry through the wooden flooring between our flats.
 
-Our finance department has confirmed that my salary will clear on Wednesday, 13th May. I will therefore transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May. If it would be helpful, I can also transfer £300 on 1st May and settle the remaining £650 as soon as my wages arrive.
+To ensure this does not happen again, I am taking several practical steps this week. I have ordered thick rugs with sound-absorbing underlay for the living room and fitted protective felt pads beneath all chairs and tables. Going forward, I will also use headphones for music and television after 9:30 p.m. and let you know in advance whenever I plan to have guests over.
 
-I sincerely apologise for any inconvenience this may cause and greatly appreciate your understanding. Please let me know if this arrangement is acceptable, or feel free to call me if you would like to discuss it further.
+Once again, please accept my sincere apologies for the inconvenience. My mobile number is 07742 819 305—please feel free to send me a quick message at any time if there is ever any further disturbance.
 
 Kind regards,
 Arpit Patel`,
 
   toneGuidelines: [
     {
-      rule: "Pair surname salutation ('Dear Mr. Brooks,') with a polite semi-formal sign-off + full name",
-      doExample: "Dear Mr. Brooks, ... Kind regards, Arpit Patel",
-      dontExample: "Hey John, ... Cheers, Arpit"
+      rule: "Pair surname salutation ('Dear Mr. Carter,') with a polite semi-formal sign-off + full name",
+      doExample: "Dear Mr. Carter, ... Kind regards, Arpit Patel",
+      dontExample: "Dear Sir or Madam, ... Yours faithfully, Arpit Patel"
     },
     {
-      rule: "Sound polite, transparent, and responsible—neither overly stiff nor overly casual",
-      doExample: "I hope you are keeping well. I am writing regarding this month's rent to kindly ask whether...",
-      dontExample: "I hereby formally notify you of a temporary liquidity shortfall affecting my rental obligations."
+      rule: "Apologise sincerely and avoid sounding defensive or dismissive",
+      doExample: "I completely understand how frustrating it is to have your peace and quiet interrupted at home.",
+      dontExample: "Honestly, it was not even that loud and I have every right to assemble furniture in my own flat."
     },
     {
-      rule: "Reassure your landlord by stressing that the setback is temporary and giving a concrete plan",
-      doExample: "Our finance department has confirmed that my salary will clear on Wednesday, 13th May.",
-      dontExample: "I am completely broke right now and will pay you whenever I get some cash."
+      rule: "Give concrete, specific noise-reduction steps rather than vague promises",
+      doExample: "I have ordered thick rugs with sound-absorbing underlay and will use headphones after 9:30 p.m.",
+      dontExample: "I will try my best to be quieter in the future."
     },
     {
-      rule: "Answer BOTH parts of Bullet 3 explicitly (exact date + exact payment method)",
-      doExample: "transfer the full rent of £950 directly into your usual bank account via online transfer no later than Friday, 15th May.",
-      dontExample: "I will pay you sometime later next month."
+      rule: "Keep communication warm, polite, and neighbourly",
+      doExample: "Please feel free to send me a quick message at any time if there is ever any further disturbance.",
+      dontExample: "Should any subsequent acoustic violation occur, kindly submit written correspondence."
     }
   ],
 
   vocabList: [
     {
-      term: "Usual due date",
-      definition: "The regular calendar day each month on which a scheduled payment must be made.",
-      example: "I am writing to ask whether I could pay slightly later than the usual due date of 1st May.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Genuinely regret",
-      definition: "Polite, natural way to express sincere apology without sounding overly dramatic.",
-      example: "Having always paid on time, I genuinely regret having to ask for this favour.",
+      term: "Apologise sincerely",
+      definition: "Polite, natural semi-formal expression for offering a genuine apology.",
+      example: "I am writing to apologise sincerely for disturbing you and your family.",
       category: "Professional Etiquette"
     },
     {
-      term: "Temporary financial difficulty",
-      definition: "A short-term cash-flow problem that will soon be resolved.",
-      example: "Unfortunately, I have encountered a temporary financial difficulty this week.",
+      term: "Peace and quiet",
+      definition: "Natural, polite phrase referring to calm, undisturbed rest at home.",
+      example: "I understand how frustrating it is to have your peace and quiet interrupted.",
+      category: "Personal Impressions"
+    },
+    {
+      term: "By way of explanation",
+      definition: "Courteous transition introducing the reason for something without sounding defensive.",
+      example: "By way of explanation, the disturbance came mainly from two things this week.",
+      category: "Formal Correspondence"
+    },
+    {
+      term: "Assembling furniture",
+      definition: "Putting together flat-pack beds, shelves, or tables using tools.",
+      example: "On Thursday evening, I was assembling new bedroom furniture after work.",
       category: "Problem Description"
     },
     {
-      term: "Immediate savings",
-      definition: "Accessible emergency cash kept in a bank account for urgent needs.",
-      example: "I used most of my immediate savings to cover my mother's hospital bill.",
+      term: "Carry through the flooring",
+      definition: "Describe sound or footsteps travelling easily through wooden floorboards to another flat.",
+      example: "I had not realised how clearly footsteps carry through the wooden flooring.",
       category: "Problem Description"
     },
     {
-      term: "Compounded by",
-      definition: "Made more difficult by a second problem occurring at the same time.",
-      example: "This situation has been compounded by a short administrative delay in payroll.",
-      category: "Problem Description"
-    },
-    {
-      term: "Administrative delay",
-      definition: "A brief hold-up caused by paperwork or internal processing rather than a job issue.",
-      example: "Due to an administrative delay, my April salary will be credited later than usual.",
-      category: "Corporate Operations"
-    },
-    {
-      term: "Salary will clear",
-      definition: "Wages will finish processing and become available to spend in a bank account.",
-      example: "Our finance department has confirmed that my salary will clear on Wednesday, 13th May.",
-      category: "Corporate Operations"
-    },
-    {
-      term: "Online bank transfer",
-      definition: "Sending money directly from one bank account to another electronically.",
-      example: "I will send the full rent directly into your account via online bank transfer.",
+      term: "Practical steps",
+      definition: "Concrete, realistic actions taken to solve a problem reliably.",
+      example: "To ensure this does not happen again, I am taking several practical steps.",
       category: "Constructive Solutions"
     },
     {
-      term: "No later than",
-      definition: "Clear, reassuring deadline phrasing guaranteeing payment on or before a fixed date.",
-      example: "I will transfer the full £950 no later than Friday, 15th May.",
+      term: "Sound-absorbing underlay",
+      definition: "Cushioned matting placed beneath carpets or rugs to dampen footsteps and echoes.",
+      example: "I have ordered thick rugs with sound-absorbing underlay for the living room.",
       category: "Constructive Solutions"
     },
     {
-      term: "Settle the remaining balance",
-      definition: "Pay off the rest of an amount owed after making an initial partial payment.",
-      example: "I can pay £300 on 1st May and settle the remaining balance as soon as my wages arrive.",
+      term: "Protective felt pads",
+      definition: "Soft pads stuck to chair and table legs so furniture moves silently across floors.",
+      example: "I fitted protective felt pads beneath all dining chairs and tables.",
       category: "Constructive Solutions"
     },
     {
-      term: "Appreciate your understanding",
-      definition: "Courteous semi-formal expression thanking someone for their patience and flexibility.",
-      example: "I sincerely apologise for any inconvenience and greatly appreciate your understanding.",
+      term: "Going forward",
+      definition: "Natural semi-formal phrase meaning 'from now on' when stating new habits.",
+      example: "Going forward, I will use headphones for music and television after 9:30 p.m.",
+      category: "Constructive Solutions"
+    },
+    {
+      term: "Let you know in advance",
+      definition: "Give courteous warning ahead of time before hosting visitors or doing chores.",
+      example: "I will always let you know in advance whenever I plan to have guests over.",
       category: "Professional Etiquette"
     },
     {
-      term: "Arrangement is acceptable",
-      definition: "Polite way to ask for confirmation that a proposed plan works for the other person.",
-      example: "Please let me know if this arrangement is acceptable, or feel free to call me.",
+      term: "Accept my sincere apologies",
+      definition: "Polite closing phrasing reiterating regret for an inconvenience.",
+      example: "Once again, please accept my sincere apologies for the inconvenience.",
       category: "Formal Correspondence"
+    },
+    {
+      term: "Further disturbance",
+      definition: "Any future noise or disruption affecting a neighbour's comfort.",
+      example: "Please feel free to message me at any time if there is any further disturbance.",
+      category: "Problem Description"
     }
   ]
 };

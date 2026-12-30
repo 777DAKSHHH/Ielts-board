@@ -12,9 +12,9 @@ export const Step5IntroStructureT2: React.FC = () => {
   };
 
   const sentence1 =
-    "Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience.";
+    "In recent decades, it has become increasingly common for young professionals to move between different jobs and employers throughout their early careers rather than staying with a single organisation.";
   const sentence2 =
-    "Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts.";
+    "While this flexible career pattern offers valuable advantages in terms of skill development and faster income growth, it also brings notable disadvantages relating to job security and professional depth.";
 
   const countWords = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
   const s1Words = countWords(sentence1);
@@ -25,11 +25,11 @@ export const Step5IntroStructureT2: React.FC = () => {
     <div className="stage-card-wrapper">
       <div>
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
-          Step 05 / 09 • Sample Introduction &amp; Clear Opinion
+          Step 05 / 09 • Sample Introduction &amp; Thesis
         </span>
-        <h2 className="stage-title">Sample Introduction: Rephrase the Question + Opinion</h2>
+        <h2 className="stage-title">Sample Introduction: Paraphrase the Question + Thesis</h2>
         <p className="stage-subtitle">
-          Mandatory Introduction Format: <strong>Sentence 1: Rephrase the question naturally + Sentence 2: State your clear extent of agreement/disagreement in formal IELTS English</strong>.
+          Mandatory Introduction Format: <strong>Sentence 1: Paraphrase the question naturally + Sentence 2: Balanced Thesis previewing Advantages &amp; Disadvantages</strong>.
         </p>
       </div>
 
@@ -99,11 +99,11 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence1}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Rephrases the refined prompt naturally in formal IELTS English (“attending live performances, such as concerts or theatre shows, is no longer necessary... offers a superior experience”).
+                Paraphrases “regularly change their jobs over the years” cleanly in formal English (“move between different jobs and employers throughout their early careers”).
               </span>
             </div>
 
-            {/* Element 2: Opinion */}
+            {/* Element 2: Thesis */}
             <div
               style={{
                 background: "#ffffff",
@@ -116,8 +116,8 @@ export const Step5IntroStructureT2: React.FC = () => {
               }}
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                <span className="apple-badge neutral" style={{ background: "#fee2e2", color: "#991b1b", fontSize: "0.74rem", fontWeight: 800 }}>
-                  Sentence 2 • Clear Extent Opinion + 2-Reason Preview
+                <span className="apple-badge neutral" style={{ background: "#dcfce7", color: "#166534", fontSize: "0.74rem", fontWeight: 800 }}>
+                  Sentence 2 • Balanced Thesis (Advantages + Disadvantages)
                 </span>
                 <span style={{ fontSize: "0.74rem", color: "var(--slate-500)", fontWeight: 700 }}>{s2Words} Words</span>
               </div>
@@ -125,7 +125,7 @@ export const Step5IntroStructureT2: React.FC = () => {
                 “{sentence2}”
               </p>
               <span style={{ fontSize: "0.78rem", color: "var(--slate-500)" }}>
-                Answers “To what extent do you agree or disagree?” directly (“I largely disagree with this view”) while conceding convenience (Body 3) and previewing Bodies 1 &amp; 2.
+                Previews Body 1 (skill development &amp; faster income growth) and Body 2 (job security &amp; professional depth) cleanly without forcing an unrequested opinion.
               </span>
             </div>
           </div>
@@ -154,20 +154,20 @@ export const Step5IntroStructureT2: React.FC = () => {
           <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
             {[
               {
-                rule: "1. Rephrase the Prompt Naturally Without Copying",
-                desc: "Upgrade 'better to see them on television or computer screen' to 'watching them on television or a computer screen offers a superior experience'."
+                rule: "1. Paraphrase Without Informal Slang Like 'Job-Hopping'",
+                desc: "Upgrade 'regularly change their jobs' to 'move between different jobs and employers throughout their early careers'."
               },
               {
-                rule: "2. State Your Exact Extent Immediately",
-                desc: "Answer 'To what extent?' clearly right in Sentence 2 ('I largely disagree with this view') instead of leaving your position vague."
+                rule: "2. Write a Balanced Thesis Matching the Prompt",
+                desc: "Because the question asks 'What are the advantages and disadvantages?', outline BOTH sides clearly rather than arguing an unrequested 'outweigh' stance."
               },
               {
-                rule: "3. Preview Both Opinion Body Paragraphs + Body 3 Concession",
-                desc: "Concede 'practical convenience' briefly (Body 3) and preview 'irreplaceable atmosphere' (Body 1) and 'social and financial support for the performing arts' (Body 2)."
+                rule: "3. Preview Both Body Paragraphs Specifically",
+                desc: "Avoid empty templates like 'this essay will discuss both sides'—name 'skill development & faster income growth' (Body 1) and 'job security & professional depth' (Body 2)."
               },
               {
                 rule: "4. Keep Language Calm, Natural, and Strictly Formal",
-                desc: "Use authentic academic English—avoid informal phrasing or mechanically stuffed memorised templates."
+                desc: "Use authentic academic English throughout with zero mechanical buzzwords."
               }
             ].map((item, idx) => (
               <div

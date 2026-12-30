@@ -612,7 +612,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Strategic Linker Placement Principle
               </h4>
               <p style={{ fontSize: "0.88rem", color: "var(--slate-700)", lineHeight: 1.5, margin: 0 }}>
-                Position discourse markers naturally across the 5-paragraph Opinion structure to rephrase and declare your extent in Intro, develop your two main opinion reasons in Bodies 1 and 2, introduce a fair non-opinion concession in Body 3 ('Admittedly,'), and summarise all main reasons in Conclusion.
+                Position discourse markers naturally across the 4-paragraph Advantages &amp; Disadvantages structure to frame a balanced thesis in Intro, present Advantages in Body 1 ('On the one hand,'), pivot cleanly to Disadvantages in Body 2 ('On the other hand,'), and sum up with a practical recommendation in Conclusion.
               </p>
             </div>
           </div>
@@ -630,7 +630,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
             <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
               <Sparkles size={18} color="#c2410c" />
               <h4 style={{ fontSize: "1rem", fontWeight: 800, color: "#9a3412", margin: 0 }}>
-                Essential Linkers by Functional Purpose (Agree / Disagree 5-Para Bank)
+                Essential Linkers by Functional Purpose (Advantages &amp; Disadvantages 4-Para Bank)
               </h4>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "12px" }}>
@@ -835,7 +835,7 @@ export const Step4VocabT2: React.FC<Step4VocabProps> = ({ onSpeak, accent, setAc
                 Fluid Lexical Precision ("Sugar Dissolved in Water")
               </h4>
               <p style={{ fontSize: "0.92rem", color: "var(--slate-700)", lineHeight: 1.55, margin: 0 }}>
-                High-level vocabulary must never feel like heavy boulders dropped awkwardly into a sentence. Like <strong>sugar completely dissolved in a glass of water</strong>, natural formal expressions such as <em>shared emotional atmosphere</em>, <em>physical resonance</em>, <em>sustaining the performing arts</em>, and <em>mobility limitations</em> should enrich the meaning and maintain genuine IELTS academic tone—without sounding mechanical, informal, or forced.
+                High-level vocabulary must never feel like heavy boulders dropped awkwardly into a sentence. Like <strong>sugar completely dissolved in a glass of water</strong>, natural formal expressions such as <em>flexible career pattern</em>, <em>gradual internal progression</em>, <em>unsettled employment history</em>, and <em>genuine mastery</em> should enrich the meaning and maintain genuine IELTS academic tone—without sounding mechanical, informal, or forced.
               </p>
             </div>
           </div>

@@ -25,17 +25,15 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
   const introText = TASK2_DATA.sampleIntro;
   const body1Text = formatBodyPara(0);
   const body2Text = formatBodyPara(1);
-  const body3Text = formatBodyPara(2);
   const conclusionText = TASK2_DATA.sampleConclusion;
 
   const introWords = countWords(introText);
   const body1Words = countWords(body1Text);
   const body2Words = countWords(body2Text);
-  const body3Words = countWords(body3Text);
   const conclusionWords = countWords(conclusionText);
-  const totalWords = introWords + body1Words + body2Words + body3Words + conclusionWords;
+  const totalWords = introWords + body1Words + body2Words + conclusionWords;
 
-  const fullModelEssay = [introText, body1Text, body2Text, body3Text, conclusionText].filter(Boolean).join("\n\n");
+  const fullModelEssay = [introText, body1Text, body2Text, conclusionText].filter(Boolean).join("\n\n");
 
   const handleCopy = () => {
     navigator.clipboard.writeText(fullModelEssay);
@@ -53,7 +51,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           </span>
           <h2 className="stage-title">Essay Structure &amp; Revision Cheat Sheet</h2>
           <p className="stage-subtitle" style={{ marginBottom: 0 }}>
-            Concise one-liner revision checks for your Band 9 Agree / Disagree Opinion Essay (Live Performances vs Television &amp; Computer Screens).
+            Concise one-liner revision checks for your Band 9 Advantages &amp; Disadvantages Essay (Young People Regularly Changing Jobs).
           </p>
         </div>
 
@@ -121,7 +119,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
       {/* Sunday-Style Sticky Section Jump Bar */}
       <SectionJumpBar
         sections={[
-          { id: "t2-s9-arch", num: "01", label: "5-Para Architecture" },
+          { id: "t2-s9-arch", num: "01", label: "4-Para Architecture" },
           { id: "t2-s9-checks", num: "02", label: "Band 9 Checkpoints" },
           { id: "t2-s9-model", num: "03", label: `${totalWords}-Word Model Essay` },
           ...(onNavigateToNuanceLab ? [{ id: "t2-s9-nuance", num: "04", label: "Nuance Lab" }] : [])
@@ -133,14 +131,14 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <ExamTelemetryStrip
           metrics={[
             { label: "Model Length", value: `${totalWords} Words`, sublabel: "Band 9 Target Range", accent: "#2563eb" },
-            { label: "Paragraphs", value: "5 Parts", sublabel: "Intro · B1 · B2 · B3 · Con", accent: "#7c3aed" },
-            { label: "Essay Type", value: "Agree / Disagree", sublabel: "2 Opinion + 1 Non-Opinion", accent: "#dc2626" },
+            { label: "Paragraphs", value: "4 Parts", sublabel: "Intro · Adv · Disadv · Con", accent: "#7c3aed" },
+            { label: "Essay Type", value: "Adv / Disadv", sublabel: "Balanced + Recommendation", accent: "#dc2626" },
             { label: "Criteria", value: "4 / 4 Met", sublabel: "TR · CC · LR · GRA", accent: "#15803d" }
           ]}
         />
       </div>
 
-      {/* SECTION 1: 5-PARAGRAPH OPINION ARCHITECTURE */}
+      {/* SECTION 1: 4-PARAGRAPH ADVANTAGES & DISADVANTAGES ARCHITECTURE */}
       <div
         id="t2-s9-arch"
         style={{
@@ -159,7 +157,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
         <div style={{ display: "flex", alignItems: "center", gap: "8px", borderBottom: "1px solid #f1f5f9", paddingBottom: "8px" }}>
           <Layers size={16} color="var(--apple-blue)" />
           <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-            5-Paragraph Opinion Architecture (One-Liner Revision)
+            4-Paragraph Advantages &amp; Disadvantages Architecture (One-Liner Revision)
           </h3>
         </div>
 
@@ -170,49 +168,36 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#9333ea", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 1. INTRO
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Rephrase the question + opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#6b21a8" }}>Paraphrase the question + thesis</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#3b0764", lineHeight: 1.45 }}>
-              Rephrase live performances vs TV/computer screens and state clearly that despite practical convenience, you largely disagree due to live atmosphere and vital support for the performing arts.
+              Paraphrase young professionals moving between employers and preview both advantages (skill development &amp; faster income growth) and disadvantages (job security &amp; professional depth).
             </p>
           </div>
 
           {/* Body 1 */}
-          <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
+          <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 2. BODY 1
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>On opinion side (Disagree #1) — main reason + support + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>Advantages — Skills, Adaptability &amp; Faster Pay Growth</strong>
             </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
-              Irreplaceable shared atmosphere, natural acoustics &amp; unscripted performer–audience energy → Example: live orchestra or concert crowd reaction and instrument resonance creating lasting memories.
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
+              Varied management styles, technologies &amp; wider professional contacts + faster salary rises than gradual internal progression → Example: IT &amp; digital marketing graduates moving every 2–3 years.
             </p>
           </div>
 
           {/* Body 2 */}
-          <div style={{ background: "#fffbeb", border: "1px solid #fde68a", borderRadius: "10px", padding: "10px 14px" }}>
+          <div style={{ background: "#fef2f2", border: "1px solid #fecaca", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#d97706", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
+              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#dc2626", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
                 3. BODY 2
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#b45309" }}>On opinion side (Disagree #2) — main reason + support + example</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#991b1b" }}>Disadvantages — Shallow Depth, Lower Security &amp; Employer Doubt</strong>
             </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#78350f", lineHeight: 1.45 }}>
-              Shared cultural outings away from screens + vital ticket sales (unlike modest streaming royalties) → Example: independent music venues and regional theatres relying on ticket buyers to nurture emerging talent.
-            </p>
-          </div>
-
-          {/* Body 3 — Non-Opinion */}
-          <div style={{ background: "#f0fdf4", border: "1px solid #bbf7d0", borderRadius: "10px", padding: "10px 14px" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
-              <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#16a34a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                4. BODY 3
-              </span>
-              <strong style={{ fontSize: "0.86rem", color: "#15803d" }}>Non-opinion side (Agree) — main reason + support + example</strong>
-            </div>
-            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#14532d", lineHeight: 1.45 }}>
-              Admittedly, screens offer affordability, high-definition close-ups &amp; replay options → Example: online livestreams giving elderly, mobility-limited, or distant fans access to international shows at modest cost.
+            <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#7f1d1d", lineHeight: 1.45 }}>
+              Harder to build deep specialist knowledge or finish multi-year projects + reduced job security &amp; employer reluctance to train → Example: finance &amp; engineering recruiters passing over short-tenure candidates.
             </p>
           </div>
 
@@ -220,12 +205,12 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ background: "#f8fafc", border: "1px solid #cbd5e1", borderRadius: "10px", padding: "10px 14px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <span style={{ fontSize: "0.72rem", fontWeight: 800, background: "#0f172a", color: "#ffffff", padding: "2px 7px", borderRadius: "4px" }}>
-                5. CON
+                4. CON
               </span>
-              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all the main reasons + restate opinion</strong>
+              <strong style={{ fontSize: "0.86rem", color: "#0f172a" }}>Sum-up all main points + recommendation / suggestion</strong>
             </div>
             <p style={{ margin: "4px 0 0", fontSize: "0.86rem", color: "#1e293b", lineHeight: 1.45 }}>
-              Acknowledge home affordability &amp; access briefly, restate that you largely disagree, and unite live atmosphere with social &amp; financial support for artists—zero new ideas.
+              Summarise skills &amp; earnings vs trust, stability &amp; depth, then recommend balancing career exploration with staying long enough in key roles to build genuine mastery and a dependable reputation.
             </p>
           </div>
         </div>
@@ -256,10 +241,10 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
 
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "8px" }}>
           {[
-            { tag: "Task Response", rule: "Answers 'To what extent?' clearly from Intro to Conclusion ('I largely disagree'), developing 2 well-supported reasons on your opinion side plus 1 fair non-opinion concession in Body 3." },
-            { tag: "Coherence & Cohesion", rule: "Smooth 5-paragraph progression: Intro → Body 1 (Live Atmosphere) → Body 2 ('Beyond the experience itself,': Sustaining the Arts) → Body 3 ('Admittedly,': Screen Access) → Conclusion." },
-            { tag: "Lexical Resource", rule: "Natural, strictly formal IELTS collocations: 'shared emotional atmosphere', 'natural acoustics', 'physical resonance', 'sustaining the performing arts', 'streaming royalties', 'mobility limitations'." },
-            { tag: "Grammatical Range", rule: "Controlled formal structures: concessive thesis ('Although digital viewing...'), gerund subjects ('Being physically present...'), relative clauses ('that depend heavily on...'), and smooth parallel coordination." }
+            { tag: "Task Response", rule: "Gives balanced, fully developed coverage to BOTH Advantages (Body 1) and Disadvantages (Body 2), concluding with a crisp summary and practical recommendation." },
+            { tag: "Coherence & Cohesion", rule: "Clean 4-paragraph progression: Intro (paraphrase + balanced thesis) → Body 1 ('On the one hand,': Advantages) → Body 2 ('On the other hand,': Disadvantages) → Conclusion ('It is therefore advisable...')." },
+            { tag: "Lexical Resource", rule: "Strictly formal, natural IELTS collocations (zero slang like 'job-hopping'): 'flexible career pattern', 'varied management styles', 'gradual internal progression', 'deep specialist knowledge', 'unsettled employment history', 'genuine mastery'." },
+            { tag: "Grammatical Range", rule: "Controlled formal structures: participial clauses ('helping them develop...'), relative clauses ('whose employment history appears unsettled'), comparative structures, and formal advisory conclusion." }
           ].map((item) => (
             <div
               key={item.tag}
@@ -309,7 +294,7 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <Scale size={16} color="var(--apple-blue)" />
             <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-              Complete Band 9 Model Essay ({totalWords} Words • 5 Paragraphs)
+              Complete Band 9 Model Essay ({totalWords} Words • 4 Paragraphs)
             </h3>
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: "6px", color: "var(--apple-blue)", fontSize: "0.82rem", fontWeight: 750 }}>
@@ -336,16 +321,13 @@ export const Step9SubmissionT2: React.FC<Step9SubmissionT2Props> = ({
               <strong>1. Intro ({introWords} Words):</strong> {introText}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>2. Body 1 — On Opinion Side: Live Atmosphere ({body1Words} Words):</strong> {body1Text}
+              <strong>2. Body 1 — Advantages ({body1Words} Words):</strong> {body1Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>3. Body 2 — On Opinion Side: Social &amp; Financial Role ({body2Words} Words):</strong> {body2Text}
+              <strong>3. Body 2 — Disadvantages ({body2Words} Words):</strong> {body2Text}
             </p>
             <p style={{ margin: 0 }}>
-              <strong>4. Body 3 — Non-Opinion Side: Cost &amp; Accessibility ({body3Words} Words):</strong> {body3Text}
-            </p>
-            <p style={{ margin: 0 }}>
-              <strong>5. Conclusion ({conclusionWords} Words):</strong> {conclusionText}
+              <strong>4. Conclusion — Summary &amp; Recommendation ({conclusionWords} Words):</strong> {conclusionText}
             </p>
           </div>
         )}

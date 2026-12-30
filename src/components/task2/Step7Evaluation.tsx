@@ -30,13 +30,13 @@ export const Step7EvaluationT2: React.FC = () => {
           className="apple-badge accent"
           style={{ marginBottom: "8px", background: "#fef2f2", color: "#991b1b" }}
         >
-          Step 07 / 09 • Disagree Points Idea Bank (Attending Live)
+          Step 07 / 09 • Disadvantages Idea Bank (Body 2)
         </span>
         <h2 className="stage-title">
-          Disagree Points: Why Attending Live Performances Remains Irreplaceable
+          Disadvantages (Body 2): Drawbacks of Changing Jobs Regularly
         </h2>
         <p className="stage-subtitle">
-          Explore 6 formal Disagree points and 6 deeper faculty perspectives covering live atmosphere, natural acoustics, shared social outings, and sustaining artists &amp; venues.
+          Explore 6 formal Disadvantages and 6 deeper faculty perspectives covering employer hesitation, shallow specialist expertise, job security, and constant adjustment.
         </p>
       </div>
 
@@ -119,7 +119,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Student Idea Bank ({drawbackPoints.length} Disagree Points)
+          Student Idea Bank ({drawbackPoints.length} Disadvantages)
         </button>
         <button
           type="button"
@@ -138,7 +138,7 @@ export const Step7EvaluationT2: React.FC = () => {
             transition: "all 0.15s ease"
           }}
         >
-          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Disagree Perspectives)
+          Faculty Deeper Angles ({FACULTY_DEEPER_SOLUTIONS.length} Disadvantage Perspectives)
         </button>
       </div>
 
@@ -179,7 +179,7 @@ export const Step7EvaluationT2: React.FC = () => {
                   transition: "all 0.12s ease"
                 }}
               >
-                All {drawbackPoints.length} Disagree Points
+                All {drawbackPoints.length} Disadvantages
               </button>
               {drawbackPoints.map((s, idx) => (
                 <button
@@ -251,7 +251,7 @@ export const Step7EvaluationT2: React.FC = () => {
             <SpotlightDeck
               items={filteredPoints}
               accentColor="#dc2626"
-              deckLabel="Disagree Points (Attend Live) — 1-Card Smartboard Spotlight"
+              deckLabel="Disadvantages (Body 2) — 1-Card Smartboard Spotlight"
               renderCard={(s) => (
                 <div
                   style={{
@@ -418,7 +418,7 @@ export const Step7EvaluationT2: React.FC = () => {
             >
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                 <span style={{ fontSize: "0.72rem", background: "#fff7ed", color: "#c2410c", fontWeight: 800, padding: "3px 8px", borderRadius: "6px", border: "1px solid #fed7aa" }}>
-                  Faculty Angle 0{idx + 1} • Disagree Perspective
+                  Faculty Angle 0{idx + 1} • Disadvantage Perspective
                 </span>
                 <button
                   onClick={() => handleCopy(`faculty-${idx}`, `${fs.name}: ${fs.development}`)}

@@ -9,26 +9,26 @@ const CONCLUSION_VARIATIONS = [
   {
     id: "standard",
     title: "Style 1: Official Curriculum Model",
-    badge: "Band 9 • Natural Formal Model",
-    summary: "Acknowledges Body 3's affordability & home access briefly, clearly restates 'I largely disagree', and sums up Body 1 (irreplaceable atmosphere) and Body 2 (vital social & financial support).",
+    badge: "Band 9 • Summary + Recommendation",
+    summary: "Sums up both Body 1 (skills & earnings) and Body 2 (employer trust, stability & depth), followed by a crisp formal recommendation for balanced tenure.",
     text: TASK2_DATA.sampleConclusion,
-    breakdown: "Sentence 1 — Concede Body 3 + Restate Opinion | Sentence 2 — Sum Up Body 1 (Atmosphere) + Body 2 (Social & Financial Support)."
+    breakdown: "Sentence 1 — Sum Up Advantages & Disadvantages | Sentence 2 — Formal Recommendation / Suggestion."
   },
   {
     id: "academic",
-    title: "Style 2: Formal Academic Synthesis",
+    title: "Style 2: Formal Career-Strategy Synthesis",
     badge: "Band 9 • Measured Register",
-    summary: "Calm, formal academic closing distinguishing digital convenience as a supplement from the irreplaceable value of live attendance.",
-    text: "To conclude, while television and online platforms undeniably widen access to concerts and stage productions at lower cost, I disagree that live attendance has become unnecessary. Experiencing live acoustics together with other spectators and supporting performers through ticket sales remain vital cultural benefits that screens cannot fully replicate.",
-    breakdown: "Sentence 1 — Measured restatement of disagreement | Sentence 2 — Formal synthesis of live acoustics, crowd energy & artist support."
+    summary: "Elevated, calm academic summary paired with a practical suggestion for combining selective mobility with sustained skill mastery.",
+    text: "To conclude, moving periodically between employers enables young workers to acquire versatile skills and accelerate earnings, although it can weaken job stability and specialist depth. Early-career professionals should therefore approach job transitions selectively, remaining in key roles long enough to consolidate expertise and build lasting credibility.",
+    breakdown: "Sentence 1 — Balanced formal recap | Sentence 2 — Constructive suggestion for selective job transitions."
   },
   {
     id: "rapid-exam",
     title: "Style 3: Rapid 2-Sentence Exam Model",
     badge: "Rapid Timing • Strict Exam Model",
     summary: "Clean, strictly formal 2-sentence conclusion ideal when only 3 minutes remain in the official exam.",
-    text: "In summary, even though watching performances on television or a computer is cheaper and more convenient, I largely disagree that attending live events is no longer needed. The unique atmosphere of a live venue and the vital income ticket sales provide to performers make attending in person far more rewarding.",
-    breakdown: "Sentence 1 — Brief Body 3 nod + clear opinion restatement | Sentence 2 — Direct recap of Body 1 and Body 2 main reasons."
+    text: "In summary, changing jobs regularly helps young people gain wider experience and higher pay, yet it can also reduce job security and employer confidence. Young workers would therefore benefit from balancing career exploration with staying in suitable positions long enough to develop deeper skills.",
+    breakdown: "Sentence 1 — Concise summary of both sides | Sentence 2 — Practical closing suggestion."
   }
 ];
 
@@ -47,11 +47,11 @@ export const Step8ConclusionT2: React.FC = () => {
     <div className="stage-card-wrapper">
       <div>
         <span className="apple-badge accent" style={{ marginBottom: "8px" }}>
-          Step 08 / 09 • Sample Conclusion &amp; Synthesis
+          Step 08 / 09 • Sample Conclusion &amp; Recommendation
         </span>
-        <h2 className="stage-title">Sample Conclusion: Sum-Up All the Main Reasons + Restate Opinion</h2>
+        <h2 className="stage-title">Sample Conclusion: Sum-Up All Main Points + Recommendation</h2>
         <p className="stage-subtitle">
-          Mandatory Conclusion Format: <strong>Sum up all main reasons (Bodies 1, 2 &amp; 3) and restate your opinion clearly in natural formal English</strong> without introducing new arguments.
+          Mandatory Conclusion Format: <strong>Sum up all main points from Body 1 (Advantages) and Body 2 (Disadvantages) + end with a practical recommendation / suggestion</strong>.
         </p>
       </div>
 
@@ -188,20 +188,20 @@ export const Step8ConclusionT2: React.FC = () => {
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {[
                 {
-                  title: "1. Restate Your Exact Extent Clearly",
-                  desc: "Ensure your closing statement matches your Introduction cleanly—reaffirm clearly that you largely disagree that live attendance is no longer necessary."
+                  title: "1. Sum Up Both Advantages and Disadvantages Concisely",
+                  desc: "Bring together Body 1 (broaden skills & improve earnings) and Body 2 (undermine employer trust, stability & deeper expertise) in one balanced sentence."
                 },
                 {
-                  title: "2. Sum Up All Three Body Reasons Smoothly",
-                  desc: "Acknowledge Body 3 (affordability & home access) in a brief 'although...' clause, then unite Body 1 (irreplaceable atmosphere) and Body 2 (vital social & financial support)."
+                  title: "2. Include a Clear Formal Recommendation / Suggestion",
+                  desc: "Close with 'It is therefore advisable for young professionals to...' offering practical guidance that flows naturally from your essay."
                 },
                 {
-                  title: "3. Never Introduce Brand-New Ideas",
-                  desc: "Do not introduce unrelated new topics (such as virtual reality headsets or government ticket subsidies) in the final paragraph."
+                  title: "3. Never Introduce Unrelated Brand-New Arguments",
+                  desc: "Keep your recommendation strictly tied to career exploration, mastery, and credibility—do not bring up new topics like university tuition or labour laws."
                 },
                 {
-                  title: "4. Keep Language Natural and Strictly Formal",
-                  desc: "Paraphrase smoothly using calm academic English ('more affordable and accessible from home', 'irreplaceable atmosphere', 'remains deeply valuable')."
+                  title: "4. Paraphrase Smoothly in Natural Formal English",
+                  desc: "Use crisp academic phrasing ('broaden their skills', 'undermine employer trust', 'genuine mastery', 'dependable professional reputation')."
                 }
               ].map((item, idx) => (
                 <div

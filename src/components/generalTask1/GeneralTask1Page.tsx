@@ -160,7 +160,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
             {data.title}
           </h1>
           <p style={{ fontSize: "0.92rem", color: "#94a3b8", margin: 0 }}>
-            Master the strict 5-paragraph architectural format, critical linker rules, and authentic {data.letterType.toLowerCase()} expressions.
+            Master the crisp {data.paragraphs.length}-paragraph architectural format, clear linker rules, and authentic {data.letterType.toLowerCase()} expressions.
           </p>
         </div>
 
@@ -250,7 +250,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
       >
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           {[
-            { id: "model", label: "Model Letter & 5-Paragraph Architecture", icon: <FileText size={16} /> },
+            { id: "model", label: `Model Letter & ${data.paragraphs.length}-Paragraph Architecture`, icon: <FileText size={16} /> },
             { id: "rules", label: "Official PPT Rules & Linker Matrix", icon: <ShieldCheck size={16} /> },
             { id: "lexical", label: `${data.letterType} Lexical Vault (${data.vocabList.length} Collocations)`, icon: <Sparkles size={16} /> },
             { id: "prompt", label: "Task Prompt & Situational Brief", icon: <HelpCircle size={16} /> }
@@ -322,7 +322,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
               <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                 <Layers size={16} color="#2563eb" />
                 <h3 style={{ fontSize: "1rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  5-Paragraph {data.letterType} Letter Architecture (One-Liner Revision)
+                  {data.paragraphs.length}-Paragraph {data.letterType} Letter Architecture (One-Liner Revision)
                 </h3>
               </div>
               <span style={{ fontSize: "0.74rem", fontWeight: 800, background: "#eff6ff", color: "#1e40af", padding: "3px 8px", borderRadius: "6px" }}>
@@ -521,7 +521,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
               <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px" }}>
                 <ShieldCheck size={18} color="#2563eb" />
                 <h3 style={{ fontSize: "1.05rem", fontWeight: 800, color: "#0f172a", margin: 0 }}>
-                  The 5-Paragraph PPT Blueprint
+                  The {data.paragraphs.length}-Paragraph Letter Blueprint
                 </h3>
               </div>
 
@@ -566,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (clear reason for writing with two-year reliable payment history, honest temporary explanation covering a medical bill and payroll delay, and an exact repayment date of 15th May via online bank transfer plus a £300 upfront option).
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (sincere apology right in the opening, honest non-defensive reasons covering furniture assembly &amp; a small family dinner, and concrete preventive actions including rugs/underlay, felt pads, 9:30 p.m. headphones &amp; advance notice).
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Clear, natural 4-paragraph progression from polite request → temporary setback → concrete repayment plan → courteous apology and follow-up.
+                  <strong>Coherence &amp; Cohesion:</strong> Clear, natural 4-paragraph progression from apology → honest explanation → practical fixes → courteous open contact.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Authentic, unforced semi-formal expressions (&lsquo;usual due date&rsquo;, &lsquo;temporary financial difficulty&rsquo;, &lsquo;compounded by&rsquo;, &lsquo;administrative delay&rsquo;, &lsquo;salary will clear&rsquo;, &lsquo;settle the remaining £650&rsquo;).
+                  <strong>Lexical Resource:</strong> Authentic, unforced semi-formal expressions (&lsquo;peace and quiet&rsquo;, &lsquo;by way of explanation&rsquo;, &lsquo;carry through the wooden flooring&rsquo;, &lsquo;sound-absorbing underlay&rsquo;, &lsquo;protective felt pads&rsquo;, &lsquo;let you know in advance&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural polite indirect questions (&lsquo;whether you would allow me...&rsquo;), non-defining relative clause (&lsquo;which means my April salary...&rsquo;), conditional offer (&lsquo;If it would be helpful...&rsquo;), and exact semi-formal pairing (&lsquo;Dear Mr. Brooks,&rsquo; ↔ &lsquo;Kind regards, Arpit Patel&rsquo;).
+                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural tense control (past continuous &lsquo;was assembling&rsquo;, past perfect &lsquo;had not realised&rsquo;, present perfect &lsquo;have ordered&rsquo;, future commitments &lsquo;will also use&rsquo;), and exact semi-formal pairing (&lsquo;Dear Mr. Carter,&rsquo; ↔ &lsquo;Kind regards, Arpit Patel&rsquo;).
                 </div>
               </div>
             </div>
@@ -818,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Landlord (Mr. Brooks). Respectful Semi-Formal Register: &lsquo;Dear Mr. Brooks,&rsquo; paired with &lsquo;Kind regards,&rsquo; and full name (&lsquo;Arpit Patel&rsquo;).
+                  Neighbour (Mr. Carter). Respectful Semi-Formal Register: &lsquo;Dear Mr. Carter,&rsquo; paired with &lsquo;Kind regards,&rsquo; and full name (&lsquo;Arpit Patel&rsquo;).
                 </p>
               </div>
 
@@ -827,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Requesting a short rent extension for Flat 4B, Oakwood Court: citing a two-year on-time record, explaining an unexpected medical bill &amp; payroll delay, and committing to online bank transfer by 15th May.
+                  Responding to a neighbour&rsquo;s noise complaint: apologising immediately, explaining furniture assembly &amp; a small birthday dinner honestly, and committing to rugs/underlay, felt pads, 9:30 p.m. headphones &amp; advance notice.
                 </p>
               </div>
 
@@ -836,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Honest, calm, respectful semi-formal tone — responsible accountability, clear temporary cause, exact repayment date &amp; method, and natural 4-paragraph structure.
+                  Polite, accountable, considerate semi-formal tone — non-defensive explanation, concrete noise-reduction actions, open contact number, and clean 4-paragraph structure.
                 </p>
               </div>
             </div>

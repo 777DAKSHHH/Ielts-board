@@ -35,234 +35,233 @@ export type {
 };
 
 /* ==========================================================================
-   STUDENT IDEA BANK: AGREE POINTS — WATCHING ON TV OR COMPUTER SCREEN
+   STUDENT IDEA BANK: ADVANTAGES — REGULARLY CHANGING JOBS
    ========================================================================== */
 export const ADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "agree-1",
-    badge: "Agree • 01 · Comfort and Practical Convenience",
-    title: "Enjoying Performances From Home Without Travel or Crowds",
+    id: "adv-1",
+    badge: "Advantage • 01 · Broader Skills & Adaptability",
+    title: "Developing Diverse Professional Skills Across Workplaces",
     mainIdea:
-      "Watching concerts or theatre shows on television or a computer screen allows viewers to enjoy performances comfortably at home without travelling long distances or dealing with large crowds.",
+      "Working for different organisations exposes young employees to varied management styles, industry practices, and workplace technologies.",
     supportingReason:
-      "Audiences avoid traffic delays, long queues, and unpredictable weather while retaining complete control over their seating, refreshments, and viewing environment.",
+      "Adapting to new teams and responsibilities builds versatility, making workers far better prepared to handle shifting economic demands.",
     example:
-      "Working adults with busy schedules can watch an evening symphony broadcast online immediately after dinner without spending two hours commuting to a city-centre venue.",
-    collocations: ["practical convenience", "viewing environment", "avoid traffic delays"]
+      "A young software developer who works at both a small start-up and a large enterprise gains both rapid problem-solving skills and structured corporate experience.",
+    collocations: ["skill development", "varied management styles", "workplace technologies"]
   },
   {
-    id: "agree-2",
-    badge: "Agree • 02 · Lower Financial Cost",
-    title: "Significant Savings on Tickets, Travel, and Refreshments",
+    id: "adv-2",
+    badge: "Advantage • 02 · Faster Salary & Career Progression",
+    title: "Achieving Higher Earnings and Quicker Promotions",
     mainIdea:
-      "Digital broadcasts and televised performances are far more affordable than attending major live events in person.",
+      "Moving to a new employer frequently leads to faster salary increases and senior titles than waiting for gradual internal progression.",
     supportingReason:
-      "High ticket prices, booking fees, transport fares, and overpriced venue refreshments often place live concerts beyond the budget of students and lower-income families.",
+      "Many companies allocate larger recruitment budgets to attract external talent than they reserve for annual pay rises for existing staff.",
     example:
-      "A family can watch a major international music festival through an inexpensive streaming subscription rather than spending hundreds of pounds on stadium tickets.",
-    collocations: ["high ticket prices", "modest cost", "streaming subscription"]
+      "In fields such as information technology and digital marketing, graduates who change roles every two to three years often earn noticeably more than peers who remain in one post.",
+    collocations: ["faster salary increases", "internal progression", "earning potential"]
   },
   {
-    id: "agree-3",
-    badge: "Agree • 03 · Clear Visual Angles and Sound Quality",
-    title: "High-Definition Close-Ups and Balanced Audio",
+    id: "adv-3",
+    badge: "Advantage • 03 · Expanding Professional Networks",
+    title: "Building a Wide Circle of Industry Contacts and Mentors",
     mainIdea:
-      "Modern television broadcasts and online streams use multiple high-definition cameras and engineered audio feeds to deliver an unobstructed view of performers.",
+      "Each new workplace introduces young workers to colleagues, clients, and managers across different sectors, strengthening their professional network.",
     supportingReason:
-      "In large stadiums or upper theatre balconies, live spectators frequently sit far from the stage and end up watching giant venue screens anyway.",
+      "A broad network of trusted contacts often opens doors to future partnerships, referrals, and career opportunities that are never advertised publicly.",
     example:
-      "During a televised opera or classical recital, close-up camera shots reveal subtle facial expressions and instrumental techniques that distant seat-holders cannot see.",
-    collocations: ["high-definition broadcasts", "unobstructed view", "close-up camera shots"]
+      "Young professionals who have worked across three firms often rely on former colleagues for references, freelance projects, or senior role recommendations.",
+    collocations: ["professional contacts", "industry network", "career opportunities"]
   },
   {
-    id: "agree-4",
-    badge: "Agree • 04 · Global Accessibility and Inclusion",
-    title: "Opening Cultural Events to Distant or Mobility-Limited Viewers",
+    id: "adv-4",
+    badge: "Advantage • 04 · Discovering True Career Fit",
+    title: "Identifying Personal Strengths and Long-Term Interests",
     mainIdea:
-      "Television and online platforms make world-class performances accessible to people who live far from major cultural centres or face physical mobility barriers.",
+      "Trying several roles early in adulthood helps graduates discover which responsibilities, industries, and working cultures suit them best.",
     supportingReason:
-      "Geographic isolation, age, illness, or disability no longer prevent enthusiastic audiences from experiencing international concerts, ballets, and stage plays.",
+      "Many university leavers enter their first job with limited practical awareness of daily working life, so early exploration prevents decades of dissatisfaction.",
     example:
-      "Elderly residents or fans living in rural towns can watch live streams from London or Vienna that would otherwise be impossible to attend in person.",
-    collocations: ["broader accessibility", "mobility limitations", "major cultural centres"]
+      "A business graduate who shifts from accounting to product management may discover far greater motivation and long-term career satisfaction.",
+    collocations: ["career exploration", "working culture", "career satisfaction"]
   },
   {
-    id: "agree-5",
-    badge: "Agree • 05 · Flexible Timing and Replay Options",
-    title: "Pausing, Rewinding, and Watching on Demand",
+    id: "adv-5",
+    badge: "Advantage • 05 · Avoiding Stagnation & Burnout",
+    title: "Maintaining Motivation Through Fresh Challenges",
     mainIdea:
-      "Watching performances on a computer or smart television allows viewers to pause, replay favourite segments, or watch at a convenient hour.",
+      "Transitioning to a new position prevents the boredom and professional stagnation that can arise from repeating identical tasks for many years.",
     supportingReason:
-      "Unlike live shows locked to a fixed evening schedule, recorded and streamed performances fit easily around shift work, childcare, and family commitments.",
+      "Fresh projects and unfamiliar goals keep young workers mentally engaged and encourage continuous learning throughout their twenties and thirties.",
     example:
-      "Music students frequently replay recorded concert performances online to study complex solo passages and staging details closely.",
-    collocations: ["convenient replay options", "fixed schedule", "watch on demand"]
+      "Moving from a routine customer-service role into an international operations team can renew an employee's enthusiasm and initiative.",
+    collocations: ["professional stagnation", "continuous learning", "fresh challenges"]
   },
   {
-    id: "agree-6",
-    badge: "Agree • 06 · Personal Safety and Comfort",
-    title: "Avoiding Overcrowding and Noise Fatigue",
+    id: "adv-6",
+    badge: "Advantage • 06 · Leaving Unsupportive Workplaces",
+    title: "Escaping Poor Management or Limited Growth",
     mainIdea:
-      "Viewing performances at home eliminates concerns about venue overcrowding, late-night travel safety, and excessive volume levels.",
+      "Willingness to change jobs empowers young employees to leave organisations that offer weak leadership, unfair pay, or few training prospects.",
     supportingReason:
-      "Some audiences—particularly parents with young children or individuals sensitive to loud environments—feel much more relaxed controlling volume in a private space.",
+      "Greater labour mobility encourages employers to treat staff fairly and maintain healthier working conditions in order to retain capable workers.",
     example:
-      "Listeners with hearing sensitivity can adjust headphone or speaker levels at home rather than enduring damaging sound levels inside crowded arenas.",
-    collocations: ["venue overcrowding", "late-night travel", "private space"]
+      "Young nurses or engineers who face chronic overtime without recognition can seek employers that offer stronger support and structured development.",
+    collocations: ["labour mobility", "working conditions", "structured development"]
   }
 ];
 
 /* ==========================================================================
-   STUDENT IDEA BANK: DISAGREE POINTS — WHY LIVE ATTENDANCE IS IRREPLACEABLE
+   STUDENT IDEA BANK: DISADVANTAGES — REGULARLY CHANGING JOBS
    ========================================================================== */
-export const DISAGREE_POINTS_BANK: IdeaBankItem[] = [
+export const DISADVANTAGES_IDEA_BANK: IdeaBankItem[] = [
   {
-    id: "disagree-1",
-    badge: "Disagree • 01 · Irreplaceable Live Atmosphere",
-    title: "Shared Emotional Energy and Sensory Immersion",
+    id: "dis-1",
+    badge: "Disadvantage • 01 · Employer Hesitation & Reduced Trust",
+    title: "Raising Concerns About Loyalty and Reliability",
     mainIdea:
-      "Attending a live performance offers a shared emotional atmosphere and acoustic richness that no television or computer screen can replicate.",
+      "Repeatedly leaving positions after short periods can make hiring managers hesitant to invest time and training in an applicant whose work history appears unsettled.",
     supportingReason:
-      "Being physically present allows audiences to feel the natural resonance of live instruments and the immediate exchange of energy between performers and spectators.",
+      "Recruiting and training new staff is expensive, so employers naturally prefer candidates likely to stay long enough to deliver lasting value.",
     example:
-      "At a live orchestra performance or music concert, the collective reaction of the audience and the physical sound of the instruments create lasting memories that home broadcasts rarely match.",
-    collocations: ["shared emotional atmosphere", "natural resonance", "collective reaction"]
+      "Hiring managers in finance or engineering may pass over applicants with several brief tenures in favour of candidates who have shown steady commitment.",
+    collocations: ["employer trust", "short-term roles", "steady commitment"]
   },
   {
-    id: "disagree-2",
-    badge: "Disagree • 02 · Sustaining Artists and Local Venues",
-    title: "Vital Financial Support for Performers and Cultural Spaces",
+    id: "dis-2",
+    badge: "Disadvantage • 02 · Shallow Specialist Expertise",
+    title: "Missing Deep Mastery and Long-Term Project Experience",
     mainIdea:
-      "In-person attendance provides essential income that sustains musicians, actors, stage technicians, and independent cultural venues.",
+      "Employees who move on frequently often fail to build deep specialist knowledge or see complex, multi-year projects through from start to finish.",
     supportingReason:
-      "Online streaming platforms typically pay minimal royalties to performers, meaning ticket sales remain the primary revenue stream funding live tours and new productions.",
+      "True professional mastery usually requires solving difficult long-term problems and learning from the lasting consequences of earlier decisions.",
     example:
-      "Independent music venues and regional theatres rely primarily on ticket-buying audiences to keep their doors open and nurture emerging talent.",
-    collocations: ["ticket sales", "emerging talent", "independent music venues"]
+      "An engineer who leaves every year rarely experiences the full lifecycle of a major infrastructure project from initial design to final completion.",
+    collocations: ["specialist knowledge", "multi-year projects", "genuine mastery"]
   },
   {
-    id: "disagree-3",
-    badge: "Disagree • 03 · Genuine Social Connection",
-    title: "Bringing Communities, Friends, and Families Together",
+    id: "dis-3",
+    badge: "Disadvantage • 03 · Lower Job Security & Benefits",
+    title: "Losing Seniority Protections, Pensions, and Financial Stability",
     mainIdea:
-      "Going out to live events encourages meaningful social interaction and turns entertainment into a memorable shared outing rather than a solitary screen habit.",
+      "Frequent job changes reduce job security because newly hired employees often face probationary periods and lower redundancy protection.",
     supportingReason:
-      "Meeting friends before a show, applauding together, and discussing the performance afterwards strengthens friendships and local community life.",
+      "In addition, moving between employers can interrupt employer pension contributions, accumulated leave entitlements, and steady mortgage eligibility.",
     example:
-      "Attending an outdoor summer concert or local theatre evening with friends creates shared cultural memories far richer than watching alone on a laptop.",
-    collocations: ["shared cultural experiences", "meaningful social interaction", "solitary viewing"]
+      "During an economic downturn, companies frequently cut recently hired staff first while retaining longer-serving employees with established seniority.",
+    collocations: ["job security", "probationary periods", "financial stability"]
   },
   {
-    id: "disagree-4",
-    badge: "Disagree • 04 · Live Spontaneity and Uniqueness",
-    title: "Unscripted Moments That Only Happen Once",
+    id: "dis-4",
+    badge: "Disadvantage • 04 · Stress of Constant Adjustment",
+    title: "Emotional Fatigue From Repeatedly Starting Over",
     mainIdea:
-      "Every live performance is a unique, unrepeatable event shaped by real-time interaction between artists and the audience in the room.",
+      "Regularly adapting to unfamiliar colleagues, company procedures, and performance expectations can create persistent workplace stress.",
     supportingReason:
-      "Improvised solos, direct remarks to the crowd, and unexpected encores make attending in person feel vivid and authentic in a way edited broadcasts lose.",
+      "Having to prove one's competence repeatedly every year or two leaves less mental energy for personal life, rest, and steady skill refinement.",
     example:
-      "Jazz musicians and stand-up performers regularly adapt their timing and material directly in response to audience laughter and applause.",
-    collocations: ["unrepeatable event", "real-time interaction", "authentic performance"]
+      "Young workers who switch companies three times in four years often report exhaustion from constantly learning new systems and building credibility from scratch.",
+    collocations: ["constant adjustment", "workplace stress", "performance expectations"]
   },
   {
-    id: "disagree-5",
-    badge: "Disagree • 05 · Undivided Attention Free From Distractions",
-    title: "Full Focus Away From Household Interruptions and Notifications",
+    id: "dis-5",
+    badge: "Disadvantage • 05 · Weak Workplace Relationships",
+    title: "Difficulty Forming Deep Mentorships and Collegial Bonds",
     mainIdea:
-      "Stepping into a darkened theatre or concert hall encourages deep, uninterrupted concentration on the art itself.",
+      "Brief stays in multiple companies make it harder to build lasting trust with colleagues and long-term mentors who genuinely champion one's career.",
     supportingReason:
-      "At home, viewers are constantly tempted to check messages, browse other tabs, or attend to household chores, fragmenting their appreciation of the performance.",
+      "Meaningful professional mentorships typically grow over several years of shared challenges rather than casual short-term acquaintance.",
     example:
-      "Audiences inside a quiet concert hall typically listen attentively from start to finish, whereas online viewers frequently pause or lose focus midway through a broadcast.",
-    collocations: ["undivided attention", "household interruptions", "deep appreciation"]
+      "Employees who stay only a few months per firm rarely develop the deep senior sponsorship required for executive leadership recommendations.",
+    collocations: ["workplace relationships", "lasting trust", "senior sponsorship"]
   },
   {
-    id: "disagree-6",
-    badge: "Disagree • 06 · Supporting Local Hospitality Economies",
-    title: "Generating Wider Economic Activity Around Cultural Districts",
+    id: "dis-6",
+    badge: "Disadvantage • 06 · Disrupted Organisational Continuity",
+    title: "Higher Turnover Costs and Team Disruption for Employers",
     mainIdea:
-      "Live events stimulate local restaurants, cafés, public transport, and hospitality businesses situated around theatres and concert halls.",
+      "From a wider economic perspective, frequent resignations among young staff disrupt team continuity and raise recruitment costs for businesses.",
     supportingReason:
-      "When residents go out for an evening show, spending extends beyond tickets into nearby dining and local services, keeping city centres lively at night.",
+      "When experienced junior staff depart suddenly, remaining colleagues must absorb extra workloads while new replacements are recruited and trained.",
     example:
-      "Theatre districts in major cities depend heavily on pre-show diners and concertgoers to sustain hundreds of nearby family-owned cafés and restaurants.",
-    collocations: ["local hospitality", "cultural districts", "evening economy"]
+      "Small technology firms or clinics often struggle to maintain consistent client service when key staff members resign every twelve months.",
+    collocations: ["team continuity", "recruitment costs", "consistent client service"]
   }
 ];
 
-/* Export under canonical names + backward-compatible aliases */
-export const DISADVANTAGES_IDEA_BANK = DISAGREE_POINTS_BANK;
+/* Backward-compatible aliases so existing imports never break */
 export const AGREE_IDEA_BANK = ADVANTAGES_IDEA_BANK;
-export const DISAGREE_IDEA_BANK = DISAGREE_POINTS_BANK;
+export const DISAGREE_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 export const CAUSES_IDEA_BANK = ADVANTAGES_IDEA_BANK;
-export const EFFECTS_IDEA_BANK = DISAGREE_POINTS_BANK;
+export const EFFECTS_IDEA_BANK = DISADVANTAGES_IDEA_BANK;
 
 /* ==========================================================================
-   FACULTY DEEPER PERSPECTIVES — AGREE VS DISAGREE
+   FACULTY DEEPER PERSPECTIVES — ADVANTAGES VS DISADVANTAGES
    ========================================================================== */
 export const FACULTY_DEEPER_PROBLEMS: FacultyDeeperItem[] = [
   {
-    name: "Democratising Elite Cultural Institutions",
+    name: "Cross-Pollinating Ideas Across Industries",
     development:
-      "Live cinema and online broadcasts from major opera houses and national theatres remove geographic and financial barriers that historically excluded working-class audiences."
+      "Young workers who move between companies transfer efficient tools and fresh working methods across firms, boosting wider industry innovation."
   },
   {
-    name: "Visual Precision vs Physical Distance",
+    name: "Correcting Early Career Mismatches",
     development:
-      "In vast modern arenas, multi-camera television direction often provides a clearer visual perspective of performers than affordable rear-tier seats."
+      "Because modern degrees do not always map neatly onto emerging roles, early job mobility lets graduates test industries before committing long term."
   },
   {
-    name: "Inclusive Access for Disabled and Elderly Audiences",
+    name: "External vs Internal Salary Compression",
     development:
-      "Subtitles, adjustable audio, and comfortable home access allow elderly or mobility-impaired citizens to participate in major cultural moments."
+      "Labour-market data shows that external hires frequently secure 10–20% higher pay rises than internal promotions, creating a rational incentive to move."
   },
   {
-    name: "Reducing Travel Emissions for Distant Fans",
+    name: "Building Resilient, Transferable Careers",
     development:
-      "Streaming international events eliminates the carbon footprint associated with long-distance flights or heavy car congestion around major venues."
+      "In an era where lifetime employment is rare, workers with experience across multiple firms recover far faster if one sector contracts."
   },
   {
-    name: "Educational Value of Recorded Broadcasts",
+    name: "Accelerating Leadership Exposure",
     development:
-      "Music and drama students benefit greatly from replaying high-resolution performances to study staging, acoustics, and technique."
+      "Moving from a large corporate hierarchy to a mid-sized firm can give young professionals earlier responsibility over budgets and teams."
   },
   {
-    name: "Concession Role in Body 3",
+    name: "Formal Framing Note (Body 1 — Advantages)",
     development:
-      "In our 5-paragraph model essay, acknowledging affordability and global accessibility cleanly in Body 3 demonstrates balanced Band 9 judgement without contradicting our disagreement."
+      "Avoid informal terms like 'job-hopping' or 'chasing cash'; use strictly formal academic phrases such as 'changing jobs regularly', 'faster salary increases', and 'skill development'."
   }
 ];
 
 export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
   {
-    name: "Collective Effervescence and Shared Emotion",
+    name: "The Depth-vs-Breadth Trade-Off",
     development:
-      "Sociologists note that sharing live music or theatre in a crowd produces a collective emotional intensity that solitary screen viewing cannot recreate."
+      "Broad exposure is valuable, yet complex domains (medicine, engineering, corporate finance) reward multi-year continuity and deep institutional memory."
   },
   {
-    name: "The Economics of the Performing Arts",
+    name: "Employer Training Underinvestment",
     development:
-      "Because digital streaming generates tiny per-play payouts, live ticket sales remain the economic backbone enabling touring bands, orchestras, and local theatres to survive."
+      "If companies assume young staff will leave within a year, they become reluctant to fund expensive certifications, apprenticeships, or overseas placements."
   },
   {
-    name: "Acoustic Depth and Full Sensory Presence",
+    name: "Hidden Financial Costs of Frequent Moves",
     development:
-      "Compressed digital audio played through laptop or television speakers flattens the natural dynamic range and physical resonance experienced inside a live hall."
+      "Short tenures can reduce access to vested bonuses, long-service leave, workplace pensions, and favourable bank lending terms."
   },
   {
-    name: "Spontaneous Artist–Audience Feedback Loop",
+    name: "Credibility Screening in Competitive Recruitment",
     development:
-      "Performers feed directly off live applause, silence, and audience energy—making each concert a genuinely living artistic exchange rather than passive consumption."
+      "When evaluating senior hires, recruiters look for proof of sustained ownership and measurable results—outcomes that rarely materialise in under twelve months."
   },
   {
-    name: "Countering Screen Fatigue and Social Isolation",
+    name: "Psychological Strain of Perpetual Onboarding",
     development:
-      "With modern work and communication already dominated by screens, attending live cultural events offers vital real-world social connection."
+      "Repeatedly learning new workplace norms and rebuilding social capital from zero can undermine wellbeing over time."
   },
   {
-    name: "Formal Framing Note (Bodies 1 & 2)",
+    name: "Recommendation Note (Conclusion)",
     development:
-      "Keep the essay calm, natural, and strictly formal: avoid exaggerated phrases like 'screens kill art'—use measured academic phrasing such as 'no screen can replicate' and 'rely primarily on in-person attendance'."
+      "Because this prompt asks 'What are the advantages & disadvantages?', finish with a practical, measured recommendation: balance healthy exploration with staying two to three years in key roles to build mastery and credibility."
   }
 ];
 
@@ -272,580 +271,564 @@ export const FACULTY_DEEPER_SOLUTIONS: FacultyDeeperItem[] = [
 export const CAUSE_AND_EFFECT_CHAINS: CauseAndEffectChain[] = [
   {
     id: "chain-a",
-    title: "Body 1 Chain (Opinion — Disagree #1): Physical Presence → Live Atmosphere, Acoustics & Lasting Memories",
-    subtitle: "Body 1 • Experiential Value",
+    title: "Body 1 Chain (Advantages): Changing Jobs Regularly → Adaptability, Wider Network & Faster Pay Growth",
+    subtitle: "Body 1 • Advantages",
     steps: [
-      "Audiences attend a concert hall or theatre in person rather than viewing on a screen",
-      "Spectators experience live acoustics, unscripted moments & genuine artist–audience energy",
-      "Collective reactions among the crowd create an emotional intensity screens cannot replicate",
-      "Live attendance produces memorable cultural experiences far richer than home broadcasts"
+      "Young professionals work across multiple organisations in their early careers",
+      "Exposure to varied management styles & technologies builds broad adaptability",
+      "External moves unlock faster salary rises and promotions than internal ladders",
+      "Graduates in tech & marketing gain richer experience and higher earnings"
     ]
   },
   {
     id: "chain-b",
-    title: "Body 2 Chain (Opinion — Disagree #2): In-Person Attendance → Social Connection & Sustaining the Arts",
-    subtitle: "Body 2 • Social & Economic Value",
+    title: "Body 2 Chain (Disadvantages): Brief Tenures → Shallow Expertise, Lower Security & Employer Doubt",
+    subtitle: "Body 2 • Disadvantages",
     steps: [
-      "Attending live shows encourages people to share cultural outings with friends and communities",
-      "Ticket sales generate essential revenue that online streaming royalties rarely replace",
-      "Musicians, stage technicians & independent venues remain financially viable",
-      "Regional theatres and music halls continue funding new productions & emerging talent"
+      "Employees leave roles after short periods before multi-year projects conclude",
+      "Workers struggle to build deep specialist expertise or lasting workplace trust",
+      "Employers hesitate to fund training for candidates with unsettled histories",
+      "Hiring managers in finance or engineering favour steadier, committed applicants"
     ]
   }
 ];
 
 /* ==========================================================================
-   FUNCTIONAL DISCOURSE LINKERS (FORMAL AGREE/DISAGREE 5-PARA BANK)
+   FUNCTIONAL DISCOURSE LINKERS (4-PARA ADVANTAGES & DISADVANTAGES BANK)
    ========================================================================== */
 export const USEFUL_LINKERS_BY_FUNCTION: FunctionalLinkerCategory[] = [
   {
-    purpose: "Rephrasing the Prompt & Stating Your Opinion (Intro)",
+    purpose: "Paraphrasing & Framing a Balanced Thesis (Intro)",
     expressions: [
-      "Some people argue that attending live performances is no longer necessary because…",
-      "Although watching events on television or a computer screen offers undeniable convenience, I largely disagree with this view.",
-      "I strongly disagree with the claim that digital viewing provides a better overall experience than attending live performances."
+      "In recent decades, it has become increasingly common for young professionals to…",
+      "While this flexible career pattern offers valuable advantages in terms of…, it also brings notable disadvantages relating to…",
+      "This trend presents clear benefits for skill development, yet it also carries significant drawbacks."
     ]
   },
   {
-    purpose: "Introducing Body 1 (Opinion — Main Reason 1)",
+    purpose: "Introducing Advantages Clearly (Body 1)",
     expressions: [
-      "The primary reason why live performances remain irreplaceable is the shared atmosphere and sensory immersion they provide.",
-      "Being physically present in a concert hall or theatre allows audiences to experience…",
-      "At a live orchestra performance or music concert, for example,…"
+      "On the one hand, changing jobs regularly can significantly accelerate a young person's…",
+      "Working across different organisations exposes employees to…, helping them develop…",
+      "In addition, moving to a new employer often leads to faster… than waiting for…"
     ]
   },
   {
-    purpose: "Bridging Smoothly to Body 2 (Opinion — Main Reason 2)",
+    purpose: "Introducing Disadvantages Clearly (Body 2)",
     expressions: [
-      "Beyond the immediate viewing experience, attending live events also plays a vital social and economic role.",
-      "Concerts, plays, and recitals encourage people to… and financially support…",
-      "Independent music venues and regional theatres, for instance, rely primarily on…"
+      "On the other hand, frequent job changes carry serious drawbacks for…",
+      "Employees who move on after brief periods often struggle to…",
+      "Moreover, repeatedly leaving positions can reduce… and make employers hesitant to…"
     ]
   },
   {
-    purpose: "Introducing Body 3 (Non-Opinion Side — Balanced Concession)",
+    purpose: "Anchoring With Realistic Industry Examples",
     expressions: [
-      "Admittedly, watching performances on television or a computer screen offers clear practical advantages in terms of cost and accessibility.",
-      "Viewers can enjoy world-class productions from home without…",
-      "For elderly residents, people with mobility limitations, or fans living far from major cultural centres,…"
+      "In fields such as information technology and digital marketing, for example, graduates who…",
+      "For instance, hiring managers in finance or engineering may pass over candidates with…",
+      "This illustrates how both career mobility and sustained commitment carry distinct consequences."
     ]
   },
   {
-    purpose: "Developing Clear Formal Explanations",
+    purpose: "Formal Cause & Result Constructions",
     expressions: [
-      "…that watching a broadcast at home rarely matches.",
-      "…that depend heavily on ticket sales rather than online streaming royalties.",
-      "…while high-definition broadcasts provide clear close-up angles and convenient replay options."
+      "…helping them develop adaptability and a broader network of professional contacts.",
+      "…in favour of applicants who have demonstrated steady commitment and reliability.",
+      "…whose employment history appears unsettled."
     ]
   },
   {
-    purpose: "Weighing Both Sides Naturally (Band 9 Nuance)",
+    purpose: "Summarising Both Sides Concisely (Conclusion)",
     expressions: [
-      "Although television and digital screens make performances more affordable and accessible from home, I largely disagree that…",
-      "While digital broadcasts serve as a valuable supplement, they cannot fully substitute for…",
-      "…ensures that attending performances in person remains deeply valuable."
+      "In conclusion, regularly changing jobs helps young workers…, yet it can also undermine…",
+      "To summarise, while career mobility broadens experience and earnings, it brings clear risks to stability and depth."
     ]
   },
   {
-    purpose: "Concluding & Restating Your Opinion",
+    purpose: "Adding a Formal Recommendation / Suggestion (Conclusion)",
     expressions: [
-      "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that live attendance is no longer necessary.",
-      "The irreplaceable atmosphere of being present, together with the vital social and financial support live audiences provide to artists, ensures that…",
-      "Ultimately, screens can broaden access to the arts, yet they cannot replace the value of experiencing live performances in person."
+      "It is therefore advisable for young professionals to balance… with remaining in key roles long enough to…",
+      "Accordingly, early-career workers would be wise to combine selective job moves with sustained periods of skill mastery.",
+      "Ultimately, adopting a balanced approach allows young people to gain breadth without sacrificing professional credibility."
     ]
   }
 ];
 
 /* ==========================================================================
-   MASTER TASK 2 DATA OBJECT — LIVE PERFORMANCES VS TV/COMPUTER SCREENS
+   MASTER TASK 2 DATA OBJECT — REGULARLY CHANGING JOBS (4-PARA ADV / DISADV)
    ========================================================================== */
 export const TASK2_DATA: Task2Data = {
-  id: "live-performances-vs-television-computer-screen-agree-disagree",
-  taskType: "Opinion Essay (To What Extent Do You Agree or Disagree?)",
-  title: "Live Performances vs Watching on Television or Computer Screens",
+  id: "young-people-regularly-changing-jobs-advantages-disadvantages",
+  taskType: "Advantages & Disadvantages Essay",
+  title: "Young People Regularly Changing Jobs: Advantages and Disadvantages",
   questionText:
-    "There is no longer any need to attend live performances, such as concerts or shows, as watching them on television or a computer screen offers a better experience.\n\nTo what extent do you agree or disagree?",
+    "Many young people regularly change their jobs over the years.\n\nWhat are the advantages and disadvantages of this?",
   audioUrl: "",
   timingSeconds: 180,
 
   sampleIntro:
-    "Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience. Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts.",
+    "In recent decades, it has become increasingly common for young professionals to move between different jobs and employers throughout their early careers rather than staying with a single organisation. While this flexible career pattern offers valuable advantages in terms of skill development and faster income growth, it also brings notable disadvantages relating to job security and professional depth.",
 
   sampleConclusion:
-    "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that live attendance is no longer necessary. The irreplaceable atmosphere of being present, together with the vital social and financial support live audiences provide to artists, ensures that attending performances in person remains deeply valuable.",
+    "In conclusion, regularly changing jobs helps young workers broaden their skills and improve their earnings, yet it can also undermine employer trust, stability, and deeper expertise. It is therefore advisable for young professionals to balance career exploration with remaining in key roles long enough to build genuine mastery and a dependable professional reputation.",
 
   recommendedPosition:
-    "Follow the 5-Paragraph Opinion Architecture clearly: state that you largely disagree in the Introduction, devote Body 1 to irreplaceable live atmosphere & acoustics, devote Body 2 to social connection & financial support for artists/venues, concede cost & accessibility cleanly in Body 3 (Non-Opinion), and summarise all three pillars in the Conclusion.",
+    "Follow the exact 4-Paragraph Advantages & Disadvantages Format: Paraphrase + Balanced Thesis in Intro, Advantages in Body 1, Disadvantages in Body 2, and Sum-up + Formal Recommendation in Conclusion.",
 
   strongestArgument:
-    "Body 1 (Opinion — Disagree #1): Irreplaceable shared atmosphere, live acoustics & audience energy; Body 2 (Opinion — Disagree #2): Social bonding & vital ticket revenue sustaining performers and local venues; Body 3 (Non-Opinion — Agree): Clear convenience, affordability & global accessibility via screens.",
+    "Body 1 (Advantages): Broader skills, adaptability, wider networks & faster salary growth (IT/digital marketing); Body 2 (Disadvantages): Shallow specialist knowledge, reduced job security & employer hesitation to train unsettled applicants (finance/engineering).",
 
   introPlanningPoints: [
-    "Sentence 1: Rephrase the refined prompt naturally in formal English ('Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience.').",
-    "Sentence 2: Declare your exact extent clearly ('Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts.')."
+    "Sentence 1: Paraphrase the trend cleanly ('it has become increasingly common for young professionals to move between different jobs and employers throughout their early careers rather than staying with a single organisation').",
+    "Sentence 2: Write a clear balanced thesis previewing BOTH sides ('While this flexible career pattern offers valuable advantages in terms of skill development and faster income growth, it also brings notable disadvantages relating to job security and professional depth.')."
   ],
 
   conclusionPlanningPoints: [
-    "Sentence 1: Acknowledge Body 3's non-opinion point concisely ('although television and digital screens make performances more affordable and accessible from home') and restate your opinion clearly ('I largely disagree that live attendance is no longer necessary.').",
-    "Sentence 2: Sum up Body 1 (irreplaceable atmosphere) and Body 2 (vital social and financial support for artists) cleanly with zero new ideas."
+    "Sentence 1: Sum up BOTH Body 1 (broaden skills & improve earnings) and Body 2 (undermine employer trust, stability & deeper expertise) cleanly.",
+    "Sentence 2: Close with a measured formal recommendation ('It is therefore advisable for young professionals to balance career exploration with remaining in key roles long enough to build genuine mastery and a dependable professional reputation.')."
   ],
 
   classroomDiscussion: {
     question:
-      "Notice the extreme wording in the prompt ('There is NO LONGER ANY NEED to attend live performances'): why does saying 'I largely disagree'—proving two strong reasons in Bodies 1–2 while conceding accessibility in Body 3—create a far stronger Band 9 essay?",
+      "Notice this prompt asks 'What are the advantages and disadvantages of this?' — NOT 'Do the advantages outweigh the disadvantages?': how should our Thesis and Conclusion reflect this?",
     followUps: [
-      "What happens to the feeling of a concert or theatre show when you watch it alone on a laptop compared to sitting inside a live venue?",
-      "If everyone stopped buying tickets and only watched streams, how would musicians, stage crews, and local theatres survive?",
-      "Who genuinely benefits most from televised or online performances (for example, elderly viewers or rural residents)?"
+      "Why do young employees often receive bigger salary increases by switching companies than by staying in one firm?",
+      "What worries a hiring manager when they see five different jobs in four years on a candidate's CV?",
+      "What practical recommendation can we give young workers in the Conclusion to enjoy the benefits without the drawbacks?"
     ],
     pedagogicalInsight:
-      "In a 5-paragraph 'To what extent do you agree or disagree?' essay, keep Body 1 and Body 2 firmly on your opinion side (Disagree), place a fair, controlled concession in Body 3 (Agree), and sum up all main reasons in the Conclusion."
+      "Match the essay format strictly to the prompt: Intro (paraphrase + balanced thesis), Body 1 (Advantages), Body 2 (Disadvantages), and Conclusion (sum-up all main points + a practical recommendation/suggestion)."
   },
 
   workbookTopSix: [
-    "Shared Emotional Atmosphere & Live Acoustics",
-    "Real-Time Energy Between Performers and Audience",
-    "Shared Cultural Outings & Social Connection",
-    "Ticket Revenue Sustaining Artists & Independent Venues",
-    "Affordability & Practical Convenience of Screens (Non-Opinion)",
-    "Global Accessibility for Elderly & Distant Viewers (Non-Opinion)"
+    "Broader Skills, Adaptability & Varied Industry Practices",
+    "Faster Salary Increases & External Career Progression",
+    "Wider Network of Professional Contacts",
+    "Reduced Job Security & Employer Hesitation to Train",
+    "Shallow Specialist Knowledge & Unfinished Multi-Year Projects",
+    "Balanced Recommendation: Exploration Paired With Steady Tenure"
   ],
 
   modelSentences: {
     positive:
-      "Admittedly, watching performances on television or a computer screen provides clear practical advantages in terms of cost and accessibility.",
+      "On the one hand, changing jobs regularly can significantly accelerate a young person's professional and financial growth.",
     balanced:
-      "Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts."
+      "On the other hand, frequent job changes carry serious drawbacks for long-term stability and career credibility."
   },
 
   fiveMinutePlanningMap: {
     causes: [
       {
-        id: "agree-1",
-        label: "Comfort without travel or crowds",
-        note: "Enjoy shows at home with zero commute or queues."
+        id: "adv-1",
+        label: "Broader skills & adaptability",
+        note: "Exposure to varied management styles & technologies."
       },
       {
-        id: "agree-2",
-        label: "Much lower financial cost",
-        note: "Avoid expensive tickets, booking fees & transport."
+        id: "adv-2",
+        label: "Faster salary progression",
+        note: "External moves often pay more than slow internal rises."
       },
       {
-        id: "agree-3",
-        label: "Clear close-ups & replay options",
-        note: "High-definition angles & pause/rewind flexibility."
+        id: "adv-3",
+        label: "Wider professional network",
+        note: "Contacts across multiple firms open future opportunities."
       },
       {
-        id: "agree-4",
-        label: "Wider global accessibility",
-        note: "Reaches elderly, rural & mobility-limited audiences."
+        id: "adv-4",
+        label: "Finding the right career fit",
+        note: "Early exploration avoids long-term workplace dissatisfaction."
       }
     ],
     solutions: [
       {
-        id: "disagree-1",
-        label: "Irreplaceable live atmosphere",
-        note: "Live acoustics, collective emotion & real-time energy."
+        id: "dis-1",
+        label: "Employer hesitation & low trust",
+        note: "Firms avoid funding training for unsettled work histories."
       },
       {
-        id: "disagree-2",
-        label: "Sustaining artists & local venues",
-        note: "Ticket sales fund musicians, crews & regional theatres."
+        id: "dis-2",
+        label: "Shallow specialist expertise",
+        note: "Brief stays prevent completing complex multi-year projects."
       },
       {
-        id: "disagree-3",
-        label: "Shared social & cultural outings",
-        note: "Strengthens friendships & community life beyond screens."
+        id: "dis-3",
+        label: "Lower job security & benefits",
+        note: "Repeated probation periods & weaker seniority protection."
       },
       {
-        id: "disagree-4",
-        label: "Spontaneity & undivided focus",
-        note: "Unique unscripted moments free from home distractions."
+        id: "dis-4",
+        label: "Stress of constant adjustment",
+        note: "Repeatedly proving competence & rebuilding relationships."
       }
     ],
     teachingRecommendation:
-      "Follow the exact 5-Paragraph Opinion Format: INTRO (Rephrase + Opinion), BODY 1 (Opinion side: 1 main reason + support + example), BODY 2 (Opinion side: 1 main reason + support + example), BODY 3 (Non-opinion side: 1 main reason + support + example), CON (Sum-up all main reasons + restate opinion)."
+      "Follow the exact 4-Paragraph Format: INTRO (Paraphrase + Thesis), BODY 1 (Advantages), BODY 2 (Disadvantages), CON (Sum-up all main points + Recommendation / Suggestion)."
   },
 
   causesIdeaBank: ADVANTAGES_IDEA_BANK,
-  solutionsIdeaBank: DISAGREE_POINTS_BANK,
+  solutionsIdeaBank: DISADVANTAGES_IDEA_BANK,
 
   /* ==========================================================================
-     5-PARAGRAPH MANDATORY OPINION ARCHITECTURE (TO WHAT EXTENT AGREE/DISAGREE):
-     - INTRO: Rephrase the question + opinion
-     - BODY 1: On opinion side (1 main reason + supporting reasons + example)
-     - BODY 2: On opinion side (1 main reason + supporting reasons + example)
-     - BODY 3: Non-opinion side (1 main reason + supporting reasons + example)
-     - CON: Sum-up all the main reasons + restate opinion
+     4-PARAGRAPH MANDATORY ADVANTAGES & DISADVANTAGES ARCHITECTURE:
+     - INTRO: Paraphrase the question + thesis
+     - BODY 1: Advantages (main reasons + supporting reasons + example)
+     - BODY 2: Disadvantages (main reasons + supporting reasons + example)
+     - CON: Sum-up all main points + recommendation / suggestion
      ========================================================================== */
   bodyParagraphs: [
     {
       paraNumber: 1,
       side: "strong_opinion",
-      title: "Body 1 (Opinion — Disagree #1): Irreplaceable Atmosphere & Sensory Immersion",
-      theme: "Live Acoustics, Audience Energy & Shared Emotional Experience",
+      title: "Body 1 — Advantages: Broader Skills, Adaptability & Faster Income Growth",
+      theme: "Workplace Variety, Professional Networks & Salary Progression",
       mainReason:
-        "The primary reason why attending live performances remains irreplaceable is the shared emotional atmosphere and sensory immersion that no screen can replicate.",
+        "On the one hand, changing jobs regularly can significantly accelerate a young person's professional and financial growth.",
       supportingReasons:
-        "Being physically present in a concert hall or theatre allows audiences to experience natural acoustics, spontaneous unscripted moments, and the immediate exchange of energy between performers and spectators.",
+        "Working across different organisations exposes employees to varied management styles, industry practices, and workplace technologies, helping them develop adaptability and a broader network of professional contacts. In addition, moving to a new employer often leads to faster salary increases and promotions than waiting for gradual internal progression.",
       example:
-        "At a live orchestra performance or music concert, for example, the collective reaction of the audience and the physical resonance of the instruments create lasting memories that watching a broadcast at home rarely matches.",
+        "In fields such as information technology and digital marketing, for example, graduates who change roles every two to three years frequently gain wider experience and earn higher salaries than peers who remain in a single position.",
       band9Snippet:
-        "“Being physically present in a concert hall or theatre allows audiences to experience natural acoustics, spontaneous unscripted moments, and the immediate exchange of energy between performers and spectators.”"
+        "“Working across different organisations exposes employees to varied management styles, industry practices, and workplace technologies, helping them develop adaptability and a broader network of professional contacts.”"
     },
     {
       paraNumber: 2,
-      side: "strong_opinion",
-      title: "Body 2 (Opinion — Disagree #2): Social Connection & Sustaining the Performing Arts",
-      theme: "Community Outings, Ticket Revenue & Emerging Talent",
-      mainReason:
-        "Beyond the experience itself, going out to live events plays an essential social and economic role by bringing communities together and sustaining the performing arts.",
-      supportingReasons:
-        "Concerts, plays, and recitals encourage people to step away from screens, share cultural outings with friends or family, and financially support musicians, stage technicians, and venues that depend heavily on ticket sales rather than modest streaming royalties.",
-      example:
-        "Independent music venues and regional theatres, for instance, rely primarily on in-person attendance to fund new productions and nurture emerging talent.",
-      band9Snippet:
-        "“Independent music venues and regional theatres, for instance, rely primarily on in-person attendance to fund new productions and nurture emerging talent.”"
-    },
-    {
-      paraNumber: 3,
       side: "non_opinion",
-      title: "Body 3 (Non-Opinion — Agree Side): Affordability, Convenience & Global Accessibility",
-      theme: "Home Comfort, High-Definition Angles & Inclusive Access",
+      title: "Body 2 — Disadvantages: Employer Hesitation, Lower Security & Shallow Depth",
+      theme: "Job Security, Training Investment & Specialist Mastery",
       mainReason:
-        "Admittedly, watching performances on television or a computer screen provides clear practical advantages in terms of affordability and accessibility.",
+        "On the other hand, frequent job changes carry serious drawbacks for long-term stability and career credibility.",
       supportingReasons:
-        "Viewers can enjoy major productions from home without paying high ticket prices or enduring crowded travel, while high-definition broadcasts offer unobstructed close-up angles and convenient replay options.",
+        "Employees who move on after brief periods often struggle to develop deep specialist knowledge or see complex, multi-year projects through from start to finish. Moreover, repeatedly leaving positions can reduce job security and make employers hesitant to invest time and training in applicants whose employment history appears unsettled.",
       example:
-        "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible at a modest cost.",
+        "For instance, hiring managers in finance or engineering may pass over candidates with several short-term roles in favour of applicants who have demonstrated steady commitment and reliability.",
       band9Snippet:
-        "“For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible at a modest cost.”"
+        "“Moreover, repeatedly leaving positions can reduce job security and make employers hesitant to invest time and training in applicants whose employment history appears unsettled.”"
     }
   ],
 
-  // 18 Natural, Formal Band 9 Vocabulary Items for Live Performances & Media
+  // 18 Natural, Strictly Formal Band 9 Vocabulary Items for Career Mobility
   vocabList: [
     {
-      word: "Live Performances",
-      definition: "Concerts, plays, recitals, or shows presented in person before a physical audience.",
-      phonetic: "/laɪv pəˈfɔː.mən.sɪz/",
-      term: "Live Performances",
-      meaning: "Music concerts, stage plays, or shows performed directly in front of an audience.",
-      example: "Some people argue that attending live performances is no longer necessary.",
-      sampleSentence: "Some people argue that attending live performances is no longer necessary.",
-      collocations: ["attend live performances", "performing arts", "in-person attendance"]
+      word: "Flexible Career Pattern",
+      definition: "An approach to employment involving periodic transitions across different companies and roles.",
+      phonetic: "/ˈflek.sə.bəl kəˈrɪər ˈpæt.ən/",
+      term: "Flexible Career Pattern",
+      meaning: "Moving between different jobs and employers over time instead of staying in one place.",
+      example: "This flexible career pattern offers valuable advantages in skill development and income growth.",
+      sampleSentence: "This flexible career pattern offers valuable advantages in skill development and income growth.",
+      collocations: ["flexible career pattern", "early careers", "single organisation"]
     },
     {
-      word: "Superior Experience",
-      definition: "A noticeably higher-quality or more enjoyable encounter than an alternative.",
-      phonetic: "/suːˈpɪə.ri.ər ɪkˈspɪə.ri.əns/",
-      term: "Superior Experience",
-      meaning: "A better overall experience compared with another option.",
-      example: "Critics claim that watching shows on a screen offers a superior experience.",
-      sampleSentence: "Critics claim that watching shows on a screen offers a superior experience.",
-      collocations: ["offer a superior experience", "viewing experience", "cultural experience"]
+      word: "Skill Development",
+      definition: "The ongoing process of acquiring and strengthening practical workplace abilities.",
+      phonetic: "/skɪl dɪˈvel.əp.mənt/",
+      term: "Skill Development",
+      meaning: "Learning new work abilities and improving professional competence.",
+      example: "Changing jobs regularly offers clear advantages in terms of skill development.",
+      sampleSentence: "Changing jobs regularly offers clear advantages in terms of skill development.",
+      collocations: ["skill development", "professional growth", "continuous learning"]
     },
     {
-      word: "Shared Emotional Atmosphere",
-      definition: "The collective excitement and emotional connection felt by spectators gathered together.",
-      phonetic: "/ʃeəd ɪˈməʊ.ʃən.əl ˈæt.mə.sfɪər/",
-      term: "Shared Emotional Atmosphere",
-      meaning: "The special feeling of excitement shared by a whole crowd in one room.",
-      example: "Live concerts provide a shared emotional atmosphere that no screen can replicate.",
-      sampleSentence: "Live concerts provide a shared emotional atmosphere that no screen can replicate.",
-      collocations: ["shared emotional atmosphere", "collective reaction", "irreplaceable atmosphere"]
+      word: "Varied Management Styles",
+      definition: "Different approaches leaders use to organise teams, communicate goals, and guide staff.",
+      phonetic: "/ˈveə.rɪd ˈmæn.ɪdʒ.mənt staɪlz/",
+      term: "Varied Management Styles",
+      meaning: "Different ways of leading and organising people across different workplaces.",
+      example: "Working across different firms exposes young staff to varied management styles.",
+      sampleSentence: "Working across different firms exposes young staff to varied management styles.",
+      collocations: ["varied management styles", "industry practices", "workplace technologies"]
     },
     {
-      word: "Sensory Immersion",
-      definition: "Being fully surrounded by the live sights, sounds, and physical presence of a performance.",
-      phonetic: "/ˈsen.sər.i ɪˈmɜː.ʃən/",
-      term: "Sensory Immersion",
-      meaning: "Feeling completely absorbed in the sound, sight, and energy around you.",
-      example: "Live theatre offers a level of sensory immersion that television cannot match.",
-      sampleSentence: "Live theatre offers a level of sensory immersion that television cannot match.",
-      collocations: ["sensory immersion", "physically present", "natural acoustics"]
+      word: "Adaptability",
+      definition: "The ability to adjust smoothly and effectively to new environments, tasks, or teams.",
+      phonetic: "/əˌdæp.təˈbɪl.ə.ti/",
+      term: "Adaptability",
+      meaning: "Being able to adjust quickly and comfortably to new workplaces and challenges.",
+      example: "Moving between employers helps young workers develop adaptability and confidence.",
+      sampleSentence: "Moving between employers helps young workers develop adaptability and confidence.",
+      collocations: ["develop adaptability", "versatile workforce", "shifting demands"]
     },
     {
-      word: "Natural Acoustics",
-      definition: "The authentic, unedited sound quality produced by instruments and voices inside a live venue.",
-      phonetic: "/ˈnætʃ.ər.əl əˈkuː.stɪks/",
-      term: "Natural Acoustics",
-      meaning: "The real, live sound quality of voices and instruments inside a hall.",
-      example: "Concert halls allow audiences to appreciate natural acoustics and subtle instrumental detail.",
-      sampleSentence: "Concert halls allow audiences to appreciate natural acoustics and subtle instrumental detail.",
-      collocations: ["natural acoustics", "physical resonance", "concert hall"]
+      word: "Professional Contacts",
+      definition: "Colleagues, managers, clients, and peers who form a person's career network.",
+      phonetic: "/prəˈfeʃ.ən.əl ˈkɒn.tækts/",
+      term: "Professional Contacts",
+      meaning: "Useful work connections built across different jobs and companies.",
+      example: "Working in multiple organisations builds a broader network of professional contacts.",
+      sampleSentence: "Working in multiple organisations builds a broader network of professional contacts.",
+      collocations: ["broader network of professional contacts", "industry connections", "referrals"]
     },
     {
-      word: "Spontaneous Unscripted Moments",
-      definition: "Unplanned interactions, improvisations, or reactions that happen naturally during a live show.",
-      phonetic: "/spɒnˈteɪ.ni.əs ʌnˈskrɪp.tɪd ˈməʊ.mənts/",
-      term: "Spontaneous Unscripted Moments",
-      meaning: "Unexpected, genuine moments that happen naturally only during a live event.",
-      example: "Live audiences enjoy spontaneous unscripted moments that edited recordings often lose.",
-      sampleSentence: "Live audiences enjoy spontaneous unscripted moments that edited recordings often lose.",
-      collocations: ["spontaneous unscripted moments", "exchange of energy", "unrepeatable event"]
+      word: "Internal Progression",
+      definition: "Advancing gradually in pay and responsibility within the same company.",
+      phonetic: "/ɪnˈtɜː.nəl prəˈɡreʃ.ən/",
+      term: "Internal Progression",
+      meaning: "Getting promoted step by step inside the same organisation over time.",
+      example: "Moving to a new employer often brings faster pay rises than gradual internal progression.",
+      sampleSentence: "Moving to a new employer often brings faster pay rises than gradual internal progression.",
+      collocations: ["gradual internal progression", "faster salary increases", "promotions"]
     },
     {
-      word: "Collective Reaction",
-      definition: "The unified emotional response—such as applause, laughter, or hush—of a live crowd.",
-      phonetic: "/kəˈlek.tɪv riˈæk.ʃən/",
-      term: "Collective Reaction",
-      meaning: "The shared response of everyone in the audience reacting together.",
-      example: "The collective reaction of the audience makes a live concert deeply memorable.",
-      sampleSentence: "The collective reaction of the audience makes a live concert deeply memorable.",
-      collocations: ["collective reaction", "audience engagement", "lasting memories"]
+      word: "Income Growth",
+      definition: "Steady or accelerated increases in an employee's salary and financial earnings.",
+      phonetic: "/ˈɪŋ.kʌm ɡrəʊθ/",
+      term: "Income Growth",
+      meaning: "Earning higher pay more quickly over the course of a career.",
+      example: "Early career mobility can support faster income growth in competitive sectors.",
+      sampleSentence: "Early career mobility can support faster income growth in competitive sectors.",
+      collocations: ["faster income growth", "earn higher salaries", "financial growth"]
     },
     {
-      word: "Physical Resonance",
-      definition: "The tangible vibration and depth of live sound felt inside a music venue.",
-      phonetic: "/ˈfɪz.ɪ.kəl ˈrez.ə.nəns/",
-      term: "Physical Resonance",
-      meaning: "The deep vibration of live music that you can physically feel in the air.",
-      example: "Home speakers rarely capture the physical resonance of a live orchestra.",
-      sampleSentence: "Home speakers rarely capture the physical resonance of a live orchestra.",
-      collocations: ["physical resonance", "live orchestra", "acoustic richness"]
+      word: "Career Credibility",
+      definition: "The trustworthiness and professional respect earned through a reliable track record.",
+      phonetic: "/kəˈrɪər ˌkred.əˈbɪl.ə.ti/",
+      term: "Career Credibility",
+      meaning: "Being trusted and taken seriously by employers based on your past work history.",
+      example: "Frequent job changes carry serious drawbacks for long-term stability and career credibility.",
+      sampleSentence: "Frequent job changes carry serious drawbacks for long-term stability and career credibility.",
+      collocations: ["career credibility", "dependable professional reputation", "employer trust"]
     },
     {
-      word: "Sustaining the Performing Arts",
-      definition: "Providing ongoing financial and cultural support so music, theatre, and dance can thrive.",
-      phonetic: "/səˈsteɪ.nɪŋ ðə pəˈfɔː.mɪŋ ɑːts/",
-      term: "Sustaining the Performing Arts",
-      meaning: "Keeping musicians, theatres, and live arts financially alive and active.",
-      example: "Going out to live events plays an essential role in sustaining the performing arts.",
-      sampleSentence: "Going out to live events plays an essential role in sustaining the performing arts.",
-      collocations: ["sustaining the performing arts", "vital financial support", "cultural vitality"]
+      word: "Specialist Knowledge",
+      definition: "Deep, thorough expertise developed within a particular technical or professional field.",
+      phonetic: "/ˈspeʃ.əl.ɪst ˈnɒl.ɪdʒ/",
+      term: "Specialist Knowledge",
+      meaning: "Deep expert understanding gained by focusing on a field for several years.",
+      example: "Employees who leave after brief periods often struggle to develop deep specialist knowledge.",
+      sampleSentence: "Employees who leave after brief periods often struggle to develop deep specialist knowledge.",
+      collocations: ["deep specialist knowledge", "genuine mastery", "professional depth"]
     },
     {
-      word: "Shared Cultural Outings",
-      definition: "Social trips taken with friends or family to attend artistic or musical events.",
-      phonetic: "/ʃeəd ˈkʌl.tʃər.əl ˈaʊ.tɪŋz/",
-      term: "Shared Cultural Outings",
-      meaning: "Going out together with friends or family to enjoy concerts or theatre.",
-      example: "Concerts and plays encourage people to enjoy shared cultural outings away from screens.",
-      sampleSentence: "Concerts and plays encourage people to enjoy shared cultural outings away from screens.",
-      collocations: ["shared cultural outings", "step away from screens", "social connection"]
+      word: "Multi-Year Projects",
+      definition: "Complex long-term initiatives spanning several years from planning to completion.",
+      phonetic: "/ˌmʌl.ti jɪər ˈprɒdʒ.ekts/",
+      term: "Multi-Year Projects",
+      meaning: "Major work projects that take several years to design, run, and finish.",
+      example: "Short stays prevent staff from seeing complex, multi-year projects through from start to finish.",
+      sampleSentence: "Short stays prevent staff from seeing complex, multi-year projects through from start to finish.",
+      collocations: ["complex, multi-year projects", "from start to finish", "sustained ownership"]
     },
     {
-      word: "Streaming Royalties",
-      definition: "Small financial payments artists receive when their work is played on digital platforms.",
-      phonetic: "/ˈstriː.mɪŋ ˈrɔɪ.əl.tiz/",
-      term: "Streaming Royalties",
-      meaning: "The modest money performers earn from online views or digital streams.",
-      example: "Many musicians depend heavily on ticket sales rather than modest streaming royalties.",
-      sampleSentence: "Many musicians depend heavily on ticket sales rather than modest streaming royalties.",
-      collocations: ["modest streaming royalties", "depend heavily on ticket sales", "primary revenue"]
+      word: "Job Security",
+      definition: "Confidence that one's employment will remain stable and protected over time.",
+      phonetic: "/dʒɒb sɪˈkjʊə.rə.ti/",
+      term: "Job Security",
+      meaning: "Having a safe, stable job with lower risk of losing employment.",
+      example: "Repeatedly leaving positions can reduce job security during uncertain economic periods.",
+      sampleSentence: "Repeatedly leaving positions can reduce job security during uncertain economic periods.",
+      collocations: ["reduce job security", "long-term stability", "probationary periods"]
     },
     {
-      word: "Independent Music Venues",
-      definition: "Locally operated concert halls and clubs not owned by multinational entertainment groups.",
-      phonetic: "/ˌɪn.dɪˈpen.dənt ˈmjuː.zɪk ˈven.juːz/",
-      term: "Independent Music Venues",
-      meaning: "Smaller local music halls and theatres run independently in a community.",
-      example: "Independent music venues rely primarily on in-person attendance to stay open.",
-      sampleSentence: "Independent music venues rely primarily on in-person attendance to stay open.",
-      collocations: ["independent music venues", "regional theatres", "in-person attendance"]
+      word: "Unsettled Employment History",
+      definition: "A CV showing frequent, brief stays across many employers without sustained continuity.",
+      phonetic: "/ʌnˈset.əld ɪmˈplɔɪ.mənt ˈhɪs.tər.i/",
+      term: "Unsettled Employment History",
+      meaning: "A work record with many short jobs that makes employers worry you may leave quickly.",
+      example: "Employers may hesitate to train applicants whose employment history appears unsettled.",
+      sampleSentence: "Employers may hesitate to train applicants whose employment history appears unsettled.",
+      collocations: ["employment history appears unsettled", "short-term roles", "brief periods"]
     },
     {
-      word: "Nurture Emerging Talent",
-      definition: "To provide new artists with the stage experience and income needed to develop their careers.",
-      phonetic: "/ˈnɜː.tʃər ɪˈmɜː.dʒɪŋ ˈtæl.ənt/",
-      term: "Nurture Emerging Talent",
-      meaning: "Support young or newly starting musicians and actors as they grow.",
-      example: "Regional theatres rely on ticket buyers to fund new productions and nurture emerging talent.",
-      sampleSentence: "Regional theatres rely on ticket buyers to fund new productions and nurture emerging talent.",
-      collocations: ["nurture emerging talent", "fund new productions", "live performers"]
+      word: "Invest Time and Training",
+      definition: "To commit company resources and mentoring towards developing a staff member's abilities.",
+      phonetic: "/ɪnˈvest taɪm ənd ˈtreɪ.nɪŋ/",
+      term: "Invest Time and Training",
+      meaning: "Spend company money and effort teaching and developing an employee.",
+      example: "Companies are often hesitant to invest time and training in staff likely to resign soon.",
+      sampleSentence: "Companies are often hesitant to invest time and training in staff likely to resign soon.",
+      collocations: ["invest time and training", "hesitant to invest", "employer commitment"]
     },
     {
-      word: "High-Definition Broadcasts",
-      definition: "Sharp, detailed television or internet transmissions filmed with multiple professional cameras.",
-      phonetic: "/haɪ ˌdef.ɪˈnɪʃ.ən ˈbrɔːd.kɑːsts/",
-      term: "High-Definition Broadcasts",
-      meaning: "Very clear, detailed TV or online video streams of live shows.",
-      example: "High-definition broadcasts offer unobstructed close-up angles of performers on stage.",
-      sampleSentence: "High-definition broadcasts offer unobstructed close-up angles of performers on stage.",
-      collocations: ["high-definition broadcasts", "unobstructed close-up angles", "online livestreams"]
+      word: "Steady Commitment",
+      definition: "Consistent dedication and loyalty demonstrated by staying with an employer through challenges.",
+      phonetic: "/ˈsted.i kəˈmɪt.mənt/",
+      term: "Steady Commitment",
+      meaning: "Showing reliability and loyalty by staying long enough to contribute meaningfully.",
+      example: "Hiring managers often favour applicants who have demonstrated steady commitment.",
+      sampleSentence: "Hiring managers often favour applicants who have demonstrated steady commitment.",
+      collocations: ["demonstrated steady commitment", "reliability", "pass over candidates"]
     },
     {
-      word: "Unobstructed Close-Up Angles",
-      definition: "Clear, zoomed-in camera views of performers without anyone blocking the line of sight.",
-      phonetic: "/ˌʌn.əbˈstrʌk.tɪd ˈkləʊs ʌp ˈæŋ.ɡəlz/",
-      term: "Unobstructed Close-Up Angles",
-      meaning: "Clear, close camera views of artists on stage with nothing in the way.",
-      example: "Digital broadcasts provide unobstructed close-up angles and convenient replay options.",
-      sampleSentence: "Digital broadcasts provide unobstructed close-up angles and convenient replay options.",
-      collocations: ["unobstructed close-up angles", "convenient replay options", "camera perspective"]
+      word: "Pass Over Candidates",
+      definition: "To choose other applicants instead of someone during hiring or promotion decisions.",
+      phonetic: "/pɑːs ˈəʊ.vər ˈkæn.dɪ.dəts/",
+      term: "Pass Over Candidates",
+      meaning: "Decide not to hire or promote certain applicants in favour of others.",
+      example: "Hiring managers in finance may pass over candidates with several short-term roles.",
+      sampleSentence: "Hiring managers in finance may pass over candidates with several short-term roles.",
+      collocations: ["pass over candidates", "in favour of", "hiring managers"]
     },
     {
-      word: "Mobility Limitations",
-      definition: "Physical health or age-related difficulties that make travelling to venues challenging.",
-      phonetic: "/məʊˈbɪl.ə.ti ˌlɪm.ɪˈteɪ.ʃənz/",
-      term: "Mobility Limitations",
-      meaning: "Physical difficulties that make it hard for someone to travel or sit in crowded venues.",
-      example: "Online streams help people with mobility limitations enjoy international concerts from home.",
-      sampleSentence: "Online streams help people with mobility limitations enjoy international concerts from home.",
-      collocations: ["people with mobility limitations", "elderly residents", "accessible from home"]
+      word: "Career Exploration",
+      definition: "Trying varied roles early in working life to understand one's strengths and goals.",
+      phonetic: "/kəˈrɪər ˌek.spləˈreɪ.ʃən/",
+      term: "Career Exploration",
+      meaning: "Exploring different jobs and fields while young to find the best fit.",
+      example: "Young professionals should balance career exploration with building deeper mastery.",
+      sampleSentence: "Young professionals should balance career exploration with building deeper mastery.",
+      collocations: ["balance career exploration", "early-career choices", "long-term direction"]
     },
     {
-      word: "Major Cultural Centres",
-      definition: "Large cities hosting prominent symphony halls, theatres, and international concert tours.",
-      phonetic: "/ˈmeɪ.dʒər ˈkʌl.tʃər.əl ˈsen.təz/",
-      term: "Major Cultural Centres",
-      meaning: "Big cities where major concerts, operas, and stage shows usually take place.",
-      example: "Fans living far from major cultural centres benefit greatly from online livestreams.",
-      sampleSentence: "Fans living far from major cultural centres benefit greatly from online livestreams.",
-      collocations: ["far from major cultural centres", "international concerts", "broader accessibility"]
+      word: "Genuine Mastery",
+      definition: "Thorough, high-level command of a craft or profession gained through sustained practice.",
+      phonetic: "/ˈdʒen.ju.ɪn ˈmɑː.stər.i/",
+      term: "Genuine Mastery",
+      meaning: "Deep, real expertise built by staying in a role long enough to excel.",
+      example: "Remaining in key roles long enough helps workers build genuine mastery.",
+      sampleSentence: "Remaining in key roles long enough helps workers build genuine mastery.",
+      collocations: ["build genuine mastery", "deeper expertise", "key roles"]
     },
     {
-      word: "Modest Cost",
-      definition: "A reasonable, affordable price accessible to ordinary households.",
-      phonetic: "/ˈmɒd.ɪst kɒst/",
-      term: "Modest Cost",
-      meaning: "A low, affordable price that most people can comfortably pay.",
-      example: "Online livestreams make international performances accessible at a modest cost.",
-      sampleSentence: "Online livestreams make international performances accessible at a modest cost.",
-      collocations: ["at a modest cost", "high ticket prices", "affordable access"]
+      word: "Dependable Reputation",
+      definition: "A widely trusted standing among employers and peers for reliability and follow-through.",
+      phonetic: "/dɪˈpen.də.bəl ˌrep.jəˈteɪ.ʃən/",
+      term: "Dependable Reputation",
+      meaning: "Being known across an industry as someone reliable and trustworthy.",
+      example: "Staying in important positions helps build a dependable professional reputation.",
+      sampleSentence: "Staying in important positions helps build a dependable professional reputation.",
+      collocations: ["dependable professional reputation", "undermine employer trust", "long-term credibility"]
     }
   ],
 
   vocabHunt: [
-    "live performances",
-    "superior experience",
-    "shared emotional atmosphere",
-    "sensory immersion",
-    "natural acoustics",
-    "spontaneous unscripted moments",
-    "collective reaction",
-    "physical resonance",
-    "sustaining the performing arts",
-    "shared cultural outings",
-    "streaming royalties",
-    "independent music venues",
-    "nurture emerging talent",
-    "high-definition broadcasts",
-    "unobstructed close-up angles",
-    "mobility limitations",
-    "major cultural centres",
-    "modest cost"
+    "flexible career pattern",
+    "skill development",
+    "varied management styles",
+    "adaptability",
+    "professional contacts",
+    "internal progression",
+    "income growth",
+    "career credibility",
+    "specialist knowledge",
+    "multi-year projects",
+    "job security",
+    "unsettled employment history",
+    "invest time and training",
+    "steady commitment",
+    "pass over candidates",
+    "career exploration",
+    "genuine mastery",
+    "dependable reputation"
   ],
 
   connectorsTier: {
     sTier: [
-      "Although digital viewing provides clear practical convenience, I largely disagree with this view, as…",
-      "The primary reason why attending live performances remains irreplaceable is…",
-      "Beyond the experience itself, going out to live events plays an essential social and economic role…",
-      "Admittedly, watching performances on television or a computer screen provides clear practical advantages…"
+      "While this flexible career pattern offers valuable advantages in terms of…, it also brings notable disadvantages relating to…",
+      "On the one hand, changing jobs regularly can significantly accelerate…",
+      "On the other hand, frequent job changes carry serious drawbacks for…",
+      "It is therefore advisable for young professionals to balance… with…"
     ],
     aTier: [
-      "Being physically present in a concert hall or theatre allows audiences to experience…",
-      "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that…",
-      "The irreplaceable atmosphere of being present, together with the vital social and financial support…",
-      "…create lasting memories that watching a broadcast at home rarely matches."
+      "In addition, moving to a new employer often leads to faster… than waiting for…",
+      "Moreover, repeatedly leaving positions can reduce… and make employers hesitant to…",
+      "In conclusion, regularly changing jobs helps young workers…, yet it can also undermine…",
+      "…helping them develop adaptability and a broader network of professional contacts."
     ],
     bTier: [
-      "At a live orchestra performance or music concert, for example,…",
-      "Independent music venues and regional theatres, for instance, rely primarily on…",
-      "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres,…"
+      "In fields such as information technology and digital marketing, for example,…",
+      "For instance, hiring managers in finance or engineering may pass over candidates with…",
+      "…in favour of applicants who have demonstrated steady commitment and reliability."
     ]
   },
 
   strategicLinkers: [
     {
-      zone: "Zone 1: Introduction — Rephrase Question + Clear Opinion",
-      badge: "Opening Stance",
+      zone: "Zone 1: Introduction — Paraphrase Question + Balanced Thesis",
+      badge: "Intro + Thesis",
       placementRule:
-        "Rephrase the prompt naturally in Sentence 1, then state your exact extent ('I largely disagree') and preview BOTH opinion reasons in Sentence 2.",
+        "Paraphrase the trend cleanly in Sentence 1, then present a balanced thesis in Sentence 2 previewing BOTH Advantages (Body 1) and Disadvantages (Body 2).",
       items: [
         {
-          phrase: "Some people argue that attending live performances… is no longer necessary because…",
-          functionDesc: "Clean, formal paraphrase establishing the claim without copying prompt wording.",
+          phrase: "In recent decades, it has become increasingly common for young professionals to…",
+          functionDesc: "Natural formal paraphrase establishing the modern employment shift.",
           example:
-            "Some people argue that attending live performances, such as concerts or theatre shows, is no longer necessary because watching them on television or a computer screen offers a superior experience."
+            "In recent decades, it has become increasingly common for young professionals to move between different jobs and employers throughout their early careers rather than staying with a single organisation."
         },
         {
-          phrase: "Although digital viewing provides…, I largely disagree with this view, as…",
-          functionDesc: "Clear Band 9 opinion statement answering 'To what extent?' with measured balance.",
+          phrase: "While this flexible career pattern offers valuable advantages in terms of…, it also brings notable disadvantages relating to…",
+          functionDesc: "Exact balanced thesis for an 'Advantages and Disadvantages' prompt.",
           example:
-            "Although digital viewing provides clear practical convenience, I largely disagree with this view, as live attendance offers an irreplaceable atmosphere and provides vital social and financial support for the performing arts."
+            "While this flexible career pattern offers valuable advantages in terms of skill development and faster income growth, it also brings notable disadvantages relating to job security and professional depth."
         }
       ]
     },
     {
-      zone: "Zone 2: Body 1 — Opinion Side (#1: Irreplaceable Atmosphere)",
-      badge: "Opinion Pillar 1",
+      zone: "Zone 2: Body 1 — Advantages (Skills, Adaptability & Earnings)",
+      badge: "Body 1 • Advantages",
       placementRule:
-        "Focus Body 1 strictly on the experiential advantage of being physically present—live acoustics, unscripted moments, and shared audience energy.",
+        "Open cleanly with 'On the one hand,' to introduce advantages, develop two connected benefits (skills/network + faster pay), and support with an industry example.",
       items: [
         {
-          phrase: "The primary reason why attending live performances remains irreplaceable is…",
-          functionDesc: "Direct, authoritative topic sentence opening Body Paragraph 1.",
+          phrase: "On the one hand, changing jobs regularly can significantly accelerate…",
+          functionDesc: "Clear formal topic sentence signalling Body 1's Advantages focus.",
           example:
-            "The primary reason why attending live performances remains irreplaceable is the shared emotional atmosphere and sensory immersion that no screen can replicate."
+            "On the one hand, changing jobs regularly can significantly accelerate a young person's professional and financial growth."
         },
         {
-          phrase: "At a live orchestra performance or music concert, for example,…",
-          functionDesc: "Natural, formal real-world example illustrating acoustic resonance and collective emotion.",
+          phrase: "In addition, moving to a new employer often leads to faster… than waiting for…",
+          functionDesc: "Smooth formal addition linking skill breadth to faster salary growth.",
           example:
-            "At a live orchestra performance or music concert, for example, the collective reaction of the audience and the physical resonance of the instruments create lasting memories that watching a broadcast at home rarely matches."
+            "In addition, moving to a new employer often leads to faster salary increases and promotions than waiting for gradual internal progression."
         }
       ]
     },
     {
-      zone: "Zone 3: Body 2 — Opinion Side (#2: Social & Economic Role)",
-      badge: "Opinion Pillar 2",
+      zone: "Zone 3: Body 2 — Disadvantages (Depth, Security & Trust)",
+      badge: "Body 2 • Disadvantages",
       placementRule:
-        "Bridge cleanly from Body 1 ('Beyond the experience itself,') into social outings and the financial survival of performers and local venues.",
+        "Pivot cleanly with 'On the other hand,' to examine drawbacks (shallow expertise + employer hesitation), backed by a realistic hiring example.",
       items: [
         {
-          phrase: "Beyond the experience itself, going out to live events plays an essential social and economic role…",
-          functionDesc: "Cohesive transition moving from audience emotion to community & artistic sustainability.",
+          phrase: "On the other hand, frequent job changes carry serious drawbacks for…",
+          functionDesc: "Parallel formal contrast signalling Body 2's Disadvantages focus.",
           example:
-            "Beyond the experience itself, going out to live events plays an essential social and economic role by bringing communities together and sustaining the performing arts."
+            "On the other hand, frequent job changes carry serious drawbacks for long-term stability and career credibility."
         },
         {
-          phrase: "Independent music venues and regional theatres, for instance, rely primarily on…",
-          functionDesc: "Concrete institutional example showing why ticket buyers matter.",
+          phrase: "Moreover, repeatedly leaving positions can reduce… and make employers hesitant to…",
+          functionDesc: "Formal additive linker connecting depth concerns to employer training reluctance.",
           example:
-            "Independent music venues and regional theatres, for instance, rely primarily on in-person attendance to fund new productions and nurture emerging talent."
+            "Moreover, repeatedly leaving positions can reduce job security and make employers hesitant to invest time and training in applicants whose employment history appears unsettled."
         }
       ]
     },
     {
-      zone: "Zone 4: Body 3 — Non-Opinion Side (Balanced Concession)",
-      badge: "Non-Opinion Concession",
+      zone: "Zone 4: Realistic Sector Examples (Bodies 1 & 2)",
+      badge: "Natural Evidence",
       placementRule:
-        "Open Body 3 with 'Admittedly,' to present the opposing view fairly (cost, comfort, close-up angles, accessibility) without undermining your main stance.",
+        "Contrast dynamic sectors where mobility pays off (IT, digital marketing) with continuity-focused fields where recruiters value stability (finance, engineering).",
       items: [
         {
-          phrase: "Admittedly, watching performances on television or a computer screen provides clear practical advantages…",
-          functionDesc: "Textbook formal concession marker signalling Body 3 cleanly.",
+          phrase: "In fields such as information technology and digital marketing, for example,…",
+          functionDesc: "Realistic industry illustration supporting Body 1's advantages.",
           example:
-            "Admittedly, watching performances on television or a computer screen provides clear practical advantages in terms of affordability and accessibility."
+            "In fields such as information technology and digital marketing, for example, graduates who change roles every two to three years frequently gain wider experience and earn higher salaries than peers who remain in a single position."
         },
         {
-          phrase: "For elderly residents, people with mobility limitations, or enthusiasts living far from…",
-          functionDesc: "Inclusive, realistic example proving genuine understanding of the opposing view.",
+          phrase: "For instance, hiring managers in finance or engineering may pass over candidates with…",
+          functionDesc: "Concrete recruitment example illustrating Body 2's disadvantages.",
           example:
-            "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible at a modest cost."
+            "For instance, hiring managers in finance or engineering may pass over candidates with several short-term roles in favour of applicants who have demonstrated steady commitment and reliability."
         }
       ]
     },
     {
-      zone: "Zone 5: Conclusion — Sum-Up All Main Reasons + Restate Opinion",
-      badge: "Final Verdict",
+      zone: "Zone 5: Conclusion — Sum-Up All Main Points + Recommendation",
+      badge: "Summary + Suggestion",
       placementRule:
-        "Summarise Body 3's accessibility briefly, restate 'I largely disagree', and unite Body 1 and Body 2 in one polished closing sentence.",
+        "Summarise both Body 1 and Body 2 in Sentence 1, then close with a thoughtful, practical recommendation in Sentence 2 ('It is therefore advisable...').",
       items: [
         {
-          phrase: "In conclusion, although television and digital screens make…, I largely disagree that…",
-          functionDesc: "Mirrors your Introduction stance smoothly in fresh formal phrasing.",
+          phrase: "In conclusion, regularly changing jobs helps young workers…, yet it can also undermine…",
+          functionDesc: "Concise balanced recap of both body paragraphs in fresh wording.",
           example:
-            "In conclusion, although television and digital screens make performances more affordable and accessible from home, I largely disagree that live attendance is no longer necessary."
+            "In conclusion, regularly changing jobs helps young workers broaden their skills and improve their earnings, yet it can also undermine employer trust, stability, and deeper expertise."
         },
         {
-          phrase: "The irreplaceable atmosphere of being present, together with…, ensures that…",
-          functionDesc: "Crisp final synthesis uniting all main reasons cleanly without new ideas.",
+          phrase: "It is therefore advisable for young professionals to balance… with remaining in key roles long enough to…",
+          functionDesc: "Formal, constructive recommendation closing the essay on a Band 9 note.",
           example:
-            "The irreplaceable atmosphere of being present, together with the vital social and financial support live audiences provide to artists, ensures that attending performances in person remains deeply valuable."
+            "It is therefore advisable for young professionals to balance career exploration with remaining in key roles long enough to build genuine mastery and a dependable professional reputation."
         }
       ]
     }
@@ -854,74 +837,74 @@ export const TASK2_DATA: Task2Data = {
   // 14 Natural Formal Academic Collocations
   powerExpressions: [
     {
-      expression: "Offers a superior experience",
-      meaning: "Formal academic paraphrase of 'is better to see'.",
-      example: "Some contend that digital viewing offers a superior experience to attending in person."
+      expression: "Move between different employers",
+      meaning: "Formal academic paraphrase of 'change jobs regularly' (avoids slang 'job-hop').",
+      example: "Many young professionals move between different employers during their early careers."
     },
     {
-      expression: "Shared emotional atmosphere",
-      meaning: "The collective feeling and energy shared by people present at a live venue.",
-      example: "Live concerts offer a shared emotional atmosphere that no screen can replicate."
+      expression: "Accelerate professional growth",
+      meaning: "Speed up career learning, promotions, and workplace capability.",
+      example: "Changing jobs regularly can significantly accelerate a young person's professional growth."
     },
     {
-      expression: "Natural acoustics",
-      meaning: "Authentic live sound produced by voices and instruments inside a hall.",
-      example: "Concert halls allow listeners to experience natural acoustics first-hand."
+      expression: "Varied management styles",
+      meaning: "Different leadership structures and working methods across organisations.",
+      example: "Working across multiple firms exposes staff to varied management styles and practices."
     },
     {
-      expression: "Exchange of energy",
-      meaning: "Two-way live responsiveness between stage performers and their audience.",
-      example: "Live shows thrive on the immediate exchange of energy between performers and spectators."
+      expression: "Broader network of professional contacts",
+      meaning: "A wider group of colleagues, clients, and managers across an industry.",
+      example: "Switching workplaces helps young employees build a broader network of professional contacts."
     },
     {
-      expression: "Collective reaction",
-      meaning: "Unified emotional response of a crowd applauding or reacting together.",
-      example: "The collective reaction of the audience makes live attendance uniquely memorable."
+      expression: "Gradual internal progression",
+      meaning: "Slow, step-by-step promotion within a single organisation.",
+      example: "External moves often yield higher pay rises than gradual internal progression."
     },
     {
-      expression: "Physical resonance",
-      meaning: "Tangible acoustic depth felt directly from live musical instruments.",
-      example: "Broadcast speakers rarely capture the physical resonance of a live orchestra."
+      expression: "Long-term stability",
+      meaning: "Predictable, steady employment and financial security over many years.",
+      example: "Frequent job changes carry serious drawbacks for long-term stability."
     },
     {
-      expression: "Sustaining the performing arts",
-      meaning: "Keeping live music, theatre, and cultural institutions financially viable.",
-      example: "Ticket-buying audiences play a vital role in sustaining the performing arts."
+      expression: "Deep specialist knowledge",
+      meaning: "Comprehensive technical or domain mastery built through extended focus.",
+      example: "Brief stays in multiple companies make it difficult to develop deep specialist knowledge."
     },
     {
-      expression: "Shared cultural outings",
-      meaning: "Social visits to concerts or theatres enjoyed with friends or family.",
-      example: "Live events encourage people to step away from screens for shared cultural outings."
+      expression: "Complex, multi-year projects",
+      meaning: "Long-running work programmes requiring sustained involvement to complete.",
+      example: "Leaving early prevents workers from seeing complex, multi-year projects through."
     },
     {
-      expression: "Modest streaming royalties",
-      meaning: "Small per-view revenues generated from online broadcasts or streaming services.",
-      example: "Many performers rely on live ticket sales rather than modest streaming royalties."
+      expression: "Unsettled employment history",
+      meaning: "A CV marked by frequent, brief stints across several companies.",
+      example: "Employers hesitate to train candidates whose employment history appears unsettled."
     },
     {
-      expression: "Nurture emerging talent",
-      meaning: "Help new artists gain stage experience and grow their careers.",
-      example: "Regional theatres rely on live audiences to nurture emerging talent."
+      expression: "Invest time and training",
+      meaning: "Commit resources and mentoring to develop an employee's skills.",
+      example: "Firms are reluctant to invest time and training in applicants likely to leave soon."
     },
     {
-      expression: "High-definition broadcasts",
-      meaning: "Sharp multi-camera television or online transmissions of performances.",
-      example: "High-definition broadcasts offer unobstructed close-up angles of performers."
+      expression: "Demonstrated steady commitment",
+      meaning: "Proven reliability and staying power shown across previous roles.",
+      example: "Recruiters often favour applicants who have demonstrated steady commitment."
     },
     {
-      expression: "Convenient replay options",
-      meaning: "Ability to pause, rewind, or re-watch a performance on demand.",
-      example: "Digital platforms provide clear audio and convenient replay options."
+      expression: "Undermine employer trust",
+      meaning: "Weaken a manager's confidence that an applicant will stay and deliver.",
+      example: "Changing jobs too frequently can undermine employer trust and job security."
     },
     {
-      expression: "Mobility limitations",
-      meaning: "Physical conditions making travel to crowded venues difficult.",
-      example: "Livestreams widen access for elderly viewers and people with mobility limitations."
+      expression: "Balance career exploration",
+      meaning: "Combine healthy early-career variety with focused, sustained tenure.",
+      example: "It is advisable for young professionals to balance career exploration with stability."
     },
     {
-      expression: "At a modest cost",
-      meaning: "For an affordable, reasonable fee accessible to most households.",
-      example: "Online streams bring international concerts into homes at a modest cost."
+      expression: "Dependable professional reputation",
+      meaning: "A respected standing for reliability, depth, and follow-through.",
+      example: "Staying in key roles long enough builds a dependable professional reputation."
     }
   ],
 
@@ -930,209 +913,208 @@ export const TASK2_DATA: Task2Data = {
     {
       id: "card-1",
       stepNum: 1,
-      badge: "Body 1 • Opinion Side (Disagree #1)",
-      title: "What Does a Live Concert or Show Offer That a Screen Cannot Match?",
+      badge: "Body 1 • Advantage #1 (Skills & Network)",
+      title: "What Professional Advantages Come From Working in Several Companies?",
       question:
-        "Why do audiences still pay to sit in a concert hall or theatre even when high-definition videos are available at home?",
+        "How does moving between different employers help young workers grow professionally compared with staying in one firm?",
       thinkingLens:
-        "Think about sensory and emotional factors: natural acoustics, physical resonance of instruments, unscripted moments, and the shared reaction of a live crowd.",
+        "Think about exposure to varied management styles, different workplace technologies, adaptability, and building a wide network of professional contacts.",
       selfCheck:
-        "Did you use natural formal phrases such as 'shared emotional atmosphere', 'natural acoustics', and 'collective reaction'?",
+        "Did you use natural formal phrases like 'varied management styles', 'develop adaptability', and 'broader network of professional contacts'?",
       idea:
-        "Being physically present in a concert hall or theatre offers natural acoustics, spontaneous unscripted moments, and a shared emotional atmosphere between performers and spectators that home broadcasts rarely match.",
+        "Working across different organisations exposes young staff to varied management styles, industry practices, and workplace technologies, building adaptability and a broad network of professional contacts.",
       promptInsight:
-        "Powers Body Paragraph 1 (Opinion — Main Reason 1) cleanly in formal IELTS English.",
-      collocations: ["shared emotional atmosphere", "natural acoustics", "physical resonance"],
+        "Opens Body Paragraph 1 (Advantages) in clean, formal IELTS academic English.",
+      collocations: ["varied management styles", "develop adaptability", "professional contacts"],
       example:
-        "A live orchestra performance or concert where crowd energy and acoustic depth create lasting memories."
+        "Graduates in information technology or digital marketing gaining broader practical experience across firms."
     },
     {
       id: "card-2",
       stepNum: 2,
-      badge: "Body 2 • Opinion Side (Disagree #2)",
-      title: "How Does Attending Live Events Support Communities and Performers?",
+      badge: "Body 1 • Advantage #2 (Earnings & Progression)",
+      title: "Why Do Young Workers Often Earn More by Switching Employers?",
       question:
-        "Beyond personal enjoyment, what social and economic value would be lost if everyone watched shows only on screens?",
+        "How does external job mobility compare financially with waiting for internal pay rises inside one organisation?",
       thinkingLens:
-        "Connect TWO linked effects: (1) shared social outings away from screens; (2) ticket sales sustaining musicians, stage technicians, and independent venues.",
+        "Compare faster external salary offers and promotions against slower annual internal pay progression.",
       selfCheck:
-        "Did you contrast live ticket sales with modest streaming royalties and mention local venues nurturing emerging talent?",
+        "Did you avoid casual slang like 'job-hopping for cash' and use formal phrasing like 'faster salary increases' and 'gradual internal progression'?",
       idea:
-        "Going out to live shows encourages shared cultural outings and provides essential ticket revenue that independent music venues and regional theatres need to fund productions and nurture emerging talent.",
+        "Moving to a new employer frequently leads to faster salary increases and promotions than waiting for gradual internal progression inside a single organisation.",
       promptInsight:
-        "Powers Body Paragraph 2 (Opinion — Main Reason 2), lifting your argument beyond purely personal preference.",
-      collocations: ["sustaining the performing arts", "streaming royalties", "nurture emerging talent"],
+        "Completes Body Paragraph 1 cleanly with a strong, realistic IT/marketing example.",
+      collocations: ["faster salary increases", "internal progression", "income growth"],
       example:
-        "Independent music venues and regional theatres relying primarily on in-person attendance to survive."
+        "Young IT and marketing professionals who change roles every two to three years earning higher salaries than peers in one post."
     },
     {
       id: "card-3",
       stepNum: 3,
-      badge: "Body 3 • Non-Opinion Side (Agree Concession)",
-      title: "When Is Watching on Television or a Computer Screen Genuinely Better?",
+      badge: "Body 2 • Disadvantages (Depth, Security & Trust)",
+      title: "What Risks Do Frequent Job Changes Create for Stability and Employer Trust?",
       question:
-        "What valid practical reasons explain why many viewers prefer watching performances on television or online?",
+        "Why might leaving jobs too frequently harm a young person's expertise, job security, and attractiveness to employers?",
       thinkingLens:
-        "Think about affordability (avoiding high ticket prices & travel), high-definition close-up angles, replay options, and accessibility for elderly, rural, or mobility-limited audiences.",
+        "Connect TWO linked drawbacks: (1) missing deep specialist knowledge & multi-year projects; (2) reduced job security & employer reluctance to train candidates with unsettled histories.",
       selfCheck:
-        "Did you introduce this paragraph clearly with 'Admittedly,' so it stays a controlled concession rather than contradicting your stance?",
+        "Did you mention specialist knowledge, multi-year projects, employer hesitation to invest training, and a finance/engineering hiring example?",
       idea:
-        "Watching on television or a computer screen saves money and travel effort, provides clear close-up camera angles and replay options, and makes international concerts accessible to elderly, rural, or mobility-limited viewers.",
+        "Frequent departures prevent workers from building deep specialist knowledge or completing multi-year projects, while making employers hesitant to invest training in applicants whose employment history appears unsettled.",
       promptInsight:
-        "Forms Body Paragraph 3 (Non-Opinion Side) for mature Band 9 balance.",
-      collocations: ["high-definition broadcasts", "mobility limitations", "modest cost"],
+        "Forms a crisp, authoritative Body Paragraph 2 (Disadvantages).",
+      collocations: ["specialist knowledge", "unsettled employment history", "steady commitment"],
       example:
-        "Online livestreams allowing fans far from major cultural centres to watch international concerts affordably."
+        "Hiring managers in finance or engineering choosing steadier applicants over candidates with several short-term roles."
     },
     {
       id: "card-4",
       stepNum: 4,
-      badge: "Exam Strategy • 'To What Extent' Nuance",
-      title: "Why Does 'I Largely Disagree' Beat 'I Completely Disagree' Here?",
+      badge: "Conclusion • Sum-Up + Recommendation",
+      title: "How Do We Close With a Strong Formal Recommendation?",
       question:
-        "How does our 5-paragraph structure answer 'To what extent do you agree or disagree?' cleanly and persuasively?",
+        "After summarising both advantages and disadvantages, what practical suggestion gives this essay a Band 9 finish?",
       thinkingLens:
-        "Notice the prompt claims there is 'no longer any need' to go out—an absolute claim. Saying 'I largely disagree' lets you prove 2 strong reasons for live attendance (Bodies 1–2) while fairly conceding screen accessibility (Body 3).",
+        "Use a measured closing recommendation ('It is therefore advisable for young professionals to balance career exploration with remaining in key roles long enough to build genuine mastery and a dependable reputation').",
       selfCheck:
-        "Did you verify Intro + Body 1 + Body 2 + Body 3 + Conclusion all align 100% with 'I largely disagree'?",
+        "Did you ensure the Conclusion sums up BOTH sides AND includes a clear recommendation without adding brand-new arguments?",
       idea:
-        "State 'I largely disagree' in the Introduction, devote Body 1 and Body 2 to why live attendance remains irreplaceable, concede affordability and access fairly in Body 3, and restate your view cleanly in the Conclusion.",
+        "Summarise both sides cleanly (wider skills & earnings vs employer trust, stability & depth), then advise young professionals to balance early career exploration with staying long enough in key roles to build genuine mastery.",
       promptInsight:
-        "Matches the exact 5-paragraph mandatory essay structure with Band 9 consistency.",
-      collocations: ["I largely disagree", "admittedly", "remains deeply valuable"],
+        "Matches the exact 4-paragraph format (Intro · Body 1 Advantages · Body 2 Disadvantages · Con Summary + Recommendation).",
+      collocations: ["it is therefore advisable", "career exploration", "genuine mastery"],
       example:
-        "Screens broaden access to the arts, yet they cannot replace the atmosphere or economic support of live audiences."
+        "Balancing periodic moves with two- to three-year commitments to build both breadth and credibility."
     }
   ],
 
   fluidVocab: [
     {
-      word: "Shared emotional atmosphere",
+      word: "Flexible career pattern",
       pos: "noun phrase",
-      meaning: "The collective sense of excitement and connection felt among people attending a live event together.",
-      naturalCollocation: "the shared emotional atmosphere that no screen can replicate",
+      meaning: "A modern approach to working life involving periodic transitions across different employers.",
+      naturalCollocation: "while this flexible career pattern offers valuable advantages",
       organicExample:
-        "The primary reason why attending live performances remains irreplaceable is the shared emotional atmosphere and sensory immersion that no screen can replicate.",
+        "While this flexible career pattern offers valuable advantages in terms of skill development and faster income growth, it also brings notable disadvantages.",
       mechanicalPitfall:
-        "Avoid informal expressions like 'amazing vibes in the room'; 'shared emotional atmosphere' is completely natural and formal.",
-      examinerInsight: "Establishes Band 9 academic tone right from the first sentence of Body 1."
+        "Avoid informal slang like 'job-hopping' in formal IELTS essays; 'flexible career pattern' or 'changing jobs regularly' maintains authentic academic register.",
+      examinerInsight: "Establishes calm, natural academic control right in the Introduction."
     },
     {
-      word: "Physical resonance",
+      word: "Gradual internal progression",
       pos: "noun phrase",
-      meaning: "The full, tangible vibration and acoustic richness of live musical instruments inside a hall.",
-      naturalCollocation: "the physical resonance of the instruments",
+      meaning: "Advancing slowly in pay and rank by staying within the same company over many years.",
+      naturalCollocation: "faster salary increases than waiting for gradual internal progression",
       organicExample:
-        "At a live orchestra performance, the collective reaction of the audience and the physical resonance of the instruments create lasting memories.",
+        "In addition, moving to a new employer often leads to faster salary increases and promotions than waiting for gradual internal progression.",
       mechanicalPitfall:
-        "Avoid casual wording like 'loud booming sound you feel in your chest'; 'physical resonance' is crisp and precise.",
-      examinerInsight: "Gives Body 1 concrete sensory precision without sounding forced."
+        "Avoid informal phrasing like 'waiting forever to climb the ladder'; 'gradual internal progression' is crisp and formal.",
+      examinerInsight: "Provides clear analytical contrast inside Body 1."
     },
     {
-      word: "Sustaining the performing arts",
-      pos: "gerund phrase",
-      meaning: "Providing the steady audience support and ticket income required for live arts to survive and grow.",
-      naturalCollocation: "plays an essential social and economic role by sustaining the performing arts",
+      word: "Unsettled employment history",
+      pos: "noun phrase",
+      meaning: "A CV containing frequent short-term roles without sustained commitment to one employer.",
+      naturalCollocation: "applicants whose employment history appears unsettled",
       organicExample:
-        "Going out to live events plays an essential social and economic role by bringing communities together and sustaining the performing arts.",
+        "Repeatedly leaving positions can make employers hesitant to invest time and training in applicants whose employment history appears unsettled.",
       mechanicalPitfall:
-        "Avoid exaggerated phrases like 'saving musicians from going broke'; 'sustaining the performing arts' is calm and authoritative.",
-      examinerInsight: "Broadens Body 2 smoothly from personal enjoyment to cultural economics."
+        "Avoid blunt casual wording like 'a messy resume full of quick quits'; 'employment history appears unsettled' sounds genuinely Band 9.",
+      examinerInsight: "Shows subtle, diplomatic formal evaluation in Body 2."
     },
     {
-      word: "Mobility limitations",
+      word: "Genuine mastery",
       pos: "noun phrase",
-      meaning: "Age-related or physical conditions that make travelling to or navigating crowded venues difficult.",
-      naturalCollocation: "people with mobility limitations",
+      meaning: "Deep, durable competence in a field acquired through sustained experience and follow-through.",
+      naturalCollocation: "remaining in key roles long enough to build genuine mastery",
       organicExample:
-        "For elderly residents, people with mobility limitations, or enthusiasts living far from major cultural centres, online livestreams make international concerts accessible.",
+        "It is therefore advisable for young professionals to balance career exploration with remaining in key roles long enough to build genuine mastery.",
       mechanicalPitfall:
-        "Avoid blunt or clumsy phrasing like 'people who cannot walk easily'; 'people with mobility limitations' is respectful formal IELTS English.",
-      examinerInsight: "Elevates Body 3's concession with authentic academic register."
+        "Avoid vague phrases like 'becoming really good at your job'; 'build genuine mastery' gives the Conclusion authoritative polish.",
+      examinerInsight: "Delivers a memorable, formal closing recommendation."
     }
   ],
 
   consequences: [
     {
       type: "positive",
-      title: "Body 1 (Opinion — Disagree #1): Irreplaceable Live Atmosphere",
+      title: "Body 1 (Advantage #1): Broader Skills, Adaptability & Networks",
       category: "standard",
-      desc: "Being physically present offers natural acoustics, unscripted moments, and live artist–audience energy no screen can replicate.",
-      example: "Collective audience reactions and instrument resonance at a live orchestra performance or concert.",
-      level: "Body 1 (On Opinion Side)",
-      simpleTakeaway: "Screens transmit images and sound, but cannot recreate shared live presence.",
-      collocation: "shared emotional atmosphere"
+      desc: "Exposure to varied management styles, industry practices, and workplace technologies builds versatility and wide contacts.",
+      example: "Graduates in IT and digital marketing gaining broader practical experience across multiple companies.",
+      level: "Body 1 (Advantages)",
+      simpleTakeaway: "Changing jobs accelerates adaptability and expands professional networks.",
+      collocation: "varied management styles"
     },
     {
       type: "positive",
-      title: "Body 2 (Opinion — Disagree #2): Social & Financial Support for the Arts",
+      title: "Body 1 (Advantage #2): Faster Salary Increases & Promotions",
       category: "standard",
-      desc: "Live attendance builds real-world social connection and supplies vital ticket revenue sustaining performers and venues.",
-      example: "Independent music venues and regional theatres relying on ticket buyers to nurture emerging talent.",
-      level: "Body 2 (On Opinion Side)",
-      simpleTakeaway: "In-person audiences keep cultural venues open and emerging artists funded.",
-      collocation: "sustaining the performing arts"
+      desc: "External career moves often deliver stronger pay rises and faster advancement than gradual internal progression.",
+      example: "Early-career specialists changing roles every two to three years earning higher salaries than peers in one post.",
+      level: "Body 1 (Advantages)",
+      simpleTakeaway: "Strategic employer changes frequently accelerate income growth.",
+      collocation: "internal progression"
     },
     {
       type: "negative",
-      title: "Body 3 (Non-Opinion — Agree): Affordability, Comfort & Accessibility",
+      title: "Body 2 (Disadvantage #1): Shallow Expertise & Missed Long-Term Projects",
       category: "standard",
-      desc: "Television and computer screens save money and travel while offering close-up camera angles and global home access.",
-      example: "Online livestreams enabling elderly, rural, or mobility-limited fans to watch international shows affordably.",
-      level: "Body 3 (Non-Opinion Side)",
-      simpleTakeaway: "Digital viewing is a valuable supplement, though it does not replace live attendance.",
-      collocation: "mobility limitations"
+      desc: "Brief stays prevent workers from developing deep specialist knowledge or completing complex multi-year projects.",
+      example: "Engineers or analysts departing before long-term projects reach completion.",
+      level: "Body 2 (Disadvantages)",
+      simpleTakeaway: "Frequent moves sacrifice deep technical mastery for surface breadth.",
+      collocation: "specialist knowledge"
+    },
+    {
+      type: "negative",
+      title: "Body 2 (Disadvantage #2): Lower Job Security & Employer Hesitation",
+      category: "standard",
+      desc: "An unsettled employment history weakens job security and discourages employers from investing time and training.",
+      example: "Hiring managers in finance or engineering passing over short-tenure applicants for steadier candidates.",
+      level: "Body 2 (Disadvantages)",
+      simpleTakeaway: "Excessive job-switching undermines employer trust and career stability.",
+      collocation: "unsettled employment history"
     }
   ],
 
   evaluationArguments: [
     {
       type: "argument",
-      title: "Shared Emotional Atmosphere and Live Acoustics",
-      reason: "Physical attendance immerses spectators in live sound, spontaneity, and crowd energy.",
+      title: "Accelerated Learning, Adaptability & Earning Potential",
+      reason: "Working across varied organisations widens skills, industry networks, and salary negotiations.",
       development:
-        "Even sharp television broadcasts flatten live resonance and separate viewers from the collective excitement inside a venue.",
-      example: "Live orchestra performances and music concerts creating lasting shared memories.",
-      level: "Body 1 (On Opinion Side)",
-      simpleTakeaway: "Live presence delivers an emotional depth that screens rarely match.",
-      collocation: "natural acoustics"
-    },
-    {
-      type: "argument",
-      title: "Community Life and Financial Survival of Live Venues",
-      reason: "Performers, stage crews, and independent venues rely primarily on ticket sales rather than modest streaming royalties.",
-      development:
-        "Going out for live shows also encourages genuine social outings with friends and family away from daily screens.",
-      example: "Independent music venues and regional theatres funding new productions through ticket buyers.",
-      level: "Body 2 (On Opinion Side)",
-      simpleTakeaway: "Live attendance keeps both communities connected and the arts financially viable.",
-      collocation: "nurture emerging talent"
+        "Young workers avoid stagnation and secure faster promotions than waiting solely for gradual internal rises.",
+      example: "Graduates in IT and digital marketing moving every two to three years for wider skills and higher pay.",
+      level: "Body 1 (Advantages)",
+      simpleTakeaway: "Career mobility strongly accelerates breadth of experience and income.",
+      collocation: "skill development"
     },
     {
       type: "counterpoint",
-      title: "Concession: Cost Savings, Close-Ups & Inclusive Accessibility",
-      reason: "Home viewing removes high ticket costs, long travel, and physical or geographic barriers.",
+      title: "Reduced Job Security, Employer Trust & Specialist Depth",
+      reason: "Brief tenures limit mastery of multi-year projects and raise doubts about reliability.",
       development:
-        "High-definition broadcasts also offer unobstructed camera views and flexible replay options for viewers worldwide.",
-      example: "Elderly, mobility-limited, or rural enthusiasts watching international livestreams at a modest cost.",
-      level: "Body 3 (Non-Opinion Side)",
-      simpleTakeaway: "A fair concession that proves balanced judgement while preserving a clear disagreement.",
-      collocation: "high-definition broadcasts"
+        "Employers hesitate to fund costly training when a candidate's employment history appears unsettled.",
+      example: "Finance and engineering hiring managers favouring candidates with steady commitment.",
+      level: "Body 2 (Disadvantages)",
+      simpleTakeaway: "Too many short stays undermine credibility and deep expertise.",
+      collocation: "career credibility"
     }
   ],
 
   facultyAngles: [
     {
       type: "positive",
-      title: "Refining the Prompt's Tone Without Changing Its Meaning",
+      title: "Distinguish 'Advantages & Disadvantages' From 'Outweigh'",
       development:
-        "Notice how polishing 'no need to go out to see live performance(concert)' to 'There is no longer any need to attend live performances, such as concerts or shows, as watching them on television or a computer screen offers a better experience' preserves 100% of the exam meaning in authentic Cambridge phrasing."
+        "Because the prompt simply asks 'What are the advantages and disadvantages of this?', give balanced, thorough treatment to Advantages in Body 1 and Disadvantages in Body 2, then close with a practical recommendation in the Conclusion."
     },
     {
       type: "negative",
-      title: "5-Paragraph Balance: Two Opinion Bodies + One Fair Concession",
+      title: "Keep Register Strictly Formal — Avoid 'Job-Hopping'",
       development:
-        "Devoting Body 1 and Body 2 to your main stance ('largely disagree') while giving Body 3 ('Admittedly,...') to the opposing side shows examiners both a clear position and nuanced critical evaluation."
+        "Informal idioms such as 'job-hopping' or 'climbing the corporate ladder' weaken academic tone. Use natural formal equivalents: 'changing jobs regularly', 'flexible career pattern', and 'gradual internal progression'."
     }
   ],
 
@@ -1142,46 +1124,46 @@ export const TASK2_DATA: Task2Data = {
   usefulLinkersByFunction: USEFUL_LINKERS_BY_FUNCTION,
 
   smartboardBrainstormMap: {
-    title: "Live Performances vs TV / Computer Screens: Agree vs Disagree Points",
+    title: "Young People Regularly Changing Jobs: Advantages vs Disadvantages",
     problems: [
-      "Comfort of watching from home without travel or crowds",
-      "Lower cost — avoids high ticket prices & venue fees",
-      "High-definition close-ups & unobstructed camera angles",
-      "Broader access for elderly, rural & mobility-limited viewers",
-      "Flexible timing with pause, rewind & replay options",
-      "Personal safety & volume control in a private space"
+      "Exposure to varied management styles & technologies",
+      "Faster salary increases than gradual internal rises",
+      "Broader network of industry contacts & mentors",
+      "Early career exploration to find the right fit",
+      "Avoids workplace stagnation & maintains motivation",
+      "Empowers staff to leave unsupportive workplaces"
     ],
     solutions: [
-      "Irreplaceable shared atmosphere & live crowd energy",
-      "Natural acoustics, physical resonance & spontaneity",
-      "Vital ticket revenue sustaining artists & local venues",
-      "Encourages shared cultural outings away from screens",
-      "Undivided attention free from home interruptions",
-      "Supports cafés, restaurants & local cultural districts"
+      "Employers hesitate to train unsettled applicants",
+      "Harder to build deep specialist knowledge",
+      "Misses seeing complex multi-year projects through",
+      "Lower job security & repeated probation periods",
+      "Stress of constantly adjusting to new workplaces",
+      "Weakens long-term mentorships & workplace trust"
     ],
     centralMessage:
-      "5-Paragraph Plan: Choose your stance (Model Essay: Largely Disagree) → Body 1 & Body 2 on Opinion side (Atmosphere + Supporting Arts/Communities) → Body 3 on Non-Opinion side (Cost & Accessibility) → Conclusion."
+      "4-Paragraph Plan: Intro (Paraphrase + Balanced Thesis) → Body 1 (Advantages) → Body 2 (Disadvantages) → Conclusion (Sum-up both sides + Practical Recommendation)."
   },
 
   fiveMinuteClassroomChallenge: {
     questions: [
-      "Why does the prompt's extreme phrase 'no longer any need' make 'I largely disagree' a very effective Band 9 position?",
-      "What specific qualities of a live concert or theatre show cannot be replicated by a television or computer screen?",
-      "How would musicians, stage technicians, and independent venues be affected if audiences only watched online streams?",
-      "Which groups of people genuinely benefit from televised or livestreamed performances—ideal for our Body 3 non-opinion paragraph?"
+      "Why is 'What are the advantages and disadvantages?' structured differently from an 'Outweigh' essay?",
+      "What TWO strong advantages make changing jobs attractive for young graduates in sectors like IT or marketing?",
+      "Why might hiring managers in finance or engineering hesitate to hire applicants with several short-term roles?",
+      "What balanced recommendation can we offer young professionals in the Conclusion?"
     ],
     discussionQuestion:
-      "Although television and computer screens make performances more affordable and accessible, can they ever truly replace the experience and cultural role of attending live shows in person?",
+      "How can young professionals gain the skill variety and salary growth of changing jobs without losing deep expertise or employer trust?",
     discussionContext:
-      "Trains students to execute the exact 5-paragraph opinion structure in natural, formal IELTS academic English."
+      "Trains students to execute the exact 4-paragraph Advantages & Disadvantages structure with a constructive formal recommendation in the Conclusion."
   },
 
   teachingRecommendation: {
     bestProblems:
-      "Agree Points (Body 3 Non-Opinion Concession): Affordability, home comfort, high-definition close-up angles, and accessibility for elderly, rural, or mobility-limited audiences",
+      "Body 1 (Advantages): Broader skills, adaptability & wider contacts + faster salary increases than internal progression (IT & digital marketing example)",
     bestSolutions:
-      "Disagree Points (Body 1 & Body 2 — Opinion Side): Body 1 = Irreplaceable shared atmosphere, natural acoustics & live energy; Body 2 = Shared cultural outings & vital ticket revenue sustaining performers and regional venues",
+      "Body 2 (Disadvantages): Shallow specialist knowledge & unfinished multi-year projects + reduced job security & employer reluctance to train (finance & engineering hiring example)",
     recyclingVsReducingDistinction:
-      "Keep vocabulary natural, calm, and strictly formal across all 5 paragraphs—state your opinion clearly in Intro, prove it in Bodies 1–2, concede fairly in Body 3, and sum up cleanly in Conclusion."
+      "Close with a clean 2-sentence Conclusion: Sentence 1 sums up all main advantages and disadvantages; Sentence 2 gives a clear formal recommendation ('It is therefore advisable...')."
   }
 };

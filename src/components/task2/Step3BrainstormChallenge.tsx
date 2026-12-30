@@ -119,7 +119,7 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
           <h2 className="stage-title">Think First. Reveal Later.</h2>
 
           <p className="stage-subtitle">
-            Simple brainstorm cards for Agree / Disagree (5-Paragraph Opinion): Answer aloud first, check the lens, then reveal the IELTS idea.
+            Simple brainstorm cards for Advantages &amp; Disadvantages (4-Paragraph Format): Answer aloud first, check the lens, then reveal the IELTS idea.
           </p>
         </div>
 
@@ -616,15 +616,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
 
               const fullyExplored = itemSide === 2;
               const lensReached = itemSide === 1;
-              const isView1Card = index === 2;
+              const isView1Card = index === 0 || index === 1;
               const pillLabel =
                 index === 0
-                  ? "BODY 1 · LIVE"
+                  ? "ADV · SKILLS"
                   : index === 1
-                    ? "BODY 2 · ARTS"
+                    ? "ADV · SALARY"
                     : index === 2
-                      ? "BODY 3 · SCREENS"
-                      : "EXTENT NUANCE";
+                      ? "DISADV · RISK"
+                      : "RECOMMENDATION";
 
               return (
                 <button
@@ -724,10 +724,10 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <ol style={{ margin: 0, paddingLeft: "16px", fontSize: "0.78rem", color: "#334155", lineHeight: 1.45 }}>
               {(TASK2_DATA.fiveMinuteClassroomChallenge?.questions || [
-                "Why does 'no longer any need' make 'I largely disagree' a strong Band 9 stance?",
-                "What qualities of a live concert or show can never be replicated by a screen?",
-                "How would musicians and local venues be affected if audiences only watched online?",
-                "Which audiences genuinely benefit from televised or livestreamed performances (Body 3)?"
+                "Why is 'What are the advantages and disadvantages?' structured differently from an 'Outweigh' essay?",
+                "What TWO advantages make changing jobs attractive for young graduates in sectors like IT or marketing?",
+                "Why might hiring managers hesitate to hire applicants with several short-term roles?",
+                "What balanced recommendation can we offer young professionals in the Conclusion?"
               ]).map((q, idx) => (
                 <li key={idx} style={{ marginBottom: "6px" }}>
                   <strong>{q}</strong>
@@ -753,15 +753,15 @@ export const Step3BrainstormChallengeT2: React.FC = () => {
             </div>
             <p style={{ fontSize: "0.84rem", fontWeight: 750, color: "var(--slate-900)", margin: "0 0 8px", lineHeight: 1.45 }}>
               {TASK2_DATA.fiveMinuteClassroomChallenge?.discussionQuestion ||
-                "“Although television and computer screens make performances more affordable and accessible, can they ever truly replace attending live shows in person?”"}
+                "“How can young professionals gain the skill variety and salary growth of changing jobs without losing deep expertise or employer trust?”"}
             </p>
             <div style={{ fontSize: "0.76rem", color: "var(--slate-600)", lineHeight: 1.45 }}>
               <strong>Prompting factors to explore:</strong>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4px", marginTop: "4px" }}>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Live Atmosphere</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Sustaining Artists</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Screen Access</span>
-                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• 5-Para Balance</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Skill Breadth</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Salary Growth</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Employer Trust</span>
+                <span style={{ background: "#f8fafc", padding: "3px 6px", borderRadius: "5px", border: "1px solid #e2e8f0" }}>• Balanced Tenure</span>
               </div>
             </div>
           </div>
