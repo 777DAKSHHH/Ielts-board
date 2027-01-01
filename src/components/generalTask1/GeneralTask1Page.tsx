@@ -497,7 +497,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   marginBottom: "4px"
                 }}
               >
-                ✦ Complementary Closure &amp; Full Name ({data.letterType === "Informal" ? "Warm Informal Sign-off" : data.letterType === "Semi-Formal" ? "Courteous Semi-Formal Sign-off" : "Strict Formal Sign-off"})
+                ✦ Complementary Closure ({data.letterType === "Informal" ? "Warm Informal Sign-off & First Name" : data.letterType === "Semi-Formal" ? "Courteous Semi-Formal Sign-off & Full Name" : "Strict Formal Sign-off & Full Name"})
               </div>
               <div style={{ fontFamily: "Georgia, serif", fontSize: "1.05rem", color: "#1e293b", lineHeight: 1.6 }}>
                 <div>{data.signoff}</div>
@@ -566,16 +566,16 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
 
               <div style={{ display: "flex", flexDirection: "column", gap: "8px", fontSize: "0.82rem", color: "#1e3a8a", lineHeight: 1.5 }}>
                 <div>
-                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (sincere apology right in the opening, honest non-defensive reasons covering furniture assembly &amp; a small family dinner, and concrete preventive actions including rugs/underlay, felt pads, 9:30 p.m. headphones &amp; advance notice).
+                  <strong>Task Achievement:</strong> Fully addresses all three prompt bullets (heartfelt congratulations right in the opening, vivid activities &amp; outdoor highlights from the destination wedding, and specific reasons for loving the handcrafted brass lantern &amp; spiced tea return gift with warm appreciation).
                 </div>
                 <div>
-                  <strong>Coherence &amp; Cohesion:</strong> Clear, natural 4-paragraph progression from apology → honest explanation → practical fixes → courteous open contact.
+                  <strong>Coherence &amp; Cohesion:</strong> Natural, lively 4-paragraph progression from congratulations → wedding highlights → return gift appreciation → warm dinner invite.
                 </div>
                 <div>
-                  <strong>Lexical Resource:</strong> Authentic, unforced semi-formal expressions (&lsquo;peace and quiet&rsquo;, &lsquo;by way of explanation&rsquo;, &lsquo;carry through the wooden flooring&rsquo;, &lsquo;sound-absorbing underlay&rsquo;, &lsquo;protective felt pads&rsquo;, &lsquo;let you know in advance&rsquo;).
+                  <strong>Lexical Resource:</strong> Authentic, unforced informal expressions (&lsquo;well-deserved rest&rsquo;, &lsquo;tying the knot&rsquo;, &lsquo;catching up with&rsquo;, &lsquo;tucking into&rsquo;, &lsquo;thoughtful, personal touch&rsquo;, &lsquo;wedding favours&rsquo;, &lsquo;drop by for dinner&rsquo;).
                 </div>
                 <div>
-                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural tense control (past continuous &lsquo;was assembling&rsquo;, past perfect &lsquo;had not realised&rsquo;, present perfect &lsquo;have ordered&rsquo;, future commitments &lsquo;will also use&rsquo;), and exact semi-formal pairing (&lsquo;Dear Mr. Carter,&rsquo; ↔ &lsquo;Kind regards, Arpit Patel&rsquo;).
+                  <strong>Grammatical Range &amp; Accuracy:</strong> Natural informal contractions (&lsquo;I&rsquo;m&rsquo;, &lsquo;I&rsquo;ve&rsquo;, &lsquo;you&rsquo;re&rsquo;), smooth tense shifts (past narrative &lsquo;felt&rsquo;, present perfect &lsquo;I&rsquo;ve already put&rsquo;, present habit &lsquo;lights up&rsquo;), and exact informal pairing (&lsquo;Dear Rohan,&rsquo; ↔ &lsquo;Warm wishes, Arpit&rsquo;).
                 </div>
               </div>
             </div>
@@ -818,7 +818,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Recipient &amp; Relationship
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#1e3a8a", margin: 0, lineHeight: 1.4 }}>
-                  Neighbour (Mr. Carter). Respectful Semi-Formal Register: &lsquo;Dear Mr. Carter,&rsquo; paired with &lsquo;Kind regards,&rsquo; and full name (&lsquo;Arpit Patel&rsquo;).
+                  Old Friend (Rohan). Warm Informal Register: &lsquo;Dear Rohan,&rsquo; paired with &lsquo;Warm wishes,&rsquo; and first name only (&lsquo;Arpit&rsquo;).
                 </p>
               </div>
 
@@ -827,7 +827,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Subject &amp; Setting
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#78350f", margin: 0, lineHeight: 1.4 }}>
-                  Responding to a neighbour&rsquo;s noise complaint: apologising immediately, explaining furniture assembly &amp; a small birthday dinner honestly, and committing to rugs/underlay, felt pads, 9:30 p.m. headphones &amp; advance notice.
+                  Thanking an old friend a week after his outdoor destination wedding in Udaipur: congratulating the couple, sharing lakeside garden, live band &amp; dinner highlights, and praising the handcrafted brass lantern &amp; spiced tea return gift.
                 </p>
               </div>
 
@@ -836,7 +836,7 @@ export const GeneralTask1Page: React.FC<GeneralTask1PageProps> = ({
                   Tone &amp; PPT Requirements
                 </strong>
                 <p style={{ fontSize: "0.82rem", color: "#14532d", margin: 0, lineHeight: 1.4 }}>
-                  Polite, accountable, considerate semi-formal tone — non-defensive explanation, concrete noise-reduction actions, open contact number, and clean 4-paragraph structure.
+                  Warm, enthusiastic, natural informal tone — contractions, friendly phrasal verbs, vivid celebration details, genuine gift appreciation, and clean 4-paragraph structure.
                 </p>
               </div>
             </div>

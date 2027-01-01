@@ -1,4 +1,5 @@
 import type { Task1Lesson, Task1LessonMeta } from "../../types/task1Universal";
+import { SHIPSMOUTH_MAPS_LESSON } from "./shipsmouthMapsLesson";
 import { UK_GOODS_TRANSPORTED_LINE_LESSON } from "./ukGoodsTransportedLineLesson";
 import { AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON } from "./australiaFranceElectricityPiesLesson";
 import { CENTRAL_LIBRARY_MAPS_LESSON } from "./centralLibraryMapsLesson";
@@ -9,9 +10,21 @@ import { UK_TRAVEL_MIXED_LESSON } from "./ukTravelMixedLesson";
 import { EIFFEL_TOWER_MAPS_LESSON } from "./eiffelTowerMapsLesson";
 import { ISLIP_MAPS_LESSON } from "./islipMapsLesson";
 
-export const DEFAULT_TASK1_LESSON_ID = UK_GOODS_TRANSPORTED_LINE_LESSON.id;
+export const DEFAULT_TASK1_LESSON_ID = SHIPSMOUTH_MAPS_LESSON.id;
 
 export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
+  {
+    id: SHIPSMOUTH_MAPS_LESSON.id,
+    title: SHIPSMOUTH_MAPS_LESSON.title,
+    shortTitle: SHIPSMOUTH_MAPS_LESSON.shortTitle,
+    questionType: SHIPSMOUTH_MAPS_LESSON.questionType,
+    questionTypeLabel: SHIPSMOUTH_MAPS_LESSON.questionTypeLabel,
+    examSource: SHIPSMOUTH_MAPS_LESSON.examSource,
+    isDemonstration: false,
+    accentColor: "#ea580c",
+    featureCount: SHIPSMOUTH_MAPS_LESSON.features.length,
+    wordCount: SHIPSMOUTH_MAPS_LESSON.modelAnswer.wordCount
+  },
   {
     id: UK_GOODS_TRANSPORTED_LINE_LESSON.id,
     title: UK_GOODS_TRANSPORTED_LINE_LESSON.title,
@@ -195,6 +208,7 @@ export const TASK1_LESSON_CATALOG: Task1LessonMeta[] = [
 ];
 
 const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
+  [SHIPSMOUTH_MAPS_LESSON.id]: async () => SHIPSMOUTH_MAPS_LESSON,
   [UK_GOODS_TRANSPORTED_LINE_LESSON.id]: async () => UK_GOODS_TRANSPORTED_LINE_LESSON,
   [AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON.id]: async () => AUSTRALIA_FRANCE_ELECTRICITY_PIES_LESSON,
   [CENTRAL_LIBRARY_MAPS_LESSON.id]: async () => CENTRAL_LIBRARY_MAPS_LESSON,
@@ -219,13 +233,13 @@ const LESSON_LOADERS: Record<string, () => Promise<Task1Lesson>> = {
 };
 
 export function getDefaultTask1Lesson(): Task1Lesson {
-  return UK_GOODS_TRANSPORTED_LINE_LESSON;
+  return SHIPSMOUTH_MAPS_LESSON;
 }
 
 export async function loadTask1LessonById(lessonId: string): Promise<Task1Lesson> {
   const loader = LESSON_LOADERS[lessonId];
   if (!loader) {
-    return UK_GOODS_TRANSPORTED_LINE_LESSON;
+    return SHIPSMOUTH_MAPS_LESSON;
   }
   return loader();
 }

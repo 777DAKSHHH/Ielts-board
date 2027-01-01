@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" width="1000" height="760" role="img" aria-labelledby="shipTitle shipDesc">
+  <title id="shipTitle">Shipsmouth — Changes Between 1995 and 2010</title>
+  <desc id="shipDesc">Clean architectural vector maps comparing Shipsmouth in 1995 and 2010, anchored around the city centre, original railway station, and unchanged body of water, showing the pedestrianisation of the city centre, a second railway station opposite the original one across the city centre, apartment blocks replacing the trees further back from the water, a shopping centre replacing the waterfront factory, a new football stadium between the shopping centre and original station, a pub replacing the church next to the second station, twin skyscrapers replacing two small houses facing the end of the city centre, and an airport replacing the trees adjacent to the skyscrapers.</desc>
+
+  <defs>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <linearGradient id="smokeGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.15" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .lbl { fill: #0f172a; font-size: 13.5px; font-weight: 800; text-anchor: middle; }
+      .sublbl { fill: #334155; font-size: 12px; font-weight: 750; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- Crisp Background -->
+  <rect x="0" y="0" width="1000" height="760" rx="16" fill="#ffffff" />
+
+  <!-- ========================================================================
+       TOP MAP: SHIPSMOUTH, 1995  [y = 48 .. 358]
+       ======================================================================== -->
+  <rect x="34" y="14" width="210" height="28" rx="8" fill="#0f172a" />
+  <text x="139" y="33" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800" letter-spacing="0.04em" class="mono">SHIPSMOUTH, 1995</text>
+
+  <!-- Map Frame 1995 -->
+  <rect x="34" y="48" width="932" height="310" rx="12" fill="#fbfaf5" stroke="#cbd5e1" stroke-width="2" />
+
+  <!-- Water Body (Bottom-Left Anchor, Unchanged in both maps: x=46..258, y=312..350) -->
+  <path d="M 46 322 Q 95 312 148 320 T 258 318 L 258 350 L 46 350 Z" fill="url(#waterGrad)" stroke="#7dd3fc" stroke-width="1.5" />
+  <path d="M 74 333 Q 110 328 145 333 M 176 337 Q 208 332 238 337" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
+
+  <!-- Upper-Left Trees (x=72..182, y=68..154) -->
+  <g>
+    <rect x="93" y="120" width="6" height="24" fill="#78350f" />
+    <circle cx="96" cy="108" r="18" fill="#16a34a" opacity="0.9" />
+    <rect x="128" y="112" width="7" height="32" fill="#78350f" />
+    <circle cx="131" cy="96" r="22" fill="#15803d" opacity="0.92" />
+    <rect x="160" y="122" width="6" height="22" fill="#78350f" />
+    <circle cx="163" cy="110" r="17" fill="#22c55e" opacity="0.9" />
+    <text x="130" y="162" class="sans sublbl" fill="#14532d">trees</text>
+  </g>
+
+  <!-- Factory Above Water + Smoke (x=140..274, y=148..296) -->
+  <g>
+    <!-- Smoke plume -->
+    <path d="M 186 218 C 175 186, 196 164, 218 156 C 244 146, 268 156, 258 176 C 248 194, 210 198, 204 218 Z" fill="url(#smokeGrad)" />
+    <!-- Chimney -->
+    <polygon points="184,218 202,218 208,266 178,266" fill="#94a3b8" stroke="#334155" stroke-width="1.8" />
+    <!-- Sawtooth factory roof & building -->
+    <polygon points="154,266 178,244 178,266 206,244 206,266 234,244 234,266 268,244 268,292 154,292" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+    <rect x="168" y="274" width="88" height="10" rx="2" fill="#475569" />
+    <text x="211" y="308" class="sans lbl">factory</text>
+  </g>
+
+  <!-- City Centre with Road & Car (x=298..702, y=166..256) -->
+  <g>
+    <rect x="298" y="166" width="404" height="90" rx="8" fill="#fdba74" stroke="#ea580c" stroke-width="1.8" opacity="0.92" />
+    <text x="500" y="191" class="sans lbl" font-size="15">city centre</text>
+    <!-- Road strip -->
+    <rect x="298" y="216" width="404" height="28" fill="#94a3b8" />
+    <line x1="306" y1="230" x2="694" y2="230" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="14 10" />
+    <!-- Blue Car -->
+    <g transform="translate(592, 198)">
+      <path d="M 8 20 L 18 6 L 52 6 L 64 20 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.6" />
+      <rect x="2" y="18" width="70" height="14" rx="5" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.6" />
+      <rect x="22" y="9" width="14" height="9" rx="2" fill="#dbeafe" />
+      <rect x="39" y="9" width="14" height="9" rx="2" fill="#dbeafe" />
+      <circle cx="18" cy="33" r="6" fill="#0f172a" />
+      <circle cx="56" cy="33" r="6" fill="#0f172a" />
+    </g>
+  </g>
+
+  <!-- Original Station Below City Centre 1995 (x=478..582, y=262..354) -->
+  <g>
+    <rect x="478" y="268" width="104" height="44" rx="4" fill="#d97706" opacity="0.82" stroke="#78350f" stroke-width="1.8" />
+    <path d="M 516 268 Q 530 254 544 268 Z" fill="#d97706" stroke="#78350f" stroke-width="1.8" />
+    <path d="M 521 312 L 521 292 Q 530 282 539 292 L 539 312 Z" fill="#475569" />
+    <rect x="488" y="278" width="14" height="14" rx="2" fill="#fef3c7" />
+    <rect x="558" y="278" width="14" height="14" rx="2" fill="#fef3c7" />
+    <!-- Railway tracks below station -->
+    <line x1="524" y1="324" x2="524" y2="354" stroke="#475569" stroke-width="2" />
+    <line x1="536" y1="324" x2="536" y2="354" stroke="#475569" stroke-width="2" />
+    <line x1="521" y1="330" x2="539" y2="330" stroke="#475569" stroke-width="1.6" />
+    <line x1="521" y1="338" x2="539" y2="338" stroke="#475569" stroke-width="1.6" />
+    <line x1="521" y1="346" x2="539" y2="346" stroke="#475569" stroke-width="1.6" />
+    <text x="530" y="324" class="sans lbl" font-size="12.5" dy="-2">station</text>
+  </g>
+
+  <!-- Upper-Right Church 1995 (x=686..804, y=64..160) -->
+  <g>
+    <path d="M 686 140 Q 745 124 804 140 Z" fill="#86efac" />
+    <rect x="708" y="106" width="54" height="34" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+    <rect x="756" y="88" width="22" height="52" fill="#94a3b8" stroke="#334155" stroke-width="1.8" />
+    <polygon points="754,88 767,62 780,88" fill="#475569" stroke="#1e293b" stroke-width="1.6" />
+    <circle cx="722" cy="120" r="4" fill="#ffffff" />
+    <circle cx="735" cy="120" r="4" fill="#ffffff" />
+    <circle cx="748" cy="120" r="4" fill="#ffffff" />
+    <text x="745" y="156" class="sans lbl">church</text>
+  </g>
+
+  <!-- Far-Right Houses 1995 (x=812..946, y=190..248) -->
+  <g>
+    <!-- House 1 -->
+    <rect x="824" y="206" width="48" height="32" fill="#fef3c7" stroke="#78350f" stroke-width="1.6" />
+    <polygon points="818,206 848,188 878,206" fill="#b45309" />
+    <rect x="843" y="220" width="10" height="18" fill="#92400e" />
+    <!-- House 2 -->
+    <rect x="884" y="206" width="48" height="32" fill="#fef3c7" stroke="#78350f" stroke-width="1.6" />
+    <polygon points="878,206 908,188 938,206" fill="#b45309" />
+    <rect x="903" y="220" width="10" height="18" fill="#92400e" />
+    <text x="878" y="254" class="sans sublbl">houses</text>
+  </g>
+
+  <!-- Lower-Right Trees 1995 (x=822..930, y=268..350) -->
+  <g>
+    <rect x="844" y="314" width="6" height="24" fill="#78350f" />
+    <circle cx="847" cy="302" r="17" fill="#16a34a" opacity="0.9" />
+    <rect x="876" y="304" width="7" height="34" fill="#78350f" />
+    <circle cx="879" cy="290" r="21" fill="#15803d" opacity="0.92" />
+    <rect x="908" y="314" width="6" height="24" fill="#78350f" />
+    <circle cx="911" cy="302" r="17" fill="#22c55e" opacity="0.9" />
+    <text x="879" y="352" class="sans sublbl" fill="#14532d">trees</text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="60" y1="378" x2="940" y2="378" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5" />
+
+  <!-- ========================================================================
+       BOTTOM MAP: SHIPSMOUTH, 2010  [y = 428 .. 738]
+       ======================================================================== -->
+  <rect x="34" y="394" width="210" height="28" rx="8" fill="#1d4ed8" />
+  <text x="139" y="413" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800" letter-spacing="0.04em" class="mono">SHIPSMOUTH, 2010</text>
+
+  <!-- Map Frame 2010 -->
+  <rect x="34" y="428" width="932" height="310" rx="12" fill="#fbfaf5" stroke="#93c5fd" stroke-width="2" />
+
+  <!-- Water Body (Bottom-Left Anchor, Unchanged: x=46..258, y=692..730) -->
+  <path d="M 46 702 Q 95 692 148 700 T 258 698 L 258 730 L 46 730 Z" fill="url(#waterGrad)" stroke="#7dd3fc" stroke-width="1.5" />
+  <path d="M 74 713 Q 110 708 145 713 M 176 717 Q 208 712 238 717" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
+
+  <!-- Upper-Left Apartment Blocks 2010 (x=66..198, y=442..534) -->
+  <g>
+    <rect x="74" y="444" width="32" height="68" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.6" />
+    <rect x="112" y="444" width="32" height="68" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.6" />
+    <rect x="150" y="444" width="32" height="68" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.6" />
+    <!-- Window grids -->
+    <g fill="#475569">
+      <rect x="80" y="452" width="7" height="7" /><rect x="93" y="452" width="7" height="7" />
+      <rect x="80" y="466" width="7" height="7" /><rect x="93" y="466" width="7" height="7" />
+      <rect x="80" y="480" width="7" height="7" /><rect x="93" y="480" width="7" height="7" />
+      <rect x="80" y="494" width="7" height="7" /><rect x="93" y="494" width="7" height="7" />
+      <rect x="118" y="452" width="7" height="7" /><rect x="131" y="452" width="7" height="7" />
+      <rect x="118" y="466" width="7" height="7" /><rect x="131" y="466" width="7" height="7" />
+      <rect x="118" y="480" width="7" height="7" /><rect x="131" y="480" width="7" height="7" />
+      <rect x="118" y="494" width="7" height="7" /><rect x="131" y="494" width="7" height="7" />
+      <rect x="156" y="452" width="7" height="7" /><rect x="169" y="452" width="7" height="7" />
+      <rect x="156" y="466" width="7" height="7" /><rect x="169" y="466" width="7" height="7" />
+      <rect x="156" y="480" width="7" height="7" /><rect x="169" y="480" width="7" height="7" />
+      <rect x="156" y="494" width="7" height="7" /><rect x="169" y="494" width="7" height="7" />
+    </g>
+    <text x="128" y="530" class="sans lbl">apartment blocks</text>
+  </g>
+
+  <!-- Shopping Centre Above Water 2010 (x=166..268, y=586..684) -->
+  <g>
+    <rect x="174" y="592" width="84" height="58" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.8" />
+    <rect x="184" y="600" width="18" height="16" fill="#bae6fd" stroke="#0369a1" stroke-width="1" />
+    <rect x="207" y="600" width="18" height="16" fill="#bae6fd" stroke="#0369a1" stroke-width="1" />
+    <rect x="230" y="600" width="18" height="16" fill="#bae6fd" stroke="#0369a1" stroke-width="1" />
+    <rect x="206" y="626" width="20" height="24" fill="#0f172a" />
+    <text x="216" y="666" class="sans lbl">shopping</text>
+    <text x="216" y="681" class="sans lbl">centre</text>
+  </g>
+
+  <!-- New Football Stadium 2010 (x=306..448, y=650..726) -->
+  <g>
+    <rect x="312" y="658" width="130" height="44" rx="5" fill="#94a3b8" stroke="#334155" stroke-width="1.8" />
+    <polygon points="308,658 446,658 438,668 316,668" fill="#cbd5e1" stroke="#334155" stroke-width="1.4" />
+    <rect x="328" y="674" width="98" height="20" fill="#64748b" />
+    <text x="377" y="720" class="sans lbl">football stadium</text>
+  </g>
+
+  <!-- NEW Second Station Above City Centre 2010 (x=478..582, y=432..526) -->
+  <g>
+    <!-- Railway tracks above new station -->
+    <line x1="524" y1="432" x2="524" y2="462" stroke="#475569" stroke-width="2" />
+    <line x1="536" y1="432" x2="536" y2="462" stroke="#475569" stroke-width="2" />
+    <line x1="521" y1="438" x2="539" y2="438" stroke="#475569" stroke-width="1.6" />
+    <line x1="521" y1="446" x2="539" y2="446" stroke="#475569" stroke-width="1.6" />
+    <line x1="521" y1="454" x2="539" y2="454" stroke="#475569" stroke-width="1.6" />
+    <rect x="478" y="464" width="104" height="44" rx="4" fill="#d97706" opacity="0.86" stroke="#78350f" stroke-width="1.8" />
+    <path d="M 516 464 Q 530 450 544 464 Z" fill="#d97706" stroke="#78350f" stroke-width="1.8" />
+    <path d="M 521 508 L 521 488 Q 530 478 539 488 L 539 508 Z" fill="#475569" />
+    <rect x="488" y="474" width="14" height="14" rx="2" fill="#fef3c7" />
+    <rect x="558" y="474" width="14" height="14" rx="2" fill="#fef3c7" />
+    <text x="530" y="523" class="sans lbl" font-size="12.5">station</text>
+  </g>
+
+  <!-- City Centre Pedestrianised 2010 (x=298..702, y=544..634) -->
+  <g>
+    <rect x="298" y="544" width="404" height="90" rx="8" fill="#fdba74" stroke="#ea580c" stroke-width="1.8" opacity="0.92" />
+    <text x="500" y="569" class="sans lbl" font-size="15">city centre</text>
+    <!-- Pedestrian zone strip -->
+    <rect x="298" y="594" width="404" height="28" fill="#94a3b8" />
+    <!-- Footprints & text -->
+    <circle cx="322" cy="605" r="3.5" fill="#ffffff" /><circle cx="332" cy="611" r="3.5" fill="#ffffff" />
+    <circle cx="352" cy="605" r="3.5" fill="#ffffff" /><circle cx="362" cy="611" r="3.5" fill="#ffffff" />
+    <circle cx="382" cy="605" r="3.5" fill="#ffffff" /><circle cx="392" cy="611" r="3.5" fill="#ffffff" />
+    <text x="500" y="613" class="sans" font-size="13.5" font-weight="800" fill="#ffffff" text-anchor="middle">for pedestrians only</text>
+    <circle cx="608" cy="605" r="3.5" fill="#ffffff" /><circle cx="618" cy="611" r="3.5" fill="#ffffff" />
+    <circle cx="638" cy="605" r="3.5" fill="#ffffff" /><circle cx="648" cy="611" r="3.5" fill="#ffffff" />
+    <circle cx="668" cy="605" r="3.5" fill="#ffffff" /><circle cx="678" cy="611" r="3.5" fill="#ffffff" />
+  </g>
+
+  <!-- Original Station Below City Centre 2010 (Unchanged: x=478..582, y=640..734) -->
+  <g>
+    <rect x="478" y="646" width="104" height="44" rx="4" fill="#d97706" opacity="0.82" stroke="#78350f" stroke-width="1.8" />
+    <path d="M 516 646 Q 530 632 544 646 Z" fill="#d97706" stroke="#78350f" stroke-width="1.8" />
+    <path d="M 521 690 L 521 670 Q 530 660 539 670 L 539 690 Z" fill="#475569" />
+    <rect x="488" y="656" width="14" height="14" rx="2" fill="#fef3c7" />
+    <rect x="558" y="656" width="14" height="14" rx="2" fill="#fef3c7" />
+    <line x1="524" y1="704" x2="524" y2="734" stroke="#475569" stroke-width="2" />
+    <line x1="536" y1="704" x2="536" y2="734" stroke="#475569" stroke-width="2" />
+    <line x1="521" y1="710" x2="539" y2="710" stroke="#475569" stroke-width="1.6" />
+    <line x1="521" y1="718" x2="539" y2="718" stroke="#475569" stroke-width="1.6" />
+    <line x1="521" y1="726" x2="539" y2="726" stroke="#475569" stroke-width="1.6" />
+    <text x="530" y="702" class="sans lbl" font-size="12.5">station</text>
+  </g>
+
+  <!-- Upper-Right Pub 2010 (x=668..792, y=456..540) -->
+  <g>
+    <rect x="684" y="482" width="90" height="38" fill="#ffffff" stroke="#334155" stroke-width="1.8" />
+    <polygon points="676,482 694,462 764,462 782,482" fill="#9a3412" />
+    <rect x="723" y="498" width="12" height="22" fill="#15803d" />
+    <rect x="696" y="492" width="14" height="14" fill="#fef3c7" stroke="#334155" stroke-width="1" />
+    <rect x="748" y="492" width="14" height="14" fill="#fef3c7" stroke="#334155" stroke-width="1" />
+    <text x="729" y="536" class="sans lbl">pub</text>
+  </g>
+
+  <!-- Far-Right Twin Skyscrapers 2010 (x=822..940, y=434..622) -->
+  <g>
+    <path d="M 818 602 Q 880 584 942 602 Z" fill="#86efac" />
+    <rect x="844" y="438" width="30" height="162" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+    <rect x="884" y="438" width="30" height="162" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.8" />
+    <line x1="854" y1="444" x2="854" y2="594" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" />
+    <line x1="864" y1="444" x2="864" y2="594" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" />
+    <line x1="894" y1="444" x2="894" y2="594" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" />
+    <line x1="904" y1="444" x2="904" y2="594" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" />
+    <text x="879" y="618" class="sans lbl">skyscrapers</text>
+  </g>
+
+  <!-- Lower-Right Airport 2010 (x=762..938, y=640..732) -->
+  <g>
+    <!-- Runway -->
+    <line x1="772" y1="712" x2="932" y2="712" stroke="#475569" stroke-width="2.2" />
+    <!-- Control Tower -->
+    <rect x="870" y="672" width="14" height="40" fill="#94a3b8" stroke="#334155" stroke-width="1.6" />
+    <polygon points="860,656 894,656 888,672 866,672" fill="#475569" stroke="#1e293b" stroke-width="1.6" />
+    <rect x="866" y="659" width="22" height="7" fill="#bae6fd" />
+    <!-- Aeroplane -->
+    <g transform="translate(768, 666) rotate(8)">
+      <ellipse cx="34" cy="10" rx="28" ry="6" fill="#e2e8f0" stroke="#334155" stroke-width="1.4" />
+      <polygon points="24,10 42,10 30,24 22,24" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" />
+      <polygon points="26,8 40,8 32,-3 25,-3" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1.2" />
+      <polygon points="6,10 14,10 8,1 3,1" fill="#3b82f6" />
+    </g>
+    <text x="877" y="728" class="sans lbl">airport</text>
+  </g>
+</svg>

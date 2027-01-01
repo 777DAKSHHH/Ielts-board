@@ -69,90 +69,90 @@ export interface GeneralTask1Data {
 }
 
 export const GENERAL_TASK1_DATA: GeneralTask1Data = {
-  id: "general-task1-neighbour-noise-apology-semiformal",
+  id: "general-task1-destination-wedding-gift-informal",
   taskType: "IELTS General Training • Writing Task 1",
-  letterType: "Semi-Formal",
-  title: "Semi-Formal Letter: Apologising to a Neighbour for Noise from Your Flat",
+  letterType: "Informal",
+  title: "Informal Letter: Appreciating an Old Friend's Destination Wedding & Return Gift",
   questionText:
-    "WEDNESDAY (Semi-Formal)\n\nYour neighbour has recently written to you to complain about the noise from your flat. Write a letter to your neighbour. In your letter,\n\n1. Explain the reasons for the noise\n2. Apologize\n3. Describe what action you will take",
-  salutation: "Dear Mr. Carter,",
-  signoff: "Kind regards,",
-  senderName: "Arpit Patel",
-  wordCount: 218,
+    "FRIDAY (Informal)\n\nYou attended an old friend’s wedding in another city, a week ago. It was an outdoor destination wedding, by the end of which everyone was given a return gift.\nWrite a letter to your friend appreciating the gesture. In your letter,\n\n1. Congratulate him/her\n2. Describe what all you did and enjoyed during the function\n3. Explain why you liked the gift and express appreciation.",
+  salutation: "Dear Rohan,",
+  signoff: "Warm wishes,",
+  senderName: "Arpit",
+  wordCount: 222,
 
   architectureRevision: [
     {
-      step: "1. Salutation & Opening (Bullet 2)",
-      stage: "Acknowledge Note + Sincere Apology",
+      step: "1. Salutation & Opening (Bullet 1)",
+      stage: "Warm Greeting + Heartfelt Congratulations",
       badgeColor: "#d97706",
       bgColor: "#fffbeb",
       borderColor: "#fde68a",
       textColor: "#b45309",
       summary:
-        "Greet neighbour politely by surname ('Dear Mr. Carter,') → Thank him for bringing the issue to your attention → Offer a clear, sincere apology for disturbing him and his family."
+        "Greet your old friend by first name ('Dear Rohan,') → Open warmly referencing last weekend's destination wedding in Udaipur → Congratulate him and his partner on tying the knot."
     },
     {
-      step: "2. Body Para 1 (Bullet 1)",
-      stage: "Explain the Reasons Honestly",
-      badgeColor: "#dc2626",
-      bgColor: "#fef2f2",
-      borderColor: "#fecaca",
-      textColor: "#b91c1c",
+      step: "2. Body Para 1 (Bullet 2)",
+      stage: "Activities & Favourite Moments at the Outdoor Function",
+      badgeColor: "#2563eb",
+      bgColor: "#eff6ff",
+      borderColor: "#bfdbfe",
+      textColor: "#1d4ed8",
       summary:
-        "Give realistic, non-defensive reasons: assembling new flat-pack furniture after moving in + hosting a small birthday dinner for your visiting brother without realising how easily sound carries through the floorboards."
+        "Paint vivid, specific scenes from the outdoor celebration: catching up with the old college crowd by the lakeside garden, enjoying the fairy-lit open-air reception, dancing to the live acoustic band, and savouring the local dinner buffet."
     },
     {
       step: "3. Body Para 2 (Bullet 3)",
-      stage: "Concrete Preventive Actions",
+      stage: "Why You Loved the Return Gift + Appreciation",
       badgeColor: "#047857",
       bgColor: "#ecfdf5",
       borderColor: "#a7f3d0",
       textColor: "#047857",
       summary:
-        "Commit to practical fixes: laying thick rugs with underlay in the living room, adding felt pads beneath chairs, using headphones after 9:30 p.m., and giving advance notice before occasional visits."
+        "Name the exact gift (handcrafted brass lantern + spiced local tea in a wooden keepsake box), explain why it stands out as practical and personal rather than sitting unused in a drawer, and thank him warmly."
     },
     {
       step: "4. Closing & Sign-off",
-      stage: "Re-Apology, Open Contact & Semi-Formal Sign-off",
+      stage: "Warm Wishes, Dinner Invite & Informal Sign-off",
       badgeColor: "#0f172a",
       bgColor: "#f8fafc",
       borderColor: "#cbd5e1",
       textColor: "#0f172a",
       summary:
-        "Apologise once more, share your mobile number so he can message you right away if needed, and pair 'Dear Mr. Carter,' cleanly with 'Kind regards, Arpit Patel'."
+        "Thank him once more for a memorable weekend, wish the couple a lifetime of happiness, invite them over for dinner after their honeymoon, and close cleanly with 'Warm wishes, Arpit'."
     }
   ],
 
   pptFormatRules: [
     {
       stage: "1. Salutation",
-      description: "Polite semi-formal greeting with your neighbour's surname ('Dear Mr. Carter,').",
+      description: "Friendly first-name greeting ('Dear Rohan,').",
       specificRule:
-        "A neighbour you are not close friends with takes a respectful semi-formal greeting ('Dear Mr. [Surname],')."
+        "An old friend always takes a relaxed first-name greeting ('Dear [First Name],')—never use surnames or titles like Mr./Ms."
     },
     {
-      stage: "2. Opening (Bullet 2 — Apology First)",
-      description: "Acknowledge his note graciously and apologise straight away without making excuses.",
+      stage: "2. Opening (Bullet 1 — Congratulate Him/Her)",
+      description: "Check in warmly after the wedding weekend and offer genuine congratulations straight away.",
       specificRule:
-        "Apologising in the opening paragraph immediately lowers tension and sounds polite, mature, and considerate."
+        "Use natural contractions ('I'm') and friendly idioms ('tying the knot', 'special milestone') to set an authentic informal tone immediately."
     },
     {
-      stage: "3. Body Para 1 (Bullet 1 — Reasons for the Noise)",
-      description: "Explain the cause honestly while taking full responsibility.",
+      stage: "3. Body Para 1 (Bullet 2 — What You Did & Enjoyed)",
+      description: "Share specific activities and personal highlights from the outdoor destination wedding.",
       specificRule:
-        "Describe two realistic causes (assembling new bedroom furniture on Thursday evening + a small family dinner on Saturday) and admit you underestimated how easily sound travels through wooden floors."
+        "Include both what you DID (catching up with college friends, dancing, trying the buffet) and what you ENJOYED (lakeside garden setting, fairy-lit open sky, live acoustic band)."
     },
     {
-      stage: "4. Body Para 2 (Bullet 3 — Action You Will Take)",
-      description: "Outline clear, practical steps to prevent the disturbance from recurring.",
+      stage: "4. Body Para 2 (Bullet 3 — Why You Liked the Gift & Appreciation)",
+      description: "Describe the return gift specifically, explain why it feels meaningful, and thank your friend sincerely.",
       specificRule:
-        "Give concrete actions rather than vague promises: thick rugs with underlay, felt pads under furniture, headphones after 9:30 p.m., and advance notice before future gatherings."
+        "Contrast it with generic favours ('sit in a drawer') and show how you are actually using it on your balcony so your appreciation feels genuine."
     },
     {
       stage: "5. Closing & Sign-off",
-      description: "Courteous neighbourly close + open communication + semi-formal sign-off.",
+      description: "Warm farewell, future catch-up invitation, and first-name informal sign-off.",
       specificRule:
-        "Offer your mobile number for quick communication and close with 'Kind regards,' + full name ('Arpit Patel')."
+        "Close naturally ('do drop by for dinner once you're back from your honeymoon!') and pair with 'Warm wishes,' + first name only ('Arpit')."
     }
   ],
 
@@ -160,52 +160,52 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
     {
       id: "bullet-1",
       bulletNumber: 1,
-      promptText: "Explain the reasons for the noise",
-      targetParagraph: "Body Paragraph 1",
-      linkerRule: "Honest, non-defensive explanation ('By way of explanation, the noise came mainly from two things... I had not realised how clearly...')",
+      promptText: "Congratulate him/her",
+      targetParagraph: "Opening Paragraph",
+      linkerRule: "Warm conversational opener ('I hope you and Meera are finally getting some well-deserved rest... Huge congratulations to both of you on tying the knot...')",
       explanation:
-        "Explain both temporary causes clearly: assembling new furniture after settling into the flat and hosting a small birthday dinner for your visiting brother, acknowledging that sound travels easily through wooden floorboards.",
+        "Open in an upbeat, friendly voice referencing last week's wedding in another city (Udaipur) and offer heartfelt congratulations to the newlyweds.",
       modelExcerpt:
-        "By way of explanation, the disturbance came mainly from two things over the past few days. On Thursday evening, I was assembling new bedroom furniture after returning late from work, and on Saturday night I hosted a small birthday dinner for my brother who was visiting from abroad. I had not realised how clearly footsteps and background music carry through the wooden flooring between our flats.",
+        "I hope you and Meera are finally getting some well-deserved rest after last weekend's celebrations in Udaipur! Huge congratulations to both of you on tying the knot—I'm so glad I could make the trip to celebrate such a special milestone with you.",
       keyCollocations: [
-        "by way of explanation",
-        "assembling new furniture",
-        "small birthday dinner",
-        "carry through the wooden flooring"
+        "well-deserved rest",
+        "huge congratulations",
+        "tying the knot",
+        "special milestone"
       ]
     },
     {
       id: "bullet-2",
       bulletNumber: 2,
-      promptText: "Apologize",
-      targetParagraph: "Opening Paragraph",
-      linkerRule: "Prompt, sincere apology ('Thank you for your note... I am writing to apologise sincerely for the noise...')",
+      promptText: "Describe what all you did and enjoyed during the function",
+      targetParagraph: "Body Paragraph 1",
+      linkerRule: "Enthusiastic storytelling ('Honestly, the whole outdoor wedding felt magical... I loved catching up with... were easily my favourite highlights...')",
       explanation:
-        "Open by thanking Mr. Carter for letting you know and apologising sincerely for disturbing his peace and quiet over the past week.",
+        "Mention multiple enjoyable activities during the outdoor destination wedding: reuniting with old college friends at the lakeside garden, enjoying the fairy-lit reception under the open sky, dancing to a live acoustic band, and trying the local dinner buffet.",
       modelExcerpt:
-        "Thank you for your note regarding the noise coming from my flat over the past few evenings. I am writing to apologise sincerely for disturbing you and your family, and I completely understand how frustrating it is to have your peace and quiet interrupted at home.",
+        "Honestly, the whole outdoor wedding felt magical from start to finish. I loved catching up with our old college crowd by the lakeside garden during the afternoon tea, and the fairy-lit evening reception under the open sky was unforgettable. Dancing with everyone to the live acoustic band and tucking into that incredible local dinner buffet were easily my favourite highlights of the night.",
       keyCollocations: [
-        "apologise sincerely",
-        "disturbing you and your family",
-        "peace and quiet",
-        "completely understand"
+        "from start to finish",
+        "catching up with",
+        "fairy-lit evening reception",
+        "tucking into"
       ]
     },
     {
       id: "bullet-3",
       bulletNumber: 3,
-      promptText: "Describe what action you will take",
+      promptText: "Explain why you liked the gift and express appreciation",
       targetParagraph: "Body Paragraph 2",
-      linkerRule: "Practical preventive commitments ('To ensure this does not happen again, I am taking several practical steps... Going forward, I will also...')",
+      linkerRule: "Personal appreciation ('I also wanted to say a massive thank you for... Unlike typical wedding favours... brings back lovely memories...')",
       explanation:
-        "Commit to concrete, lasting fixes: buying thick rugs with sound-absorbing underlay, placing felt pads under chairs, switching to headphones after 9:30 p.m., and giving advance notice before occasional gatherings.",
+        "Identify the return gift (handcrafted brass lantern and spiced local tea in a wooden keepsake box), explain why it feels thoughtful and practical, and express genuine gratitude.",
       modelExcerpt:
-        "To ensure this does not happen again, I am taking several practical steps this week. I have ordered thick rugs with sound-absorbing underlay for the living room and fitted protective felt pads beneath all chairs and tables. Going forward, I will also use headphones for music and television after 9:30 p.m. and let you know in advance whenever I plan to have guests over.",
+        "I also wanted to say a massive thank you for the return gift you gave all the guests at the end of the evening. The handcrafted brass lantern and the little tin of spiced local tea inside the wooden keepsake box were such a thoughtful, personal touch. Unlike typical wedding favours that just sit in a drawer, I've already put the lantern out on my balcony—it lights up my evenings and brings back lovely memories of your big day.",
       keyCollocations: [
-        "practical steps",
-        "sound-absorbing underlay",
-        "protective felt pads",
-        "let you know in advance"
+        "say a massive thank you",
+        "thoughtful, personal touch",
+        "wedding favours",
+        "brings back lovely memories"
       ]
     }
   ],
@@ -213,149 +213,149 @@ export const GENERAL_TASK1_DATA: GeneralTask1Data = {
   paragraphs: [
     {
       id: "opening",
-      title: "Opening Paragraph: Gracious Acknowledgement & Sincere Apology (Bullet 2)",
-      purpose: "Thank your neighbour for reaching out and apologise sincerely right away",
-      bulletRef: 2,
-      text: "Thank you for your note regarding the noise coming from my flat over the past few evenings. I am writing to apologise sincerely for disturbing you and your family, and I completely understand how frustrating it is to have your peace and quiet interrupted at home.",
-      wordCount: 46,
-      ruleHighlight: "Bullet 2 mastered immediately: warm, respectful semi-formal apology with zero defensiveness."
+      title: "Opening Paragraph: Warm Check-In & Congratulations (Bullet 1)",
+      purpose: "Greet your old friend warmly and congratulate the couple on their destination wedding",
+      bulletRef: 1,
+      text: "I hope you and Meera are finally getting some well-deserved rest after last weekend's celebrations in Udaipur! Huge congratulations to both of you on tying the knot—I'm so glad I could make the trip to celebrate such a special milestone with you.",
+      wordCount: 42,
+      ruleHighlight: "Bullet 1 mastered immediately: warm contractions ('I'm'), natural idiom ('tying the knot'), and clear destination context."
     },
     {
       id: "body1",
-      title: "Body Paragraph 1: Honest Reasons for the Noise (Bullet 1)",
-      purpose: "Explain assembling furniture and hosting a small birthday dinner without making excuses",
-      bulletRef: 1,
-      text: "By way of explanation, the disturbance came mainly from two things over the past few days. On Thursday evening, I was assembling new bedroom furniture after returning late from work, and on Saturday night I hosted a small birthday dinner for my brother who was visiting from abroad. I had not realised how clearly footsteps and background music carry through the wooden flooring between our flats.",
-      wordCount: 66,
-      ruleHighlight: "Bullet 1 mastered: clear, realistic reasons paired with genuine awareness of building acoustics."
+      title: "Body Paragraph 1: Activities & Highlights at the Outdoor Wedding (Bullet 2)",
+      purpose: "Describe what you did and loved most throughout the outdoor destination function",
+      bulletRef: 2,
+      text: "Honestly, the whole outdoor wedding felt magical from start to finish. I loved catching up with our old college crowd by the lakeside garden during the afternoon tea, and the fairy-lit evening reception under the open sky was unforgettable. Dancing with everyone to the live acoustic band and tucking into that incredible local dinner buffet were easily my favourite highlights of the night.",
+      wordCount: 63,
+      ruleHighlight: "Bullet 2 mastered: blends specific activities (catching up, dancing, dining) with vivid outdoor atmosphere."
     },
     {
       id: "body2",
-      title: "Body Paragraph 2: Concrete Preventive Actions (Bullet 3)",
-      purpose: "Detail specific noise-reduction measures and polite quiet-hour habits",
+      title: "Body Paragraph 2: Why the Return Gift Stood Out & Thank You (Bullet 3)",
+      purpose: "Explain what made the return gift special and express sincere appreciation",
       bulletRef: 3,
-      text: "To ensure this does not happen again, I am taking several practical steps this week. I have ordered thick rugs with sound-absorbing underlay for the living room and fitted protective felt pads beneath all chairs and tables. Going forward, I will also use headphones for music and television after 9:30 p.m. and let you know in advance whenever I plan to have guests over.",
-      wordCount: 64,
-      ruleHighlight: "Bullet 3 mastered: concrete, verifiable actions (rugs, underlay, felt pads, 9:30 p.m. headphones, advance notice)."
+      text: "I also wanted to say a massive thank you for the return gift you gave all the guests at the end of the evening. The handcrafted brass lantern and the little tin of spiced local tea inside the wooden keepsake box were such a thoughtful, personal touch. Unlike typical wedding favours that just sit in a drawer, I've already put the lantern out on my balcony—it lights up my evenings and brings back lovely memories of your big day.",
+      wordCount: 79,
+      ruleHighlight: "Bullet 3 mastered: concrete gift details + contrast with generic favours + heartfelt gratitude."
     },
     {
       id: "closing",
-      title: "Closing Paragraph: Friendly Re-Apology & Direct Contact",
-      purpose: "Reiterate apology and offer an easy way to reach you if any issue arises",
-      text: "Once again, please accept my sincere apologies for the inconvenience. My mobile number is 07742 819 305—please feel free to send me a quick message at any time if there is ever any further disturbance.",
-      wordCount: 35,
-      ruleHighlight: "Courteous neighbourly close paired cleanly with 'Kind regards, Arpit Patel'."
+      title: "Closing Paragraph: Final Thanks, Best Wishes & Dinner Invite",
+      purpose: "Wrap up warmly with appreciation, best wishes, and a friendly plan to meet again",
+      text: "Thanks again for your warmth and generosity in putting together such a wonderful weekend. Wishing you both a lifetime of happiness, and do drop by for dinner once you're back from your honeymoon!",
+      wordCount: 33,
+      ruleHighlight: "Warm, relaxed informal close paired cleanly with 'Warm wishes, Arpit' (first name only)."
     }
   ],
 
-  modelLetter: `Dear Mr. Carter,
+  modelLetter: `Dear Rohan,
 
-Thank you for your note regarding the noise coming from my flat over the past few evenings. I am writing to apologise sincerely for disturbing you and your family, and I completely understand how frustrating it is to have your peace and quiet interrupted at home.
+I hope you and Meera are finally getting some well-deserved rest after last weekend's celebrations in Udaipur! Huge congratulations to both of you on tying the knot—I'm so glad I could make the trip to celebrate such a special milestone with you.
 
-By way of explanation, the disturbance came mainly from two things over the past few days. On Thursday evening, I was assembling new bedroom furniture after returning late from work, and on Saturday night I hosted a small birthday dinner for my brother who was visiting from abroad. I had not realised how clearly footsteps and background music carry through the wooden flooring between our flats.
+Honestly, the whole outdoor wedding felt magical from start to finish. I loved catching up with our old college crowd by the lakeside garden during the afternoon tea, and the fairy-lit evening reception under the open sky was unforgettable. Dancing with everyone to the live acoustic band and tucking into that incredible local dinner buffet were easily my favourite highlights of the night.
 
-To ensure this does not happen again, I am taking several practical steps this week. I have ordered thick rugs with sound-absorbing underlay for the living room and fitted protective felt pads beneath all chairs and tables. Going forward, I will also use headphones for music and television after 9:30 p.m. and let you know in advance whenever I plan to have guests over.
+I also wanted to say a massive thank you for the return gift you gave all the guests at the end of the evening. The handcrafted brass lantern and the little tin of spiced local tea inside the wooden keepsake box were such a thoughtful, personal touch. Unlike typical wedding favours that just sit in a drawer, I've already put the lantern out on my balcony—it lights up my evenings and brings back lovely memories of your big day.
 
-Once again, please accept my sincere apologies for the inconvenience. My mobile number is 07742 819 305—please feel free to send me a quick message at any time if there is ever any further disturbance.
+Thanks again for your warmth and generosity in putting together such a wonderful weekend. Wishing you both a lifetime of happiness, and do drop by for dinner once you're back from your honeymoon!
 
-Kind regards,
-Arpit Patel`,
+Warm wishes,
+Arpit`,
 
   toneGuidelines: [
     {
-      rule: "Pair surname salutation ('Dear Mr. Carter,') with a polite semi-formal sign-off + full name",
-      doExample: "Dear Mr. Carter, ... Kind regards, Arpit Patel",
-      dontExample: "Dear Sir or Madam, ... Yours faithfully, Arpit Patel"
+      rule: "Pair a first-name greeting ('Dear Rohan,') with a warm informal sign-off and first name only",
+      doExample: "Dear Rohan, ... Warm wishes, Arpit",
+      dontExample: "Dear Mr. Sharma, ... Yours sincerely, Arpit Patel"
     },
     {
-      rule: "Apologise sincerely and avoid sounding defensive or dismissive",
-      doExample: "I completely understand how frustrating it is to have your peace and quiet interrupted at home.",
-      dontExample: "Honestly, it was not even that loud and I have every right to assemble furniture in my own flat."
+      rule: "Use natural contractions and lively phrasal verbs appropriate for an old friend",
+      doExample: "I'm so glad I could make the trip... I loved catching up with our old college crowd... do drop by for dinner once you're back!",
+      dontExample: "I am writing to express my profound gratitude regarding the matrimonial ceremony I recently attended."
     },
     {
-      rule: "Give concrete, specific noise-reduction steps rather than vague promises",
-      doExample: "I have ordered thick rugs with sound-absorbing underlay and will use headphones after 9:30 p.m.",
-      dontExample: "I will try my best to be quieter in the future."
+      rule: "Be specific about BOTH what you did and what made the outdoor wedding special",
+      doExample: "Dancing to the live acoustic band and tucking into the local dinner buffet under the fairy-lit open sky.",
+      dontExample: "The wedding was very nice and I enjoyed all the food and music very much."
     },
     {
-      rule: "Keep communication warm, polite, and neighbourly",
-      doExample: "Please feel free to send me a quick message at any time if there is ever any further disturbance.",
-      dontExample: "Should any subsequent acoustic violation occur, kindly submit written correspondence."
+      rule: "Explain WHY the return gift felt meaningful instead of only saying 'it was nice'",
+      doExample: "Unlike typical wedding favours that just sit in a drawer, I've already put the brass lantern on my balcony.",
+      dontExample: "Thank you for the return gift. It was very good and I liked it a lot."
     }
   ],
 
   vocabList: [
     {
-      term: "Apologise sincerely",
-      definition: "Polite, natural semi-formal expression for offering a genuine apology.",
-      example: "I am writing to apologise sincerely for disturbing you and your family.",
-      category: "Professional Etiquette"
+      term: "Well-deserved rest",
+      definition: "Relaxation genuinely earned after a busy, tiring event like planning a wedding.",
+      example: "I hope you and Meera are finally getting some well-deserved rest after last weekend.",
+      category: "Informal Conversational"
     },
     {
-      term: "Peace and quiet",
-      definition: "Natural, polite phrase referring to calm, undisturbed rest at home.",
-      example: "I understand how frustrating it is to have your peace and quiet interrupted.",
+      term: "Tying the knot",
+      definition: "Warm, natural informal idiom meaning getting married.",
+      example: "Huge congratulations to both of you on tying the knot!",
+      category: "Festive Traditions"
+    },
+    {
+      term: "Special milestone",
+      definition: "A major, memorable life event worth celebrating with close friends.",
+      example: "I'm so glad I could make the trip to celebrate such a special milestone with you.",
       category: "Personal Impressions"
     },
     {
-      term: "By way of explanation",
-      definition: "Courteous transition introducing the reason for something without sounding defensive.",
-      example: "By way of explanation, the disturbance came mainly from two things this week.",
-      category: "Formal Correspondence"
+      term: "From start to finish",
+      definition: "Natural phrase meaning throughout the entire duration of an event.",
+      example: "Honestly, the whole outdoor wedding felt magical from start to finish.",
+      category: "Informal Conversational"
     },
     {
-      term: "Assembling furniture",
-      definition: "Putting together flat-pack beds, shelves, or tables using tools.",
-      example: "On Thursday evening, I was assembling new bedroom furniture after work.",
-      category: "Problem Description"
+      term: "Catching up with",
+      definition: "Informal phrasal verb meaning talking with old friends you haven't seen recently.",
+      example: "I loved catching up with our old college crowd by the lakeside garden.",
+      category: "Informal Conversational"
     },
     {
-      term: "Carry through the flooring",
-      definition: "Describe sound or footsteps travelling easily through wooden floorboards to another flat.",
-      example: "I had not realised how clearly footsteps carry through the wooden flooring.",
-      category: "Problem Description"
+      term: "Fairy-lit reception",
+      definition: "An outdoor celebration decorated warmly with strings of small glowing lights.",
+      example: "The fairy-lit evening reception under the open sky was unforgettable.",
+      category: "Festive Traditions"
     },
     {
-      term: "Practical steps",
-      definition: "Concrete, realistic actions taken to solve a problem reliably.",
-      example: "To ensure this does not happen again, I am taking several practical steps.",
-      category: "Constructive Solutions"
+      term: "Tucking into",
+      definition: "Lively informal phrasal verb meaning eating delicious food enthusiastically.",
+      example: "Tucking into that incredible local dinner buffet was one of my favourite highlights.",
+      category: "Informal Conversational"
     },
     {
-      term: "Sound-absorbing underlay",
-      definition: "Cushioned matting placed beneath carpets or rugs to dampen footsteps and echoes.",
-      example: "I have ordered thick rugs with sound-absorbing underlay for the living room.",
-      category: "Constructive Solutions"
+      term: "Say a massive thank you",
+      definition: "Warm, enthusiastic informal expression of sincere gratitude.",
+      example: "I also wanted to say a massive thank you for the return gift.",
+      category: "Informal Conversational"
     },
     {
-      term: "Protective felt pads",
-      definition: "Soft pads stuck to chair and table legs so furniture moves silently across floors.",
-      example: "I fitted protective felt pads beneath all dining chairs and tables.",
-      category: "Constructive Solutions"
+      term: "Thoughtful, personal touch",
+      definition: "A considerate, carefully chosen detail that shows genuine care for guests.",
+      example: "The handcrafted brass lantern and spiced tea were such a thoughtful, personal touch.",
+      category: "Personal Impressions"
     },
     {
-      term: "Going forward",
-      definition: "Natural semi-formal phrase meaning 'from now on' when stating new habits.",
-      example: "Going forward, I will use headphones for music and television after 9:30 p.m.",
-      category: "Constructive Solutions"
+      term: "Wedding favours",
+      definition: "Small return gifts given by the couple to guests as a thank-you keepsake.",
+      example: "Unlike typical wedding favours that just sit in a drawer, I use your lantern every evening.",
+      category: "Festive Traditions"
     },
     {
-      term: "Let you know in advance",
-      definition: "Give courteous warning ahead of time before hosting visitors or doing chores.",
-      example: "I will always let you know in advance whenever I plan to have guests over.",
-      category: "Professional Etiquette"
+      term: "Brings back lovely memories",
+      definition: "Reminds you warmly of a happy past experience.",
+      example: "The lantern lights up my balcony and brings back lovely memories of your big day.",
+      category: "Personal Impressions"
     },
     {
-      term: "Accept my sincere apologies",
-      definition: "Polite closing phrasing reiterating regret for an inconvenience.",
-      example: "Once again, please accept my sincere apologies for the inconvenience.",
-      category: "Formal Correspondence"
-    },
-    {
-      term: "Further disturbance",
-      definition: "Any future noise or disruption affecting a neighbour's comfort.",
-      example: "Please feel free to message me at any time if there is any further disturbance.",
-      category: "Problem Description"
+      term: "Drop by for dinner",
+      definition: "Friendly informal invitation asking someone to visit casually for a meal.",
+      example: "Do drop by for dinner once you're back from your honeymoon!",
+      category: "Informal Conversational"
     }
   ]
 };
